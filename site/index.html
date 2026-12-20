@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Job Tracker · Chien</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-inner">
+    <div>
+      <h1>Job Tracker</h1>
+      <p class="sub" id="updated">Loading…</p>
+    </div>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <details class="panel" id="sourcesPanel">
+    <summary><span>Source status</span> <span class="summary-note" id="sourceSummary"></span></summary>
+    <div class="table-scroll"><table class="sources" id="sourcesTable"></table></div>
+    <p class="hint" id="droppedNote"></p>
+  </details>
+
+  <section class="filters" aria-label="Filters">
+    <div class="frow">
+      <input type="search" id="q" placeholder="Search title, company, skill…" aria-label="Search">
+      <div class="seg" role="group" aria-label="Work mode">
+        <label><input type="checkbox" name="mode" value="remote" checked> Remote</label>
+        <label><input type="checkbox" name="mode" value="hybrid" checked> Hybrid</label>
+        <label><input type="checkbox" name="mode" value="onsite" checked> On-site</label>
+      </div>
+      <select id="view" aria-label="Tracker view">
+        <option value="active">Active (hide Not interested)</option>
+        <option value="saved">Saved</option>
+        <option value="applied">Applied</option>
+        <option value="hidden">Not interested</option>
+        <option value="all">Everything</option>
+      </select>
+      <select id="sort" aria-label="Sort">
+        <option value="score">Sort: best match</option>
+        <option value="posted">Sort: newest posted</option>
+        <option value="salary">Sort: highest salary</option>
+        <option value="ai">Sort: AI fit</option>
+      </select>
+      <div class="seg" role="group" aria-label="Layout">
+        <label><input type="radio" name="layout" value="cards" checked> Cards</label>
+        <label><input type="radio" name="layout" value="table"> Table</label>
+      </div>
+    </div>
+    <div class="frow">
+      <label class="range">Match score ≥ <b id="scoreVal">40</b>
+        <input type="range" id="minScore" min="0" max="100" step="5" value="40"></label>
+      <label class="range">Salary ≥ <b id="salVal">25M</b> VND/month
+        <input type="range" id="minSalary" min="25" max="150" step="5" value="25"></label>
+      <label class="chk"><input type="checkbox" id="showNoSalary" checked> Include "Salary not listed"</label>
+      <select id="source" aria-label="Source"><option value="">All sources</option></select>
+    </div>
+    <div class="frow">
+      <label class="chk"><input type="checkbox" id="newOnly"> New today only</label>
+      <label class="chk"><input type="checkbox" id="apacOnly"> APAC-friendly only</label>
+      <label class="chk"><input type="checkbox" id="showRestricted"> Show region-restricted jobs (e.g. US only)</label>
+      <label class="chk"><input type="checkbox" id="showClosed"> Show closed jobs</label>
+      <button type="button" class="link-btn" id="reset">Reset filters</button>
+    </div>
+  </section>
+
+  <p class="count" id="count"></p>
+  <div id="list" class="list"></div>
+  <p class="foot">Salary rule: jobs whose posted pay (top of range) is under the minimum are hidden. Numbers marked
+    <span class="tag posted">posted</span> come from the job ad; numbers marked <span class="tag estimate">estimate</span> come from reports or other postings.
+    Your Saved / Applied / Not interested marks are stored only in this browser.</p>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
