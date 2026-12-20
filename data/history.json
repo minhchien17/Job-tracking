@@ -6764,11 +6764,11 @@
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8301489?gh_jid=8301489"
+"url": "https://jobs.dropbox.com/listing/8301490?gh_jid=8301490"
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8301490?gh_jid=8301490"
+"url": "https://jobs.dropbox.com/listing/8301489?gh_jid=8301489"
 }
 ],
 "sources": [
@@ -25488,25 +25488,25 @@
 "job": {
 "title": "Presales Architect",
 "company": "Twilio",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8405801",
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8485441",
 "apply_links": [
 {
 "source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8405801"
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8485441"
 },
 {
 "source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8485441"
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8405801"
 }
 ],
 "sources": [
 "Greenhouse"
 ],
-"location": "Remote - Singapore",
+"location": "Remote - Brazil",
 "posted": "2026-11-24",
 "score": 41,
 "breakdown": {
-"skills": 22,
+"skills": 23,
 "role": 12,
 "level": 6,
 "location": 0,
@@ -25514,22 +25514,27 @@
 },
 "family": "Possible fit",
 "matched": [
-"Troubleshooting",
+"Azure",
 "APIs",
-"Enterprise clients",
-"SaaS",
-"Workflow automation",
-"Business analysis"
+"Knowledge base",
+"Training/coaching",
+"Business analysis",
+"Microsoft stack",
+"Customer-facing",
+"English"
 ],
 "missing": [
+"AWS",
+"Google Cloud",
 "Python",
 "JavaScript",
-"Java"
+"Java",
+"Spanish"
 ],
 "salary": null,
 "location_info": {
 "mode": "remote",
-"region_restricted": "Singapore only",
+"region_restricted": "LATAM only",
 "apac_friendly": false,
 "home_city": false
 },
@@ -25540,8 +25545,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Communications API",
-"SaaS",
-"Healthcare"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.twilio.com",
@@ -26549,11 +26553,11 @@
 "job": {
 "title": "FDE & AI Platform Engineering Manager, Corp IT",
 "company": "Dropbox",
-"url": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492",
+"url": "https://jobs.dropbox.com/listing/8328489?gh_jid=8328489",
 "apply_links": [
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492"
+"url": "https://jobs.dropbox.com/listing/8328489?gh_jid=8328489"
 },
 {
 "source": "Greenhouse",
@@ -26561,13 +26565,13 @@
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8328489?gh_jid=8328489"
+"url": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492"
 }
 ],
 "sources": [
 "Greenhouse"
 ],
-"location": "Remote - Canada: Select locations",
+"location": "Remote - Mexico",
 "posted": "2026-12-11",
 "score": 38,
 "breakdown": {
@@ -26595,7 +26599,7 @@
 "salary": null,
 "location_info": {
 "mode": "remote",
-"region_restricted": "Canada only",
+"region_restricted": "LATAM only",
 "apac_friendly": false,
 "home_city": false
 },
@@ -52421,5 +52425,5 @@
 }
 }
 },
-"updated": "2026-12-20T13:52+07:00"
+"updated": "2026-12-20T14:01+07:00"
 }
