@@ -28442,7 +28442,7 @@
 ],
 [
 "customer",
-6
+7
 ],
 [
 "m365_admin",
@@ -28607,9 +28607,9 @@
 ],
 "location": "Netherlands",
 "posted": null,
-"score": 41,
+"score": 40,
 "breakdown": {
-"skills": 16,
+"skills": 15,
 "role": 19,
 "level": 6,
 "location": 0,
@@ -28621,8 +28621,7 @@
 "Escalation",
 "Enterprise clients",
 "Workflow automation",
-"Business analysis",
-"English"
+"Business analysis"
 ],
 "missing": [
 "AWS",
@@ -28654,7 +28653,7 @@
 "topics": [
 [
 "customer",
-15
+14
 ],
 [
 "programming",
@@ -32484,9 +32483,9 @@
 ],
 "location": "Remote",
 "posted": null,
-"score": 47,
+"score": 46,
 "breakdown": {
-"skills": 20,
+"skills": 19,
 "role": 19,
 "level": 8,
 "location": 0,
@@ -32498,8 +32497,7 @@
 "Escalation",
 "Enterprise clients",
 "Workflow automation",
-"Business analysis",
-"English"
+"Business analysis"
 ],
 "missing": [],
 "salary": null,
@@ -32531,7 +32529,7 @@
 ],
 [
 "customer",
-18
+17
 ],
 [
 "web_debug",
@@ -67372,7 +67370,7 @@
 "saviynt|seniorcustomersuccessmanagerdach": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Customer Success Manager - DACH",
 "company": "Saviynt",
@@ -67453,8 +67451,9 @@
 ]
 ],
 "process": []
-}
+},
+"closed_on": "2026-12-20"
 }
 },
-"updated": "2026-12-20T16:46+07:00"
+"updated": "2026-12-20T16:58+07:00"
 }
