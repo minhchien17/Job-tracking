@@ -191,7 +191,7 @@
         ${companyHtml(j)}
         ${matched ? `<div class="chips"><span class="lbl">Matches your CV</span>${matched}</div>` : ""}
         ${missing ? `<div class="chips"><span class="lbl">You may be missing</span>${missing}</div>` : ""}
-        <div class="breakdown">Score = skills ${b.skills ?? "?"}/60 + role ${b.role ?? "?"}/25 + level ${b.level ?? "?"}/8 + location ${b.location ?? "?"}/7${lang}</div>
+        <div class="breakdown">${b.kind === "cv" ? `Score = skills ${b.skills}/60 + job title ${b.role}/25 + location ${b.location}/15` : `Score = skills ${b.skills ?? "?"}/60 + role ${b.role ?? "?"}/25 + level ${b.level ?? "?"}/8 + location ${b.location ?? "?"}/7${lang}`}</div>
         ${ai}
         ${estimatesHtml(j)}
         <div class="note-wrap" ${note ? "" : "hidden"}><textarea class="note" placeholder="Your notes (saved in this browser)" rows="2">${esc(note)}</textarea></div>
@@ -200,6 +200,7 @@
           <button class="btn ${mk === "saved" ? "on" : ""}" data-act="saved">${mk === "saved" ? "★ Saved" : "☆ Save"}</button>
           <button class="btn ${mk === "applied" ? "on" : ""}" data-act="applied">${mk === "applied" ? "✓ Applied" : "Mark applied"}</button>
           <button class="btn ${mk === "hidden" ? "on-red" : ""}" data-act="hidden">${mk === "hidden" ? "Undo not interested" : "Not interested"}</button>
+          <button class="btn" data-act="letter" title="Write a cover letter for this job">✉ Cover letter</button>
           <button class="btn ghost" data-act="note">✎ Note</button>
         </div>
       </div>
@@ -262,6 +263,12 @@
     const aiNote = ai.status === "off" ? "AI review is off (add a GEMINI_API_KEY secret to turn it on)." : ai.status === "error" ? `AI review problem: ${ai.message}` : `AI review: ${ai.reviewed || 0} new jobs reviewed today${ai.model ? " with " + ai.model : ""}.`;
     $("#droppedNote").textContent = `${DATA.total_found.toLocaleString()} postings collected today. Left out: ${(d.too_old || 0).toLocaleString()} posted more than a month ago, ${(d.not_relevant || 0).toLocaleString()} not related to your experience, ${(d.location || 0).toLocaleString()} on-site outside Ho Chi Minh City, ${d.low_salary || 0} paying under ${m(DATA.min_salary_vnd_month)} VND/month, ${d.low_score || 0} with a very low match score. ${aiNote}`;
 
+    fillOptions();
+  }
+
+  function fillOptions() {
+    $("#source").innerHTML = `<option value="">All sources</option>`;
+    $("#industry").innerHTML = `<option value="">All industries</option>`;
     [...new Set(DATA.jobs.flatMap((j) => j.sources))].sort()
       .forEach((s) => $("#source").insertAdjacentHTML("beforeend", `<option value="${esc(s)}">${esc(s)}</option>`));
     const inds = {};
@@ -270,11 +277,41 @@
       .forEach(([x, n]) => $("#industry").insertAdjacentHTML("beforeend", `<option value="${esc(x)}">${esc(x)} (${n})</option>`));
   }
 
+  // ------------------------------------------------------------------ other CV mode
+  let MINE = null, OTHER = null, POOL = null;
+  async function loadPool() {
+    if (POOL) return POOL;
+    try { POOL = await (await fetch("data/pool.json", { cache: "no-cache" })).json(); } catch { POOL = null; }
+    return POOL;
+  }
+  async function description(key) {
+    if (!DESCS) { try { DESCS = await (await fetch("data/descriptions.json", { cache: "no-cache" })).json(); } catch { DESCS = {}; } }
+    return DESCS[key] || "";
+  }
+  function useOther(jobs, other) {
+    if (!MINE) MINE = DATA.jobs;
+    OTHER = other;
+    DATA.jobs = jobs;
+    $("#cvBanner").hidden = false;
+    $("#cvBannerText").innerHTML = `Showing jobs matched to <b>${esc(other.name)}</b>'s CV (${jobs.length} jobs from the last 30 days). Cover letters now use this CV.`;
+    fillOptions();
+    applyFilters({ minScore: 40 }, null);
+  }
+  function useMine() {
+    if (MINE) DATA.jobs = MINE;
+    MINE = null; OTHER = null;
+    $("#cvBanner").hidden = true;
+    fillOptions();
+    applyFilters({}, null);
+  }
+  window.JT = { data: () => DATA, otherCv: () => OTHER, pool: loadPool, useOther, useMine, toast, download, description };
+
   // ------------------------------------------------------------------ actions
   async function copyDesc(key) {
     const j = DATA.jobs.find((x) => x.key === key);
+    if (j.desc) DESCS = DESCS || {};
     if (!DESCS) { try { DESCS = await (await fetch("data/descriptions.json", { cache: "no-cache" })).json(); } catch { DESCS = {}; } }
-    const desc = DESCS[key] || "(Full description not stored for this job. Open the Apply link to read it.)";
+    const desc = j.desc || DESCS[key] || "(Full description not stored for this job. Open the Apply link to read it.)";
     const text = `${j.title}\n${j.company} · ${j.location} · ${MODE_LABEL[j.location_info.mode]}\n${(j.apply_links || [])[0]?.url || j.url}\n\n${desc}`;
     try { await navigator.clipboard.writeText(text); }
     catch { const ta = document.createElement("textarea"); ta.value = text; document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove(); }
@@ -304,6 +341,7 @@
     const key = host.dataset.key;
     const act = btn.dataset.act;
     if (act === "copy") return copyDesc(key);
+    if (act === "letter") { const job = DATA.jobs.find((x) => x.key === key); if (job && window.CV) window.CV.openLetter(job, host); return; }
     if (act === "note") { const w = host.querySelector(".note-wrap"); w.hidden = !w.hidden; if (!w.hidden) w.querySelector("textarea").focus(); return; }
     setMark(key, act);
   }
@@ -367,6 +405,7 @@
     $("#exportCsv").addEventListener("click", exportCsv);
     $("#backup").addEventListener("click", backup);
     $("#restore").addEventListener("change", restore);
+    if (window.CV) { window.CV.initUi(); window.CV.restore(); }
     $("#filtersToggle").addEventListener("click", () => { const open = $("#filters").classList.toggle("open"); $("#filtersToggle").setAttribute("aria-expanded", open); });
     document.addEventListener("keydown", (e) => {
       if (e.key === "/" && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); $("#q").focus(); }

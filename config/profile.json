@@ -2,6 +2,11 @@
   "_comment": "Your matching profile. Edit the numbers or add skills; the next daily run uses them. Weights are points per skill found in a job post.",
   "name": "Trieu Minh Chien",
   "summary_for_ai": "Senior Technical Support Engineer in Ho Chi Minh City, Vietnam, 4+ years. Frontline technical consultant for Microsoft Premier enterprise clients worldwide on SharePoint Online, SharePoint On-Premises and Microsoft 365 (Exchange Online, Teams, M365 Apps, tenant admin). Builds and troubleshoots Power Automate cloud flows. Deep troubleshooting with HAR traces, ULS logs, PowerShell and SQL (SQL Server, PostgreSQL) on content databases. 4.9/5 CSAT, 98% SLA, ~40 complex cases/month; Subject-Matter Expert who trained and coached a 10-20 person Tier 1 team, built a troubleshooting protocol that cut handling time 20%, standardized knowledge base. Escalates defects to engineering with repro steps. Earlier: IT Governance Specialist at a bank coordinating enterprise software projects and vendors. Skills: client consulting, SLA management, escalation, client training, business analysis, requirements, process improvement, ITSM (Microsoft Dynamics), API and log analysis. Languages: Vietnamese native, English professional. BSc Information Technology.",
+  "letter_highlights": [
+    "In my current role as Senior Technical Support Engineer at iTechwx, I am the primary technical consultant for Microsoft Premier enterprise clients worldwide on SharePoint Online, SharePoint On-Premises and Microsoft 365, resolving around 40 complex cases a month with a 98% SLA rate and 4.9/5 CSAT.",
+    "I troubleshoot problems end to end with HAR traces, ULS logs, PowerShell and SQL, and I build Power Automate flows that turn SharePoint events into automated approvals, notifications and metadata updates.",
+    "As a Subject-Matter Expert, I coached a 10–20 person Tier 1 team and designed a troubleshooting protocol and knowledge base that cut average handling time by 20%."
+  ],
   "min_salary_vnd_month": 25000000,
   "keep_min_score": 30,
   "alert_score_above": 85,

@@ -176,3 +176,25 @@ button.chip { border: 0; font: inherit; font-size: 12px; cursor: pointer; }
 .searchbox input { flex: 1; }
 .badge.direct { color: #ffd479; border-color: #5a4a1d; background: #2a2412; }
 .th-sort { color: var(--muted); font-weight: 600; font-size: 13px; }
+
+.feature-bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 16px 0 0; }
+.btn.feature { background: linear-gradient(135deg, #1b2c48, #16263b); border-color: #2a4a78; font-weight: 600; }
+.btn.feature:hover { border-color: var(--accent); }
+.tool-panel { padding: 16px 18px; }
+.tool-panel h2 { margin: 0; font-size: 18px; }
+.tp-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+.cv-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 10px; }
+.lbl-block { display: grid; gap: 4px; font-size: 13px; color: var(--muted); margin-bottom: 10px; }
+.lbl-block input[type=text], .lbl-block textarea, .grow-input { background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; font: inherit; font-size: 14px; }
+.lbl-block textarea { resize: vertical; }
+.lbl-block input[type=file] { color: var(--muted); font-size: 13px; }
+.grow { flex: 1 1 200px; }
+.grow-input { flex: 1 1 320px; }
+.cv-banner { margin: 14px 0 0; padding: 10px 14px; border: 1px solid #2a4a78; background: #0f2036; border-radius: var(--radius); display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 14px; }
+.letter { border: 1px solid #2f3d52; background: #111823; border-radius: 8px; padding: 10px; display: grid; gap: 8px; }
+.letter-head { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.letter-head select { padding: 4px 8px; font-size: 13px; }
+.letter-text { width: 100%; background: #0b0f15; color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 12px; font: 14px/1.55 Georgia, "Times New Roman", serif; resize: vertical; }
+.letter-status { flex-basis: 100%; }
+[hidden] { display: none !important; }
+@media (max-width: 760px) { .cv-grid { grid-template-columns: 1fr; } }

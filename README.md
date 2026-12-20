@@ -35,6 +35,22 @@ now and then, and **Restore** on a new computer.
 **Quick views** at the top: Top matches, New today, Remote open to me, Ho Chi Minh City, Salary listed, My saved jobs.
 Press <kbd>/</kbd> to jump to search. **Export CSV** downloads the jobs on screen as a spreadsheet.
 
+
+### Match another CV (button "📄 Match another CV")
+Upload anyone's CV (PDF, Word .docx or text) or paste it. The dashboard fills in their name, target job titles, skills and city.
+Edit those boxes if needed, then click **Find matching jobs**. Every job posted in the last 30 days, from all sources and
+all professions (about 5,000 postings), is scored against that CV. Click **← Back to my jobs** to return to your own list.
+- The CV is read **in your browser only**. Nothing is uploaded, unless you added a Gemini key and click **✨ Read with AI**, which sends the text to Google to read it more accurately.
+- The pool comes from the same sources as your dashboard, so it's strongest for office, tech, support, finance and remote roles. The blocked Vietnamese sites are still missing.
+
+### Cover letters (button "✉ Cover letter" on every job)
+- **With a free Gemini key** (button **⚙ AI settings**, then get a key at https://aistudio.google.com/apikey): Gemini writes a tailored
+  250–350 word letter from the CV and the job ad, in **English or Vietnamese**. It's told to use only facts from the CV, but check every line before sending.
+- **Without a key:** you get a ready-to-edit template built from the job, the company and the CV, with a few [brackets] to fill in.
+- Buttons: Regenerate, Copy, download as **Word** or **.txt**. Letters use your CV, or the other CV while "Match another CV" is active.
+- The key is stored only in your browser. It's separate from the optional `GEMINI_API_KEY` secret in section 4.
+
+
 ---
 
 ## 2. Setup (already done for you)

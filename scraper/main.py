@@ -16,7 +16,7 @@ from pathlib import Path
 
 from . import ai_review, notify
 from .companies import CompanyInfo
-from .location import assess
+from .location import assess, detect_mode
 from .salary import best_monthly_vnd, load_rates, to_vnd_month
 from .scoring import Scorer, role_group
 from .sources import SOURCES
@@ -287,9 +287,35 @@ def run():
     payload = {
         "generated_at": now_vn_iso(), "today": today, "rates_source": rates_src,
         "vnd_per_usd": round(rates.get("USD", 0)), "min_salary_vnd_month": profile["min_salary_vnd_month"],
+        "candidate": {"name": profile.get("name", ""), "summary": profile.get("summary_for_ai", ""),
+                      "highlights": profile.get("letter_highlights", [])},
         "sources": statuses, "dropped": dropped, "ai": ai_status, "total_found": len(raw), "jobs": jobs_out,
     }
     (OUT / "jobs.json").write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    # ---------------------------------------------------------------- wide pool for "Match another CV"
+    pool, seen = [], set()
+    for j in raw:
+        if not j["title"] or not j["url"] or (j["posted"] and j["posted"] < age_cutoff):
+            continue
+        k = dedupe_key(j["company"], j["title"])
+        if k in seen:
+            continue
+        seen.add(k)
+        mode = detect_mode(j)
+        restr = None
+        if mode == "remote":
+            a = assess(dict(j, work_mode="remote"), [])
+            restr = a["region_restricted"] if a else None
+        sal = to_vnd_month(j["salary"], rates) if isinstance(j["salary"], dict) and "min_vnd" not in j["salary"] else j["salary"]
+        cp = j.get("company_info") or cinfo.profile(j, j.get("board"))
+        desc = re.sub(r"\s+", " ", j["description"] or "")[:1100]
+        pool.append({"k": k, "t": j["title"][:140], "c": j["company"][:80], "u": j["url"], "l": (j["location"] or "")[:90], "m": mode,
+                     "r": restr, "p": j["posted"], "s": [sal.get("min_vnd"), sal.get("max_vnd")] if sal else None,
+                     "g": [t for t in (j.get("tags") or []) if t][:8], "d": desc, "ct": cp["type"], "ci": cp["industry"],
+                     "src": j["source"], "a": cp.get("address") or ""})
+    (OUT / "pool.json").write_text(json.dumps({"generated_at": now_vn_iso(), "today": today, "jobs": pool}, ensure_ascii=False,
+                                              separators=(",", ":")), encoding="utf-8")
+    log(f"Wide pool for other CVs: {len(pool)} jobs, {(OUT / 'pool.json').stat().st_size / 1e6:.1f} MB")
     (OUT / "descriptions.json").write_text(json.dumps(descs, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     HISTORY.parent.mkdir(parents=True, exist_ok=True)
     history["updated"] = now_vn_iso()

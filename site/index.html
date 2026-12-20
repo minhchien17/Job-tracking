@@ -30,6 +30,55 @@
     <p class="hint" id="droppedNote"></p>
   </details>
 
+  <div class="feature-bar">
+    <button type="button" class="btn feature" id="openCv">📄 Match another CV</button>
+    <button type="button" class="btn feature" id="openSettings">⚙ AI settings</button>
+    <span class="muted">Every job also has a ✉ Cover letter button.</span>
+  </div>
+
+  <section class="panel tool-panel" id="cvPanel" hidden aria-label="Match another CV">
+    <div class="tp-head"><h2>Match another CV</h2><button type="button" class="link-btn" data-close="cvPanel">Close ✕</button></div>
+    <p class="muted">Upload anyone's CV (PDF, Word .docx or text) and the dashboard scores every job posted in the last 30 days against it, across all professions and sources.
+      The file is read <b>on this device only</b>. It is sent to Google Gemini only if you added your own key and click "Read with AI".</p>
+    <div class="cv-grid">
+      <div>
+        <label class="lbl-block">1. CV file <input type="file" id="cvFile" accept=".pdf,.docx,.txt,.md"></label>
+        <label class="lbl-block">…or paste the CV text<textarea id="cvText" rows="7" placeholder="Paste CV text here"></textarea></label>
+        <p class="muted" id="cvStatus"></p>
+      </div>
+      <div>
+        <label class="lbl-block">2. Name <input type="text" id="cvName" placeholder="Filled in from the CV"></label>
+        <label class="lbl-block">Target job titles (comma separated) <input type="text" id="cvTitles" placeholder="e.g. Accountant, Financial Analyst"></label>
+        <label class="lbl-block">Key skills (comma separated) <textarea id="cvSkills" rows="3" placeholder="Filled in from the CV, edit freely"></textarea></label>
+        <div class="frow">
+          <label class="lbl-block grow">On-site / hybrid city <input type="text" id="cvCity" placeholder="e.g. Ho Chi Minh"></label>
+          <label class="chk"><input type="checkbox" id="cvRemote" checked> Remote jobs OK</label>
+        </div>
+        <div class="frow">
+          <button type="button" class="btn" id="cvAi" hidden title="Uses your Gemini key to understand the CV better">✨ Read with AI</button>
+          <button type="button" class="btn primary" id="cvRun">🔍 Find matching jobs</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel tool-panel" id="settingsPanel" hidden aria-label="AI settings">
+    <div class="tp-head"><h2>AI settings</h2><button type="button" class="link-btn" data-close="settingsPanel">Close ✕</button></div>
+    <p class="muted">A free Google Gemini key lets the dashboard write tailored cover letters and read uploaded CVs more accurately.
+      Get one in a minute at <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a> (sign in, then "Create API key").
+      The key is stored <b>only in this browser</b> and is sent only to Google. Without a key you still get a ready-to-edit template letter.</p>
+    <div class="frow">
+      <input type="password" id="geminiKey" placeholder="Paste your Gemini API key" autocomplete="off" class="grow-input">
+      <button type="button" class="btn primary" id="saveKey">Save</button>
+      <button type="button" class="btn" id="removeKey">Remove key</button>
+    </div>
+  </section>
+
+  <div class="cv-banner" id="cvBanner" hidden>
+    <span id="cvBannerText"></span>
+    <button type="button" class="btn small" id="cvBack">← Back to my jobs</button>
+  </div>
+
   <nav class="quick" id="quick" aria-label="Quick views">
     <button type="button" data-quick="top">⭐ Top matches (70+)</button>
     <button type="button" data-quick="new">🆕 New today</button>
@@ -135,6 +184,7 @@
 </main>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="cv.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
