@@ -1153,7 +1153,7 @@
 "browserstack|leadengineercustomerengineeringautomationtestingseleniumpresalespostsales": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Lead Engineer - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales",
 "company": "BrowserStack",
@@ -1213,7 +1213,8 @@
 "site": "",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "code4ai|pythoncodingaitrainer": {
 "first_seen": "2026-12-20",
@@ -19983,9 +19984,9 @@
 ],
 "location": "Berlin/Remote",
 "posted": null,
-"score": 30,
+"score": 31,
 "breakdown": {
-"skills": 3,
+"skills": 4,
 "role": 19,
 "level": 8,
 "location": 0,
@@ -19993,7 +19994,8 @@
 },
 "family": "Related role",
 "matched": [
-"Enterprise clients"
+"Enterprise clients",
+"English"
 ],
 "missing": [
 "Salesforce",
@@ -52425,5 +52427,5 @@
 }
 }
 },
-"updated": "2026-12-20T14:01+07:00"
+"updated": "2026-12-20T14:13+07:00"
 }
