@@ -178,3 +178,23 @@ class GmailRepliesTest(unittest.TestCase):
         key = PBKDF2HMAC(algorithm=hashes.SHA256(), length=32, salt=base64.b64decode(box["salt"]), iterations=box["iterations"]).derive(b"secret phrase")
         plain = AESGCM(key).decrypt(base64.b64decode(box["iv"]), base64.b64decode(box["data"]), None)
         self.assertEqual(json.loads(plain)["replies"][0]["subject"], "Phỏng vấn")
+
+
+class InterviewPrepTest(unittest.TestCase):
+    def test_topics_and_process(self):
+        from scraper import interview
+        T = interview.Topics()
+        tops = T.topics("SharePoint Online Engineer", ["Power Automate"],
+                        "You will manage SharePoint Online and OneDrive, build Power Automate flows and write PowerShell scripts. "
+                        "Our interview process has three rounds: a recruiter call, a technical interview and a take-home exercise. "
+                        "We are an equal opportunity employer and welcome all interview candidates.")
+        ids = [t[0] for t in tops]
+        self.assertEqual(ids[0], "sharepoint")
+        self.assertIn("power_automate", ids)
+        self.assertIn("powershell", ids)
+        proc = interview.process("Intro text here. Our interview process has three rounds: a recruiter call, a technical interview and a take-home exercise. "
+                                 "We are an equal opportunity employer and welcome all interview candidates.")
+        self.assertEqual(len(proc), 1)
+        self.assertIn("three rounds", proc[0])
+        links = interview.company_links("Acme", vn=True)
+        self.assertTrue(any("itviec" in l["url"] for l in links))

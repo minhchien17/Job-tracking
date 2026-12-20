@@ -14,7 +14,7 @@ import urllib.parse
 from datetime import date, timedelta
 from pathlib import Path
 
-from . import ai_review, gmail_replies, notify
+from . import ai_review, gmail_replies, interview, notify
 from .companies import CompanyInfo
 from .location import assess, detect_mode
 from .salary import best_monthly_vnd, load_rates, to_vnd_month
@@ -188,6 +188,12 @@ def run():
             li = j["location_info"]
             log(f"  {j['score']:3} {li['mode'][:6]:6} {str(li['region_restricted'] or ''):14} {j['title'][:60]:60} | {j['company'][:22]:22} | {j['location'][:30]} | {','.join(j['sources'])}")
 
+    # ---------------------------------------------------------------- interview prep hints from the posts
+    topics_cfg = interview.Topics()
+    for j in merged.values():
+        j["topics"] = topics_cfg.topics(j["title"], j.get("tags"), j.get("description") or "")
+        j["process"] = interview.process(j.get("description") or "")
+
     # ---------------------------------------------------------------- history
     ok_sources = {s["name"] for s in statuses if s["status"] in ("ok",)}
     for key, j in merged.items():
@@ -197,7 +203,7 @@ def run():
         rec.update({"last_seen": today, "status": "open"})
         rec["job"] = {k: j[k] for k in ("title", "company", "url", "apply_links", "sources", "location", "posted", "score",
                                          "breakdown", "family", "matched", "missing", "salary", "location_info", "tags",
-                                         "company_info")}
+                                         "company_info", "topics", "process")}
         hjobs[key] = rec
     cutoff = (date.fromisoformat(today) - timedelta(days=KEEP_DAYS)).isoformat()
     for key in list(hjobs):
@@ -281,6 +287,24 @@ def run():
             per_co[ck] = per_co.get(ck, 0) + 1
     for x in jobs_out:
         x["company_open_roles"] = per_co.get(dedupe_key(x["company"], ""), 0)
+    # ---------------------------------------------------------------- per-company interview prep
+    companies_prep: dict[str, dict] = {}
+    vn_sources = {"VietnamWorks", "TopDev", "ITviec", "TopCV"}
+    for x in jobs_out:
+        ck = dedupe_key(x["company"], "").split("|")[0]
+        x["company_key"] = ck
+        cp = companies_prep.setdefault(ck, {"name": x["company"], "roles": [], "topics": {}, "process": [], "vn": False})
+        cp["roles"].append(x["title"])
+        cp["vn"] = cp["vn"] or bool(set(x["sources"]) & vn_sources) or x["location_info"].get("home_city", False)
+        for tid, n in x.get("topics") or []:
+            cp["topics"][tid] = cp["topics"].get(tid, 0) + n
+        for sent in x.get("process") or []:
+            if len(cp["process"]) < 5 and sent not in cp["process"]:
+                cp["process"].append(sent)
+    for cp in companies_prep.values():
+        cp["topics"] = sorted(cp["topics"].items(), key=lambda kv: -kv[1])[:8]
+        cp["links"] = interview.company_links(cp["name"], cp.pop("vn"))
+        cp["roles"] = cp["roles"][:12]
     repo = os.environ.get("GITHUB_REPOSITORY", "owner/repo")
     owner, name = repo.split("/", 1)
     dashboard = f"https://{owner.lower()}.github.io/{name}/"
@@ -291,6 +315,7 @@ def run():
         "vnd_per_usd": round(rates.get("USD", 0)), "min_salary_vnd_month": profile["min_salary_vnd_month"],
         "candidate": {"name": profile.get("name", ""), "summary": profile.get("summary_for_ai", ""),
                       "highlights": profile.get("letter_highlights", [])},
+        "companies": companies_prep, "prep_topics": topics_cfg.info(),
         "sources": statuses, "dropped": dropped, "ai": ai_status, "total_found": len(raw), "jobs": jobs_out,
     }
     (OUT / "jobs.json").write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

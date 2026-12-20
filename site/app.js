@@ -241,6 +241,7 @@
         <div class="actions">
           <a class="btn primary" href="${safeUrl(links[0].url)}" target="_blank" rel="noopener">Apply ↗</a>
           ${links.slice(1).map((l) => `<a class="btn" href="${safeUrl(l.url)}" target="_blank" rel="noopener">Also on ${esc(l.source)}</a>`).join("")}
+          <button class="btn" data-act="prep" title="What this company tests, reviews and interview reports">◎ Interview prep</button>
           <button class="btn" data-act="letter">✉ Cover letter</button>
           <button class="btn" data-act="copy" title="Copy the full job description">⧉ Copy description</button>
           <span class="spacer"></span>
@@ -395,6 +396,7 @@
     const key = host.dataset.key;
     const act = btn.dataset.act;
     if (act === "copy") return copyDesc(key);
+    if (act === "prep") { const job = DATA.jobs.find((x) => x.key === key); if (job && window.PREP) window.PREP.open(job, host); return; }
     if (act === "letter") { const job = DATA.jobs.find((x) => x.key === key); if (job && window.CV) window.CV.openLetter(job, host); return; }
     if (act === "note") { const w = host.querySelector(".note-wrap"); w.hidden = !w.hidden; if (!w.hidden) w.querySelector("textarea").focus(); return; }
     setMark(key, act);

@@ -415,5 +415,5 @@ ${(desc || "").slice(0, 5000)}`;
     document.getElementById("cvRun").click();
   }
 
-  window.CV = { initUi, openLetter, restore, openSettings };
+  window.CV = { initUi, openLetter, restore, openSettings, gemini, hasKey: () => !!getKey(), candidate };
 })();
