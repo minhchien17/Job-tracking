@@ -24,6 +24,7 @@
     </div>
     <nav class="top-actions">
       <button type="button" class="btn ghost" id="openApps"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M4 7h16v12H4z M9 7V5h6v2 M4 12h16" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linejoin="round"/></svg> My applications <span class="nav-count" id="appsCount"></span></button>
+      <button type="button" class="btn ghost" id="openProgress"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg> Progress</button>
       <button type="button" class="btn ghost" id="openRoot"><svg viewBox="0 0 24 24" width="16" height="16"><circle cx="12" cy="8" r="3.5" stroke="currentColor" stroke-width="1.8" fill="none"/><path d="M5 20c1-4 4-6 7-6s6 2 7 6" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg> Root CV</button>
       <button type="button" class="btn feature" id="openCv"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M7 3h7l5 5v13H7z M14 3v5h5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linejoin="round"/></svg> Match another CV</button>
       <button type="button" class="btn ghost" id="openSettings"><svg viewBox="0 0 24 24" width="16" height="16"><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8" fill="none"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> AI settings</button>
@@ -101,6 +102,14 @@
         <span class="muted small">No token? Edit <code>cv/root-profile.json</code> <a id="rcEditLink" href="#" target="_blank" rel="noopener">on GitHub ↗</a> instead.</span></div>
       <p class="muted small" id="rcStatus"></p>
     </div>
+  </section>
+
+  <section class="panel tool-panel" id="progressPanel" hidden aria-label="Progress">
+    <div class="tp-head"><h2>Progress</h2><button type="button" class="link-btn" data-close="progressPanel">Close ✕</button></div>
+    <h3>This week</h3>
+    <div id="pgWeekly"></div>
+    <h3>Skill-gap learning plan</h3>
+    <div id="pgGaps"></div>
   </section>
 
   <section class="panel tool-panel" id="appsPanel" hidden aria-label="My applications">
@@ -221,6 +230,7 @@
         <label class="chk"><input type="checkbox" id="apacOnly"> APAC-friendly / HCMC only</label>
         <label class="chk"><input type="checkbox" id="showRestricted"> Show region-restricted (e.g. US only)</label>
         <label class="chk"><input type="checkbox" id="showClosed"> Show closed jobs</label>
+        <label class="chk"><input type="checkbox" id="hideFlagged"> Hide jobs with red flags</label>
       </div>
 
       <details class="sources-mini" id="sourcesPanel">
@@ -294,5 +304,7 @@
 <script src="apps.js?v=1"></script>
 <script src="prep.js?v=1"></script>
 <script src="rootcv.js?v=1"></script>
+<script src="progress.js?v=1"></script>
+<script src="tailor.js?v=1"></script>
 </body>
 </html>

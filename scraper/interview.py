@@ -39,7 +39,7 @@ class Topics:
         self.rx = [(t["id"], re.compile(t["pattern"], re.I)) for t in self.items]
 
     def info(self) -> dict:
-        return {t["id"]: {"name": t["name"], "prep": t["prep"], "pattern": t["pattern"]} for t in self.items}
+        return {t["id"]: {"name": t["name"], "prep": t["prep"], "pattern": t["pattern"], "questions": t.get("questions", [])} for t in self.items}
 
     def topics(self, title: str, tags: list | None, description: str) -> list[list]:
         text = " ".join([title or "", " ".join(t for t in (tags or []) if t), description or ""])

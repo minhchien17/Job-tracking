@@ -48,6 +48,96 @@
     </details>`;
   }
 
+  // ------------------------------------------------------------------ referrals
+  function referralHtml(job) {
+    const q = encodeURIComponent, D = window.JT.data() || {}, rc = D.root_cv || {}, me = (D.candidate || {}).name || rc.name || "";
+    const core = (job.title || "").replace(/\(.*?\)|[-–|,].*$/g, "").replace(/\b(senior|sr\.?|junior|jr\.?|lead|principal|staff|ii|iii|i)\b/gi, "").trim().split(/\s+/).slice(0, 3).join(" ");
+    const li = (kw) => "https://www.linkedin.com/search/results/people/?keywords=" + q(kw);
+    const links = [
+      [`People in ${core || "this team"} at ${job.company}`, li(`${job.company} ${core}`), "Future teammates: the best referrers"],
+      [`Recruiters at ${job.company}`, li(`${job.company} recruiter talent acquisition`), "They can tell you where your application stands"],
+      [`${job.company} people in Vietnam`, li(`${job.company} Vietnam`), "Easier to connect with someone from home"],
+    ];
+    const myRole = (rc.titles || [])[1] || (rc.titles || [])[0] || "technical support engineer";
+    const ms = (job.matched || []).filter((m, i, arr) => !arr.some((o, k) => k < i && (m.includes(o) || o.includes(m))));
+    const skills = ms.slice(0, 2).join(" and ") || "Microsoft 365";
+    const n1 = `Hi {name}, I'm a ${myRole.toLowerCase()} in Ho Chi Minh City working on ${skills}. I'm applying for the ${job.title} role at ${job.company} and would value a quick word about the team. Thank you!`;
+    const n2 = `Hi {name}, I've applied for the ${job.title} role at ${job.company}. I have ${rc.years || 4}+ years supporting enterprise clients on ${skills}. Happy to share more if helpful. Thank you for your time!`;
+    const n3 = `Hi {name}, thanks for connecting! I'm very interested in the ${job.title} role at ${job.company}${job.url ? " (" + ((job.apply_links || [])[0] || {}).url + ")" : ""}. ` +
+      `My background: ${rc.summary ? rc.summary.split(". ")[0] : "enterprise technical support on SharePoint and Microsoft 365"}. ` +
+      `If you think I'd be a good fit, would you be open to referring me, or pointing me to the right person? I can send my CV and a short summary to make it easy. Thanks a lot,\n${me}`;
+    const msg = (title, text, limit) => `<div class="ref-msg"><div class="ref-head"><b>${esc(title)}</b>${limit ? `<span class="muted small">${text.length}/${limit} characters (LinkedIn note limit)</span>` : ""}<button type="button" class="link-btn" data-copy-msg>Copy</button></div><textarea rows="${limit ? 3 : 6}">${esc(text)}</textarea></div>`;
+    return `<ul class="link-list">${links.map(([t, u, d]) => `<li><a href="${safeUrl(u)}" target="_blank" rel="noopener">${esc(t)} ↗</a> <span class="muted small">${esc(d)}</span></li>`).join("")}</ul>
+      <details class="ref-box"><summary>Connection messages (replace {name})</summary>
+        ${msg("Note to a future teammate", n1, 300)}${msg("Note to a recruiter", n2, 300)}${msg("Referral ask, after they accept", n3, 0)}</details>`;
+  }
+
+  // ------------------------------------------------------------------ mock interview
+  function startMock(el, job, topics, T) {
+    el.hidden = false;
+    const ai = window.CV && window.CV.hasKey();
+    const behavioural = ["Tell me about a time you handled a difficult escalation. What did you do and what was the result?",
+      "Describe a process you improved. How did you measure the impact?"];
+    const bank = [];
+    topics.slice(0, 5).forEach(([id]) => { const t = T[id]; if (t && t.questions && t.questions.length) bank.push({ q: t.questions[bank.length % t.questions.length], topic: t.name, prep: t.prep }); });
+    bank.push({ q: behavioural[0], topic: "Behavioural", prep: ["Use STAR: situation, task, action, result", "Give numbers (SLA, CSAT, time saved)", "Say what you learned"] });
+    const state = { i: 0, results: [], ai, qs: bank.slice(0, 6), history: [] };
+    el.innerHTML = `<div class="mock-head"><b>Mock interview: ${esc(job.title)} at ${esc(job.company)}</b>
+      <span class="muted small">${ai ? "AI interviewer (your Gemini key): it asks, scores each answer 1 to 10 and explains." : "Practice mode: answer, then compare with what a strong answer covers and rate yourself. Add a Gemini key in AI settings for an AI interviewer."}</span>
+      <button type="button" class="link-btn" data-mock-close>End</button></div><div class="mock-log"></div>
+      <div class="mock-input"><textarea rows="4" placeholder="Type your answer as you would say it…"></textarea>
+      <div class="frow"><button type="button" class="btn primary small" data-mock-send>Submit answer</button><span class="muted small mock-status"></span></div></div>`;
+    const log = el.querySelector(".mock-log"), ta = el.querySelector("textarea"), status = el.querySelector(".mock-status");
+    const say = (who, html) => { log.insertAdjacentHTML("beforeend", `<div class="m-msg ${who}"><span class="m-who">${who === "bot" ? "Interviewer" : who === "you" ? "You" : "Feedback"}</span><div>${html}</div></div>`); log.scrollTop = log.scrollHeight; };
+    const ask = () => { const q = state.qs[state.i]; say("bot", `<span class="muted small">Question ${state.i + 1} of ${state.qs.length} · ${esc(q.topic)}</span><br>${esc(q.q)}`); ta.value = ""; ta.focus(); };
+    const finish = () => {
+      const scores = state.results.filter((r) => r.score != null);
+      const avg = scores.length ? (scores.reduce((a, b) => a + b.score, 0) / scores.length).toFixed(1) : "–";
+      const weak = state.results.filter((r) => r.score != null && r.score < (ai ? 6 : 3)).map((r) => r.topic);
+      say("fb", `<b>Done. Average ${avg}${ai ? "/10" : "/5"}.</b> ${weak.length ? "Revise: " + esc([...new Set(weak)].join(", ")) + " (open those topics above for the checklist)." : "Solid across the board."}`);
+      el.querySelector(".mock-input").hidden = true;
+    };
+    async function aiQuestions() {
+      status.textContent = "Preparing questions…";
+      try {
+        const desc = (job.desc || (await window.JT.description(job.key)) || "").slice(0, 5000);
+        const txt = await window.CV.gemini(`You are a technical interviewer at ${job.company} hiring for "${job.title}". Job description excerpt:\n${desc}\n` +
+          `Topics: ${topics.map(([id]) => (T[id] || {}).name).filter(Boolean).join(", ")}.\nReturn JSON: {"questions":[{"q":"...","topic":"..."}]} with 5 realistic interview questions (4 technical or scenario, 1 behavioural), ordered easy to hard.`, { json: true, maxTokens: 900 });
+        const d = JSON.parse(txt);
+        if (Array.isArray(d.questions) && d.questions.length) state.qs = d.questions.slice(0, 6).map((x) => ({ q: x.q, topic: x.topic || "Technical", prep: [] }));
+      } catch (err) { say("fb", "Couldn't get AI questions (" + esc(err.message) + "). Using the practice questions instead."); state.ai = false; }
+      status.textContent = "";
+    }
+    async function grade(q, answer) {
+      if (!state.ai) {
+        say("fb", `<b>A strong answer covers:</b><ul>${(q.prep || []).map((p) => `<li>${esc(p)}</li>`).join("")}</ul>
+          <div class="rate">Rate your answer: ${[1, 2, 3, 4, 5].map((n) => `<button type="button" class="btn small" data-rate="${n}">${n}</button>`).join("")}</div>`);
+        return new Promise((res) => { log.lastElementChild.querySelector(".rate").addEventListener("click", (e) => { const b = e.target.closest("[data-rate]"); if (b) { b.parentElement.innerHTML = `You rated ${b.dataset.rate}/5`; res(+b.dataset.rate); } }); });
+      }
+      status.textContent = "Scoring…";
+      try {
+        const txt = await window.CV.gemini(`You are interviewing a candidate for "${job.title}" at ${job.company}.\nQuestion: ${q.q}\nCandidate's answer: ${answer}\n` +
+          `Evaluate fairly and specifically. Return JSON: {"score": 1-10, "strengths": "...", "improve": "...", "model_answer": "3-5 short bullet points separated by ' | '"}`, { json: true, maxTokens: 700 });
+        const d = JSON.parse(txt);
+        say("fb", `<b>Score ${esc(d.score)}/10.</b> <span class="good">${esc(d.strengths)}</span><br><span class="warn">To improve: ${esc(d.improve)}</span>
+          <div class="muted small">A strong answer: ${esc(String(d.model_answer || "").split("|").map((x) => x.trim()).filter(Boolean).join(" · "))}</div>`);
+        status.textContent = ""; return +d.score || null;
+      } catch (err) { status.textContent = ""; say("fb", "Couldn't score this answer: " + esc(err.message)); return null; }
+    }
+    el.querySelector("[data-mock-close]").addEventListener("click", () => { el.hidden = true; });
+    el.querySelector("[data-mock-send]").addEventListener("click", async () => {
+      const answer = ta.value.trim(); if (!answer) { ta.focus(); return; }
+      const q = state.qs[state.i];
+      say("you", esc(answer).replace(/\n/g, "<br>"));
+      ta.value = "";
+      const score = await grade(q, answer);
+      state.results.push({ topic: q.topic, score });
+      state.i++;
+      if (state.i < state.qs.length) ask(); else finish();
+    });
+    (async () => { if (ai) await aiQuestions(); ask(); })();
+  }
+
   async function open(job, host) {
     let box = host.querySelector(".prep");
     if (box) { box.hidden = !box.hidden; return; }
@@ -76,13 +166,17 @@
             : `<p class="muted">Their posts don't describe the interview steps. The interview reports below usually do.</p>`}
           <h4>Company feedback and interview reports</h4>
           <ul class="link-list">${links.map((l) => `<li><a href="${safeUrl(l.url)}" target="_blank" rel="noopener">${esc(l.source)} ↗</a> <span class="muted small">${esc(l.text)}</span></li>`).join("")}</ul>
+          <h4>Find a referral</h4>
+          ${referralHtml(job)}
           ${roles.length > 1 ? `<h4>Other open roles here</h4><ul class="roles">${roles.filter((r) => r !== job.title).slice(0, 6).map((r) => `<li>${esc(r)}</li>`).join("")}</ul>` : ""}
         </section>
       </div>
       <div class="prep-ai">
+        <button type="button" class="btn primary" data-mock>🎤 Start mock interview</button>
         <button type="button" class="btn" data-prep-ai>✨ Practice questions for this job</button>
         <span class="muted small">${window.CV && window.CV.hasKey() ? "Uses your Gemini key." : `Needs a free Gemini key (<a href="#" data-open-settings>AI settings</a>).`}</span>
         <div class="prep-out" hidden></div>
+        <div class="mock" hidden></div>
       </div>
     </div>`);
     box = host.querySelector(".prep");
@@ -96,6 +190,9 @@
     });
     box.addEventListener("click", async (e) => {
       if (e.target.closest("[data-open-settings]")) { e.preventDefault(); window.CV.openSettings(); return; }
+      const cp = e.target.closest("[data-copy-msg]");
+      if (cp) { const t = cp.closest(".ref-msg").querySelector("textarea").value; navigator.clipboard.writeText(t).then(() => window.JT.toast("Message copied")); return; }
+      if (e.target.closest("[data-mock]")) { startMock(box.querySelector(".mock"), job, topics, T); return; }
       if (!e.target.closest("[data-prep-ai]")) return;
       const out = box.querySelector(".prep-out");
       if (!window.CV || !window.CV.hasKey()) { window.CV.openSettings(); return; }

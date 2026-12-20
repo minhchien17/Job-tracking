@@ -14,7 +14,7 @@ import urllib.parse
 from datetime import date, timedelta
 from pathlib import Path
 
-from . import ai_review, cv_profile, gmail_replies, interview, notify
+from . import ai_review, cv_profile, flags, gmail_replies, interview, notify
 from .companies import CompanyInfo
 from .location import assess, detect_mode
 from .salary import best_monthly_vnd, load_rates, to_vnd_month
@@ -194,6 +194,8 @@ def run():
     for j in merged.values():
         j["topics"] = topics_cfg.topics(j["title"], j.get("tags"), j.get("description") or "")
         j["process"] = interview.process(j.get("description") or "")
+        j["desc_len"] = len(j.get("description") or "")
+        j["text_flags"] = flags.text_signals(j.get("description") or "")
 
     # ---------------------------------------------------------------- history
     ok_sources = {s["name"] for s in statuses if s["status"] in ("ok",)}
@@ -201,10 +203,13 @@ def run():
         rec = hjobs.get(key) or {"first_seen": today}
         if rec.get("status") == "closed":
             rec.pop("closed_on", None)
+            rec["reopened"] = rec.get("reopened", 0) + 1  # taken down, then posted again
+        if j.get("posted"):
+            rec["posted_seen"] = sorted(set(rec.get("posted_seen") or []) | {j["posted"]})[-6:]
         rec.update({"last_seen": today, "status": "open"})
         rec["job"] = {k: j[k] for k in ("title", "company", "url", "apply_links", "sources", "location", "posted", "score",
                                          "breakdown", "family", "matched", "missing", "salary", "location_info", "tags",
-                                         "company_info", "topics", "process")}
+                                         "company_info", "topics", "process", "desc_len", "text_flags")}
         hjobs[key] = rec
     cutoff = (date.fromisoformat(today) - timedelta(days=KEEP_DAYS)).isoformat()
     for key in list(hjobs):
@@ -288,6 +293,17 @@ def run():
             per_co[ck] = per_co.get(ck, 0) + 1
     for x in jobs_out:
         x["company_open_roles"] = per_co.get(dedupe_key(x["company"], ""), 0)
+    # ---------------------------------------------------------------- red flags
+    reposts_by_co: dict[str, int] = {}
+    for x in jobs_out:
+        r = hjobs[x["key"]]
+        if len(set(r.get("posted_seen") or [])) > 1 or r.get("reopened"):
+            ck = dedupe_key(x["company"], "")
+            reposts_by_co[ck] = reposts_by_co.get(ck, 0) + 1
+    for x in jobs_out:
+        x["flags"] = flags.job_flags(x, hjobs[x["key"]], today, reposts_by_co.get(dedupe_key(x["company"], ""), 0))
+        x.pop("text_flags", None)
+
     # ---------------------------------------------------------------- per-company interview prep
     companies_prep: dict[str, dict] = {}
     vn_sources = {"VietnamWorks", "TopDev", "ITviec", "TopCV"}

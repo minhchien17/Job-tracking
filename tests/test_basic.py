@@ -227,3 +227,18 @@ class RootCvTest(unittest.TestCase):
         self.assertNotIn("me@x.com", out)
         self.assertNotIn("linkedin.com", out)
         self.assertIn("2017 - 2022", out)
+
+
+class FlagsTest(unittest.TestCase):
+    def test_flags(self):
+        from scraper import flags
+        sig = flags.text_signals("We are hiring for our client, a fast-paced startup where you wear many hats. Commission-only.")
+        self.assertEqual(set(sig), {"unnamed_client", "pay_risk", "buzzwords"})
+        job = {"posted": "2026-11-20", "salary": None, "desc_len": 400, "topics": [], "matched": ["SharePoint"], "text_flags": sig}
+        rec = {"first_seen": "2026-11-20", "posted_seen": ["2026-11-20", "2026-12-05"], "status": "open"}
+        codes = [f["code"] for f in flags.job_flags(job, rec, "2026-12-20", company_reposts=3)]
+        for c in ("reposted", "long_open", "company_reposts", "vague", "unnamed_client", "pay_risk", "buzzwords"):
+            self.assertIn(c, codes)
+        clean = flags.job_flags({"posted": "2026-12-18", "salary": {"min_vnd": 1}, "desc_len": 3000, "topics": [["a", 1], ["b", 1]], "matched": ["a", "b", "c"]},
+                                {"first_seen": "2026-12-18", "posted_seen": ["2026-12-18"], "status": "open"}, "2026-12-20")
+        self.assertEqual(clean, [])

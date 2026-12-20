@@ -70,6 +70,22 @@ all professions (about 5,000 postings), is scored against that CV. Click **← B
   searches for Vietnamese companies). These sites block automated reading, so the dashboard links to them instead of copying their reviews.
 - **Practice questions:** with a free Gemini key (AI settings), get likely technical questions, scenarios and behavioural questions for that job.
 
+### More tools
+
+- **▤ Tailor CV** (on every job): choose your full CV once (it stays only on your device). You get a version for that job: a summary aimed at the role,
+  the most relevant bullets and skills first, and words from the job ad in bold. Edit it on the page and download it as **Word**. With a Gemini key,
+  **✨ Rewrite with AI** rephrases it too (it's told not to invent anything, but always read it before sending).
+- **Interview prep → 🎤 Start mock interview:** answer the company's likely technical questions one at a time. With a Gemini key an AI interviewer
+  scores each answer out of 10 and explains what a strong answer covers; without a key you compare with the checklist and rate yourself.
+- **Interview prep → Find a referral:** LinkedIn searches for future teammates, recruiters and people in Vietnam at that company, plus ready
+  connection notes (under LinkedIn's 300-character limit) and a referral request.
+- **My applications → follow-ups:** applications with no reply after 7 days (and again after 14) are flagged. **✉ Follow-up** drafts a polite email
+  that you copy or open in Gmail and send yourself. Nothing is ever sent automatically. Click **I sent it** to pause the reminder for a week.
+- **Progress:** applications per week, reply rate, which kinds of jobs reply (region, work mode, company type, role type), and a **skill-gap learning plan**:
+  the skills your best matches ask for most that aren't on your root CV, with free courses and certifications you can tick off.
+- **⚑ Red flags** on jobs: reposted or refreshed postings, companies that repost often, vague posts with no salary, recruiters for an unnamed client,
+  pay risks (commission-only, fees) and long-open posts. Hover for the reason; **Hide jobs with red flags** is in the sidebar.
+
 ### Cover letters (button "✉ Cover letter" on every job)
 - **With a free Gemini key** (button **⚙ AI settings**, then get a key at https://aistudio.google.com/apikey): Gemini writes a tailored
   250–350 word letter from the CV and the job ad, in **English or Vietnamese**. It's told to use only facts from the CV, but check every line before sending.

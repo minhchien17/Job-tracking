@@ -40,6 +40,7 @@
     apps[j.key] = {
       key: j.key, title: j.title, company: j.company, location: j.location || "", mode: (j.location_info || {}).mode || "",
       region: regionOf(j), url: ((j.apply_links || [])[0] || {}).url || j.url || "", appliedAt: new Date().toISOString(), status: "", note: "",
+      family: j.family || "", ctype: (j.company_info || {}).type_label || "",
     };
     persist(); render();
   }
@@ -116,6 +117,37 @@
     return best;
   }
 
+  // ------------------------------------------------------------------ follow-ups (drafts only, nothing is sent)
+  function statusOf(a) { return a.status || autoStatus(matchReplies(a)); }
+  function followUpLevel(a) {
+    const st = statusOf(a);
+    if (!["applied", "received"].includes(st)) return 0;
+    const found = matchReplies(a);
+    const since = found.length ? found[0].date : a.appliedAt;
+    const days = Math.floor((Date.now() - new Date(since).getTime()) / 864e5);
+    if (a.followedUp && Date.now() - new Date(a.followedUp).getTime() < 7 * 864e5) return 0;
+    return days >= 14 ? 2 : days >= 7 ? 1 : 0;
+  }
+  function followUps() { return Object.values(apps).filter((a) => followUpLevel(a) > 0); }
+  function draftFor(a) {
+    const name = ((window.JT.data() || {}).candidate || {}).name || "";
+    const lvl = followUpLevel(a) || 1;
+    const days = Math.floor((Date.now() - new Date(a.appliedAt).getTime()) / 864e5);
+    const vi = a.region === "vn" && /[ăâđêôơưáàảãạéèẻẽẹíìỉĩịóòỏõọúùủũụýỳỷỹỵ]/i.test(a.title + a.company);
+    if (vi) return {
+      subject: `Theo dõi hồ sơ ứng tuyển vị trí ${a.title}`,
+      body: `Kính gửi Bộ phận Tuyển dụng ${a.company},\n\nTôi đã ứng tuyển vị trí ${a.title} cách đây ${days} ngày và rất mong được biết thêm về tiến trình tuyển dụng. ` +
+        `Tôi vẫn rất quan tâm đến cơ hội này và sẵn sàng cung cấp thêm thông tin hoặc tham gia phỏng vấn vào thời gian phù hợp với Quý công ty.\n\nTrân trọng,\n${name}` };
+    return {
+      subject: lvl === 2 ? `Checking in again: ${a.title} application` : `Following up on my application: ${a.title}`,
+      body: `Dear ${a.company} Hiring Team,\n\n` + (lvl === 2
+        ? `I'm writing once more about my application for the ${a.title} role, submitted ${days} days ago. I remain very interested and would be glad to share anything that helps your review, such as examples of my SharePoint and Microsoft 365 work.\n\n` +
+          `If the position has been filled or the timeline has changed, I'd appreciate a short note so I can plan accordingly.\n\n`
+        : `I applied for the ${a.title} role ${days} days ago and wanted to follow up. I'm still very interested in the position and in what your team is building.\n\n` +
+          `Could you share where the process stands, or whether there's anything else I can provide? I'm happy to make time for a call whenever it suits you.\n\n`) +
+        `Thank you for your time.\n\nBest regards,\n${name}` };
+  }
+
   // ------------------------------------------------------------------ rendering
   function fmtWhen(iso) {
     const d = new Date(iso);
@@ -162,7 +194,7 @@
     $("#appsSummary").innerHTML = [
       ["Total", all.length, ""], ["In Vietnam", by((a) => a.region === "vn"), ""], ["Outside Vietnam", by((a) => a.region === "intl"), ""],
       ["Replies", by((a) => a.effective !== "applied" && a.effective !== "withdrawn"), "var(--sky)"],
-      ["Interviews", by((a) => a.effective === "interview" || a.effective === "assessment"), "var(--green)"], ["Offers", by((a) => a.effective === "offer"), "var(--amber)"],
+      ["Interviews", by((a) => a.effective === "interview" || a.effective === "assessment"), "var(--green)"], ["Offers", by((a) => a.effective === "offer"), "var(--amber)"], ["Follow-ups due", followUps().length, "#fb923c"],
     ].map(([l, n, c]) => `<div class="as-item" ${c ? `style="--c:${c}"` : ""}><b>${n}</b><span>${l}</span></div>`).join("");
     $("#gmailBar").innerHTML = gmailBar();
 
@@ -183,11 +215,16 @@
             <td class="nowrap"><b>${esc(fmtWhen(a.appliedAt))}</b><div class="muted small">${ago(a.appliedAt)}</div></td>
             <td>${url ? `<a href="${url}" target="_blank" rel="noopener">${esc(a.title)}</a>` : esc(a.title)}<div class="muted small">${esc(a.company)}</div></td>
             <td><span class="badge ${a.region === "vn" ? "apac" : "remote"}">${REGION_LABEL[a.region]}</span><div class="muted small">${esc([({ remote: "Remote", hybrid: "Hybrid", onsite: "On-site" })[a.mode], a.location].filter(Boolean).join(" · ").slice(0, 70))}</div></td>
-            <td><span class="st-pill s-${a.effective}">${STATUS[a.effective].label}</span><select class="st-select" data-field="status" aria-label="Status">${opts}</select></td>
+            <td><span class="st-pill s-${a.effective}">${STATUS[a.effective].label}</span>${followUpLevel(a) ? `<span class="fu-pill">${followUpLevel(a) === 2 ? "14+ days: follow up again" : "7+ days: follow up"}</span>` : ""}<select class="st-select" data-field="status" aria-label="Status">${opts}</select></td>
             <td>${last ? `<div class="mail-subj" title="${esc(last.subject)}">${esc(last.subject)}</div><div class="muted small">${esc(fmtWhen(last.date))} · ${esc(last.from_name || last.from_domain)}${a.found.length > 1 ? ` · ${a.found.length} emails` : ""}</div>`
               : `<span class="muted small">${replies ? "No reply yet" : encBox && encBox.v === 1 ? "Unlock Gmail replies to see" : "Gmail tracking off"}</span>`}</td>
-            <td class="nowrap"><button type="button" class="btn ghost small" data-app-act="note" title="Note">✎</button><button type="button" class="btn ghost small" data-app-act="remove" title="Remove">✕</button></td>
-          </tr>${a.note || ui.noteOpen === a.key ? `<tr class="note-row" data-app="${esc(a.key)}"><td colspan="6"><textarea class="app-note" rows="2" placeholder="Contact person, salary discussed, next step…">${esc(a.note)}</textarea></td></tr>` : ""}`;
+            <td class="nowrap">${followUpLevel(a) || ui.draftOpen === a.key ? `<button type="button" class="btn small" data-app-act="draft" title="Draft a follow-up email">✉ Follow-up</button>` : ""}<button type="button" class="btn ghost small" data-app-act="note" title="Note">✎</button><button type="button" class="btn ghost small" data-app-act="remove" title="Remove">✕</button></td>
+          </tr>${ui.draftOpen === a.key ? (() => { const d = draftFor(a); return `<tr class="note-row" data-app="${esc(a.key)}"><td colspan="6"><div class="fu-draft">
+              <div class="muted small">Draft only: nothing is sent. Copy it into your email, or open it in Gmail and send it yourself. Reply to the company's last email if you have one.</div>
+              <input class="fu-subj" value="${esc(d.subject)}"><textarea class="fu-body" rows="9">${esc(d.body)}</textarea>
+              <div class="frow"><button type="button" class="btn small" data-app-act="fu-copy">Copy</button>
+              <button type="button" class="btn small" data-app-act="fu-gmail">Open in Gmail (as a draft)</button>
+              <button type="button" class="btn ghost small" data-app-act="fu-done">I sent it</button></div></div></td></tr>`; })() : ""}${a.note || ui.noteOpen === a.key ? `<tr class="note-row" data-app="${esc(a.key)}"><td colspan="6"><textarea class="app-note" rows="2" placeholder="Contact person, salary discussed, next step…">${esc(a.note)}</textarea></td></tr>` : ""}`;
         }).join("") + `</tbody></table></div>`;
     }
     // recruiting emails that didn't match any application
@@ -235,7 +272,14 @@
           remove(key);
           if (window.JT && window.JT.unmarkApplied) window.JT.unmarkApplied(key);
           window.JT && window.JT.toast("Removed from applications");
-        } else { ui.noteOpen = ui.noteOpen === key ? null : key; render(); }
+        } else if (act.dataset.appAct === "draft") { ui.draftOpen = ui.draftOpen === key ? null : key; render(); }
+        else if (act.dataset.appAct.startsWith("fu-")) {
+          const row = act.closest("tr"), subj = row.querySelector(".fu-subj").value, body = row.querySelector(".fu-body").value;
+          if (act.dataset.appAct === "fu-copy") { navigator.clipboard.writeText(`Subject: ${subj}\n\n${body}`).then(() => window.JT.toast("Follow-up copied")); }
+          if (act.dataset.appAct === "fu-gmail") window.open(`https://mail.google.com/mail/?view=cm&fs=1&su=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`, "_blank", "noopener");
+          if (act.dataset.appAct === "fu-done") { apps[key].followedUp = new Date().toISOString(); apps[key].note = ((apps[key].note || "") + `\nFollowed up ${new Date().toLocaleDateString("en-GB")}`).trim(); ui.draftOpen = null; persist(); render(); window.JT.toast("Noted. Reminder paused for 7 days"); }
+        }
+        else { ui.noteOpen = ui.noteOpen === key ? null : key; render(); }
       }
     });
     $("#appsPanel").addEventListener("change", (e) => {
@@ -268,6 +312,6 @@
     $("#afWhen").value = d.toISOString().slice(0, 16);
   }
 
-  window.APPS = { add, remove, has, count, appliedAt, regionOf, migrate, render, open, initUi, loadReplies, all: () => apps,
+  window.APPS = { add, remove, has, count, appliedAt, regionOf, migrate, render, open, initUi, loadReplies, all: () => apps, statusOf, followUps,
     replace(obj) { apps = Object.assign(apps, obj || {}); persist(); render(); } };
 })();
