@@ -5,7 +5,7 @@
   const MARKS_KEY = "jobtracker.marks.v1";
   const NOTES_KEY = "jobtracker.notes.v1";
   const DATES_KEY = "jobtracker.markdates.v1";
-  const FILTER_KEY = "jobtracker.filters.v2";
+  const FILTER_KEY = "jobtracker.filters.v3";
   const PAGE = 40;
   let DATA = null, DESCS = null, shown = PAGE, lastRows = [];
   let marks = load(MARKS_KEY, {}), notes = load(NOTES_KEY, {}), markDates = load(DATES_KEY, {});
@@ -25,11 +25,15 @@
   const MODE_LABEL = { remote: "Remote", hybrid: "Hybrid", onsite: "On-site" };
   const CTYPE = { product: "Product", enterprise: "In-house", outsourcing: "Outsourcing", bpo: "BPO", agency: "Agency", unknown: "Type unclear" };
   const ci = (j) => j.company_info || { type: "unknown", type_label: "Type unclear", industry: [] };
+  const ATS_SOURCES = ["Greenhouse", "Lever", "Ashby", "Workable", "SmartRecruiters", "Recruitee"];
+  const ATS_URL = /greenhouse\.io|lever\.co|ashbyhq\.com|workable\.com|smartrecruiters\.com|recruitee\.com|myworkdayjobs\.com|bamboohr\.com|jobs\.personio|teamtailor\.com|breezy\.hr|jazzhr|icims\.com|successfactors|taleo\.net/i;
+  // Posted on the company's own hiring (careers) page, not only on a job board
+  const isDirect = (j) => j.sources.some((s) => ATS_SOURCES.includes(s)) || (j.apply_links || []).some((l) => ATS_URL.test(l.url || ""));
 
   // ------------------------------------------------------------------ filters
   const ALL_CTYPES = Object.keys(CTYPE);
   const DEFAULTS = { q: "", modes: ["remote", "hybrid", "onsite"], view: "active", sort: "score", layout: "cards", minScore: 40, minSalary: 25,
-    showNoSalary: true, source: "", posted: 0, ctypes: ALL_CTYPES, industry: "", newOnly: false, apacOnly: false, showRestricted: false,
+    showNoSalary: true, source: "", postedOn: "", posted: 0, ctypes: ALL_CTYPES, industry: "", newOnly: false, apacOnly: false, showRestricted: false,
     showClosed: false };
   let F = Object.assign({}, DEFAULTS, load(FILTER_KEY, {}));
 
@@ -39,7 +43,7 @@
     $$("input[name=ctype]").forEach((el) => (el.checked = F.ctypes.includes(el.value)));
     $$("input[name=layout]").forEach((el) => (el.checked = el.value === F.layout));
     $("#view").value = F.view; $("#sort").value = F.sort; $("#minScore").value = F.minScore; $("#minSalary").value = F.minSalary;
-    $("#showNoSalary").checked = F.showNoSalary; $("#source").value = F.source; $("#posted").value = String(F.posted);
+    $("#showNoSalary").checked = F.showNoSalary; $("#source").value = F.source; $("#postedOn").value = F.postedOn || ""; $("#posted").value = String(F.posted);
     $("#industry").value = F.industry; $("#newOnly").checked = F.newOnly; $("#apacOnly").checked = F.apacOnly;
     $("#showRestricted").checked = F.showRestricted; $("#showClosed").checked = F.showClosed;
     $("#scoreVal").textContent = F.minScore; $("#salVal").textContent = F.minSalary + "M";
@@ -50,7 +54,7 @@
     F.ctypes = $$("input[name=ctype]:checked").map((e) => e.value);
     F.layout = ($("input[name=layout]:checked") || {}).value || "cards";
     F.view = $("#view").value; F.sort = $("#sort").value; F.minScore = +$("#minScore").value; F.minSalary = +$("#minSalary").value;
-    F.showNoSalary = $("#showNoSalary").checked; F.source = $("#source").value; F.posted = +$("#posted").value; F.industry = $("#industry").value;
+    F.showNoSalary = $("#showNoSalary").checked; F.source = $("#source").value; F.postedOn = $("#postedOn").value; F.posted = +$("#posted").value; F.industry = $("#industry").value;
     F.newOnly = $("#newOnly").checked; F.apacOnly = $("#apacOnly").checked; F.showRestricted = $("#showRestricted").checked;
     F.showClosed = $("#showClosed").checked;
     $("#scoreVal").textContent = F.minScore; $("#salVal").textContent = F.minSalary + "M";
@@ -65,7 +69,7 @@
   }
   const QUICK = {
     top: { minScore: 70 }, new: { newOnly: true }, remote: { modes: ["remote"] }, hcm: { modes: ["onsite", "hybrid"] },
-    salary: { showNoSalary: false }, saved: { view: "saved", minScore: 0 }, applied: { view: "applied", minScore: 0 }, all: { minScore: 0 },
+    salary: { showNoSalary: false }, direct: { postedOn: "direct" }, saved: { view: "saved", minScore: 0 }, applied: { view: "applied", minScore: 0 }, all: { minScore: 0 },
   };
 
   function topSalary(j) { return j.salary ? (j.salary.max_vnd || j.salary.min_vnd) : null; }
@@ -84,6 +88,8 @@
       const top = topSalary(j);
       if (top == null ? !F.showNoSalary : top < F.minSalary * 1e6) return false;
       if (F.source && !j.sources.includes(F.source)) return false;
+      if (F.postedOn === "direct" && !isDirect(j)) return false;
+      if (F.postedOn === "board" && isDirect(j)) return false;
       if (F.posted) { const a = ageDays(j.posted || j.first_seen); if (a == null || a > F.posted) return false; }
       if (F.newOnly && !j.new_today) return false;
       if (F.apacOnly && !(j.location_info.apac_friendly || j.location_info.home_city)) return false;
@@ -96,6 +102,7 @@
       }
       return true;
     }).sort((a, b) => {
+      if (F.sort === "score_asc") return a.score - b.score || (b.posted || "").localeCompare(a.posted || "");
       if (F.sort === "posted") return (b.posted || b.first_seen || "").localeCompare(a.posted || a.first_seen || "") || b.score - a.score;
       if (F.sort === "salary") return (topSalary(b) || 0) - (topSalary(a) || 0) || b.score - a.score;
       if (F.sort === "ai") return ((b.ai || {}).fit ?? -1) - ((a.ai || {}).fit ?? -1) || b.score - a.score;
@@ -124,6 +131,7 @@
   function badges(j) {
     const L = j.location_info, out = [];
     if (j.new_today) out.push(`<span class="badge new">New today</span>`);
+    if (isDirect(j)) out.push(`<span class="badge direct" title="Posted on the company's own hiring page">🏢 Company hiring page</span>`);
     if (j.status === "closed") out.push(`<span class="badge closed">Closed ${j.closed_on ? "· " + fmtDate(j.closed_on) : ""}</span>`);
     out.push(`<span class="badge ${L.mode}">${MODE_LABEL[L.mode]}</span>`);
     if (L.home_city) out.push(`<span class="badge apac">📍 Ho Chi Minh City</span>`);
@@ -211,7 +219,7 @@
         <td>${sal}</td><td>${fmtDate(j.posted)}</td><td>${j.ai ? esc(j.ai.fit) : ""}</td>
         <td><a class="btn primary small" href="${safeUrl(url)}" target="_blank" rel="noopener">Apply</a></td></tr>`;
     }).join("");
-    return `<div class="table-scroll jt"><table><thead><tr><th>Match</th><th>Job</th><th>Company</th><th>Mode</th><th>Salary (VND/mo)</th><th>Posted</th><th>AI</th><th></th></tr></thead><tbody>${tr}</tbody></table></div>`;
+    return `<div class="table-scroll jt"><table><thead><tr><th><button class="link-btn th-sort" data-sortscore="1" title="Sort by match score">Match ${F.sort === "score_asc" ? "▲" : F.sort === "score" ? "▼" : "↕"}</button></th><th>Job</th><th>Company</th><th>Mode</th><th>Salary (VND/mo)</th><th>Posted</th><th>AI</th><th></th></tr></thead><tbody>${tr}</tbody></table></div>`;
   }
 
   function render() {
@@ -284,6 +292,7 @@
   }
 
   function onClick(e) {
+    if (e.target.closest("[data-sortscore]")) { $("#sort").value = F.sort === "score" ? "score_asc" : "score"; readInputs(); return; }
     const comp = e.target.closest("[data-company]");
     if (comp) { $("#q").value = comp.dataset.company; readInputs(); window.scrollTo({ top: $("#filters").offsetTop - 10, behavior: "smooth" }); return; }
     const ind = e.target.closest("[data-ind]");
@@ -346,7 +355,8 @@
     syncInputs();
     render();
     if (DATA.sources.some((s) => s.status === "error")) $("#sourcesPanel").open = true;
-    $("#filters").addEventListener("input", (e) => { if (e.target.id === "q") { clearTimeout(readInputs._t); readInputs._t = setTimeout(readInputs, 150); } else readInputs(); });
+    $("#filters").addEventListener("input", (e) => { if (e.target.id === "q") { clearTimeout(readInputs._t); readInputs._t = setTimeout(readInputs, 250); } else readInputs(); });
+    $("#searchForm").addEventListener("submit", (e) => { e.preventDefault(); clearTimeout(readInputs._t); readInputs(); $("#list").scrollIntoView({ behavior: "smooth", block: "start" }); });
     $("#filters").addEventListener("change", (e) => { if (e.target.id !== "q") readInputs(); });
     $("#reset").addEventListener("click", () => applyFilters({}, null));
     $("#list").addEventListener("click", onClick);

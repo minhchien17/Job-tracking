@@ -171,3 +171,8 @@ button.chip { border: 0; font: inherit; font-size: 12px; cursor: pointer; }
   .stat { flex: 1 1 30%; min-width: 0; }
   .chips .lbl { min-width: 0; width: 100%; }
 }
+
+.searchbox { display: flex; gap: 6px; flex: 1 1 100%; }
+.searchbox input { flex: 1; }
+.badge.direct { color: #ffd479; border-color: #5a4a1d; background: #2a2412; }
+.th-sort { color: var(--muted); font-weight: 600; font-size: 13px; }
