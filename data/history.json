@@ -1458,7 +1458,7 @@
 "adobe|salessolutionsspecialist": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Sales & Solutions Specialist",
 "company": "Adobe",
@@ -1528,12 +1528,13 @@
 ]
 ],
 "process": []
-}
+},
+"closed_on": "2026-12-20"
 },
 "motorolasolutions|systemtechnologist": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "System Technologist",
 "company": "Motorola Solutions",
@@ -1631,7 +1632,8 @@
 ]
 ],
 "process": []
-}
+},
+"closed_on": "2026-12-20"
 },
 "browserstack|seniorsdecustomerengineeringautomationtestingseleniumpresalespostsales": {
 "first_seen": "2026-12-20",
@@ -9938,11 +9940,11 @@
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8301490?gh_jid=8301490"
+"url": "https://jobs.dropbox.com/listing/8301489?gh_jid=8301489"
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8301489?gh_jid=8301489"
+"url": "https://jobs.dropbox.com/listing/8301490?gh_jid=8301490"
 }
 ],
 "sources": [
@@ -22164,7 +22166,7 @@
 "sigmacomputing|enterprisesolutionengineermidatlantic": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Enterprise Solution Engineer - Mid-Atlantic",
 "company": "Sigma Computing",
@@ -22255,7 +22257,8 @@
 ]
 ],
 "process": []
-}
+},
+"closed_on": "2026-12-20"
 },
 "datadog|seniorsalesengineermajorswest": {
 "first_seen": "2026-12-20",
@@ -26772,7 +26775,7 @@
 "customerio|technicalsupportengineersingapore": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Technical Support Engineer, Singapore",
 "company": "Customer.io",
@@ -26860,7 +26863,8 @@
 "A take-home assignment to prepare for your next interview",
 "60-minute video call with three potential teammates to go over the take-home assignment"
 ]
-}
+},
+"closed_on": "2026-12-20"
 },
 "workwave|implementationspecialist": {
 "first_seen": "2026-12-20",
@@ -28443,7 +28447,7 @@
 ],
 [
 "customer",
-7
+6
 ],
 [
 "m365_admin",
@@ -28500,9 +28504,9 @@
 ],
 "location": "",
 "posted": null,
-"score": 37,
+"score": 36,
 "breakdown": {
-"skills": 15,
+"skills": 14,
 "role": 19,
 "level": 3,
 "location": 0,
@@ -28514,8 +28518,7 @@
 "Enterprise clients",
 "Training/coaching",
 "Business analysis",
-"Windows",
-"English"
+"Windows"
 ],
 "missing": [
 "macOS / Jamf",
@@ -28547,7 +28550,7 @@
 "topics": [
 [
 "customer",
-11
+10
 ],
 [
 "security",
@@ -28811,9 +28814,9 @@
 ],
 "location": "Homeoffice",
 "posted": null,
-"score": 43,
+"score": 42,
 "breakdown": {
-"skills": 35,
+"skills": 34,
 "role": 0,
 "level": 8,
 "location": 0,
@@ -28826,8 +28829,7 @@
 "Troubleshooting",
 "ITSM/ticketing",
 "Knowledge base",
-"Training/coaching",
-"English"
+"Training/coaching"
 ],
 "missing": [
 "ServiceNow",
@@ -28885,15 +28887,15 @@
 2
 ],
 [
-"customer",
-2
-],
-[
 "security",
 2
 ],
 [
 "sharepoint",
+1
+],
+[
+"customer",
 1
 ],
 [
@@ -28969,7 +28971,7 @@
 "topics": [
 [
 "customer",
-28
+29
 ],
 [
 "dynamics_erp",
@@ -29267,7 +29269,7 @@
 ],
 [
 "customer",
-7
+6
 ],
 [
 "cloud_aws_gcp",
@@ -29490,7 +29492,7 @@
 "constructor|salesengineeremea": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Sales Engineer (EMEA)",
 "company": "Constructor",
@@ -29585,7 +29587,8 @@
 ]
 ],
 "process": []
-}
+},
+"closed_on": "2026-12-20"
 },
 "fortanix|salesengineerdachregion": {
 "first_seen": "2026-12-20",
@@ -29606,9 +29609,9 @@
 ],
 "location": "Switzerland",
 "posted": null,
-"score": 41,
+"score": 40,
 "breakdown": {
-"skills": 23,
+"skills": 22,
 "role": 12,
 "level": 6,
 "location": 0,
@@ -29621,8 +29624,7 @@
 "ITSM/ticketing",
 "Enterprise clients",
 "Business analysis",
-"Microsoft stack",
-"English"
+"Microsoft stack"
 ],
 "missing": [
 "ServiceNow",
@@ -29660,7 +29662,7 @@
 ],
 [
 "customer",
-8
+7
 ],
 [
 "powershell",
@@ -36099,25 +36101,25 @@
 "job": {
 "title": "Presales Architect",
 "company": "Twilio",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8485441",
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8405801",
 "apply_links": [
 {
 "source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8485441"
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8405801"
 },
 {
 "source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8405801"
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8485441"
 }
 ],
 "sources": [
 "Greenhouse"
 ],
-"location": "Remote - Brazil",
+"location": "Remote - Singapore",
 "posted": "2026-11-24",
 "score": 41,
 "breakdown": {
-"skills": 23,
+"skills": 22,
 "role": 12,
 "level": 6,
 "location": 0,
@@ -36125,27 +36127,22 @@
 },
 "family": "Possible fit",
 "matched": [
-"Azure",
+"Troubleshooting",
 "APIs",
-"Knowledge base",
-"Training/coaching",
-"Business analysis",
-"Microsoft stack",
-"Customer-facing",
-"English"
+"Enterprise clients",
+"SaaS",
+"Workflow automation",
+"Business analysis"
 ],
 "missing": [
-"AWS",
-"Google Cloud",
 "Python",
 "JavaScript",
-"Java",
-"Spanish"
+"Java"
 ],
 "salary": null,
 "location_info": {
 "mode": "remote",
-"region_restricted": "LATAM only",
+"region_restricted": "Singapore only",
 "apac_friendly": false,
 "home_city": false
 },
@@ -36156,7 +36153,8 @@
 "type_reason": "from the company list",
 "industry": [
 "Communications API",
-"SaaS"
+"SaaS",
+"Healthcare"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.twilio.com",
@@ -36165,38 +36163,26 @@
 "topics": [
 [
 "customer",
-29
-],
-[
-"programming",
-6
-],
-[
-"cloud_aws_gcp",
-4
+12
 ],
 [
 "web_debug",
+4
+],
+[
+"programming",
+4
+],
+[
+"security",
 3
-],
-[
-"identity",
-2
-],
-[
-"cloud_azure",
-2
 ],
 [
 "m365_admin",
 1
 ],
 [
-"security",
-1
-],
-[
-"ai_tools",
+"identity",
 1
 ]
 ],
@@ -37471,11 +37457,11 @@
 "job": {
 "title": "FDE & AI Platform Engineering Manager, Corp IT",
 "company": "Dropbox",
-"url": "https://jobs.dropbox.com/listing/8328489?gh_jid=8328489",
+"url": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492",
 "apply_links": [
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8328489?gh_jid=8328489"
+"url": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492"
 },
 {
 "source": "Greenhouse",
@@ -37483,13 +37469,13 @@
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492"
+"url": "https://jobs.dropbox.com/listing/8328489?gh_jid=8328489"
 }
 ],
 "sources": [
 "Greenhouse"
 ],
-"location": "Remote - Mexico",
+"location": "Remote - Canada: Select locations",
 "posted": "2026-12-11",
 "score": 38,
 "breakdown": {
@@ -37517,7 +37503,7 @@
 "salary": null,
 "location_info": {
 "mode": "remote",
-"region_restricted": "LATAM only",
+"region_restricted": "Canada only",
 "apac_friendly": false,
 "home_city": false
 },
@@ -61593,22 +61579,22 @@
 "openai|incidentcommanderdetectionresponseus": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "closed",
+"status": "open",
 "job": {
 "title": "Incident Commander, Detection & Response - US",
 "company": "OpenAI",
-"url": "https://jobs.ashbyhq.com/openai/6cc80c7c-c4ec-41e8-bbdd-a66be512106b",
+"url": "https://jobicy.com/jobs/170103-incident-commander-detection-response-us",
 "apply_links": [
 {
-"source": "Ashby",
-"url": "https://jobs.ashbyhq.com/openai/6cc80c7c-c4ec-41e8-bbdd-a66be512106b"
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/170103-incident-commander-detection-response-us"
 }
 ],
 "sources": [
-"Ashby"
+"Jobicy"
 ],
-"location": "US - Remote",
-"posted": "2026-11-11",
+"location": "USA",
+"posted": "2026-12-20",
 "score": 34,
 "breakdown": {
 "skills": 9,
@@ -61626,22 +61612,17 @@
 "missing": [
 "Security (SIEM/SOC)"
 ],
-"salary": {
-"min": 347000,
-"max": 510000,
-"currency": "USD",
-"period": "year",
-"text": "$347K – $510K • Offers Equity",
-"min_vnd": 752419426,
-"max_vnd": 1105861404
-},
+"salary": null,
 "location_info": {
 "mode": "remote",
 "region_restricted": "US only",
 "apac_friendly": false,
 "home_city": false
 },
-"tags": [],
+"tags": [
+"Cybersecurity",
+"Senior"
+],
 "company_info": {
 "type": "product",
 "type_label": "Product company",
@@ -61652,29 +61633,55 @@
 "hq": "San Francisco, USA",
 "site": "https://openai.com",
 "address": ""
-}
 },
-"closed_on": "2026-12-20"
+"topics": [
+[
+"itsm",
+16
+],
+[
+"security",
+12
+],
+[
+"ai_tools",
+10
+],
+[
+"customer",
+4
+],
+[
+"m365_admin",
+2
+],
+[
+"identity",
+1
+]
+],
+"process": []
+}
 },
 "openai|securityincidentresponseteammanager": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "closed",
+"status": "open",
 "job": {
 "title": "Security Incident Response Team Manager",
 "company": "OpenAI",
-"url": "https://jobs.ashbyhq.com/openai/f23e6564-d8a4-403c-87ac-5c77c810bf3d",
+"url": "https://jobicy.com/jobs/170108-security-incident-response-team-manager",
 "apply_links": [
 {
-"source": "Ashby",
-"url": "https://jobs.ashbyhq.com/openai/f23e6564-d8a4-403c-87ac-5c77c810bf3d"
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/170108-security-incident-response-team-manager"
 }
 ],
 "sources": [
-"Ashby"
+"Jobicy"
 ],
-"location": "San Francisco, US - Remote",
-"posted": "2026-11-12",
+"location": "USA",
+"posted": "2026-12-20",
 "score": 39,
 "breakdown": {
 "skills": 14,
@@ -61696,22 +61703,17 @@
 "Night / on-call shifts",
 "Security (SIEM/SOC)"
 ],
-"salary": {
-"min": 401000,
-"max": 510000,
-"currency": "USD",
-"period": "year",
-"text": "$401K – $510K • Offers Equity",
-"min_vnd": 869510633,
-"max_vnd": 1105861404
-},
+"salary": null,
 "location_info": {
 "mode": "remote",
 "region_restricted": "US only",
 "apac_friendly": false,
 "home_city": false
 },
-"tags": [],
+"tags": [
+"Cybersecurity",
+"Senior"
+],
 "company_info": {
 "type": "product",
 "type_label": "Product company",
@@ -61722,9 +61724,43 @@
 "hq": "San Francisco, USA",
 "site": "https://openai.com",
 "address": ""
-}
 },
-"closed_on": "2026-12-20"
+"topics": [
+[
+"itsm",
+19
+],
+[
+"security",
+15
+],
+[
+"ai_tools",
+12
+],
+[
+"customer",
+3
+],
+[
+"m365_admin",
+2
+],
+[
+"identity",
+2
+],
+[
+"containers",
+1
+],
+[
+"monitoring",
+1
+]
+],
+"process": []
+}
 },
 "openai|technicaloperationsanalystusersafetyriskoperations": {
 "first_seen": "2026-12-20",
@@ -67371,7 +67407,7 @@
 "saviynt|seniorcustomersuccessmanagerdach": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "closed",
+"status": "open",
 "job": {
 "title": "Senior Customer Success Manager - DACH",
 "company": "Saviynt",
@@ -67452,9 +67488,521 @@
 ]
 ],
 "process": []
-},
-"closed_on": "2026-12-20"
 }
 },
-"updated": "2026-12-20T17:11+07:00"
+"rackspace|azurecloudengineeri": {
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20",
+"status": "open",
+"job": {
+"title": "Azure Cloud Engineer I",
+"company": "Rackspace",
+"url": "https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280",
+"apply_links": [
+{
+"source": "Remote OK",
+"url": "https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280"
+}
+],
+"sources": [
+"Remote OK"
+],
+"location": "Asia",
+"posted": "2026-12-19",
+"score": 52,
+"breakdown": {
+"skills": 39,
+"role": 0,
+"level": 6,
+"location": 7,
+"language": 0
+},
+"family": "Skills match",
+"matched": [
+"Entra ID / Intune",
+"Azure",
+"PowerShell",
+"Log analysis",
+"Troubleshooting",
+"Enterprise clients",
+"Workflow automation",
+"Microsoft stack",
+"Windows"
+],
+"missing": [
+"Linux"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": null,
+"apac_friendly": true,
+"home_city": false
+},
+"tags": [
+"devops"
+],
+"company_info": {
+"type": "unknown",
+"type_label": "Type unclear",
+"type_reason": "not enough information",
+"industry": [],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"cloud_azure",
+13
+],
+[
+"linux",
+5
+],
+[
+"identity",
+3
+],
+[
+"customer",
+3
+],
+[
+"security",
+3
+],
+[
+"powershell",
+2
+],
+[
+"monitoring",
+2
+],
+[
+"containers",
+1
+],
+[
+"itsm",
+1
+],
+[
+"migration",
+1
+]
+],
+"process": []
+}
+},
+"cdw|principalsecurityengineerâthreatdetectionresponse": {
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20",
+"status": "open",
+"job": {
+"title": "Principal Security Engineer â Threat Detection & Response",
+"company": "CDW",
+"url": "https://remoteOK.com/remote-jobs/remote-principal-security-engineer-threat-detection-response-cdw-1139278",
+"apply_links": [
+{
+"source": "Remote OK",
+"url": "https://remoteOK.com/remote-jobs/remote-principal-security-engineer-threat-detection-response-cdw-1139278"
+}
+],
+"sources": [
+"Remote OK"
+],
+"location": "US Only",
+"posted": "2026-12-19",
+"score": 44,
+"breakdown": {
+"skills": 41,
+"role": 0,
+"level": 3,
+"location": 0,
+"language": 0
+},
+"family": "Skills match",
+"matched": [
+"Entra ID / Intune",
+"PowerShell",
+"Log analysis",
+"Escalation",
+"Enterprise clients",
+"SaaS",
+"Knowledge base",
+"Training/coaching",
+"Workflow automation",
+"Business analysis",
+"Microsoft stack"
+],
+"missing": [
+"Python",
+"Security (SIEM/SOC)"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "US only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"devops"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [
+"Cybersecurity"
+],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"security",
+22
+],
+[
+"itsm",
+19
+],
+[
+"identity",
+5
+],
+[
+"customer",
+5
+],
+[
+"m365_admin",
+3
+],
+[
+"networking",
+2
+],
+[
+"powershell",
+1
+],
+[
+"web_debug",
+1
+],
+[
+"containers",
+1
+],
+[
+"monitoring",
+1
+]
+],
+"process": []
+}
+},
+"mom8217smeals|seniordataengineer": {
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20",
+"status": "open",
+"job": {
+"title": "Senior Data Engineer",
+"company": "Mom&#8217;s Meals",
+"url": "https://jobicy.com/jobs/170096-senior-data-engineer-14",
+"apply_links": [
+{
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/170096-senior-data-engineer-14"
+}
+],
+"sources": [
+"Jobicy"
+],
+"location": "USA",
+"posted": "2026-12-20",
+"score": 37,
+"breakdown": {
+"skills": 29,
+"role": 0,
+"level": 8,
+"location": 0,
+"language": 0
+},
+"family": "Skills match",
+"matched": [
+"Azure",
+"SQL",
+"Troubleshooting",
+"APIs",
+"Knowledge base",
+"Training/coaching",
+"Workflow automation",
+"Business analysis"
+],
+"missing": [
+"Python"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "US only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Data Science & Analytics",
+"Senior"
+],
+"company_info": {
+"type": "enterprise",
+"type_label": "In-house (enterprise IT)",
+"type_reason": "in-house role at a non-software business",
+"industry": [
+"Developer tools",
+"Insurance"
+],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"security",
+10
+],
+[
+"containers",
+9
+],
+[
+"customer",
+9
+],
+[
+"cloud_azure",
+8
+],
+[
+"power_platform",
+5
+],
+[
+"m365_admin",
+3
+],
+[
+"web_debug",
+3
+],
+[
+"monitoring",
+3
+],
+[
+"networking",
+2
+],
+[
+"sql",
+1
+]
+],
+"process": []
+}
+},
+"filigran|solutionengineersemea": {
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20",
+"status": "open",
+"job": {
+"title": "Solution Engineer - SEMEA",
+"company": "Filigran",
+"url": "https://jobicy.com/jobs/170081-solution-engineer-semea",
+"apply_links": [
+{
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/170081-solution-engineer-semea"
+}
+],
+"sources": [
+"Jobicy"
+],
+"location": "Italy,  Spain",
+"posted": "2026-12-20",
+"score": 33,
+"breakdown": {
+"skills": 8,
+"role": 19,
+"level": 6,
+"location": 0,
+"language": 0
+},
+"family": "Related role",
+"matched": [
+"Knowledge base",
+"Training/coaching",
+"Business analysis",
+"English"
+],
+"missing": [
+"Spanish",
+"Security (SIEM/SOC)"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "Europe only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Cybersecurity",
+"Director"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [
+"Cybersecurity"
+],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"security",
+14
+],
+[
+"customer",
+12
+],
+[
+"m365_admin",
+4
+],
+[
+"identity",
+2
+],
+[
+"ai_tools",
+1
+]
+],
+"process": []
+}
+},
+"gitlab|engineeringmanagersscssupplychain": {
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20",
+"status": "open",
+"job": {
+"title": "Engineering Manager, SSCS: Supply Chain",
+"company": "gitlab",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-sscs-supply-chain-296672",
+"apply_links": [
+{
+"source": "Arbeitnow",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-sscs-supply-chain-296672"
+}
+],
+"sources": [
+"Arbeitnow"
+],
+"location": "Remote",
+"posted": null,
+"score": 30,
+"breakdown": {
+"skills": 24,
+"role": 0,
+"level": 6,
+"location": 0,
+"language": 0
+},
+"family": "Skills match",
+"matched": [
+"Exchange",
+"Enterprise clients",
+"Knowledge base",
+"Training/coaching",
+"Workflow automation",
+"Business analysis",
+"Customer-facing",
+"English"
+],
+"missing": [
+"Networking",
+"Night / on-call shifts"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "Europe only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Sec Engineering"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "from the company list",
+"industry": [
+"DevOps",
+"SaaS",
+"Logistics"
+],
+"hq": "San Francisco, USA (all-remote)",
+"site": "https://about.gitlab.com",
+"address": ""
+},
+"topics": [
+[
+"containers",
+30
+],
+[
+"security",
+15
+],
+[
+"web_debug",
+14
+],
+[
+"customer",
+9
+],
+[
+"m365_admin",
+2
+],
+[
+"identity",
+1
+],
+[
+"networking",
+1
+],
+[
+"monitoring",
+1
+]
+],
+"process": []
+}
+}
+},
+"updated": "2026-12-20T19:01+07:00"
 }
