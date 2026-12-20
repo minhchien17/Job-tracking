@@ -6,7 +6,8 @@ from datetime import date
 
 UNNAMED_CLIENT = re.compile(r"\bour client\b|\bfor (a|an|one of our) (leading |global |well[- ]known )?client|confidential (company|client)|"
                             r"khách hàng của chúng tôi|công ty bảo mật", re.I)
-PAY_RISK = re.compile(r"commission[- ]only|unpaid|no base salary|pay (a|an) (fee|deposit)|registration fee|training fee|phí đào tạo|đặt cọc", re.I)
+PAY_RISK = re.compile(r"commission[- ]only|unpaid (internship|trial|position|role|work)|no base salary|pay (a|an) (fee|deposit)|registration fee|training fee|phí đào tạo|đặt cọc", re.I)
+NEGATED = re.compile(r"\b(never|not|no|won't|don't|do not|will not|without)\b", re.I)
 VAGUE_WORDS = re.compile(r"fast[- ]paced|wear many hats|rockstar|ninja|guru|work hard,? play hard|like a family|other duties as assigned", re.I)
 
 
@@ -15,8 +16,10 @@ def text_signals(description: str) -> list[str]:
     out = []
     if UNNAMED_CLIENT.search(d):
         out.append("unnamed_client")
-    if PAY_RISK.search(d):
-        out.append("pay_risk")
+    for sent in re.split(r"(?<=[.!?])\s+", d):
+        if PAY_RISK.search(sent) and not NEGATED.search(sent):  # skip anti-scam notices like "we never ask you to pay a fee"
+            out.append("pay_risk")
+            break
     if len(VAGUE_WORDS.findall(d)) >= 2:
         out.append("buzzwords")
     return out
