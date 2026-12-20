@@ -187,7 +187,7 @@
 ]
 ],
 "process": [],
-"desc_len": 1866,
+"desc_len": 1858,
 "text_flags": []
 },
 "posted_seen": [
@@ -276,7 +276,7 @@
 ]
 ],
 "process": [],
-"desc_len": 4931,
+"desc_len": 4923,
 "text_flags": []
 },
 "posted_seen": [
@@ -405,7 +405,7 @@
 ]
 ],
 "process": [],
-"desc_len": 5553,
+"desc_len": 5545,
 "text_flags": []
 },
 "posted_seen": [
@@ -517,7 +517,7 @@
 ]
 ],
 "process": [],
-"desc_len": 6901,
+"desc_len": 6893,
 "text_flags": [
 "buzzwords"
 ]
@@ -610,7 +610,7 @@
 ]
 ],
 "process": [],
-"desc_len": 3049,
+"desc_len": 3041,
 "text_flags": [
 "buzzwords"
 ]
@@ -732,7 +732,7 @@
 ]
 ],
 "process": [],
-"desc_len": 5941,
+"desc_len": 5933,
 "text_flags": []
 },
 "posted_seen": [
@@ -839,7 +839,7 @@
 ]
 ],
 "process": [],
-"desc_len": 8642,
+"desc_len": 8634,
 "text_flags": []
 },
 "posted_seen": [
@@ -948,7 +948,7 @@
 ]
 ],
 "process": [],
-"desc_len": 6878,
+"desc_len": 6870,
 "text_flags": []
 },
 "posted_seen": [
@@ -1067,7 +1067,7 @@
 ]
 ],
 "process": [],
-"desc_len": 10619,
+"desc_len": 10611,
 "text_flags": []
 },
 "posted_seen": [
@@ -1181,7 +1181,7 @@
 ]
 ],
 "process": [],
-"desc_len": 6810,
+"desc_len": 6802,
 "text_flags": []
 },
 "posted_seen": [
@@ -1298,7 +1298,7 @@
 ]
 ],
 "process": [],
-"desc_len": 3973,
+"desc_len": 3965,
 "text_flags": []
 },
 "posted_seen": [
@@ -1410,7 +1410,7 @@
 ]
 ],
 "process": [],
-"desc_len": 6012,
+"desc_len": 6004,
 "text_flags": []
 },
 "posted_seen": [
@@ -1522,7 +1522,7 @@
 ]
 ],
 "process": [],
-"desc_len": 6018,
+"desc_len": 6010,
 "text_flags": []
 },
 "posted_seen": [
@@ -22513,7 +22513,7 @@
 "tripactions|navanpremierteamlead": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Navan Premier, Team Lead",
 "company": "TripActions",
@@ -22586,7 +22586,8 @@
 },
 "posted_seen": [
 "2026-12-20"
-]
+],
+"closed_on": "2026-12-20"
 },
 "defysecurity|growthpartneraccountmanager": {
 "first_seen": "2026-12-20",
@@ -22685,7 +22686,7 @@
 "defysecurity|strategicpartneraccountmanager": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Strategic Partner Account Manager",
 "company": "Defy Security",
@@ -22776,7 +22777,8 @@
 },
 "posted_seen": [
 "2026-12-20"
-]
+],
+"closed_on": "2026-12-20"
 },
 "axon|sitereliabilityengineeraustraliaremote": {
 "first_seen": "2026-12-20",
@@ -23002,7 +23004,7 @@
 "1password|staffgtmengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Staff GTM Engineer",
 "company": "1Password",
@@ -23116,7 +23118,8 @@
 },
 "posted_seen": [
 "2026-12-20"
-]
+],
+"closed_on": "2026-12-20"
 },
 "fieldguide|seniorsoftwareengineerproductionsupport": {
 "first_seen": "2026-12-20",
@@ -23319,7 +23322,7 @@
 "datadog|seniorsalesengineermajorswest": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Sales Engineer - Majors (West)",
 "company": "Datadog",
@@ -23424,12 +23427,13 @@
 },
 "posted_seen": [
 "2026-12-20"
-]
+],
+"closed_on": "2026-12-20"
 },
 "safesecurity|solutionarchitectnorthamerica": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Solution Architect (North America)",
 "company": "Safe Security",
@@ -23532,7 +23536,8 @@
 },
 "posted_seen": [
 "2026-12-20"
-]
+],
+"closed_on": "2026-12-20"
 },
 "softgic|atlassianadministrator1726": {
 "first_seen": "2026-12-20",
@@ -27656,7 +27661,7 @@
 "spreedly|supportengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Support Engineer",
 "company": "Spreedly",
@@ -27766,12 +27771,13 @@
 },
 "posted_seen": [
 "2026-12-15"
-]
+],
+"closed_on": "2026-12-20"
 },
 "nash|technicalsupportspecialistau": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Technical Support Specialist, AU",
 "company": "Nash",
@@ -27868,7 +27874,8 @@
 },
 "posted_seen": [
 "2026-12-15"
-]
+],
+"closed_on": "2026-12-20"
 },
 "binance|techicalsupportengineer": {
 "first_seen": "2026-12-20",
@@ -29828,7 +29835,7 @@
 ],
 [
 "customer",
-6
+7
 ],
 [
 "m365_admin",
@@ -29864,7 +29871,7 @@
 ]
 ],
 "process": [],
-"desc_len": 18562,
+"desc_len": 18584,
 "text_flags": []
 }
 },
@@ -30366,7 +30373,7 @@
 "topics": [
 [
 "customer",
-29
+28
 ],
 [
 "dynamics_erp",
@@ -30394,7 +30401,7 @@
 ]
 ],
 "process": [],
-"desc_len": 3813,
+"desc_len": 3791,
 "text_flags": []
 }
 },
@@ -30479,7 +30486,7 @@
 ],
 [
 "customer",
-10
+9
 ],
 [
 "networking",
@@ -30507,7 +30514,7 @@
 ]
 ],
 "process": [],
-"desc_len": 4551,
+"desc_len": 4529,
 "text_flags": []
 }
 },
@@ -69647,7 +69654,7 @@
 ]
 ],
 "process": [],
-"desc_len": 9488,
+"desc_len": 9480,
 "text_flags": []
 },
 "posted_seen": [
@@ -69735,7 +69742,7 @@
 ]
 ],
 "process": [],
-"desc_len": 10120,
+"desc_len": 10112,
 "text_flags": []
 },
 "posted_seen": [
@@ -69934,7 +69941,7 @@
 ]
 ],
 "process": [],
-"desc_len": 3625,
+"desc_len": 3617,
 "text_flags": []
 },
 "posted_seen": [
@@ -70050,7 +70057,7 @@
 ]
 ],
 "process": [],
-"desc_len": 12065,
+"desc_len": 12057,
 "text_flags": []
 },
 "posted_seen": [
@@ -70549,7 +70556,448 @@
 "desc_len": 9050,
 "text_flags": []
 }
+},
+"netboxlabs|channelaccountmanageremea": {
+"first_seen": "2026-12-20",
+"posted_seen": [
+"2026-12-20"
+],
+"last_seen": "2026-12-20",
+"status": "open",
+"job": {
+"title": "Channel Account Manager, EMEA",
+"company": "NetBox Labs",
+"url": "https://jobicy.com/jobs/170155-channel-account-manager-emea",
+"apply_links": [
+{
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/170155-channel-account-manager-emea"
+}
+],
+"sources": [
+"Jobicy"
+],
+"location": "UK",
+"posted": "2026-12-20",
+"score": 32,
+"breakdown": {
+"skills": 14,
+"role": 12,
+"level": 6,
+"location": 0,
+"language": 0
+},
+"family": "Possible fit",
+"matched": [
+"Enterprise clients",
+"SaaS",
+"Training/coaching",
+"Workflow automation",
+"Business analysis"
+],
+"missing": [
+"Networking"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "UK only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Sales",
+"Director"
+],
+"company_info": {
+"type": "outsourcing",
+"type_label": "IT outsourcing / services",
+"type_reason": "ad mentions client projects / outsourcing",
+"industry": [],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"networking",
+10
+],
+[
+"customer",
+4
+],
+[
+"m365_admin",
+2
+],
+[
+"dynamics_erp",
+2
+],
+[
+"security",
+2
+],
+[
+"identity",
+1
+],
+[
+"monitoring",
+1
+]
+],
+"process": [],
+"desc_len": 7982,
+"text_flags": []
 }
 },
-"updated": "2026-12-20T19:18+07:00"
+"formlabs|productsupportengineerukremote": {
+"first_seen": "2026-12-20",
+"posted_seen": [
+"2026-12-20"
+],
+"last_seen": "2026-12-20",
+"status": "open",
+"job": {
+"title": "Product Support Engineer - UK Remote",
+"company": "Formlabs",
+"url": "https://jobicy.com/jobs/170152-product-support-engineer-uk-remote",
+"apply_links": [
+{
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/170152-product-support-engineer-uk-remote"
+}
+],
+"sources": [
+"Jobicy"
+],
+"location": "Ireland,  UK",
+"posted": "2026-12-20",
+"score": 42,
+"breakdown": {
+"skills": 11,
+"role": 25,
+"level": 6,
+"location": 0,
+"language": 0
+},
+"family": "Core match",
+"matched": [
+"Troubleshooting",
+"Knowledge base",
+"Training/coaching",
+"English"
+],
+"missing": [
+"Salesforce",
+"German",
+"French"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "UK / Europe only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Technical Support",
+"Any"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"customer",
+9
+],
+[
+"dynamics_erp",
+1
+]
+],
+"process": [],
+"desc_len": 4333,
+"text_flags": []
+}
+},
+"cloudbeds|advancedsupportspecialistrms": {
+"first_seen": "2026-12-20",
+"posted_seen": [
+"2026-12-20"
+],
+"last_seen": "2026-12-20",
+"status": "open",
+"job": {
+"title": "Advanced Support Specialist RMS",
+"company": "Cloudbeds",
+"url": "https://jobicy.com/jobs/170148-advanced-support-specialist-rms",
+"apply_links": [
+{
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/170148-advanced-support-specialist-rms"
+}
+],
+"sources": [
+"Jobicy"
+],
+"location": "LATAM",
+"posted": "2026-12-20",
+"score": 58,
+"breakdown": {
+"skills": 31,
+"role": 19,
+"level": 8,
+"location": 0,
+"language": 0
+},
+"family": "Related role",
+"matched": [
+"Root-cause analysis",
+"APIs",
+"SLA",
+"Escalation",
+"CSAT",
+"Enterprise clients",
+"Knowledge base",
+"Training/coaching",
+"Workflow automation",
+"Business analysis",
+"English"
+],
+"missing": [],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "LATAM only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Technical Support",
+"Any"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [
+"Healthcare",
+"Travel"
+],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"customer",
+18
+],
+[
+"itsm",
+11
+],
+[
+"ai_tools",
+2
+],
+[
+"m365_admin",
+1
+],
+[
+"identity",
+1
+],
+[
+"web_debug",
+1
+]
+],
+"process": [],
+"desc_len": 10627,
+"text_flags": []
+}
+},
+"workleap|accountmanageremeachannelsharegate": {
+"first_seen": "2026-12-20",
+"posted_seen": [
+"2026-12-20"
+],
+"last_seen": "2026-12-20",
+"status": "open",
+"job": {
+"title": "Account Manager, EMEA Channel - ShareGate",
+"company": "Workleap",
+"url": "https://jobicy.com/jobs/170143-account-manager-emea-channel-sharegate",
+"apply_links": [
+{
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/170143-account-manager-emea-channel-sharegate"
+}
+],
+"sources": [
+"Jobicy"
+],
+"location": "UK",
+"posted": "2026-12-20",
+"score": 41,
+"breakdown": {
+"skills": 23,
+"role": 12,
+"level": 6,
+"location": 0,
+"language": 0
+},
+"family": "Possible fit",
+"matched": [
+"Microsoft 365",
+"SaaS",
+"Business analysis",
+"Microsoft stack"
+],
+"missing": [
+"French"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "UK only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Sales",
+"Director"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"customer",
+12
+],
+[
+"migration",
+8
+],
+[
+"ai_tools",
+5
+],
+[
+"m365_admin",
+2
+],
+[
+"networking",
+1
+]
+],
+"process": [
+"You'll then complete a take-home case study, followed by a meet with future colleagues to discuss it together."
+],
+"desc_len": 4749,
+"text_flags": []
+}
+},
+"veriff|leadsolutionsengineer": {
+"first_seen": "2026-12-20",
+"posted_seen": [
+"2026-12-20"
+],
+"last_seen": "2026-12-20",
+"status": "open",
+"job": {
+"title": "Lead Solutions Engineer",
+"company": "Veriff",
+"url": "https://jobicy.com/jobs/170136-lead-solutions-engineer-4",
+"apply_links": [
+{
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/170136-lead-solutions-engineer-4"
+}
+],
+"sources": [
+"Jobicy"
+],
+"location": "Estonia,  Spain,  UK",
+"posted": "2026-12-20",
+"score": 41,
+"breakdown": {
+"skills": 14,
+"role": 19,
+"level": 8,
+"location": 0,
+"language": 0
+},
+"family": "Related role",
+"matched": [
+"Enterprise clients",
+"SaaS",
+"Training/coaching",
+"Business analysis",
+"Customer-facing"
+],
+"missing": [],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "UK / Europe only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Sales",
+"Senior"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"customer",
+22
+],
+[
+"identity",
+5
+],
+[
+"m365_admin",
+3
+]
+],
+"process": [
+"Please be informed that in the final stage of the recruitment process we may request you to go through identity verification."
+],
+"desc_len": 5985,
+"text_flags": []
+}
+}
+},
+"updated": "2026-12-20T19:37+07:00"
 }
