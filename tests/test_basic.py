@@ -149,3 +149,32 @@ class RegionTests(unittest.TestCase):
         a = s.score(J(title="Technical Support Engineer", description="SharePoint Microsoft 365"), loc)
         b = s.score(J(title="Technical Support Engineer (Japanese speaking)", description="SharePoint Microsoft 365"), loc)
         self.assertEqual(a["score"] - b["score"], 15)
+
+
+class GmailRepliesTest(unittest.TestCase):
+    def test_classify_and_filter(self):
+        from scraper.gmail_replies import classify, is_recruiting
+        self.assertEqual(classify("Interview invitation - Support Engineer at Acme"), "interview")
+        self.assertEqual(classify("Thank you for applying to Acme"), "received")
+        self.assertEqual(classify("Cảm ơn bạn đã ứng tuyển vị trí Kỹ sư hỗ trợ"), "received")
+        self.assertEqual(classify("Your offer from Acme"), "offer")
+        self.assertEqual(classify("Update on your application: unfortunately"), "rejected")
+        self.assertTrue(is_recruiting("Your application to Acme", "Acme", "no-reply@greenhouse-mail.io"))
+        self.assertTrue(is_recruiting("Hello Chien", "Acme Talent Team", "talent@acme.com"))
+        self.assertFalse(is_recruiting("30 new jobs for you", "LinkedIn", "jobalerts-noreply@linkedin.com"))
+        self.assertFalse(is_recruiting("Your order has shipped", "Shop", "orders@shop.com"))
+
+    def test_encrypt_roundtrip(self):
+        try:
+            from cryptography.hazmat.primitives.ciphers.aead import AESGCM  # noqa: F401
+        except ImportError:
+            self.skipTest("cryptography not installed")
+        import base64
+        import json
+        from cryptography.hazmat.primitives import hashes
+        from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        from scraper.gmail_replies import encrypt
+        box = encrypt({"replies": [{"subject": "Phỏng vấn"}]}, "secret phrase")
+        key = PBKDF2HMAC(algorithm=hashes.SHA256(), length=32, salt=base64.b64decode(box["salt"]), iterations=box["iterations"]).derive(b"secret phrase")
+        plain = AESGCM(key).decrypt(base64.b64decode(box["iv"]), base64.b64decode(box["data"]), None)
+        self.assertEqual(json.loads(plain)["replies"][0]["subject"], "Phỏng vấn")

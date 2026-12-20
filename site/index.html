@@ -23,6 +23,7 @@
       </div>
     </div>
     <nav class="top-actions">
+      <button type="button" class="btn ghost" id="openApps"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M4 7h16v12H4z M9 7V5h6v2 M4 12h16" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linejoin="round"/></svg> My applications <span class="nav-count" id="appsCount"></span></button>
       <button type="button" class="btn feature" id="openCv"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M7 3h7l5 5v13H7z M14 3v5h5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linejoin="round"/></svg> Match another CV</button>
       <button type="button" class="btn ghost" id="openSettings"><svg viewBox="0 0 24 24" width="16" height="16"><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8" fill="none"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> AI settings</button>
     </nav>
@@ -70,6 +71,35 @@
     </div>
   </section>
 
+  <section class="panel tool-panel" id="appsPanel" hidden aria-label="My applications">
+    <div class="tp-head"><h2>My applications</h2><button type="button" class="link-btn" data-close="appsPanel">Close ✕</button></div>
+    <p class="muted">Every job you mark <b>Applied</b> is saved here with the date and time. Each morning the tracker reads the <b>subjects</b> of your recent Gmail
+      (never the message text) and matches replies to the companies you applied to. The status updates by itself, and you can always set it by hand.</p>
+    <div class="apps-summary" id="appsSummary"></div>
+    <div id="gmailBar"></div>
+    <div class="apps-tools">
+      <div class="seg" id="appsRegion" role="group" aria-label="Region">
+        <button type="button" data-region="">All</button><button type="button" data-region="vn">In Vietnam</button><button type="button" data-region="intl">Outside Vietnam</button>
+      </div>
+      <select id="appsStatus" aria-label="Status"></select>
+      <input type="search" id="appsQ" placeholder="Search applications" class="grow-input">
+      <button type="button" class="btn" id="appsAdd">+ Add application</button>
+      <button type="button" class="btn ghost" id="appsCsv">Export CSV</button>
+    </div>
+    <form class="apps-form" id="appsForm" hidden>
+      <label class="lbl-block">Job title<input type="text" id="afTitle" required placeholder="e.g. SharePoint Engineer"></label>
+      <label class="lbl-block">Company<input type="text" id="afCompany" required placeholder="e.g. Contoso"></label>
+      <label class="lbl-block">Link (optional)<input type="url" id="afUrl" placeholder="https://"></label>
+      <label class="lbl-block">Location<input type="text" id="afLocation" placeholder="e.g. Ho Chi Minh City"></label>
+      <label class="lbl-block">Region<select id="afRegion"><option value="vn">In Vietnam</option><option value="intl">Outside Vietnam</option></select></label>
+      <label class="lbl-block">Work mode<select id="afMode"><option value="onsite">On-site</option><option value="hybrid">Hybrid</option><option value="remote">Remote</option></select></label>
+      <label class="lbl-block">Applied on<input type="datetime-local" id="afWhen"></label>
+      <div class="frow"><button type="submit" class="btn primary">Save application</button></div>
+    </form>
+    <div id="appsList"></div>
+    <details class="unmatched" id="unmatched" hidden></details>
+  </section>
+
   <div class="cv-banner" id="cvBanner" hidden>
     <span id="cvBannerText"></span>
     <button type="button" class="btn small" id="cvBack">← Back to my jobs</button>
@@ -85,6 +115,15 @@
           <label class="pill"><input type="checkbox" name="mode" value="remote" checked><span>Remote</span></label>
           <label class="pill"><input type="checkbox" name="mode" value="hybrid" checked><span>Hybrid</span></label>
           <label class="pill"><input type="checkbox" name="mode" value="onsite" checked><span>On-site</span></label>
+        </div>
+      </div>
+
+      <div class="fgroup">
+        <div class="flabel">Country</div>
+        <div class="pills">
+          <label class="pill"><input type="radio" name="region" value="" checked><span>Anywhere</span></label>
+          <label class="pill"><input type="radio" name="region" value="vn"><span>In Vietnam</span></label>
+          <label class="pill"><input type="radio" name="region" value="intl"><span>Outside Vietnam</span></label>
         </div>
       </div>
 
@@ -220,5 +259,6 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="cv.js"></script>
 <script src="app.js"></script>
+<script src="apps.js?v=1"></script>
 </body>
 </html>

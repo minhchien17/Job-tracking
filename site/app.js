@@ -33,7 +33,7 @@
   // ------------------------------------------------------------------ filters
   const ALL_CTYPES = Object.keys(CTYPE);
   const DEFAULTS = { q: "", modes: ["remote", "hybrid", "onsite"], view: "active", sort: "score", layout: "cards", minScore: 40, minSalary: 25,
-    showNoSalary: true, source: "", postedOn: "", posted: 0, ctypes: ALL_CTYPES, industry: "", newOnly: false, apacOnly: false, showRestricted: false,
+    showNoSalary: true, source: "", postedOn: "", posted: 0, ctypes: ALL_CTYPES, industry: "", region: "", newOnly: false, apacOnly: false, showRestricted: false,
     showClosed: false };
   let F = Object.assign({}, DEFAULTS, load(FILTER_KEY, {}));
 
@@ -44,7 +44,7 @@
     $$("input[name=layout]").forEach((el) => (el.checked = el.value === F.layout));
     $("#view").value = F.view; $("#sort").value = F.sort; $("#minScore").value = F.minScore; $("#minSalary").value = F.minSalary;
     $("#showNoSalary").checked = F.showNoSalary; $("#source").value = F.source; $("#postedOn").value = F.postedOn || ""; $("#posted").value = String(F.posted);
-    $("#industry").value = F.industry; $("#newOnly").checked = F.newOnly; $("#apacOnly").checked = F.apacOnly;
+    $("#industry").value = F.industry; $$("input[name=region]").forEach((el) => (el.checked = el.value === (F.region || ""))); $("#newOnly").checked = F.newOnly; $("#apacOnly").checked = F.apacOnly;
     $("#showRestricted").checked = F.showRestricted; $("#showClosed").checked = F.showClosed;
     $("#scoreVal").textContent = F.minScore; $("#salVal").textContent = F.minSalary + "M";
   }
@@ -54,7 +54,7 @@
     F.ctypes = $$("input[name=ctype]:checked").map((e) => e.value);
     F.layout = ($("input[name=layout]:checked") || {}).value || "cards";
     F.view = $("#view").value; F.sort = $("#sort").value; F.minScore = +$("#minScore").value; F.minSalary = +$("#minSalary").value;
-    F.showNoSalary = $("#showNoSalary").checked; F.source = $("#source").value; F.postedOn = $("#postedOn").value; F.posted = +$("#posted").value; F.industry = $("#industry").value;
+    F.showNoSalary = $("#showNoSalary").checked; F.source = $("#source").value; F.postedOn = $("#postedOn").value; F.posted = +$("#posted").value; F.industry = $("#industry").value; F.region = ($("input[name=region]:checked") || {}).value || "";
     F.newOnly = $("#newOnly").checked; F.apacOnly = $("#apacOnly").checked; F.showRestricted = $("#showRestricted").checked;
     F.showClosed = $("#showClosed").checked;
     $("#scoreVal").textContent = F.minScore; $("#salVal").textContent = F.minSalary + "M";
@@ -84,6 +84,7 @@
       if (!F.modes.includes(j.location_info.mode)) return false;
       if (!F.ctypes.includes(ci(j).type || "unknown")) return false;
       if (F.industry && !(ci(j).industry || []).includes(F.industry)) return false;
+      if (F.region && window.APPS && window.APPS.regionOf(j) !== F.region) return false;
       if (j.score < F.minScore) return false;
       const top = topSalary(j);
       if (top == null ? !F.showNoSalary : top < F.minSalary * 1e6) return false;
@@ -141,7 +142,7 @@
     out.push(`<span class="badge ct ct-${esc(c.type)}" title="${esc(c.type_label)}: ${esc(c.type_reason || "")}">${esc(CTYPE[c.type] || "Type unclear")}</span>`);
     (c.industry || []).slice(0, 1).forEach((x) => out.push(`<span class="badge">${esc(x)}</span>`));
     const mk = marks[j.key];
-    if (mk) out.push(`<span class="badge mark">${{ saved: "★ Saved", applied: "✓ Applied", hidden: "Not interested" }[mk]}${markDates[j.key] ? " · " + fmtDate(markDates[j.key]) : ""}</span>`);
+    if (mk) out.push(`<span class="badge mark">${{ saved: "★ Saved", applied: "✓ Applied", hidden: "Not interested" }[mk]}${mk === "applied" && window.APPS && window.APPS.appliedAt(j.key) ? " · " + new Date(window.APPS.appliedAt(j.key)).toLocaleString("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Asia/Ho_Chi_Minh" }) : markDates[j.key] ? " · " + fmtDate(markDates[j.key]) : ""}</span>`);
     return out.join("");
   }
 
@@ -219,7 +220,7 @@
         <div>
           <h2 class="title"><a href="${safeUrl(links[0].url)}" target="_blank" rel="noopener">${esc(j.title)}</a></h2>
           <div class="co"><button class="link-btn co-name" data-company="${esc(j.company)}" title="All jobs at this company">${esc(j.company || "Company not shown")}</button>
-            <span class="loc" title="${esc(j.location)}"><span class="dot">· </span>${esc(j.location || "")}</span></div>
+            <span class="loc" title="${esc(j.location)}"><span class="sep">· </span>${esc(j.location || "")}</span></div>
           <div class="badges">${badges(j)}</div>
         </div>
         <div class="c-side">${ring(j.score)}${salaryShort(j)}<span class="posted-ago">${j.posted ? "Posted " + daysAgo(j.posted) : "Post date not shown"}</span></div>
@@ -285,7 +286,7 @@
 
   function refreshAppliedStat() {
     const b = $('#stats [data-quick="applied"] b');
-    if (b) b.textContent = Object.values(marks).filter((v) => v === "applied").length;
+    if (b) b.textContent = window.APPS ? window.APPS.count() : Object.values(marks).filter((v) => v === "applied").length;
   }
 
   function header() {
@@ -349,7 +350,10 @@
     fillOptions();
     applyFilters({}, null);
   }
-  window.JT = { data: () => DATA, otherCv: () => OTHER, pool: loadPool, useOther, useMine, toast, download, description };
+  function unmarkApplied(key) {
+    if (marks[key] === "applied") { delete marks[key]; delete markDates[key]; save(MARKS_KEY, marks); save(DATES_KEY, markDates); render(); }
+  }
+  window.JT = { unmarkApplied, data: () => DATA, otherCv: () => OTHER, pool: loadPool, useOther, useMine, toast, download, description };
 
   // ------------------------------------------------------------------ actions
   async function copyDesc(key) {
@@ -364,8 +368,13 @@
   }
 
   function setMark(key, act) {
+    const was = marks[key];
     if (marks[key] === act) { delete marks[key]; delete markDates[key]; }
     else { marks[key] = act; markDates[key] = DATA.today; }
+    if (window.APPS) {
+      if (marks[key] === "applied") { const job = DATA.jobs.find((x) => x.key === key); if (job) window.APPS.add(job); }
+      else if (was === "applied") window.APPS.remove(key);
+    }
     save(MARKS_KEY, marks); save(DATES_KEY, markDates);
     toast(marks[key] ? { saved: "Saved", applied: "Marked as applied", hidden: "Hidden (see the Not interested view)" }[act] : "Mark removed");
     const y = window.scrollY;
@@ -414,14 +423,15 @@
     a.href = URL.createObjectURL(new Blob([text], { type }));
     a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   }
-  function backup() { download(`job-tracker-marks-${DATA.today}.json`, JSON.stringify({ marks, notes, markDates }, null, 1), "application/json"); toast("Backup downloaded"); }
+  function backup() { download(`job-tracker-marks-${DATA.today}.json`, JSON.stringify({ marks, notes, markDates, applications: window.APPS ? window.APPS.all() : {} }, null, 1), "application/json"); toast("Backup downloaded"); }
   function restore(e) {
     const f = e.target.files[0]; if (!f) return;
     f.text().then((t) => {
       const d = JSON.parse(t);
       marks = Object.assign(marks, d.marks || {}); notes = Object.assign(notes, d.notes || {}); markDates = Object.assign(markDates, d.markDates || {});
       save(MARKS_KEY, marks); save(NOTES_KEY, notes); save(DATES_KEY, markDates);
-      render(); toast("Marks restored");
+      if (window.APPS) window.APPS.replace(d.applications);
+      render(); toast("Marks and applications restored");
     }).catch(() => toast("That file is not a valid backup"));
     e.target.value = "";
   }
@@ -434,6 +444,7 @@
       return;
     }
     header();
+    if (window.APPS) { window.APPS.migrate(marks, markDates, DATA.jobs); window.APPS.initUi(); window.APPS.loadReplies(); }
     if (!Array.isArray(F.ctypes) || !F.ctypes.length) F.ctypes = ALL_CTYPES;
     syncInputs();
     render();
@@ -451,7 +462,11 @@
     $("#list").addEventListener("input", onNoteInput);
     $("#more").addEventListener("click", () => { shown += PAGE; render(); });
     $("#quick").addEventListener("click", (e) => { const b = e.target.closest("[data-quick]"); if (b) applyFilters(QUICK[b.dataset.quick], b.dataset.quick); });
-    $("#stats").addEventListener("click", (e) => { const b = e.target.closest("[data-quick]"); if (b) applyFilters(QUICK[b.dataset.quick], b.dataset.quick); });
+    $("#stats").addEventListener("click", (e) => {
+      const b = e.target.closest("[data-quick]"); if (!b) return;
+      if (b.dataset.quick === "applied" && window.APPS) { window.APPS.open(); return; }
+      applyFilters(QUICK[b.dataset.quick], b.dataset.quick);
+    });
     $("#exportCsv").addEventListener("click", exportCsv);
     $("#backup").addEventListener("click", backup);
     $("#restore").addEventListener("change", restore);

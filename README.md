@@ -106,11 +106,38 @@ The app sends the email from your own Gmail, so Google needs an **app password**
 4. Optional: add `ALERT_EMAIL_TO` if you want the alert sent to a different address (by default it goes to `GMAIL_ADDRESS`).
 5. Test it: run the workflow by hand (section 3). The first email arrives within a few minutes if any job scores above 85.
 
-To change the score limit, edit `alert_score_above` in `config/profile.json` (section 6).
+To change the score limit, edit `alert_score_above` in `config/profile.json` (section 7).
 
 ---
 
-## 6. Change the settings
+## 6. Track your applications and Gmail replies
+
+Press **Applied** on any job and it's saved under **My applications** (button at the top right), with the **date and time** you applied.
+For jobs you applied to somewhere else, use **+ Add application**. You can filter the list by **In Vietnam / Outside Vietnam** and by status,
+add notes and export it to CSV. (The job list has the same **Country** filter in the sidebar.)
+
+Each morning the tracker can also look at your Gmail for replies. It reads only the **subject, sender and date** of emails from the last 90 days,
+never the message text. Emails that look like replies from hiring teams (for example "Interview invitation", "Thank you for applying",
+"Thư mời phỏng vấn") are matched to the companies you applied to, and the status changes by itself:
+Application received → Assessment / test → Interview → Offer or Not selected. You can always change a status by hand.
+
+Because the dashboard is a public website, the email subjects are **locked with a passphrase** before they're published. Only someone who knows
+the passphrase can read them, and the dashboard unlocks them on your own device.
+
+To turn it on:
+
+1. Create the Gmail app password and add the `GMAIL_ADDRESS` and `GMAIL_APP_PASSWORD` secrets as in section 5, steps 1 to 3.
+   (These same secrets also turn on the daily email alert. To keep the alert off, set `alert_score_above` to `101` in `config/profile.json`.)
+2. Make up a long passphrase that you don't use anywhere else, for example four random words: `mango river tiger lantern 2026`.
+3. On the same secrets page, click **New repository secret**. Name: `TRACKER_KEY`, Secret: your passphrase.
+4. Run the workflow by hand (section 3). When it finishes, open the dashboard, click **My applications**, type the same passphrase and click **Unlock**.
+   The browser remembers it, so you only do this once on each device.
+
+Applications are stored in your browser. Use **⋯ → Backup** to download them (with your saved jobs and notes) and **Restore** on another device.
+
+---
+
+## 7. Change the settings
 
 You can edit files right on GitHub: open the file, click the ✏️ pencil icon, make the change, then click **Commit changes**.
 The next run uses the new settings.
@@ -140,7 +167,7 @@ If a name is wrong, *Source status* shows "not found" for it. Nothing else break
 
 ---
 
-## 7. Sources and what blocks automated access
+## 8. Sources and what blocks automated access
 
 | Source | How it's read | Status on 20 Dec 2026 |
 |---|---|---|
@@ -159,14 +186,16 @@ For the three blocked Vietnamese sites, the quickest workaround is to turn on th
 
 ---
 
-## 8. Privacy
+## 9. Privacy
 
 - The repository is public, so anyone with the link can see the job list and `config/profile.json`
   (your skills summary, **without** phone, email or CV file).
 - API keys and passwords you add as **secrets** are encrypted by GitHub and never shown publicly.
-- Your Saved / Applied marks and notes never leave your browser.
+- Your Saved / Applied marks, applications and notes never leave your browser.
+- Gmail reply tracking reads only subject, sender and date. The results are encrypted with your `TRACKER_KEY` passphrase
+  before they're published, so visitors to the public site can't read them.
 
-## 9. For the curious: how it works
+## 10. For the curious: how it works
 
 `scraper/` (Python, no extra packages) collects → filters (location, salary, relevance) → scores → merges duplicates
 → keeps 30 days of history in `data/history.json` → writes `site/data/jobs.json` → GitHub Pages serves `site/`.

@@ -14,7 +14,7 @@ import urllib.parse
 from datetime import date, timedelta
 from pathlib import Path
 
-from . import ai_review, notify
+from . import ai_review, gmail_replies, notify
 from .companies import CompanyInfo
 from .location import assess, detect_mode
 from .salary import best_monthly_vnd, load_rates, to_vnd_month
@@ -284,7 +284,9 @@ def run():
     repo = os.environ.get("GITHUB_REPOSITORY", "owner/repo")
     owner, name = repo.split("/", 1)
     dashboard = f"https://{owner.lower()}.github.io/{name}/"
+    gmail_status = gmail_replies.run(OUT, now_vn_iso(), log)
     payload = {
+        "gmail": gmail_status,
         "generated_at": now_vn_iso(), "today": today, "rates_source": rates_src,
         "vnd_per_usd": round(rates.get("USD", 0)), "min_salary_vnd_month": profile["min_salary_vnd_month"],
         "candidate": {"name": profile.get("name", ""), "summary": profile.get("summary_for_ai", ""),
