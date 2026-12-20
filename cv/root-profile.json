@@ -1,0 +1,28 @@
+{
+  "file_name": "CV - Trieu Minh Chien - Customer Support Specialist (Orange Logic).pdf",
+  "saved_at": "2026-12-20T17:10:00+07:00",
+  "saved_by": "initial setup",
+  "name": "Trieu Minh Chien",
+  "headline": "Customer Support Specialist | SharePoint & Microsoft 365 · Power Automate · Enterprise Software",
+  "city": "Ho Chi Minh City",
+  "years": 4,
+  "seniority": "Senior",
+  "titles": ["Customer Support Specialist", "Senior Technical Support Engineer", "Subject-Matter Expert", "Technical Support Engineer", "IT Governance Specialist"],
+  "skills": ["SharePoint", "Microsoft 365", "Power Automate", "Exchange", "Teams", "PowerShell", "SQL", "Technical support", "Troubleshooting",
+             "Root-cause analysis", "SLA management", "Log analysis", "HAR / browser dev tools", "REST APIs", "Customer service", "Onboarding / implementation",
+             "Knowledge base", "Training", "AI / LLM", "Business analysis", "Process improvement", "English", "Vietnamese"],
+  "skill_terms": ["SharePoint Online", "SharePoint On-Premises", "Microsoft 365", "Exchange Online", "Microsoft Teams", "Microsoft 365 Apps", "tenant administration",
+                  "Power Automate cloud flows", "SharePoint triggers", "approvals", "connectors", "workflow design", "PowerShell", "SQL", "Microsoft SQL Server",
+                  "PostgreSQL", "API calls", "HAR analysis", "ULS logs", "log analysis", "ITSM ticketing", "Microsoft Dynamics", "AI tools",
+                  "white-glove customer service", "client consulting", "client training", "conflict resolution", "SLA management", "escalation",
+                  "knowledge base documentation", "enterprise software implementation", "business analysis", "requirements definition",
+                  "process improvement", "project coordination", "KPI reporting", "troubleshooting", "root cause"],
+  "languages": ["Vietnamese (native)", "English (professional working proficiency)"],
+  "education": "Bachelor of Science in Information Technology",
+  "summary": "Customer support engineer with 4+ years as the frontline technical consultant for enterprise clients worldwide on SharePoint and Microsoft 365. Combines white-glove, customer-first service (4.9/5 CSAT, 98% SLA rate) with deep troubleshooting in logs, HAR traces, SQL and PowerShell. Builds Power Automate flows that turn SharePoint events into automated business workflows, and translates client needs into practical solutions.",
+  "highlights": [
+    "I serve as trusted consultant and primary point of contact for Microsoft Premier enterprise clients worldwide on SharePoint Online, SharePoint On-Premises and Microsoft 365, resolving ~40 complex cases per month with a 98% SLA rate and 4.9/5 CSAT.",
+    "I cut average handling time by 20% by designing a troubleshooting protocol and standardizing the Microsoft 365 Apps knowledge base from recurring client issues.",
+    "I achieved 4.85/5 CSAT and a 42% survey response rate supporting 100+ clients per month worldwide on Microsoft 365 Business Apps, Exchange Online, Teams and tenant administration."
+  ]
+}

@@ -73,8 +73,7 @@ def run():
     debug = os.environ.get("DEBUG") == "1"
     only = set(filter(None, os.environ.get("ONLY_SOURCES", "").split(",")))
     profile = load("profile.json")
-    cv_text, cv_meta = cv_profile.read_root_cv()
-    profile, root_cv = cv_profile.build_profile(profile, cv_text, cv_meta, log)
+    profile, root_cv = cv_profile.build_profile(profile, cv_profile.read_root_cv(), log)
     companies = load("companies.json")
     salary_cfg = load("salary_estimates.json")
     history = load(str(HISTORY), {"jobs": {}}) or {"jobs": {}}
@@ -321,7 +320,6 @@ def run():
         "companies": companies_prep, "prep_topics": topics_cfg.info(),
         "sources": statuses, "dropped": dropped, "ai": ai_status, "total_found": len(raw), "jobs": jobs_out,
     }
-    (OUT / "root-cv.txt").write_text(cv_profile.redact(cv_text), encoding="utf-8")
     (OUT / "jobs.json").write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     # ---------------------------------------------------------------- wide pool for "Match another CV"
     pool, seen = [], set()

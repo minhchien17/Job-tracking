@@ -205,17 +205,19 @@ class RootCvTest(unittest.TestCase):
         import json
         from scraper import cv_profile
         base = json.load(open("config/profile.json", encoding="utf-8"))
-        text, meta = cv_profile.read_root_cv()
-        p, info = cv_profile.build_profile(base, text, meta, log=lambda *a: None)
-        self.assertEqual(info["mode"], "baseline")  # the committed CV is the one profile.json was written for
+        fields = cv_profile.read_root_cv()
+        self.assertNotIn("text", fields)
+        p, info = cv_profile.build_profile(base, fields, log=lambda *a: None)
+        self.assertEqual(info["mode"], "baseline")  # the committed profile is the one profile.json was written for
         self.assertIs(p, base)
-        other = "Jane Doe\nSenior Accountant | 2019 – 2024\n- Managed month-end close and IFRS reporting in SAP for 3 entities.\n" \
-                "- Reduced closing time by 30% with Excel automation.\nSkills: Excel, SAP, IFRS, financial reporting, English"
-        p2, info2 = cv_profile.build_profile(base, other, {}, log=lambda *a: None)
+        other = {"name": "Jane Doe", "titles": ["Senior Accountant"], "years": 5, "skills": ["Excel", "Accounting", "Finance", "Power BI"],
+                 "skill_terms": ["IFRS", "SAP", "month-end close"], "summary": "Accountant with 5 years in IFRS reporting.",
+                 "highlights": ["I reduced closing time by 30% with Excel automation."]}
+        p2, info2 = cv_profile.build_profile(base, other, log=lambda *a: None)
         self.assertEqual(info2["mode"], "derived")
-        self.assertIn("Senior Accountant", info2["titles"])
         self.assertFalse(any("accountant" in x for x in p2["exclude_title_patterns"]))
-        self.assertTrue(p2["letter_highlights"][0].startswith("I "))
+        self.assertIn("senior\\s+accountant", p2["role_families"]["core"]["patterns"])
+        self.assertEqual(p2["letter_highlights"][0], "I reduced closing time by 30% with Excel automation.")
         self.assertLess(p2["skills"]["sharepoint"], base["skills"]["sharepoint"])
 
     def test_redact(self):

@@ -38,18 +38,19 @@ Press <kbd>/</kbd> to jump to search. **Export CSV** downloads the jobs on scree
 
 ### Root CV (button "Root CV")
 
-The **root CV** is the CV the whole product is based on: the daily research, match scores, AI review, cover letters and interview prep.
-It's stored in the repository as `cv/root-cv.txt`, with `cv/root-cv.json` saying which file it came from and when.
+The **root CV** is what the whole product is based on: the daily research, match scores, AI review, cover letters and interview prep.
+Only a **research profile** is stored, in `cv/root-profile.json`. The CV file and its full text are never saved, because the repository is public.
+The profile holds: name, headline, city, years of experience, seniority, job titles, skills, skill terms, languages, education level,
+a short professional summary and 3 achievement sentences used in cover letters. Phone numbers, emails and profile links are always removed.
 
-- **View:** click **Root CV** to see the file name, when it was saved, the fingerprint of the version today's jobs were scored with, the job titles and skills
-  read from it, and the full text (**View full CV text** or **Download .txt**).
-- **Replace:** click **Replace root CV**, choose the new file (PDF, Word or text) and check the text. Phone numbers, emails and profile links are removed
-  automatically because the repository is public. The first time, create a GitHub token that can only change this repository
+- **View:** click **Root CV** to see every stored field, which file it came from, when it was saved, and the fingerprint of the profile today's jobs were scored with.
+- **Replace:** click **Replace root CV** and choose the new file (PDF, Word or text). It's read in your browser and turned into the fields above,
+  which you can check and edit. The first time, create a GitHub token that can only change this repository
   (the steps are on screen: fine-grained token → only `Job-tracking` → Contents: Read and write) and paste it. Click **Save as root CV and refresh**.
-  A refresh starts right away, and in 5 to 10 minutes all jobs are re-scored against the new CV.
-- When you replace it, the matching profile adapts by itself: skills in `config/profile.json` that the new CV mentions keep their weight, the others count less,
-  new skills from the CV are added, its job titles become "core" matches and its achievements become the cover-letter highlights.
-  While the root CV is still the original one, the hand-tuned `config/profile.json` is used as it is.
+  A refresh starts right away, and in 5 to 10 minutes all jobs are re-scored against the new profile.
+- When you replace it, the matching settings adapt by themselves: skills in `config/profile.json` that the new profile mentions keep their weight,
+  the others count less, new skills are added, its job titles become "core" matches and its achievements become the cover-letter highlights.
+  While the root profile is still the original one, the hand-tuned `config/profile.json` is used as it is.
 
 ### Match another CV (button "📄 Match another CV", temporary)
 Upload anyone's CV (PDF, Word .docx or text) or paste it. The dashboard fills in their name, target job titles, skills and city.

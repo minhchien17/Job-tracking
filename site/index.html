@@ -75,22 +75,20 @@
 
   <section class="panel tool-panel" id="rootPanel" hidden aria-label="Root CV">
     <div class="tp-head"><h2>Root CV</h2><button type="button" class="link-btn" data-close="rootPanel">Close ✕</button></div>
-    <p class="muted">The daily research, the match scores, the AI review and your cover letters are all based on this CV.
+    <p class="muted">The daily research, match scores, AI review, cover letters and interview prep are all based on this research profile, read from your CV.
       <b>Match another CV</b> is a temporary view and never changes it.</p>
     <div id="rootInfo"></div>
     <div class="frow root-actions">
-      <button type="button" class="btn" id="rootView">View full CV text</button>
-      <button type="button" class="btn ghost" id="rootDownload">Download .txt</button>
       <button type="button" class="btn primary" id="rootReplaceBtn">Replace root CV</button>
+      <button type="button" class="btn ghost" id="rootDownload">Download profile (.json)</button>
     </div>
-    <pre class="root-text" id="rootText" hidden></pre>
     <div class="root-replace" id="rootReplace" hidden>
       <h3>Replace the root CV</h3>
       <ol class="steps">
-        <li>Choose your new CV (PDF, Word .docx or .txt). Phone numbers, emails and profile links are removed automatically, because the repository is public.
-          <div class="frow"><input type="file" id="rcFile" accept=".pdf,.docx,.txt,.md"></div>
-          <textarea id="rcText" rows="10" placeholder="…or paste the CV text here"></textarea>
-          <div id="rcPreview"></div></li>
+        <li>Choose your new CV (PDF, Word .docx or .txt). It's read <b>on this device</b>; the file and its full text are not uploaded anywhere.
+          <div class="frow"><input type="file" id="rcFile" accept=".pdf,.docx,.txt,.md"> <button type="button" class="link-btn" id="rcEditCurrent">…or edit the current profile</button></div></li>
+        <li>Check the research fields read from it and fix anything. Only these fields are saved, and contact details are removed.
+          <div class="rc-form" id="rcForm" hidden><div class="rc-fields" id="rcFields"></div></div></li>
         <li>Saving needs a GitHub token that can update only this repository (one time per device):
           open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → New fine-grained token ↗</a>,
           choose <b>Only select repositories</b> → <b>Job-tracking</b>, under <b>Repository permissions</b> set <b>Contents</b> to <b>Read and write</b>,
@@ -100,7 +98,7 @@
           <div class="muted small" id="rcTokenState"></div></li>
       </ol>
       <div class="frow"><button type="button" class="btn primary" id="rcSave">Save as root CV and refresh</button>
-        <span class="muted small">No token? Edit <code>cv/root-cv.txt</code> <a id="rcUploadLink" href="#" target="_blank" rel="noopener">on GitHub ↗</a> instead.</span></div>
+        <span class="muted small">No token? Edit <code>cv/root-profile.json</code> <a id="rcEditLink" href="#" target="_blank" rel="noopener">on GitHub ↗</a> instead.</span></div>
       <p class="muted small" id="rcStatus"></p>
     </div>
   </section>
