@@ -121,11 +121,16 @@ def run():
         statuses.append(st)
 
     # ---------------------------------------------------------------- filter + score
-    dropped = {"location": 0, "not_relevant": 0, "low_salary": 0, "low_score": 0, "no_link": 0}
+    dropped = {"too_old": 0, "location": 0, "not_relevant": 0, "low_salary": 0, "low_score": 0, "no_link": 0}
+    max_age = profile.get("max_posting_age_days", 30)
+    age_cutoff = (date.fromisoformat(today) - timedelta(days=max_age)).isoformat()
     kept = []
     for j in raw:
         if not j["title"] or not j["url"]:
             dropped["no_link"] += 1
+            continue
+        if j["posted"] and j["posted"] < age_cutoff:
+            dropped["too_old"] += 1
             continue
         loc = assess(j, profile["home_city_patterns"])
         if loc is None:
@@ -259,6 +264,8 @@ def run():
     jobs_out, descs = [], {}
     for key, r in hjobs.items():
         jd = r["job"]
+        if (jd.get("posted") or r["first_seen"]) < age_cutoff:
+            continue  # posted more than a month ago: ignored
         rec = dict(jd)
         rec.update({"key": key, "first_seen": r["first_seen"], "last_seen": r["last_seen"], "status": r["status"],
                     "closed_on": r.get("closed_on"), "new_today": r["first_seen"] == today and r["status"] == "open",
@@ -289,12 +296,15 @@ def run():
     HISTORY.write_text(json.dumps(history, ensure_ascii=False, indent=0), encoding="utf-8")
     log(f"Published {len(jobs_out)} jobs ({sum(1 for j in jobs_out if j['new_today'])} new today) to {OUT}")
 
-    # ---------------------------------------------------------------- alerts
-    new_good = [j for j in jobs_out if j["new_today"] and j["score"] >= profile["alert_min_score"]
-                and not j["location_info"]["region_restricted"]]
-    for j in new_good:
+    # ---------------------------------------------------------------- alerts (email, each job once)
+    threshold = profile["alert_score_above"]
+    to_alert = [j for j in jobs_out if j["status"] == "open" and j["score"] > threshold and not hjobs[j["key"]].get("alerted")]
+    for j in to_alert:
         j["url"] = j["apply_links"][0]["url"]
-    notify.send_alerts(new_good, dashboard, statuses, log)
+    if notify.send_alerts(to_alert, dashboard, threshold, log):
+        for j in to_alert:
+            hjobs[j["key"]]["alerted"] = today
+        HISTORY.write_text(json.dumps(history, ensure_ascii=False, indent=0), encoding="utf-8")
     return 0
 
 

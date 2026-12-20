@@ -252,7 +252,7 @@
       S.map((s) => `<tr><td>${esc(s.name)}</td><td>${esc(s.kind)}</td><td>${esc(s.access)}</td><td><span class="st ${s.status}">${label[s.status] || s.status}</span></td><td>${s.found.toLocaleString()}</td><td>${s.kept}</td><td class="muted">${esc(s.message)}</td></tr>`).join("") + `</tbody>`;
     const d = DATA.dropped || {}, ai = DATA.ai || {};
     const aiNote = ai.status === "off" ? "AI review is off (add a GEMINI_API_KEY secret to turn it on)." : ai.status === "error" ? `AI review problem: ${ai.message}` : `AI review: ${ai.reviewed || 0} new jobs reviewed today${ai.model ? " with " + ai.model : ""}.`;
-    $("#droppedNote").textContent = `${DATA.total_found.toLocaleString()} postings collected today. Left out: ${(d.not_relevant || 0).toLocaleString()} not related to your experience, ${(d.location || 0).toLocaleString()} on-site outside Ho Chi Minh City, ${d.low_salary || 0} paying under ${m(DATA.min_salary_vnd_month)} VND/month, ${d.low_score || 0} with a very low match score. ${aiNote}`;
+    $("#droppedNote").textContent = `${DATA.total_found.toLocaleString()} postings collected today. Left out: ${(d.too_old || 0).toLocaleString()} posted more than a month ago, ${(d.not_relevant || 0).toLocaleString()} not related to your experience, ${(d.location || 0).toLocaleString()} on-site outside Ho Chi Minh City, ${d.low_salary || 0} paying under ${m(DATA.min_salary_vnd_month)} VND/month, ${d.low_score || 0} with a very low match score. ${aiNote}`;
 
     [...new Set(DATA.jobs.flatMap((j) => j.sources))].sort()
       .forEach((s) => $("#source").insertAdjacentHTML("beforeend", `<option value="${esc(s)}">${esc(s)}</option>`));

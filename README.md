@@ -1,7 +1,8 @@
 # Job Tracker
 
 Your personal job dashboard. Every morning at **7:00 AM Vietnam time** it collects jobs from about 15 job sites and
-career pages, keeps the ones that fit your CV, scores each from 0 to 100, and publishes a dark-theme dashboard.
+career pages, keeps the ones that fit your CV and were **posted within the last month**, scores each from 0 to 100,
+publishes a dark-theme dashboard and emails you any new job scoring above 85.
 
 **Your dashboard:** https://minhchien17.github.io/Job-tracking/
 
@@ -73,21 +74,23 @@ Each day, up to 30 of the best new jobs get a short "AI fit" comment from Google
 
 The next run uses it. Google's free tier is enough for 30 reviews a day. If the limit is reached, the dashboard just shows fewer AI comments.
 
-## 5. Optional: get a daily alert
+## 5. Turn on the email alert
 
-You get a message each morning listing new jobs that score **70 or more** and that you can apply to. Set up one or both options.
+After each daily run you get **one email** listing every new job with a match score **above 85**.
+Each job is emailed only once, and only jobs posted within the last month are included. If no job qualifies, no email is sent.
 
-### Telegram (recommended, about 3 minutes)
-1. In Telegram, open **@BotFather**, send `/newbot`, and follow the steps. Copy the **token** it gives you.
-2. Open your new bot and send it any message, for example "hi".
-3. In a browser, open `https://api.telegram.org/bot<TOKEN>/getUpdates`, replacing `<TOKEN>` with your token.
-   Find `"chat":{"id":` followed by a number. That number is your **chat ID**.
-4. Add two secrets (same page as step 4): `TELEGRAM_BOT_TOKEN` = the token, and `TELEGRAM_CHAT_ID` = the number.
+The app sends the email from your own Gmail, so Google needs an **app password**: a separate 16-letter password that only lets this app send mail.
 
-### Email (Gmail)
-1. Turn on 2-Step Verification for your Google account, then create an **App password** at https://myaccount.google.com/apppasswords
-2. Add the secrets `GMAIL_ADDRESS` (your Gmail address) and `GMAIL_APP_PASSWORD` (the 16-letter app password).
-3. Optional: `ALERT_EMAIL_TO` if you want the email sent to a different address.
+1. Turn on **2-Step Verification** for your Google account: https://myaccount.google.com/signinoptions/twosv
+2. Open https://myaccount.google.com/apppasswords, type a name such as `Job tracker` and click **Create**.
+   Copy the 16-letter password Google shows. You won't see it again.
+3. Open https://github.com/minhchien17/Job-tracking/settings/secrets/actions and click **New repository secret** twice to add:
+   - Name `GMAIL_ADDRESS`, Secret: your Gmail address
+   - Name `GMAIL_APP_PASSWORD`, Secret: the 16-letter app password
+4. Optional: add `ALERT_EMAIL_TO` if you want the alert sent to a different address (by default it goes to `GMAIL_ADDRESS`).
+5. Test it: run the workflow by hand (section 3). The first email arrives within a few minutes if any job scores above 85.
+
+To change the score limit, edit `alert_score_above` in `config/profile.json` (section 6).
 
 ---
 
@@ -100,7 +103,8 @@ The next run uses the new settings.
 |---|---|---|
 | Minimum salary (VND/month) | `config/profile.json` | `min_salary_vnd_month` |
 | Lowest score that's still kept | `config/profile.json` | `keep_min_score` |
-| Score needed for an alert | `config/profile.json` | `alert_min_score` |
+| Email alert score (alert when above) | `config/profile.json` | `alert_score_above` (now 85) |
+| Ignore postings older than (days) | `config/profile.json` | `max_posting_age_days` (now 30) |
 | Skills and their points | `config/profile.json` | `skills` |
 | Role names that count as a match | `config/profile.json` | `role_families` |
 | Text the AI uses to describe you | `config/profile.json` | `summary_for_ai` |

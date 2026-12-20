@@ -1,13 +1,10 @@
-"""Optional daily alerts by Telegram and/or email. Each is skipped if its secrets are not set."""
+"""Daily email alert (Gmail) for new jobs scoring above the alert threshold. Skipped if the email secrets are not set."""
 from __future__ import annotations
 
 import html
 import os
 import smtplib
-import urllib.parse
 from email.mime.text import MIMEText
-
-from .util import fetch
 
 
 def _fmt_salary(j):
@@ -16,51 +13,50 @@ def _fmt_salary(j):
         return "Salary not listed"
     lo, hi = s.get("min_vnd"), s.get("max_vnd")
     f = lambda v: f"{v / 1e6:.0f}M"
-    return ("posted " + (f"{f(lo)}–{f(hi)}" if lo and hi else f(hi or lo)) + " VND/month")
+    return "posted " + (f"{f(lo)}–{f(hi)}" if lo and hi else f(hi or lo)) + " VND/month"
 
 
-def send_alerts(new_jobs: list[dict], dashboard_url: str, statuses: list[dict], log):
-    blocked = [s["name"] for s in statuses if s["status"] in ("blocked", "error")]
-    if not new_jobs:
-        log("Alerts: no new high-scoring jobs today, nothing sent")
-        return
-    lines_txt = [f"{len(new_jobs)} new matching job(s) today"]
-    lines_html = [f"<p><b>{len(new_jobs)} new matching job(s) today</b></p><ul>"]
-    for j in new_jobs[:25]:
-        mode = j["location_info"]["mode"].title()
-        lines_txt.append(f"• {j['score']} | {j['title']} — {j['company']} ({mode}, {_fmt_salary(j)})\n  {j['url']}")
-        lines_html.append(f"<li><b>{j['score']}</b> · <a href='{html.escape(j['url'])}'>{html.escape(j['title'])}</a> — "
-                          f"{html.escape(j['company'])} ({mode}, {_fmt_salary(j)})</li>")
-    lines_html.append("</ul>")
-    if blocked:
-        lines_txt.append("Sources with problems today: " + ", ".join(blocked))
-        lines_html.append("<p>Sources with problems today: " + html.escape(", ".join(blocked)) + "</p>")
-    lines_txt.append(f"Dashboard: {dashboard_url}")
-    lines_html.append(f"<p><a href='{dashboard_url}'>Open the dashboard</a></p>")
+def build_email(jobs: list[dict], dashboard_url: str, threshold: int) -> tuple[str, str]:
+    subject = f"Job tracker: {len(jobs)} new job(s) scoring above {threshold}"
+    rows = []
+    for j in jobs:
+        li, ci = j["location_info"], j.get("company_info") or {}
+        where = li["mode"].title() + (f" · {li['region_restricted']}" if li.get("region_restricted") else "") \
+            + (" · Ho Chi Minh City" if li.get("home_city") else "")
+        ai = f"<br><span style='color:#555'>AI fit {j['ai']['fit']}: {html.escape(j['ai']['verdict'])}</span>" if j.get("ai") else ""
+        rows.append(
+            "<tr><td style='padding:10px 12px;border-bottom:1px solid #e5e7eb;font-size:20px;font-weight:700;color:#15803d;vertical-align:top'>"
+            f"{j['score']}</td><td style='padding:10px 12px;border-bottom:1px solid #e5e7eb'>"
+            f"<a href='{html.escape(j['url'])}' style='font-size:15px;font-weight:600;color:#1d4ed8;text-decoration:none'>{html.escape(j['title'])}</a><br>"
+            f"{html.escape(j['company'])} · {html.escape(ci.get('type_label', ''))}<br>"
+            f"<span style='color:#555'>{html.escape(where)} · {_fmt_salary(j)} · posted {j.get('posted') or 'date not shown'}</span>{ai}</td></tr>")
+    body = (f"<div style='font-family:Segoe UI,Arial,sans-serif;max-width:680px'>"
+            f"<h2 style='margin:0 0 4px'>{len(jobs)} new job(s) with a match score above {threshold}</h2>"
+            f"<p style='color:#555;margin:0 0 12px'>Only jobs posted within the last month. Each job is emailed once.</p>"
+            f"<table style='border-collapse:collapse;width:100%'>{''.join(rows)}</table>"
+            f"<p><a href='{dashboard_url}'>Open the dashboard</a></p></div>")
+    return subject, body
 
-    tg_token, tg_chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
-    if tg_token and tg_chat:
-        text = "\n".join(lines_txt)
-        chunks = [text[i:i + 3900] for i in range(0, len(text), 3900)]
-        try:
-            for c in chunks:
-                body = urllib.parse.urlencode({"chat_id": tg_chat, "text": c, "disable_web_page_preview": "true"}).encode()
-                fetch(f"https://api.telegram.org/bot{tg_token}/sendMessage", method="POST", data=body,
-                      headers={"Content-Type": "application/x-www-form-urlencoded"}, retries=1)
-            log("Alerts: Telegram message sent")
-        except Exception as e:
-            log(f"Alerts: Telegram failed ({e})")
 
-    addr, pw = os.environ.get("GMAIL_ADDRESS"), os.environ.get("GMAIL_APP_PASSWORD")
-    if addr and pw:
-        to = os.environ.get("ALERT_EMAIL_TO") or addr
-        msg = MIMEText("".join(lines_html), "html", "utf-8")
-        msg["Subject"] = f"Job tracker: {len(new_jobs)} new matching job(s)"
-        msg["From"], msg["To"] = addr, to
-        try:
-            with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30) as s:
-                s.login(addr, pw.replace(" ", ""))
-                s.sendmail(addr, [x.strip() for x in to.split(",")], msg.as_string())
-            log("Alerts: email sent")
-        except Exception as e:
-            log(f"Alerts: email failed ({type(e).__name__})")
+def send_alerts(jobs: list[dict], dashboard_url: str, threshold: int, log) -> bool:
+    """Return True if an email was sent."""
+    if not jobs:
+        log(f"Alerts: no new jobs scoring above {threshold}, no email sent")
+        return False
+    addr, pw = os.environ.get("GMAIL_ADDRESS", "").strip(), os.environ.get("GMAIL_APP_PASSWORD", "").strip()
+    if not (addr and pw):
+        log(f"Alerts: {len(jobs)} job(s) qualify, but email secrets are not set (GMAIL_ADDRESS, GMAIL_APP_PASSWORD)")
+        return False
+    to = os.environ.get("ALERT_EMAIL_TO", "").strip() or addr
+    subject, body = build_email(jobs, dashboard_url, threshold)
+    msg = MIMEText(body, "html", "utf-8")
+    msg["Subject"], msg["From"], msg["To"] = subject, addr, to
+    try:
+        with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30) as s:
+            s.login(addr, pw.replace(" ", ""))
+            s.sendmail(addr, [x.strip() for x in to.split(",")], msg.as_string())
+        log(f"Alerts: email sent with {len(jobs)} job(s)")
+        return True
+    except Exception as e:
+        log(f"Alerts: email failed ({type(e).__name__}: {str(e)[:120]})")
+        return False
