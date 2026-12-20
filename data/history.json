@@ -6765,11 +6765,11 @@
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8301490?gh_jid=8301490"
+"url": "https://jobs.dropbox.com/listing/8301489?gh_jid=8301489"
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8301489?gh_jid=8301489"
+"url": "https://jobs.dropbox.com/listing/8301490?gh_jid=8301490"
 }
 ],
 "sources": [
@@ -20306,9 +20306,9 @@
 ],
 "location": "Switzerland",
 "posted": null,
-"score": 40,
+"score": 41,
 "breakdown": {
-"skills": 22,
+"skills": 23,
 "role": 12,
 "level": 6,
 "location": 0,
@@ -20321,7 +20321,8 @@
 "ITSM/ticketing",
 "Enterprise clients",
 "Business analysis",
-"Microsoft stack"
+"Microsoft stack",
+"English"
 ],
 "missing": [
 "ServiceNow",
@@ -22655,25 +22656,25 @@
 "gitlab|seniorprofessionalservicesprojectmanageremea": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "closed",
+"status": "open",
 "job": {
 "title": "Senior Professional Services Project Manager (EMEA)",
-"company": "GitLab",
-"url": "https://job-boards.greenhouse.io/gitlab/jobs/8622433002",
+"company": "gitlab",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-senior-professional-services-project-manager-emea-465268",
 "apply_links": [
 {
-"source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/gitlab/jobs/8622433002"
+"source": "Arbeitnow",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-senior-professional-services-project-manager-emea-465268"
 }
 ],
 "sources": [
-"Greenhouse"
+"Arbeitnow"
 ],
-"location": "Remote, United Kingdom",
-"posted": "2026-07-22",
-"score": 46,
+"location": "Remote",
+"posted": null,
+"score": 47,
 "breakdown": {
-"skills": 19,
+"skills": 20,
 "role": 19,
 "level": 8,
 "location": 0,
@@ -22685,17 +22686,20 @@
 "Escalation",
 "Enterprise clients",
 "Workflow automation",
-"Business analysis"
+"Business analysis",
+"English"
 ],
 "missing": [],
 "salary": null,
 "location_info": {
 "mode": "remote",
-"region_restricted": "UK only",
+"region_restricted": "Europe only",
 "apac_friendly": false,
 "home_city": false
 },
-"tags": [],
+"tags": [
+"Consulting Delivery"
+],
 "company_info": {
 "type": "product",
 "type_label": "Product company",
@@ -22708,8 +22712,7 @@
 "site": "https://about.gitlab.com",
 "address": ""
 }
-},
-"closed_on": "2026-12-20"
+}
 },
 "gitlab|seniorprofessionalservicesprojectmanagerparis": {
 "first_seen": "2026-12-20",
@@ -25490,25 +25493,25 @@
 "job": {
 "title": "Presales Architect",
 "company": "Twilio",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8485441",
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8405801",
 "apply_links": [
 {
 "source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8485441"
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8405801"
 },
 {
 "source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8405801"
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8485441"
 }
 ],
 "sources": [
 "Greenhouse"
 ],
-"location": "Remote - Brazil",
+"location": "Remote - Singapore",
 "posted": "2026-11-24",
 "score": 41,
 "breakdown": {
-"skills": 23,
+"skills": 22,
 "role": 12,
 "level": 6,
 "location": 0,
@@ -25516,27 +25519,22 @@
 },
 "family": "Possible fit",
 "matched": [
-"Azure",
+"Troubleshooting",
 "APIs",
-"Knowledge base",
-"Training/coaching",
-"Business analysis",
-"Microsoft stack",
-"Customer-facing",
-"English"
+"Enterprise clients",
+"SaaS",
+"Workflow automation",
+"Business analysis"
 ],
 "missing": [
-"AWS",
-"Google Cloud",
 "Python",
 "JavaScript",
-"Java",
-"Spanish"
+"Java"
 ],
 "salary": null,
 "location_info": {
 "mode": "remote",
-"region_restricted": "LATAM only",
+"region_restricted": "Singapore only",
 "apac_friendly": false,
 "home_city": false
 },
@@ -25547,7 +25545,8 @@
 "type_reason": "from the company list",
 "industry": [
 "Communications API",
-"SaaS"
+"SaaS",
+"Healthcare"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.twilio.com",
@@ -26555,11 +26554,11 @@
 "job": {
 "title": "FDE & AI Platform Engineering Manager, Corp IT",
 "company": "Dropbox",
-"url": "https://jobs.dropbox.com/listing/8328489?gh_jid=8328489",
+"url": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492",
 "apply_links": [
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8328489?gh_jid=8328489"
+"url": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492"
 },
 {
 "source": "Greenhouse",
@@ -26567,13 +26566,13 @@
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492"
+"url": "https://jobs.dropbox.com/listing/8328489?gh_jid=8328489"
 }
 ],
 "sources": [
 "Greenhouse"
 ],
-"location": "Remote - Mexico",
+"location": "Remote - Canada: Select locations",
 "posted": "2026-12-11",
 "score": 38,
 "breakdown": {
@@ -26601,7 +26600,7 @@
 "salary": null,
 "location_info": {
 "mode": "remote",
-"region_restricted": "LATAM only",
+"region_restricted": "Canada only",
 "apac_friendly": false,
 "home_city": false
 },
@@ -52425,7 +52424,190 @@
 "address": "8th Floor, IOS Tan Cang Building, No. 673 Dien Bien Phu Street, Thanh My Tay Ward, Ho Chi Minh City, Vietnam"
 }
 }
+},
+"highlevel|peopleoperationslead": {
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20",
+"status": "open",
+"job": {
+"title": "People Operations Lead",
+"company": "HighLevel",
+"url": "https://remoteOK.com/remote-jobs/remote-people-operations-lead-highlevel-1139271",
+"apply_links": [
+{
+"source": "Remote OK",
+"url": "https://remoteOK.com/remote-jobs/remote-people-operations-lead-highlevel-1139271"
+}
+],
+"sources": [
+"Remote OK"
+],
+"location": "US Only",
+"posted": "2026-12-19",
+"score": 33,
+"breakdown": {
+"skills": 25,
+"role": 0,
+"level": 8,
+"location": 0,
+"language": 0
+},
+"family": "Skills match",
+"matched": [
+"Log analysis",
+"Root-cause analysis",
+"APIs",
+"Escalation",
+"Knowledge base",
+"Training/coaching",
+"Workflow automation",
+"Business analysis"
+],
+"missing": [
+"Night / on-call shifts"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "US only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"programming"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [
+"HR tech"
+],
+"hq": "",
+"site": "",
+"address": ""
+}
 }
 },
-"updated": "2026-12-20T14:13+07:00"
+"thomsonreuters|aisolutionsspecialisteditor": {
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20",
+"status": "open",
+"job": {
+"title": "AI Solutions Specialist Editor",
+"company": "Thomson Reuters",
+"url": "https://remoteOK.com/remote-jobs/remote-ai-solutions-specialist-editor-thomson-reuters-1139269",
+"apply_links": [
+{
+"source": "Remote OK",
+"url": "https://remoteOK.com/remote-jobs/remote-ai-solutions-specialist-editor-thomson-reuters-1139269"
+}
+],
+"sources": [
+"Remote OK"
+],
+"location": "US Only",
+"posted": "2026-12-19",
+"score": 41,
+"breakdown": {
+"skills": 14,
+"role": 19,
+"level": 8,
+"location": 0,
+"language": 0
+},
+"family": "Related role",
+"matched": [
+"Troubleshooting",
+"Enterprise clients",
+"Workflow automation",
+"Business analysis"
+],
+"missing": [],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "US only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"product"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "from the company list",
+"industry": [
+"Data",
+"Legal tech",
+"Consulting"
+],
+"hq": "Toronto, Canada",
+"site": "https://www.thomsonreuters.com",
+"address": ""
+}
+}
+},
+"saviynt|seniorcustomersuccessmanagerdach": {
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20",
+"status": "open",
+"job": {
+"title": "Senior Customer Success Manager - DACH",
+"company": "Saviynt",
+"url": "https://www.arbeitnow.com/jobs/companies/saviynt/remote-senior-customer-success-manager-dach-401891",
+"apply_links": [
+{
+"source": "Arbeitnow",
+"url": "https://www.arbeitnow.com/jobs/companies/saviynt/remote-senior-customer-success-manager-dach-401891"
+}
+],
+"sources": [
+"Arbeitnow"
+],
+"location": "Remote Germany",
+"posted": null,
+"score": 31,
+"breakdown": {
+"skills": 11,
+"role": 12,
+"level": 8,
+"location": 0,
+"language": 0
+},
+"family": "Possible fit",
+"matched": [
+"CSAT",
+"SaaS",
+"Training/coaching",
+"Business analysis",
+"English"
+],
+"missing": [],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "Europe only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Customer Success"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [
+"Cybersecurity"
+],
+"hq": "",
+"site": "",
+"address": ""
+}
+}
+}
+},
+"updated": "2026-12-20T16:12+07:00"
 }
