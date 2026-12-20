@@ -131,14 +131,15 @@
   function badges(j) {
     const L = j.location_info, out = [];
     if (j.new_today) out.push(`<span class="badge new">New today</span>`);
-    if (isDirect(j)) out.push(`<span class="badge direct" title="Posted on the company's own hiring page">🏢 Company hiring page</span>`);
+    if (isDirect(j)) out.push(`<span class="badge direct" title="Posted on the company's own hiring page">Company hiring page</span>`);
     if (j.status === "closed") out.push(`<span class="badge closed">Closed ${j.closed_on ? "· " + fmtDate(j.closed_on) : ""}</span>`);
     out.push(`<span class="badge ${L.mode}">${MODE_LABEL[L.mode]}</span>`);
-    if (L.home_city) out.push(`<span class="badge apac">📍 Ho Chi Minh City</span>`);
+    if (L.home_city) out.push(`<span class="badge apac">Ho Chi Minh City</span>`);
     else if (L.apac_friendly && !L.region_restricted) out.push(`<span class="badge apac">APAC-friendly</span>`);
     if (L.region_restricted) out.push(`<span class="badge restricted" title="Applicants probably must live here">${esc(L.region_restricted)}</span>`);
     const c = ci(j);
     out.push(`<span class="badge ct ct-${esc(c.type)}" title="${esc(c.type_label)}: ${esc(c.type_reason || "")}">${esc(CTYPE[c.type] || "Type unclear")}</span>`);
+    (c.industry || []).slice(0, 1).forEach((x) => out.push(`<span class="badge">${esc(x)}</span>`));
     const mk = marks[j.key];
     if (mk) out.push(`<span class="badge mark">${{ saved: "★ Saved", applied: "✓ Applied", hidden: "Not interested" }[mk]}${markDates[j.key] ? " · " + fmtDate(markDates[j.key]) : ""}</span>`);
     return out.join("");
@@ -167,41 +168,85 @@
     return `<details class="est"><summary>Salary estimates · ${nums} figure${nums === 1 ? "" : "s"} + ${items.length - nums} salary sites</summary><ul>${items.join("")}</ul></details>`;
   }
 
+  function hue(name) { let h = 0; for (const c of name || "?") h = (h * 31 + c.charCodeAt(0)) % 360; return h; }
+  function initials(name) { const w = (name || "?").replace(/[^\p{L}\p{N} ]/gu, " ").trim().split(/\s+/); return ((w[0] || "?")[0] + (w[1] ? w[1][0] : "")).toUpperCase(); }
+  function ring(score) {
+    const r = 22, c = 2 * Math.PI * r, off = c * (1 - Math.max(0, Math.min(100, score)) / 100);
+    return `<div class="ring ${scoreClass(score)}" title="Match score: how well this job fits the CV"><svg width="52" height="52" viewBox="0 0 52 52">
+      <circle class="track" cx="26" cy="26" r="${r}" fill="none" stroke-width="4"/>
+      <circle cx="26" cy="26" r="${r}" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-dasharray="${c.toFixed(1)}" stroke-dashoffset="${off.toFixed(1)}"/></svg><b>${score}</b></div>`;
+  }
+  function salaryShort(j) {
+    const s = j.salary;
+    if (!s) return `<span class="nosal">Salary not listed</span>`;
+    const lo = s.min_vnd, hi = s.max_vnd;
+    return `<span class="sal" title="Posted in the job ad${s.currency && s.currency !== "VND" ? `: ${esc(s.currency)} ${esc(s.min ?? "")}–${esc(s.max ?? "")} per ${esc(s.period)}` : ""}">${lo && hi ? `${m(lo)}–${m(hi)}` : hi ? `≤ ${m(hi)}` : `${m(lo)}+`} <span class="unit">VND/mo</span></span>`;
+  }
+
   function card(j) {
     const b = j.breakdown || {};
+    const c = ci(j);
     const links = j.apply_links || [{ source: j.sources[0], url: j.url }];
-    const apply = links.map((l, i) => `<a class="btn ${i === 0 ? "primary" : ""}" href="${safeUrl(l.url)}" target="_blank" rel="noopener">${i === 0 ? "Apply ↗" : "Also on " + esc(l.source)}</a>`).join("");
     const mk = marks[j.key];
-    const ai = j.ai ? `<div class="ai"><span class="ai-score ${scoreClass(j.ai.fit)}">AI fit ${esc(j.ai.fit)}</span> ${esc(j.ai.verdict)}${j.ai.gaps && !/^none/i.test(j.ai.gaps) ? `<div class="muted">Gaps: ${esc(j.ai.gaps)}</div>` : ""}</div>` : "";
-    const matched = (j.matched || []).map((x) => `<span class="chip">${esc(x)}</span>`).join("");
-    const missing = (j.missing || []).map((x) => `<span class="chip miss">${esc(x)}</span>`).join("");
     const note = notes[j.key] || "";
-    const lang = b.language ? ` − language ${-b.language}` : "";
-    return `<article class="card s-${scoreClass(j.score)} ${j.status === "closed" ? "closed" : ""}" data-key="${esc(j.key)}">
-      <div class="score-wrap"><div class="score ${scoreClass(j.score)}" title="Match score: how well this job fits your CV">${j.score}</div><div class="score-cap">match</div></div>
-      <div class="head">
-        <h2 class="title"><a href="${safeUrl(links[0].url)}" target="_blank" rel="noopener">${esc(j.title)}</a></h2>
-        <div class="co"><button class="link-btn co-name" data-company="${esc(j.company)}" title="Show all jobs at this company">${esc(j.company || "Company not shown")}</button> · ${esc(j.location || "")}</div>
-        <div class="badges">${badges(j)}</div>
+    const matched = j.matched || [], missing = j.missing || [];
+    const chips = matched.slice(0, 6).map((x) => `<span class="chip">${esc(x)}</span>`).join("")
+      + (matched.length > 6 ? `<span class="chip more">+${matched.length - 6} skills</span>` : "")
+      + missing.slice(0, 3).map((x) => `<span class="chip miss" title="Mentioned in the ad, not in the CV">${esc(x)}</span>`).join("");
+    const bars = b.kind === "cv"
+      ? [["Skills", b.skills, 60], ["Job title", b.role, 25], ["Location", b.location, 15]]
+      : [["Skills", b.skills, 60], ["Role", b.role, 25], ["Level", b.level, 8], ["Location", b.location, 7]];
+    const addr = c.address || (j.location_info.mode !== "remote" ? j.location : "");
+    const kv = [
+      ["Company type", `<span class="ct-${esc(c.type)}">${esc(c.type_label)}</span>${c.type_reason ? ` <span class="muted">· ${esc(c.type_reason)}</span>` : ""}`],
+      c.industry && c.industry.length ? ["Industry", c.industry.map((x) => `<button class="chip ind" data-ind="${esc(x)}">${esc(x)}</button>`).join(" ")] : null,
+      c.hq ? ["Headquarters", esc(c.hq)] : null,
+      addr ? ["Work address", `${esc(addr)} · <a href="https://www.google.com/maps/search/${encodeURIComponent(addr)}" target="_blank" rel="noopener">Map ↗</a>`] : null,
+      ["Location", esc(j.location || "—")],
+      ["Posted", `${fmtDate(j.posted)} · first seen ${fmtDate(j.first_seen)}`],
+      ["Source", j.sources.map(esc).join(", ") + (isDirect(j) ? " · company hiring page" : "")],
+      c.site ? ["Website", `<a href="${safeUrl(c.site)}" target="_blank" rel="noopener">${esc(c.site.replace(/^https?:\/\/(www\.)?/, ""))} ↗</a>`] : null,
+    ].filter(Boolean).map(([k, v]) => `<div><span class="k">${k}</span><span class="v">${v}</span></div>`).join("");
+    const est = (j.estimates || []).map((e) => {
+      const link = e.url ? `<a href="${safeUrl(e.url)}" target="_blank" rel="noopener">${esc(e.source)} ↗</a>` : `<b>${esc(e.source)}</b>`;
+      return `<li><span class="tag estimate">estimate</span> ${e.type === "estimate" ? `${esc(e.text)} · ${link}` : `${link} <span class="muted">${esc(e.text)}</span>`}</li>`;
+    }).join("");
+    const salFull = j.salary ? `<div><span class="tag posted">posted</span> ${salaryHtml(j).replace(/<span class="tag posted">posted<\/span>\s*/, "")}</div>` : "";
+    const ai = j.ai ? `<div class="ai"><span class="ai-score">AI fit ${esc(j.ai.fit)}</span>${esc(j.ai.verdict)}${j.ai.gaps && !/^none/i.test(j.ai.gaps) ? `<div class="muted">Gaps: ${esc(j.ai.gaps)}</div>` : ""}</div>` : "";
+    return `<article class="card ${j.status === "closed" ? "closed" : ""}" data-key="${esc(j.key)}">
+      <div class="c-main">
+        <div class="avatar" style="--h:${hue(j.company)}" aria-hidden="true">${esc(initials(j.company))}</div>
+        <div>
+          <h2 class="title"><a href="${safeUrl(links[0].url)}" target="_blank" rel="noopener">${esc(j.title)}</a></h2>
+          <div class="co"><button class="link-btn co-name" data-company="${esc(j.company)}" title="All jobs at this company">${esc(j.company || "Company not shown")}</button>
+            <span class="loc" title="${esc(j.location)}"><span class="dot">· </span>${esc(j.location || "")}</span></div>
+          <div class="badges">${badges(j)}</div>
+        </div>
+        <div class="c-side">${ring(j.score)}${salaryShort(j)}<span class="posted-ago">${j.posted ? "Posted " + daysAgo(j.posted) : "Post date not shown"}</span></div>
       </div>
+      ${chips ? `<div class="c-chips">${chips}</div>` : ""}
       <div class="body">
-        <div class="meta"><span>🗓 Posted <b>${fmtDate(j.posted)}</b>${j.posted ? " (" + daysAgo(j.posted) + ")" : ""}</span>
-          <span>First seen ${fmtDate(j.first_seen)}</span><span>Source: ${j.sources.map(esc).join(", ")}</span><span>${esc(j.family)}</span></div>
-        <div class="salary">${salaryHtml(j)}</div>
-        ${companyHtml(j)}
-        ${matched ? `<div class="chips"><span class="lbl">Matches your CV</span>${matched}</div>` : ""}
-        ${missing ? `<div class="chips"><span class="lbl">You may be missing</span>${missing}</div>` : ""}
-        <div class="breakdown">${b.kind === "cv" ? `Score = skills ${b.skills}/60 + job title ${b.role}/25 + location ${b.location}/15` : `Score = skills ${b.skills ?? "?"}/60 + role ${b.role ?? "?"}/25 + level ${b.level ?? "?"}/8 + location ${b.location ?? "?"}/7${lang}`}</div>
         ${ai}
-        ${estimatesHtml(j)}
+        <details class="more"><summary>Company, score breakdown and salary estimates</summary>
+          <div class="more-body">
+            <div class="kv">${kv}</div>
+            <div class="bars">${bars.map(([l, v, mx]) => `<div class="bar">${l} ${v ?? 0}/${mx}<i style="--p:${Math.round(100 * (v || 0) / mx)}%"></i></div>`).join("")}</div>
+            ${b.language ? `<div class="breakdown">−${-b.language} points: the role asks for a language that isn't on the CV.</div>` : ""}
+            ${missing.length ? `<div class="chips"><span class="lbl">Mentioned in the ad, not in the CV</span>${missing.map((x) => `<span class="chip miss">${esc(x)}</span>`).join("")}</div>` : ""}
+            <div>${salFull}<ul class="est-list">${est}</ul></div>
+          </div>
+        </details>
         <div class="note-wrap" ${note ? "" : "hidden"}><textarea class="note" placeholder="Your notes (saved in this browser)" rows="2">${esc(note)}</textarea></div>
-        <div class="actions">${apply}
-          <button class="btn" data-act="copy" title="Copy the full job description, e.g. to tailor your CV">⧉ Copy job description</button>
-          <button class="btn ${mk === "saved" ? "on" : ""}" data-act="saved">${mk === "saved" ? "★ Saved" : "☆ Save"}</button>
-          <button class="btn ${mk === "applied" ? "on" : ""}" data-act="applied">${mk === "applied" ? "✓ Applied" : "Mark applied"}</button>
-          <button class="btn ${mk === "hidden" ? "on-red" : ""}" data-act="hidden">${mk === "hidden" ? "Undo not interested" : "Not interested"}</button>
-          <button class="btn" data-act="letter" title="Write a cover letter for this job">✉ Cover letter</button>
-          <button class="btn ghost" data-act="note">✎ Note</button>
+        <div class="actions">
+          <a class="btn primary" href="${safeUrl(links[0].url)}" target="_blank" rel="noopener">Apply ↗</a>
+          ${links.slice(1).map((l) => `<a class="btn" href="${safeUrl(l.url)}" target="_blank" rel="noopener">Also on ${esc(l.source)}</a>`).join("")}
+          <button class="btn" data-act="letter">✉ Cover letter</button>
+          <button class="btn" data-act="copy" title="Copy the full job description">⧉ Copy description</button>
+          <span class="spacer"></span>
+          <button class="btn ghost small ${mk === "saved" ? "on" : ""}" data-act="saved">${mk === "saved" ? "★ Saved" : "☆ Save"}</button>
+          <button class="btn ghost small ${mk === "applied" ? "on" : ""}" data-act="applied">${mk === "applied" ? "✓ Applied" : "Applied"}</button>
+          <button class="btn ghost small ${mk === "hidden" ? "on-red" : ""}" data-act="hidden">${mk === "hidden" ? "Undo hide" : "Hide"}</button>
+          <button class="btn ghost small" data-act="note">✎ Note</button>
         </div>
       </div>
     </article>`;
@@ -246,16 +291,16 @@
   function header() {
     const open = DATA.jobs.filter((j) => j.status === "open");
     const newT = open.filter((j) => j.new_today).length;
-    $("#updated").textContent = `Updated ${DATA.generated_at.replace("T", " ").slice(0, 16)} Vietnam time · refreshes daily at 7:00 AM · 1 USD = ${DATA.vnd_per_usd.toLocaleString()} VND`;
-    const stat = (n, l, q) => `<button class="stat" data-quick="${q}" title="Show these jobs"><b>${n}</b><span>${l}</span></button>`;
-    $("#stats").innerHTML = stat(open.length, "open jobs", "all") + stat(newT, "new today", "new") +
-      stat(open.filter((j) => j.score >= 70).length, "score 70+", "top") +
-      stat(open.filter((j) => j.location_info.mode === "remote" && !j.location_info.region_restricted).length, "remote, open to you", "remote") +
-      stat(0, "applied", "applied");
+    $("#updated").textContent = `Updated ${DATA.generated_at.replace("T", " ").slice(0, 16)} (Vietnam) · refreshes daily 7:00 AM · 1 USD = ${DATA.vnd_per_usd.toLocaleString()} VND`;
+    const stat = (n, l, q, col) => `<button class="stat" data-quick="${q}" style="--c:${col}" title="Show these jobs"><b>${n}</b><span>${l}</span></button>`;
+    $("#stats").innerHTML = stat(open.length, "Open jobs", "all", "var(--accent)") + stat(newT, "New today", "new", "var(--sky)") +
+      stat(open.filter((j) => j.score >= 70).length, "Match 70+", "top", "var(--green)") +
+      stat(open.filter((j) => j.location_info.mode === "remote" && !j.location_info.region_restricted).length, "Remote, open to you", "remote", "var(--teal)") +
+      stat(0, "Applied", "applied", "var(--violet)");
 
     const S = DATA.sources;
     const bad = S.filter((s) => s.status !== "ok");
-    $("#sourceSummary").textContent = `${S.length - bad.length} of ${S.length} sources OK` + (bad.length ? ` · not working: ${bad.map((s) => s.name + " (" + ({ blocked: "blocks bots", error: "error", empty: "no results" }[s.status] || s.status) + ")").join(", ")}` : "");
+    $("#sourceSummary").textContent = `${S.length - bad.length} of ${S.length} working` + (bad.length ? ` · ${bad.filter((s) => s.status === "blocked").map((s) => s.name).join(", ")} block bots` : "");
     const label = { ok: "OK", blocked: "Blocked", error: "Error", empty: "No results" };
     $("#sourcesTable").innerHTML = `<thead><tr><th>Source</th><th>Type</th><th>Access method</th><th>Status</th><th>Found</th><th>Kept</th><th>Details</th></tr></thead><tbody>` +
       S.map((s) => `<tr><td>${esc(s.name)}</td><td>${esc(s.kind)}</td><td>${esc(s.access)}</td><td><span class="st ${s.status}">${label[s.status] || s.status}</span></td><td>${s.found.toLocaleString()}</td><td>${s.kept}</td><td class="muted">${esc(s.message)}</td></tr>`).join("") + `</tbody>`;
@@ -331,7 +376,7 @@
   function onClick(e) {
     if (e.target.closest("[data-sortscore]")) { $("#sort").value = F.sort === "score" ? "score_asc" : "score"; readInputs(); return; }
     const comp = e.target.closest("[data-company]");
-    if (comp) { $("#q").value = comp.dataset.company; readInputs(); window.scrollTo({ top: $("#filters").offsetTop - 10, behavior: "smooth" }); return; }
+    if (comp) { $("#q").value = comp.dataset.company; readInputs(); window.scrollTo({ top: $(".results").offsetTop - 80, behavior: "smooth" }); return; }
     const ind = e.target.closest("[data-ind]");
     if (ind) { $("#industry").value = ind.dataset.ind; readInputs(); return; }
     if (e.target.id === "emptyReset") { applyFilters({}, null); return; }
@@ -393,9 +438,14 @@
     syncInputs();
     render();
     if (DATA.sources.some((s) => s.status === "error")) $("#sourcesPanel").open = true;
-    $("#filters").addEventListener("input", (e) => { if (e.target.id === "q") { clearTimeout(readInputs._t); readInputs._t = setTimeout(readInputs, 250); } else readInputs(); });
+    $("#filters").addEventListener("input", readInputs);
+    $("#q").addEventListener("input", () => { clearTimeout(readInputs._t); readInputs._t = setTimeout(readInputs, 250); });
+    $("#sort").addEventListener("change", readInputs);
+    $$("input[name=layout]").forEach((el) => el.addEventListener("change", readInputs));
+    $("#moreTools").addEventListener("click", (e) => { e.stopPropagation(); const p = $("#moreToolsPop"); p.hidden = !p.hidden; $("#moreTools").setAttribute("aria-expanded", !p.hidden); });
+    document.addEventListener("click", (e) => { if (!e.target.closest(".menu")) $("#moreToolsPop").hidden = true; });
     $("#searchForm").addEventListener("submit", (e) => { e.preventDefault(); clearTimeout(readInputs._t); readInputs(); $("#list").scrollIntoView({ behavior: "smooth", block: "start" }); });
-    $("#filters").addEventListener("change", (e) => { if (e.target.id !== "q") readInputs(); });
+    $("#filters").addEventListener("change", readInputs);
     $("#reset").addEventListener("click", () => applyFilters({}, null));
     $("#list").addEventListener("click", onClick);
     $("#list").addEventListener("input", onNoteInput);
@@ -406,7 +456,7 @@
     $("#backup").addEventListener("click", backup);
     $("#restore").addEventListener("change", restore);
     if (window.CV) { window.CV.initUi(); window.CV.restore(); }
-    $("#filtersToggle").addEventListener("click", () => { const open = $("#filters").classList.toggle("open"); $("#filtersToggle").setAttribute("aria-expanded", open); });
+    $("#filtersToggle").addEventListener("click", () => { const open = $("#filters").classList.toggle("open"); $("#filtersToggle").setAttribute("aria-expanded", open); if (open) $("#filters").scrollIntoView({ behavior: "smooth" }); });
     document.addEventListener("keydown", (e) => {
       if (e.key === "/" && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); $("#q").focus(); }
       if (e.key === "Escape" && document.activeElement === $("#q")) { $("#q").value = ""; readInputs(); $("#q").blur(); }

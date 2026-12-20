@@ -5,45 +5,41 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Job Tracker · Chien</title>
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#0d1117">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f6feb'/%3E%3Cpath d='M9 17l5 5 9-11' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <meta name="theme-color" content="#0a0d13">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f8cff'/%3E%3Cpath d='M9 17l5 5 9-11' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="top">
-  <div class="wrap top-inner">
+<header class="topbar">
+  <div class="wrap topbar-inner">
     <div class="brand">
-      <div class="logo" aria-hidden="true">✓</div>
+      <div class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
       <div>
-        <h1>Job Tracker</h1>
-        <p class="sub" id="updated">Loading…</p>
+        <div class="brand-name">Job Tracker</div>
+        <div class="sub" id="updated">Loading…</div>
       </div>
     </div>
-    <div class="stats" id="stats"></div>
+    <nav class="top-actions">
+      <button type="button" class="btn feature" id="openCv"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M7 3h7l5 5v13H7z M14 3v5h5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linejoin="round"/></svg> Match another CV</button>
+      <button type="button" class="btn ghost" id="openSettings"><svg viewBox="0 0 24 24" width="16" height="16"><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8" fill="none"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> AI settings</button>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <details class="panel" id="sourcesPanel">
-    <summary><span>Source status</span> <span class="summary-note" id="sourceSummary"></span></summary>
-    <div class="table-scroll"><table class="sources" id="sourcesTable"></table></div>
-    <p class="hint" id="droppedNote"></p>
-  </details>
-
-  <div class="feature-bar">
-    <button type="button" class="btn feature" id="openCv">📄 Match another CV</button>
-    <button type="button" class="btn feature" id="openSettings">⚙ AI settings</button>
-    <span class="muted">Every job also has a ✉ Cover letter button.</span>
-  </div>
+<div class="wrap">
+  <section class="stats" id="stats" aria-label="Summary"></section>
 
   <section class="panel tool-panel" id="cvPanel" hidden aria-label="Match another CV">
     <div class="tp-head"><h2>Match another CV</h2><button type="button" class="link-btn" data-close="cvPanel">Close ✕</button></div>
-    <p class="muted">Upload anyone's CV (PDF, Word .docx or text) and the dashboard scores every job posted in the last 30 days against it, across all professions and sources.
-      The file is read <b>on this device only</b>. It is sent to Google Gemini only if you added your own key and click "Read with AI".</p>
+    <p class="muted">Upload anyone's CV (PDF, Word .docx or text). Every job posted in the last 30 days, across all professions and sources, is scored against it.
+      The file is read <b>on this device only</b>. It's sent to Google Gemini only if you added your own key and click "Read with AI".</p>
     <div class="cv-grid">
       <div>
         <label class="lbl-block">1. CV file <input type="file" id="cvFile" accept=".pdf,.docx,.txt,.md"></label>
-        <label class="lbl-block">…or paste the CV text<textarea id="cvText" rows="7" placeholder="Paste CV text here"></textarea></label>
+        <label class="lbl-block">…or paste the CV text<textarea id="cvText" rows="8" placeholder="Paste CV text here"></textarea></label>
         <p class="muted" id="cvStatus"></p>
       </div>
       <div>
@@ -56,7 +52,7 @@
         </div>
         <div class="frow">
           <button type="button" class="btn" id="cvAi" hidden title="Uses your Gemini key to understand the CV better">✨ Read with AI</button>
-          <button type="button" class="btn primary" id="cvRun">🔍 Find matching jobs</button>
+          <button type="button" class="btn primary" id="cvRun">Find matching jobs</button>
         </div>
       </div>
     </div>
@@ -65,7 +61,7 @@
   <section class="panel tool-panel" id="settingsPanel" hidden aria-label="AI settings">
     <div class="tp-head"><h2>AI settings</h2><button type="button" class="link-btn" data-close="settingsPanel">Close ✕</button></div>
     <p class="muted">A free Google Gemini key lets the dashboard write tailored cover letters and read uploaded CVs more accurately.
-      Get one in a minute at <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a> (sign in, then "Create API key").
+      Get one at <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a> (sign in, then "Create API key").
       The key is stored <b>only in this browser</b> and is sent only to Google. Without a key you still get a ready-to-edit template letter.</p>
     <div class="frow">
       <input type="password" id="geminiKey" placeholder="Paste your Gemini API key" autocomplete="off" class="grow-input">
@@ -79,109 +75,147 @@
     <button type="button" class="btn small" id="cvBack">← Back to my jobs</button>
   </div>
 
-  <nav class="quick" id="quick" aria-label="Quick views">
-    <button type="button" data-quick="top">⭐ Top matches (70+)</button>
-    <button type="button" data-quick="new">🆕 New today</button>
-    <button type="button" data-quick="remote">🌏 Remote, open to me</button>
-    <button type="button" data-quick="hcm">📍 Ho Chi Minh City</button>
-    <button type="button" data-quick="salary">💰 Salary listed</button>
-    <button type="button" data-quick="direct">🏢 Company hiring pages</button>
-    <button type="button" data-quick="saved">★ My saved jobs</button>
-  </nav>
+  <div class="layout">
+    <aside class="sidebar" id="filters" aria-label="Filters">
+      <div class="side-head"><span>Filters</span><button type="button" class="link-btn" id="reset">Reset</button></div>
 
-  <button type="button" class="btn filters-toggle" id="filtersToggle" aria-expanded="false">Filters</button>
-  <section class="filters" id="filters" aria-label="Filters">
-    <div class="frow">
-      <form class="searchbox" id="searchForm" role="search">
-        <input type="search" id="q" placeholder="Search title, company, skill, industry…  (press / )" aria-label="Search">
+      <div class="fgroup">
+        <div class="flabel">Work mode</div>
+        <div class="pills">
+          <label class="pill"><input type="checkbox" name="mode" value="remote" checked><span>Remote</span></label>
+          <label class="pill"><input type="checkbox" name="mode" value="hybrid" checked><span>Hybrid</span></label>
+          <label class="pill"><input type="checkbox" name="mode" value="onsite" checked><span>On-site</span></label>
+        </div>
+      </div>
+
+      <div class="fgroup">
+        <div class="flabel">Match score <b id="scoreVal">40</b>+</div>
+        <input type="range" id="minScore" min="0" max="100" step="5" value="40" aria-label="Minimum match score">
+      </div>
+
+      <div class="fgroup">
+        <div class="flabel">Salary <b id="salVal">25M</b>+ VND / month</div>
+        <input type="range" id="minSalary" min="25" max="150" step="5" value="25" aria-label="Minimum salary">
+        <label class="chk"><input type="checkbox" id="showNoSalary" checked> Include "Salary not listed"</label>
+      </div>
+
+      <div class="fgroup">
+        <div class="flabel">Posted</div>
+        <select id="posted" aria-label="Posted within">
+          <option value="0">Last 30 days (all)</option>
+          <option value="1">Last 24 hours</option>
+          <option value="3">Last 3 days</option>
+          <option value="7">Last 7 days</option>
+          <option value="14">Last 14 days</option>
+        </select>
+      </div>
+
+      <div class="fgroup">
+        <div class="flabel">Where it's posted</div>
+        <select id="postedOn" aria-label="Where the job is posted">
+          <option value="">Anywhere</option>
+          <option value="direct">Company's own hiring page only</option>
+          <option value="board">Job boards only</option>
+        </select>
+        <select id="source" aria-label="Source"><option value="">All sources</option></select>
+      </div>
+
+      <div class="fgroup">
+        <div class="flabel">Company type</div>
+        <div class="checklist" id="ctypes">
+          <label class="chk"><input type="checkbox" name="ctype" value="product" checked> <i class="dot ct-product"></i>Product company</label>
+          <label class="chk"><input type="checkbox" name="ctype" value="enterprise" checked> <i class="dot ct-enterprise"></i>In-house (enterprise)</label>
+          <label class="chk"><input type="checkbox" name="ctype" value="outsourcing" checked> <i class="dot ct-outsourcing"></i>IT outsourcing</label>
+          <label class="chk"><input type="checkbox" name="ctype" value="bpo" checked> <i class="dot ct-bpo"></i>BPO</label>
+          <label class="chk"><input type="checkbox" name="ctype" value="agency" checked> <i class="dot ct-agency"></i>Agency</label>
+          <label class="chk"><input type="checkbox" name="ctype" value="unknown" checked> <i class="dot ct-unknown"></i>Type unclear</label>
+        </div>
+        <select id="industry" aria-label="Industry"><option value="">All industries</option></select>
+      </div>
+
+      <div class="fgroup">
+        <div class="flabel">My list</div>
+        <select id="view" aria-label="Tracker view">
+          <option value="active">Active (hide Not interested)</option>
+          <option value="saved">Saved</option>
+          <option value="applied">Applied</option>
+          <option value="hidden">Not interested</option>
+          <option value="all">Everything</option>
+        </select>
+      </div>
+
+      <div class="fgroup">
+        <div class="flabel">More</div>
+        <label class="chk"><input type="checkbox" id="newOnly"> New today only</label>
+        <label class="chk"><input type="checkbox" id="apacOnly"> APAC-friendly / HCMC only</label>
+        <label class="chk"><input type="checkbox" id="showRestricted"> Show region-restricted (e.g. US only)</label>
+        <label class="chk"><input type="checkbox" id="showClosed"> Show closed jobs</label>
+      </div>
+
+      <details class="sources-mini" id="sourcesPanel">
+        <summary>Data sources <span class="summary-note" id="sourceSummary"></span></summary>
+        <div class="table-scroll"><table class="sources" id="sourcesTable"></table></div>
+        <p class="hint" id="droppedNote"></p>
+      </details>
+    </aside>
+
+    <main class="results">
+      <form class="searchbar" id="searchForm" role="search">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" fill="none"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input type="search" id="q" placeholder="Search job title, company, skill or industry" aria-label="Search">
+        <kbd class="kbd-hint">/</kbd>
         <button type="submit" class="btn primary" id="searchBtn">Search</button>
       </form>
-      <div class="seg" role="group" aria-label="Work mode">
-        <label><input type="checkbox" name="mode" value="remote" checked> Remote</label>
-        <label><input type="checkbox" name="mode" value="hybrid" checked> Hybrid</label>
-        <label><input type="checkbox" name="mode" value="onsite" checked> On-site</label>
-      </div>
-      <select id="view" aria-label="Tracker view">
-        <option value="active">Active (hide Not interested)</option>
-        <option value="saved">Saved</option>
-        <option value="applied">Applied</option>
-        <option value="hidden">Not interested</option>
-        <option value="all">Everything</option>
-      </select>
-      <select id="sort" aria-label="Sort">
-        <option value="score">Sort: match score, high → low</option>
-        <option value="score_asc">Sort: match score, low → high</option>
-        <option value="posted">Sort: newest posted</option>
-        <option value="salary">Sort: highest salary</option>
-        <option value="ai">Sort: AI fit</option>
-        <option value="company">Sort: company A–Z</option>
-      </select>
-      <div class="seg" role="group" aria-label="Layout">
-        <label><input type="radio" name="layout" value="cards" checked> Cards</label>
-        <label><input type="radio" name="layout" value="table"> Table</label>
-      </div>
-    </div>
-    <div class="frow">
-      <label class="range">Match ≥ <b id="scoreVal">40</b>
-        <input type="range" id="minScore" min="0" max="100" step="5" value="40"></label>
-      <label class="range">Salary ≥ <b id="salVal">25M</b> VND/mo
-        <input type="range" id="minSalary" min="25" max="150" step="5" value="25"></label>
-      <label class="chk"><input type="checkbox" id="showNoSalary" checked> Include "Salary not listed"</label>
-      <select id="posted" aria-label="Posted within">
-        <option value="0">Posted: last 30 days (all)</option>
-        <option value="1">Posted: last 24 hours</option>
-        <option value="3">Posted: last 3 days</option>
-        <option value="7">Posted: last 7 days</option>
-        <option value="14">Posted: last 14 days</option>
-        <option value="30">Posted: last 30 days</option>
-      </select>
-      <select id="postedOn" aria-label="Where the job is posted">
-        <option value="">Posted on: anywhere</option>
-        <option value="direct">Company's own hiring page only</option>
-        <option value="board">Job boards only</option>
-      </select>
-      <select id="source" aria-label="Source"><option value="">All sources</option></select>
-    </div>
-    <div class="frow">
-      <span class="flabel">Company type:</span>
-      <div class="seg wrap-seg" role="group" aria-label="Company type" id="ctypes">
-        <label><input type="checkbox" name="ctype" value="product" checked> Product</label>
-        <label><input type="checkbox" name="ctype" value="enterprise" checked> In-house</label>
-        <label><input type="checkbox" name="ctype" value="outsourcing" checked> Outsourcing</label>
-        <label><input type="checkbox" name="ctype" value="bpo" checked> BPO</label>
-        <label><input type="checkbox" name="ctype" value="agency" checked> Agency</label>
-        <label><input type="checkbox" name="ctype" value="unknown" checked> Unclear</label>
-      </div>
-      <select id="industry" aria-label="Industry"><option value="">All industries</option></select>
-    </div>
-    <div class="frow">
-      <label class="chk"><input type="checkbox" id="newOnly"> New today only</label>
-      <label class="chk"><input type="checkbox" id="apacOnly"> APAC-friendly / HCMC only</label>
-      <label class="chk"><input type="checkbox" id="showRestricted"> Show region-restricted jobs (e.g. US only)</label>
-      <label class="chk"><input type="checkbox" id="showClosed"> Show closed jobs</label>
-      <button type="button" class="link-btn" id="reset">Reset filters</button>
-    </div>
-  </section>
 
-  <div class="toolbar">
-    <p class="count" id="count"></p>
-    <div class="tools">
-      <button type="button" class="btn small" id="exportCsv" title="Download the jobs currently shown as a spreadsheet file">⬇ Export CSV</button>
-      <button type="button" class="btn small" id="backup" title="Download your Saved / Applied marks and notes">Back up my marks</button>
-      <label class="btn small" title="Restore marks from a backup file">Restore<input type="file" id="restore" accept="application/json" hidden></label>
-    </div>
+      <nav class="quick" id="quick" aria-label="Quick views">
+        <button type="button" data-quick="top">Top matches 70+</button>
+        <button type="button" data-quick="new">New today</button>
+        <button type="button" data-quick="remote">Remote, open to me</button>
+        <button type="button" data-quick="hcm">Ho Chi Minh City</button>
+        <button type="button" data-quick="salary">Salary listed</button>
+        <button type="button" data-quick="direct">Company hiring pages</button>
+        <button type="button" data-quick="saved">Saved</button>
+      </nav>
+
+      <div class="toolbar">
+        <p class="count" id="count"></p>
+        <div class="tools">
+          <button type="button" class="btn small filters-toggle" id="filtersToggle" aria-expanded="false">☰ Filters</button>
+          <select id="sort" aria-label="Sort" class="small-select">
+            <option value="score">Best match first</option>
+            <option value="score_asc">Lowest match first</option>
+            <option value="posted">Newest posted</option>
+            <option value="salary">Highest salary</option>
+            <option value="ai">AI fit</option>
+            <option value="company">Company A–Z</option>
+          </select>
+          <div class="seg" role="group" aria-label="Layout">
+            <label><input type="radio" name="layout" value="cards" checked><span>Cards</span></label>
+            <label><input type="radio" name="layout" value="table"><span>Table</span></label>
+          </div>
+          <div class="menu">
+            <button type="button" class="btn small" id="moreTools" aria-haspopup="true" aria-expanded="false" title="More">⋯</button>
+            <div class="menu-pop" id="moreToolsPop" hidden>
+              <button type="button" id="exportCsv">Export CSV</button>
+              <button type="button" id="backup">Back up my marks</button>
+              <label>Restore marks<input type="file" id="restore" accept="application/json" hidden></label>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="list" class="list"></div>
+      <div class="more-wrap"><button type="button" class="btn" id="more" hidden>Show more</button></div>
+
+      <footer class="foot">
+        <p><span class="tag posted">posted</span> salary comes from the job ad, converted to VND per month at today's rate.
+          <span class="tag estimate">estimate</span> figures come from salary reports, other postings or salary sites.
+          Company type and industry are detected automatically. Hover over a tag to see why.
+          Saved / Applied marks and notes stay in this browser only.</p>
+      </footer>
+    </main>
   </div>
-  <div id="list" class="list"></div>
-  <div class="more-wrap"><button type="button" class="btn" id="more" hidden>Show more</button></div>
-
-  <footer class="foot">
-    <p>Salary rule: jobs whose posted pay (top of range) is under the minimum are hidden. Numbers marked
-      <span class="tag posted">posted</span> come from the job ad; numbers marked <span class="tag estimate">estimate</span> come from salary reports,
-      other postings or salary sites. Company type is <b>auto-detected</b> from a company list and the job text, so check before you rely on it.
-      Your Saved / Applied / Not interested marks and notes are stored only in this browser (use "Back up my marks" to keep a copy).</p>
-    <p>Keyboard: <kbd>/</kbd> search · <kbd>Esc</kbd> clear search</p>
-  </footer>
-</main>
+</div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="cv.js"></script>
