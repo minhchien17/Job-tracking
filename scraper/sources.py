@@ -352,7 +352,7 @@ def vietnamworks(ctx):
     out, seen = [], set()
     for term in ctx["vn_terms"]:
         body = {"userId": 0, "query": term, "filter": [], "ranges": [], "order": [{"field": "approvedOn", "value": "desc"}],
-                "hitsPerPage": 50, "page": 0, "retrieveFields": [
+                "hitsPerPage": 100, "page": 0, "retrieveFields": [
                     "jobId", "jobTitle", "companyName", "jobUrl", "salaryMin", "salaryMax", "salaryCurrency", "prettySalary",
                     "isSalaryVisible", "workingLocations", "approvedOn", "createdOn", "jobDescription", "jobRequirement",
                     "skills", "jobLevel", "typeWorkingId", "address"]}

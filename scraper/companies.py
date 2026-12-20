@@ -50,10 +50,10 @@ INDUSTRIES = [
     ("Healthcare", r"healthcare|health tech|medical|clinical|hospital|pharma|life sciences|bệnh viện"),
     ("EdTech", r"edtech|education|learning platform|e-learning|students"),
     ("Gaming", r"\bgaming\b|video games?|game studio"),
-    ("AI", r"\bai\b|artificial intelligence|machine learning|\bllm\b|generative"),
+    ("AI", r"artificial intelligence|machine learning|\bllms?\b|generative ai|ai[- ]powered|ai[- ]native|ai platform|ai company"),
     ("Developer tools", r"developer tools|developer platform|devops|api platform|\bsdk\b"),
     ("HR tech", r"\bhr tech|payroll|human resources platform|employer of record|\beor\b"),
-    ("Travel", r"\btravel\b|hospitality|booking platform"),
+    ("Travel", r"travel (industry|company|platform|technology|agency)|hospitality|booking platform|airline"),
     ("Logistics", r"logistics|supply chain|shipping|freight|vận tải"),
     ("Telecom", r"telecom|telecommunication|viễn thông|\bisp\b"),
     ("Manufacturing", r"manufactur|factory|nhà máy|industrial"),
@@ -112,8 +112,10 @@ class CompanyInfo:
                 ctype, why = "unknown", "not enough information"
         industry = list((known or {}).get("industry") or [])
         if len(industry) < 3:
+            hay = low[:6000]
             for label, rx in INDUSTRIES:
-                if label not in industry and re.search(rx, low[:6000] + " " + name.lower()):
+                # one mention in the company name, or at least two in the ad, to avoid tagging from passing remarks
+                if label not in industry and (re.search(rx, name.lower()) or len(re.findall(rx, hay)) >= 2):
                     industry.append(label)
                 if len(industry) >= 4:
                     break

@@ -31,8 +31,9 @@ KEEP_DAYS = 30
 TERMS = ["technical support", "support engineer", "sharepoint", "microsoft 365", "power automate", "customer success",
          "implementation", "solutions engineer", "application support", "IT support", "technical account manager",
          "customer support"]
-VN_TERMS = ["sharepoint", "microsoft 365", "technical support", "support engineer", "IT support", "power automate",
-            "customer success", "application support", "implementation consultant", "system administrator"]
+VN_TERMS = ["sharepoint", "microsoft 365", "office 365", "technical support", "support engineer", "IT support", "helpdesk",
+            "service desk", "power automate", "customer success", "application support", "implementation consultant",
+            "system administrator", "IT admin", "technical consultant", "system engineer"]
 ITVIEC_TERMS = ["sharepoint", "technical support", "support engineer", "it support", "microsoft 365"]
 
 
