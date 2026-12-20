@@ -2051,11 +2051,11 @@
 },
 {
 "source": "Greenhouse",
-"url": "https://www.samsara.com/company/careers/roles/8139049?gh_jid=8139049"
+"url": "https://www.samsara.com/company/careers/roles/8141688?gh_jid=8141688"
 },
 {
 "source": "Greenhouse",
-"url": "https://www.samsara.com/company/careers/roles/8141688?gh_jid=8141688"
+"url": "https://www.samsara.com/company/careers/roles/8139049?gh_jid=8139049"
 }
 ],
 "sources": [
@@ -5854,11 +5854,11 @@
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8301490?gh_jid=8301490"
+"url": "https://jobs.dropbox.com/listing/8301489?gh_jid=8301489"
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8301489?gh_jid=8301489"
+"url": "https://jobs.dropbox.com/listing/8301490?gh_jid=8301490"
 }
 ],
 "sources": [
@@ -6708,11 +6708,11 @@
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8280093?gh_jid=8280093"
+"url": "https://jobs.dropbox.com/listing/8280094?gh_jid=8280094"
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8280094?gh_jid=8280094"
+"url": "https://jobs.dropbox.com/listing/8280093?gh_jid=8280093"
 }
 ],
 "sources": [
@@ -6951,15 +6951,15 @@
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8356941?gh_jid=8356941"
-},
-{
-"source": "Greenhouse",
 "url": "https://jobs.dropbox.com/listing/8356939?gh_jid=8356939"
 },
 {
 "source": "Greenhouse",
 "url": "https://jobs.dropbox.com/listing/8356942?gh_jid=8356942"
+},
+{
+"source": "Greenhouse",
+"url": "https://jobs.dropbox.com/listing/8356941?gh_jid=8356941"
 }
 ],
 "sources": [
@@ -7149,19 +7149,19 @@
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8328519?gh_jid=8328519"
-},
-{
-"source": "Greenhouse",
 "url": "https://jobs.dropbox.com/listing/8328529?gh_jid=8328529"
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8328530?gh_jid=8328530"
+"url": "https://jobs.dropbox.com/listing/8328519?gh_jid=8328519"
 },
 {
 "source": "Greenhouse",
 "url": "https://jobs.dropbox.com/listing/8328520?gh_jid=8328520"
+},
+{
+"source": "Greenhouse",
+"url": "https://jobs.dropbox.com/listing/8328530?gh_jid=8328530"
 }
 ],
 "sources": [
@@ -8051,11 +8051,11 @@
 },
 {
 "source": "Greenhouse",
-"url": "https://careers.datadoghq.com/detail/8141240/?gh_jid=8141240"
+"url": "https://careers.datadoghq.com/detail/7554877/?gh_jid=7554877"
 },
 {
 "source": "Greenhouse",
-"url": "https://careers.datadoghq.com/detail/7554877/?gh_jid=7554877"
+"url": "https://careers.datadoghq.com/detail/8141240/?gh_jid=8141240"
 }
 ],
 "sources": [
@@ -11431,7 +11431,7 @@
 "wendtpartners|technicalprojectleadmanagerhubspotintegrationsmigrations": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Technical Project Lead Manager, HubSpot Integrations & Migrations",
 "company": "Wendt Partners",
@@ -11500,7 +11500,8 @@
 "Mid-level",
 "Senior"
 ]
-}
+},
+"closed_on": "2026-12-20"
 },
 "internationalrescuecommittee|externalevaluationofthemmastrategyimplementation20252030": {
 "first_seen": "2026-12-20",
@@ -17482,11 +17483,11 @@
 },
 {
 "source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6122353004"
+"url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6121600004"
 },
 {
 "source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6121600004"
+"url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6122353004"
 }
 ],
 "sources": [
@@ -22311,21 +22312,21 @@
 "job": {
 "title": "Senior Sales Engineer - Key Accounts",
 "company": "Datadog",
-"url": "https://careers.datadoghq.com/detail/7516279/?gh_jid=7516279",
+"url": "https://careers.datadoghq.com/detail/8443242/?gh_jid=8443242",
 "apply_links": [
 {
 "source": "Greenhouse",
-"url": "https://careers.datadoghq.com/detail/7516279/?gh_jid=7516279"
+"url": "https://careers.datadoghq.com/detail/8443242/?gh_jid=8443242"
 },
 {
 "source": "Greenhouse",
-"url": "https://careers.datadoghq.com/detail/8443242/?gh_jid=8443242"
+"url": "https://careers.datadoghq.com/detail/7516279/?gh_jid=7516279"
 }
 ],
 "sources": [
 "Greenhouse"
 ],
-"location": "Arizona, USA, Remote; California, USA, Remote; Nevada, USA, Remote; Oregon, USA, Remote; Washington, USA, Remote",
+"location": "Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Tennessee, USA, Remote; Texas, USA, Remote; Wisconsin, USA, Remote",
 "posted": "2026-01-10",
 "score": 37,
 "breakdown": {
@@ -22816,53 +22817,48 @@
 "job": {
 "title": "Presales Architect",
 "company": "Twilio",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8485441",
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8405801",
 "apply_links": [
 {
 "source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8485441"
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8405801"
 },
 {
 "source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8405801"
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8485441"
 }
 ],
 "sources": [
 "Greenhouse"
 ],
-"location": "Remote - Brazil",
+"location": "Remote - Singapore",
 "posted": "2026-11-24",
 "score": 52,
 "breakdown": {
-"skills": 28,
+"skills": 27,
 "role": 12,
 "level": 6,
-"location": 0
+"location": 7
 },
 "family": "Possible fit",
 "matched": [
-"Azure",
+"Troubleshooting",
 "APIs",
-"Knowledge base",
-"Training/coaching",
-"Business analysis",
-"Microsoft stack",
-"Customer-facing",
-"English"
+"Enterprise clients",
+"SaaS",
+"Workflow automation",
+"Business analysis"
 ],
 "missing": [
-"AWS",
-"Google Cloud",
 "Python",
 "JavaScript",
-"Java",
-"Spanish"
+"Java"
 ],
 "salary": null,
 "location_info": {
 "mode": "remote",
-"region_restricted": "LATAM only",
-"apac_friendly": false,
+"region_restricted": null,
+"apac_friendly": true,
 "home_city": false
 },
 "tags": []
@@ -23716,11 +23712,11 @@
 "job": {
 "title": "FDE & AI Platform Engineering Manager, Corp IT",
 "company": "Dropbox",
-"url": "https://jobs.dropbox.com/listing/8328489?gh_jid=8328489",
+"url": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492",
 "apply_links": [
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8328489?gh_jid=8328489"
+"url": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492"
 },
 {
 "source": "Greenhouse",
@@ -23728,13 +23724,13 @@
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492"
+"url": "https://jobs.dropbox.com/listing/8328489?gh_jid=8328489"
 }
 ],
 "sources": [
 "Greenhouse"
 ],
-"location": "Remote - Mexico",
+"location": "Remote - Canada: Select locations",
 "posted": "2026-12-11",
 "score": 45,
 "breakdown": {
@@ -23761,7 +23757,7 @@
 "salary": null,
 "location_info": {
 "mode": "remote",
-"region_restricted": "LATAM only",
+"region_restricted": "Canada only",
 "apac_friendly": false,
 "home_city": false
 },
@@ -24480,21 +24476,21 @@
 "job": {
 "title": "Technical Solutions Engineer",
 "company": "Stripe",
-"url": "https://stripe.com/jobs/search?gh_jid=7917880",
+"url": "https://stripe.com/jobs/search?gh_jid=7377101",
 "apply_links": [
 {
 "source": "Greenhouse",
-"url": "https://stripe.com/jobs/search?gh_jid=7917880"
+"url": "https://stripe.com/jobs/search?gh_jid=7377101"
 },
 {
 "source": "Greenhouse",
-"url": "https://stripe.com/jobs/search?gh_jid=7377101"
+"url": "https://stripe.com/jobs/search?gh_jid=7917880"
 }
 ],
 "sources": [
 "Greenhouse"
 ],
-"location": "Remote - US",
+"location": "Seattle, WA, Remote-US",
 "posted": "2025-11-25",
 "score": 48,
 "breakdown": {
@@ -27394,8 +27390,12 @@
 "job": {
 "title": "Implementation Consultant",
 "company": "Samsara",
-"url": "https://www.samsara.com/company/careers/roles/8435457?gh_jid=8435457",
+"url": "https://www.samsara.com/company/careers/roles/8367418?gh_jid=8367418",
 "apply_links": [
+{
+"source": "Greenhouse",
+"url": "https://www.samsara.com/company/careers/roles/8367418?gh_jid=8367418"
+},
 {
 "source": "Greenhouse",
 "url": "https://www.samsara.com/company/careers/roles/8435457?gh_jid=8435457"
@@ -27403,26 +27403,23 @@
 {
 "source": "Greenhouse",
 "url": "https://www.samsara.com/company/careers/roles/8236004?gh_jid=8236004"
-},
-{
-"source": "Greenhouse",
-"url": "https://www.samsara.com/company/careers/roles/8367418?gh_jid=8367418"
 }
 ],
 "sources": [
 "Greenhouse"
 ],
-"location": "Remote - CA; Remote - IL; Remote - Seattle; Remote - TX",
+"location": "Remote - Canada; Remote - US",
 "posted": "2026-10-08",
 "score": 56,
 "breakdown": {
-"skills": 23,
+"skills": 29,
 "role": 19,
 "level": 8,
-"location": 5
+"location": 0
 },
 "family": "Related role",
 "matched": [
+"Troubleshooting",
 "APIs",
 "Enterprise clients",
 "SaaS",
@@ -27431,12 +27428,13 @@
 "Business analysis"
 ],
 "missing": [
-"Night / on-call shifts"
+"Networking",
+"Python"
 ],
 "salary": null,
 "location_info": {
 "mode": "remote",
-"region_restricted": null,
+"region_restricted": "US / Canada only",
 "apac_friendly": false,
 "home_city": false
 },
@@ -27832,21 +27830,21 @@
 "job": {
 "title": "Senior Data Engineer",
 "company": "Samsara",
-"url": "https://www.samsara.com/company/careers/roles/7922530?gh_jid=7922530",
+"url": "https://www.samsara.com/company/careers/roles/7992889?gh_jid=7992889",
 "apply_links": [
 {
 "source": "Greenhouse",
-"url": "https://www.samsara.com/company/careers/roles/7922530?gh_jid=7922530"
+"url": "https://www.samsara.com/company/careers/roles/7992889?gh_jid=7992889"
 },
 {
 "source": "Greenhouse",
-"url": "https://www.samsara.com/company/careers/roles/7992889?gh_jid=7992889"
+"url": "https://www.samsara.com/company/careers/roles/7922530?gh_jid=7922530"
 }
 ],
 "sources": [
 "Greenhouse"
 ],
-"location": "Remote - US",
+"location": "Remote - Canada",
 "posted": "2026-06-09",
 "score": 39,
 "breakdown": {
@@ -27873,7 +27871,7 @@
 "salary": null,
 "location_info": {
 "mode": "remote",
-"region_restricted": "US only",
+"region_restricted": "Canada only",
 "apac_friendly": false,
 "home_city": false
 },
@@ -30749,11 +30747,11 @@
 },
 {
 "source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/zscaler/jobs/5235796007"
+"url": "https://job-boards.greenhouse.io/zscaler/jobs/5233794007"
 },
 {
 "source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/zscaler/jobs/5233794007"
+"url": "https://job-boards.greenhouse.io/zscaler/jobs/5235796007"
 }
 ],
 "sources": [
@@ -30949,15 +30947,15 @@
 "job": {
 "title": "Senior Technical Support Engineer",
 "company": "Zscaler",
-"url": "https://job-boards.greenhouse.io/zscaler/jobs/5246315007",
+"url": "https://job-boards.greenhouse.io/zscaler/jobs/5246313007",
 "apply_links": [
 {
 "source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/zscaler/jobs/5246315007"
+"url": "https://job-boards.greenhouse.io/zscaler/jobs/5246313007"
 },
 {
 "source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/zscaler/jobs/5246313007"
+"url": "https://job-boards.greenhouse.io/zscaler/jobs/5246315007"
 }
 ],
 "sources": [
@@ -44867,5 +44865,5 @@
 }
 }
 },
-"updated": "2026-12-20T12:35+07:00"
+"updated": "2026-12-20T12:40+07:00"
 }
