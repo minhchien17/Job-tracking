@@ -4606,9 +4606,7 @@
 "60-minute video call with three potential teammates to go over the take-home assignment"
 ],
 "desc_len": 6564,
-"text_flags": [
-"pay_risk"
-]
+"text_flags": []
 },
 "posted_seen": [
 "2026-12-09"
@@ -5181,15 +5179,10 @@
 {
 "source": "We Work Remotely",
 "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-account-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
-},
-{
-"source": "Jobicy",
-"url": "https://jobicy.com/jobs/169048-customer-success-account-manager"
 }
 ],
 "sources": [
-"We Work Remotely",
-"Jobicy"
+"We Work Remotely"
 ],
 "location": "Anywhere in the World",
 "posted": "2026-12-08",
@@ -27880,7 +27873,7 @@
 "binance|techicalsupportengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Techical Support Engineer",
 "company": "Binance",
@@ -27997,12 +27990,13 @@
 },
 "posted_seen": [
 "2026-12-14"
-]
+],
+"closed_on": "2026-12-20"
 },
 "alphasights|applicationsupportengineerus": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Application Support Engineer (Remote) - US",
 "company": "AlphaSights",
@@ -28078,7 +28072,8 @@
 },
 "posted_seen": [
 "2026-12-14"
-]
+],
+"closed_on": "2026-12-20"
 },
 "customerio|technicalsupportengineersingapore": {
 "first_seen": "2026-12-20",
@@ -28369,7 +28364,7 @@
 "supabase|sitereliabilityengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Site Reliability Engineer",
 "company": "Supabase",
@@ -28469,7 +28464,8 @@
 },
 "posted_seen": [
 "2026-12-16"
-]
+],
+"closed_on": "2026-12-20"
 },
 "kalshi|itadministrator": {
 "first_seen": "2026-12-20",
@@ -29869,9 +29865,7 @@
 ],
 "process": [],
 "desc_len": 18562,
-"text_flags": [
-"pay_risk"
-]
+"text_flags": []
 }
 },
 "huntress|principalthreatintelincidentcommander": {
@@ -70370,7 +70364,192 @@
 "desc_len": 10427,
 "text_flags": []
 }
+},
+"cloudbeds|advancedsupportspecialistintegrations": {
+"first_seen": "2026-12-20",
+"posted_seen": [
+"2026-12-20"
+],
+"last_seen": "2026-12-20",
+"status": "open",
+"job": {
+"title": "Advanced Support Specialist - Integrations",
+"company": "Cloudbeds",
+"url": "https://jobicy.com/jobs/170122-advanced-support-specialist-integrations",
+"apply_links": [
+{
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/170122-advanced-support-specialist-integrations"
+}
+],
+"sources": [
+"Jobicy"
+],
+"location": "Czechia,  Greece,  Ireland,  Poland,  Portugal,  Romania,  UK",
+"posted": "2026-12-20",
+"score": 50,
+"breakdown": {
+"skills": 23,
+"role": 19,
+"level": 8,
+"location": 0,
+"language": 0
+},
+"family": "Related role",
+"matched": [
+"Troubleshooting",
+"APIs",
+"Escalation",
+"SaaS",
+"Knowledge base",
+"Training/coaching",
+"Business analysis"
+],
+"missing": [],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "UK / Europe only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Technical Support",
+"Any"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [
+"Fintech",
+"Healthcare",
+"AI",
+"Travel"
+],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"customer",
+10
+],
+[
+"web_debug",
+6
+],
+[
+"itsm",
+5
+],
+[
+"m365_admin",
+2
+],
+[
+"ai_tools",
+2
+],
+[
+"identity",
+1
+]
+],
+"process": [],
+"desc_len": 7660,
+"text_flags": []
 }
 },
-"updated": "2026-12-20T19:13+07:00"
+"ashby|managerofmidmarketcustomersuccessemea": {
+"first_seen": "2026-12-20",
+"posted_seen": [
+"2026-12-20"
+],
+"last_seen": "2026-12-20",
+"status": "open",
+"job": {
+"title": "Manager of Mid-Market Customer Success - EMEA",
+"company": "Ashby",
+"url": "https://jobicy.com/jobs/170134-manager-of-mid-market-customer-success-emea",
+"apply_links": [
+{
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/170134-manager-of-mid-market-customer-success-emea"
+}
+],
+"sources": [
+"Jobicy"
+],
+"location": "Europe",
+"posted": "2026-12-20",
+"score": 32,
+"breakdown": {
+"skills": 14,
+"role": 12,
+"level": 6,
+"location": 0,
+"language": 0
+},
+"family": "Possible fit",
+"matched": [
+"Enterprise clients",
+"SaaS",
+"Training/coaching",
+"Workflow automation",
+"Business analysis"
+],
+"missing": [],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "Europe only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Customer Support & Success",
+"Director"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"customer",
+36
+],
+[
+"m365_admin",
+6
+],
+[
+"identity",
+1
+],
+[
+"web_debug",
+1
+],
+[
+"ai_tools",
+1
+]
+],
+"process": [
+"Our interview process is structured to get to know you and your career as well as empower you with insight into our key focus areas."
+],
+"desc_len": 9050,
+"text_flags": []
+}
+}
+},
+"updated": "2026-12-20T19:18+07:00"
 }
