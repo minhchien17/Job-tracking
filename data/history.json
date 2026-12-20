@@ -1283,7 +1283,7 @@
 "expensify|customersuccessmanager": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Customer Success Manager",
 "company": "Expensify",
@@ -1342,12 +1342,13 @@
 "site": "",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "flagtheory|customeronboardingspecialistforcompanyincorporationsfulltime": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Customer Onboarding Specialist for Company Incorporations (Full Time)",
 "company": "Flag Theory",
@@ -1403,7 +1404,8 @@
 "site": "",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "workingsolutions|intuitturbotaxcustomersupportrepresentativeusremote": {
 "first_seen": "2026-12-20",
@@ -1596,7 +1598,7 @@
 "ignition|mspmachelpdeskguruworkfromhome": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "MSP Mac Help Desk Guru (work from home)",
 "company": "Ignition, Inc.",
@@ -1657,7 +1659,8 @@
 "site": "",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "thecopperriverfamilyofcompanies|riceobjectdeveloperoracledatabaseadministratorsystemprogrammer": {
 "first_seen": "2026-12-20",
@@ -2337,18 +2340,13 @@
 {
 "source": "We Work Remotely",
 "url": "https://weworkremotely.com/remote-jobs/samsara-enterprise-customer-success-manager-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
-},
-{
-"source": "Greenhouse",
-"url": "https://www.samsara.com/company/careers/roles/8139054?gh_jid=8139054"
 }
 ],
 "sources": [
-"We Work Remotely",
-"Greenhouse"
+"We Work Remotely"
 ],
 "location": "Anywhere in the World",
-"posted": "2026-09-17",
+"posted": "2026-12-14",
 "score": 39,
 "breakdown": {
 "skills": 14,
@@ -2469,22 +2467,13 @@
 {
 "source": "We Work Remotely",
 "url": "https://weworkremotely.com/remote-jobs/samsara-enterprise-customer-success-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
-},
-{
-"source": "Greenhouse",
-"url": "https://www.samsara.com/company/careers/roles/8139049?gh_jid=8139049"
-},
-{
-"source": "Greenhouse",
-"url": "https://www.samsara.com/company/careers/roles/8141688?gh_jid=8141688"
 }
 ],
 "sources": [
-"We Work Remotely",
-"Greenhouse"
+"We Work Remotely"
 ],
 "location": "Anywhere in the World",
-"posted": "2026-09-02",
+"posted": "2026-12-13",
 "score": 35,
 "breakdown": {
 "skills": 12,
@@ -2801,18 +2790,13 @@
 {
 "source": "We Work Remotely",
 "url": "https://weworkremotely.com/remote-jobs/twilio-senior-manager-customer-success?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
-},
-{
-"source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8213826"
 }
 ],
 "sources": [
-"We Work Remotely",
-"Greenhouse"
+"We Work Remotely"
 ],
 "location": "Anywhere in the World",
-"posted": "2026-09-21",
+"posted": "2026-12-11",
 "score": 46,
 "breakdown": {
 "skills": 19,
@@ -3438,19 +3422,14 @@
 {
 "source": "Jobicy",
 "url": "https://jobicy.com/jobs/169048-customer-success-account-manager"
-},
-{
-"source": "Greenhouse",
-"url": "https://www.samsara.com/company/careers/roles/8311584?gh_jid=8311584"
 }
 ],
 "sources": [
 "We Work Remotely",
-"Jobicy",
-"Greenhouse"
+"Jobicy"
 ],
 "location": "Anywhere in the World",
-"posted": "2026-10-24",
+"posted": "2026-12-08",
 "score": 36,
 "breakdown": {
 "skills": 13,
@@ -3575,18 +3554,13 @@
 {
 "source": "We Work Remotely",
 "url": "https://weworkremotely.com/remote-jobs/gitlab-director-of-success-architects?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
-},
-{
-"source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/gitlab/jobs/8842171002"
 }
 ],
 "sources": [
-"We Work Remotely",
-"Greenhouse"
+"We Work Remotely"
 ],
 "location": "Anywhere in the World",
-"posted": "2026-09-28",
+"posted": "2026-12-07",
 "score": 41,
 "breakdown": {
 "skills": 31,
@@ -3649,18 +3623,13 @@
 {
 "source": "We Work Remotely",
 "url": "https://weworkremotely.com/remote-jobs/samsara-director-gtm-ai-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
-},
-{
-"source": "Greenhouse",
-"url": "https://www.samsara.com/company/careers/roles/8261007?gh_jid=8261007"
 }
 ],
 "sources": [
-"We Work Remotely",
-"Greenhouse"
+"We Work Remotely"
 ],
 "location": "Anywhere in the World",
-"posted": "2026-10-31",
+"posted": "2026-12-06",
 "score": 35,
 "breakdown": {
 "skills": 27,
@@ -3882,22 +3851,13 @@
 {
 "source": "We Work Remotely",
 "url": "https://weworkremotely.com/remote-jobs/stripe-integration-engineer-metronome?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
-},
-{
-"source": "Greenhouse",
-"url": "https://stripe.com/jobs/search?gh_jid=8175647"
-},
-{
-"source": "Greenhouse",
-"url": "https://stripe.com/jobs/search?gh_jid=8080454"
 }
 ],
 "sources": [
-"We Work Remotely",
-"Greenhouse"
+"We Work Remotely"
 ],
 "location": "Anywhere in the World",
-"posted": "2026-08-18",
+"posted": "2026-12-03",
 "score": 54,
 "breakdown": {
 "skills": 24,
@@ -3955,18 +3915,13 @@
 {
 "source": "We Work Remotely",
 "url": "https://weworkremotely.com/remote-jobs/samsara-digital-customer-success-manager-ai-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
-},
-{
-"source": "Greenhouse",
-"url": "https://www.samsara.com/company/careers/roles/8306612?gh_jid=8306612"
 }
 ],
 "sources": [
-"We Work Remotely",
-"Greenhouse"
+"We Work Remotely"
 ],
 "location": "Anywhere in the World",
-"posted": "2026-10-22",
+"posted": "2026-12-04",
 "score": 39,
 "breakdown": {
 "skills": 16,
@@ -4349,18 +4304,13 @@
 {
 "source": "We Work Remotely",
 "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-latam?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
-},
-{
-"source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/gitlab/jobs/8931337002"
 }
 ],
 "sources": [
-"We Work Remotely",
-"Greenhouse"
+"We Work Remotely"
 ],
 "location": "Anywhere in the World",
-"posted": "2026-11-07",
+"posted": "2026-12-03",
 "score": 39,
 "breakdown": {
 "skills": 21,
@@ -4489,18 +4439,13 @@
 {
 "source": "We Work Remotely",
 "url": "https://weworkremotely.com/remote-jobs/twilio-personalized-support-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
-},
-{
-"source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8366792"
 }
 ],
 "sources": [
-"We Work Remotely",
-"Greenhouse"
+"We Work Remotely"
 ],
 "location": "Anywhere in the World",
-"posted": "2026-11-13",
+"posted": "2026-12-03",
 "score": 54,
 "breakdown": {
 "skills": 24,
@@ -4649,19 +4594,14 @@
 {
 "source": "Jobicy",
 "url": "https://jobicy.com/jobs/163286-customer-success-engineer-singapore-2"
-},
-{
-"source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/gitlab/jobs/8926445002"
 }
 ],
 "sources": [
 "We Work Remotely",
-"Jobicy",
-"Greenhouse"
+"Jobicy"
 ],
 "location": "Anywhere in the World",
-"posted": "2026-11-16",
+"posted": "2026-12-03",
 "score": 45,
 "breakdown": {
 "skills": 20,
@@ -4921,18 +4861,13 @@
 {
 "source": "We Work Remotely",
 "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-account-manager-basic?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
-},
-{
-"source": "Greenhouse",
-"url": "https://www.samsara.com/company/careers/roles/8282629?gh_jid=8282629"
 }
 ],
 "sources": [
-"We Work Remotely",
-"Greenhouse"
+"We Work Remotely"
 ],
 "location": "Anywhere in the World",
-"posted": "2026-11-05",
+"posted": "2026-12-02",
 "score": 38,
 "breakdown": {
 "skills": 15,
@@ -5194,18 +5129,13 @@
 {
 "source": "We Work Remotely",
 "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-architect-japan?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
-},
-{
-"source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/gitlab/jobs/8880999002"
 }
 ],
 "sources": [
-"We Work Remotely",
-"Greenhouse"
+"We Work Remotely"
 ],
 "location": "Anywhere in the World",
-"posted": "2026-10-16",
+"posted": "2026-12-02",
 "score": 54,
 "breakdown": {
 "skills": 36,
@@ -5488,19 +5418,14 @@
 {
 "source": "Jobicy",
 "url": "https://jobicy.com/jobs/163284-customer-success-architect-australia"
-},
-{
-"source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/gitlab/jobs/8926449002"
 }
 ],
 "sources": [
 "We Work Remotely",
-"Jobicy",
-"Greenhouse"
+"Jobicy"
 ],
 "location": "Anywhere in the World",
-"posted": "2026-11-16",
+"posted": "2026-11-30",
 "score": 50,
 "breakdown": {
 "skills": 32,
@@ -5637,18 +5562,13 @@
 {
 "source": "We Work Remotely",
 "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
-},
-{
-"source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/gitlab/jobs/8877426002"
 }
 ],
 "sources": [
-"We Work Remotely",
-"Greenhouse"
+"We Work Remotely"
 ],
 "location": "Anywhere in the World",
-"posted": "2026-10-17",
+"posted": "2026-11-30",
 "score": 46,
 "breakdown": {
 "skills": 23,
@@ -5704,18 +5624,13 @@
 {
 "source": "We Work Remotely",
 "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-experience-enablement-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
-},
-{
-"source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/gitlab/jobs/8920912002"
 }
 ],
 "sources": [
-"We Work Remotely",
-"Greenhouse"
+"We Work Remotely"
 ],
 "location": "Anywhere in the World",
-"posted": "2026-10-31",
+"posted": "2026-11-30",
 "score": 46,
 "breakdown": {
 "skills": 21,
@@ -5773,18 +5688,13 @@
 {
 "source": "We Work Remotely",
 "url": "https://weworkremotely.com/remote-jobs/zscaler-director-sales-engineering-sled?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
-},
-{
-"source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/zscaler/jobs/5277459007"
 }
 ],
 "sources": [
-"We Work Remotely",
-"Greenhouse"
+"We Work Remotely"
 ],
 "location": "Anywhere in the World",
-"posted": "2026-11-05",
+"posted": "2026-11-30",
 "score": 44,
 "breakdown": {
 "skills": 24,
@@ -6051,18 +5961,13 @@
 {
 "source": "We Work Remotely",
 "url": "https://weworkremotely.com/remote-jobs/zscaler-commercial-sales-engineer-east?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
-},
-{
-"source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/zscaler/jobs/5268700007"
 }
 ],
 "sources": [
-"We Work Remotely",
-"Greenhouse"
+"We Work Remotely"
 ],
 "location": "Anywhere in the World",
-"posted": "2026-10-22",
+"posted": "2026-11-28",
 "score": 46,
 "breakdown": {
 "skills": 23,
@@ -6326,18 +6231,13 @@
 {
 "source": "We Work Remotely",
 "url": "https://weworkremotely.com/remote-jobs/samsara-ai-engineer-customer-success?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
-},
-{
-"source": "Greenhouse",
-"url": "https://www.samsara.com/company/careers/roles/8024110?gh_jid=8024110"
 }
 ],
 "sources": [
-"We Work Remotely",
-"Greenhouse"
+"We Work Remotely"
 ],
 "location": "Anywhere in the World",
-"posted": "2026-06-27",
+"posted": "2026-11-23",
 "score": 43,
 "breakdown": {
 "skills": 20,
@@ -6594,18 +6494,13 @@
 {
 "source": "We Work Remotely",
 "url": "https://weworkremotely.com/remote-jobs/gitlab-sr-manager-support-engineering-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
-},
-{
-"source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/gitlab/jobs/8944779002"
 }
 ],
 "sources": [
-"We Work Remotely",
-"Greenhouse"
+"We Work Remotely"
 ],
 "location": "USA Only",
-"posted": "2026-11-17",
+"posted": "2026-11-21",
 "score": 59,
 "breakdown": {
 "skills": 26,
@@ -6869,11 +6764,11 @@
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8301490?gh_jid=8301490"
+"url": "https://jobs.dropbox.com/listing/8301489?gh_jid=8301489"
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8301489?gh_jid=8301489"
+"url": "https://jobs.dropbox.com/listing/8301490?gh_jid=8301490"
 }
 ],
 "sources": [
@@ -7904,22 +7799,13 @@
 {
 "source": "We Work Remotely",
 "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-corporate-enterprise-platform-engineer-windows?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-},
-{
-"source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8280093?gh_jid=8280093"
-},
-{
-"source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8280094?gh_jid=8280094"
 }
 ],
 "sources": [
-"We Work Remotely",
-"Greenhouse"
+"We Work Remotely"
 ],
 "location": "Anywhere in the World",
-"posted": "2026-10-17",
+"posted": "2026-12-08",
 "score": 60,
 "breakdown": {
 "skills": 47,
@@ -8194,26 +8080,13 @@
 {
 "source": "We Work Remotely",
 "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-client-platform-engineer-endpoint-platform-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-},
-{
-"source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8356941?gh_jid=8356941"
-},
-{
-"source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8356939?gh_jid=8356939"
-},
-{
-"source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8356942?gh_jid=8356942"
 }
 ],
 "sources": [
-"We Work Remotely",
-"Greenhouse"
+"We Work Remotely"
 ],
 "location": "Anywhere in the World",
-"posted": "2026-11-13",
+"posted": "2026-12-07",
 "score": 57,
 "breakdown": {
 "skills": 44,
@@ -8278,18 +8151,13 @@
 {
 "source": "We Work Remotely",
 "url": "https://weworkremotely.com/remote-jobs/zscaler-principal-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-},
-{
-"source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/zscaler/jobs/5277461007"
 }
 ],
 "sources": [
-"We Work Remotely",
-"Greenhouse"
+"We Work Remotely"
 ],
 "location": "Anywhere in the World",
-"posted": "2026-11-18",
+"posted": "2026-12-07",
 "score": 46,
 "breakdown": {
 "skills": 19,
@@ -8349,18 +8217,13 @@
 {
 "source": "We Work Remotely",
 "url": "https://weworkremotely.com/remote-jobs/stripe-offensive-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-},
-{
-"source": "Greenhouse",
-"url": "https://stripe.com/jobs/search?gh_jid=8233889"
 }
 ],
 "sources": [
-"We Work Remotely",
-"Greenhouse"
+"We Work Remotely"
 ],
 "location": "Anywhere in the World",
-"posted": "2026-09-26",
+"posted": "2026-12-07",
 "score": 42,
 "breakdown": {
 "skills": 29,
@@ -8434,19 +8297,11 @@
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8328519?gh_jid=8328519"
-},
-{
-"source": "Greenhouse",
 "url": "https://jobs.dropbox.com/listing/8328529?gh_jid=8328529"
 },
 {
 "source": "Greenhouse",
 "url": "https://jobs.dropbox.com/listing/8328530?gh_jid=8328530"
-},
-{
-"source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8328520?gh_jid=8328520"
 }
 ],
 "sources": [
@@ -8454,7 +8309,7 @@
 "Greenhouse"
 ],
 "location": "Anywhere in the World",
-"posted": "2026-11-18",
+"posted": "2026-12-01",
 "score": 41,
 "breakdown": {
 "skills": 28,
@@ -9538,26 +9393,13 @@
 {
 "source": "We Work Remotely",
 "url": "https://weworkremotely.com/remote-jobs/datadog-senior-security-sales-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-},
-{
-"source": "Greenhouse",
-"url": "https://careers.datadoghq.com/detail/8141243/?gh_jid=8141243"
-},
-{
-"source": "Greenhouse",
-"url": "https://careers.datadoghq.com/detail/8141240/?gh_jid=8141240"
-},
-{
-"source": "Greenhouse",
-"url": "https://careers.datadoghq.com/detail/7554877/?gh_jid=7554877"
 }
 ],
 "sources": [
-"We Work Remotely",
-"Greenhouse"
+"We Work Remotely"
 ],
 "location": "Anywhere in the World",
-"posted": "2026-01-23",
+"posted": "2026-11-27",
 "score": 39,
 "breakdown": {
 "skills": 14,
@@ -10554,7 +10396,7 @@
 "hercules|technicalcustomersupportengineerapacweekendcoverage": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Technical Customer Support Engineer, APAC (Weekend Coverage)",
 "company": "Hercules",
@@ -10625,7 +10467,8 @@
 "site": "",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "wingassistant|customersuccessmanageraiagents": {
 "first_seen": "2026-12-20",
@@ -11457,7 +11300,7 @@
 "psicro|microsoft365administratorapac": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Microsoft 365 Administrator (APAC)",
 "company": "PSI CRO",
@@ -11525,7 +11368,8 @@
 "site": "",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "dikshatek|seniorsharepointremote": {
 "first_seen": "2026-12-20",
@@ -12267,7 +12111,7 @@
 "itcandigitalmarketingtechnology|customersuccessdirectorparttimeremote": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Customer Success Director (Part-time, Remote)",
 "company": "ITCAN Digital Marketing & Technology",
@@ -12323,12 +12167,13 @@
 "site": "",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "levanta|directorcustomersuccess": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Director, Customer Success, APAC",
 "company": "Levanta",
@@ -12389,7 +12234,8 @@
 "site": "",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "korfinancial|clientsuccessmanagerdirectorapac": {
 "first_seen": "2026-12-20",
@@ -13208,7 +13054,7 @@
 "centricsoftware|technicalconsultantpxm": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Technical Consultant, PXM",
 "company": "CENTRIC SOFTWARE INC",
@@ -13284,7 +13130,8 @@
 "site": "https://www.centricsoftware.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "risedatalabs|aitrainingimplementationspecialist": {
 "first_seen": "2026-12-20",
@@ -13351,7 +13198,7 @@
 "itc2|projectdirectorassistantpmo": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Project Director Assistant (PMO)",
 "company": "ITC2",
@@ -13417,7 +13264,8 @@
 "site": "",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "dikshatek|odoofunctionalconsultantbaremotework": {
 "first_seen": "2026-12-20",
@@ -13763,17 +13611,13 @@
 {
 "source": "Himalayas",
 "url": "https://himalayas.app/companies/allot/jobs/sales-engineer-apac-878779111?utm_source=api"
-},
-{
-"source": "Himalayas",
-"url": "https://himalayas.app/companies/allot/jobs/sales-engineer-apac?utm_source=api"
 }
 ],
 "sources": [
 "Himalayas"
 ],
 "location": "Indonesia, Lao People's Democratic Republic, Malaysia, Taiwan, Vietnam",
-"posted": "2026-11-19",
+"posted": "2026-12-05",
 "score": 48,
 "breakdown": {
 "skills": 23,
@@ -13985,7 +13829,7 @@
 "zrgpartners|softwarearchitect": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Software Architect",
 "company": "ZRG Partners LLC",
@@ -14052,7 +13896,8 @@
 "site": "",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "globallingo|localizationsolutionsengineer": {
 "first_seen": "2026-12-20",
@@ -14579,7 +14424,7 @@
 "forcepoint|srsalesengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Sr. Sales Engineer",
 "company": "Forcepoint",
@@ -14646,7 +14491,8 @@
 "site": "",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "peopleprofilers|businessanalyst": {
 "first_seen": "2026-12-20",
@@ -15337,18 +15183,13 @@
 {
 "source": "Jobicy",
 "url": "https://jobicy.com/jobs/163269-staff-gtm-engineer"
-},
-{
-"source": "Ashby",
-"url": "https://jobs.ashbyhq.com/1password/791905f6-85b1-4da5-8f0e-6a84ca11c990"
 }
 ],
 "sources": [
-"Jobicy",
-"Ashby"
+"Jobicy"
 ],
 "location": "Canada,  USA",
-"posted": "2026-11-13",
+"posted": "2026-12-20",
 "score": 33,
 "breakdown": {
 "skills": 27,
@@ -15539,18 +15380,13 @@
 {
 "source": "Jobicy",
 "url": "https://jobicy.com/jobs/163210-senior-sales-engineer-majors-west"
-},
-{
-"source": "Greenhouse",
-"url": "https://careers.datadoghq.com/detail/8126596/?gh_jid=8126596"
 }
 ],
 "sources": [
-"Jobicy",
-"Greenhouse"
+"Jobicy"
 ],
 "location": "USA",
-"posted": "2026-08-13",
+"posted": "2026-12-20",
 "score": 34,
 "breakdown": {
 "skills": 14,
@@ -16152,23 +15988,18 @@
 "job": {
 "title": "AI Support Engineer - Toronto",
 "company": "OpenAI",
-"url": "https://jobs.ashbyhq.com/openai/d7a7c653-19d8-43db-800e-ce4dd2abf9ec",
+"url": "https://jobicy.com/jobs/163083-ai-support-engineer-toronto",
 "apply_links": [
 {
 "source": "Jobicy",
 "url": "https://jobicy.com/jobs/163083-ai-support-engineer-toronto"
-},
-{
-"source": "Ashby",
-"url": "https://jobs.ashbyhq.com/openai/d7a7c653-19d8-43db-800e-ce4dd2abf9ec"
 }
 ],
 "sources": [
-"Jobicy",
-"Ashby"
+"Jobicy"
 ],
-"location": "Ontario - Remote",
-"posted": "2026-08-15",
+"location": "Canada",
+"posted": "2026-12-19",
 "score": 58,
 "breakdown": {
 "skills": 27,
@@ -16191,22 +16022,17 @@
 "Python",
 "Night / on-call shifts"
 ],
-"salary": {
-"min": 200000,
-"max": 290000,
-"currency": "CAD",
-"period": "year",
-"text": "CA$200K – CA$290K • Offers Equity",
-"min_vnd": 300636487,
-"max_vnd": 435922906
-},
+"salary": null,
 "location_info": {
 "mode": "remote",
 "region_restricted": "Canada only",
 "apac_friendly": false,
 "home_city": false
 },
-"tags": [],
+"tags": [
+"Technical Support",
+"Any"
+],
 "company_info": {
 "type": "product",
 "type_label": "Product company",
@@ -18037,18 +17863,13 @@
 {
 "source": "Jobicy",
 "url": "https://jobicy.com/jobs/162407-customer-success-architect-france"
-},
-{
-"source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/gitlab/jobs/8937803002"
 }
 ],
 "sources": [
-"Jobicy",
-"Greenhouse"
+"Jobicy"
 ],
 "location": "France",
-"posted": "2026-11-15",
+"posted": "2026-12-16",
 "score": 38,
 "breakdown": {
 "skills": 20,
@@ -18817,18 +18638,13 @@
 {
 "source": "Jobicy",
 "url": "https://jobicy.com/jobs/155391-site-reliability-engineer-4"
-},
-{
-"source": "Ashby",
-"url": "https://jobs.ashbyhq.com/supabase/ed6cedb1-b9bf-4609-ac5c-c75c33b31bf3"
 }
 ],
 "sources": [
-"Jobicy",
-"Ashby"
+"Jobicy"
 ],
 "location": "Anywhere",
-"posted": "2026-10-15",
+"posted": "2026-12-16",
 "score": 43,
 "breakdown": {
 "skills": 13,
@@ -19764,9 +19580,9 @@
 ],
 "location": "",
 "posted": null,
-"score": 36,
+"score": 37,
 "breakdown": {
-"skills": 14,
+"skills": 15,
 "role": 19,
 "level": 3,
 "location": 0,
@@ -19778,7 +19594,8 @@
 "Enterprise clients",
 "Training/coaching",
 "Business analysis",
-"Windows"
+"Windows",
+"English"
 ],
 "missing": [
 "macOS / Jamf",
@@ -19828,9 +19645,9 @@
 ],
 "location": "Netherlands",
 "posted": null,
-"score": 40,
+"score": 41,
 "breakdown": {
-"skills": 15,
+"skills": 16,
 "role": 19,
 "level": 6,
 "location": 0,
@@ -19842,7 +19659,8 @@
 "Escalation",
 "Enterprise clients",
 "Workflow automation",
-"Business analysis"
+"Business analysis",
+"English"
 ],
 "missing": [
 "AWS",
@@ -20165,9 +19983,9 @@
 ],
 "location": "Berlin/Remote",
 "posted": null,
-"score": 31,
+"score": 30,
 "breakdown": {
-"skills": 4,
+"skills": 3,
 "role": 19,
 "level": 8,
 "location": 0,
@@ -20175,8 +19993,7 @@
 },
 "family": "Related role",
 "matched": [
-"Enterprise clients",
-"English"
+"Enterprise clients"
 ],
 "missing": [
 "Salesforce",
@@ -21547,7 +21364,7 @@
 "gitlab|directorofengineeringdatabaseexcellence": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Director of Engineering, Database Excellence",
 "company": "GitLab",
@@ -21607,12 +21424,13 @@
 "site": "https://about.gitlab.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "gitlab|directorprofessionalservicestechnicalarchitects": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Director, Professional Services Technical Architects",
 "company": "GitLab",
@@ -21666,7 +21484,8 @@
 "site": "https://about.gitlab.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "gitlab|incidentescalationleadenterprisecustomers": {
 "first_seen": "2026-12-20",
@@ -21800,7 +21619,7 @@
 "gitlab|migrationengineergitlabdedicated": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Migration Engineer - GitLab Dedicated",
 "company": "GitLab",
@@ -21866,7 +21685,8 @@
 "site": "https://about.gitlab.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "gitlab|professionalservicestechnicalarchitectemea": {
 "first_seen": "2026-12-20",
@@ -21990,7 +21810,7 @@
 "gitlab|publicsectorenablementlead": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Public Sector Enablement Lead",
 "company": "GitLab",
@@ -22047,12 +21867,13 @@
 "site": "https://about.gitlab.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "gitlab|seniorappliedaiengineerenterpriseai": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Applied AI Engineer, Enterprise AI",
 "company": "GitLab",
@@ -22115,12 +21936,13 @@
 "site": "https://about.gitlab.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "gitlab|seniorassignedsupportengineeramer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Assigned Support Engineer (AMER)",
 "company": "GitLab",
@@ -22182,12 +22004,13 @@
 "site": "https://about.gitlab.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "gitlab|seniorassignedsupportengineeremea": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Assigned Support Engineer (EMEA)",
 "company": "GitLab",
@@ -22249,12 +22072,13 @@
 "site": "https://about.gitlab.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "gitlab|seniorengagementmanagerprofessionalservicessalesemea": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Engagement Manager - Professional Services Sales, EMEA",
 "company": "GitLab",
@@ -22308,12 +22132,13 @@
 "site": "https://about.gitlab.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "gitlab|senioritproductmanagersalesforcecrm": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior IT Product Manager, Salesforce CRM",
 "company": "GitLab",
@@ -22371,12 +22196,13 @@
 "site": "https://about.gitlab.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "gitlab|seniormanagerdatascience": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Manager, Data Science",
 "company": "GitLab",
@@ -22433,7 +22259,8 @@
 "site": "https://about.gitlab.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "gitlab|seniormanagerofpublicsectorprofessionalservices": {
 "first_seen": "2026-12-20",
@@ -22497,7 +22324,7 @@
 "gitlab|seniorpartnersolutionsmanagerstrategicpartnerships": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Partner Solutions Manager, Strategic Partnerships",
 "company": "GitLab",
@@ -22557,12 +22384,13 @@
 "site": "https://about.gitlab.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "gitlab|seniorprofessionalservicesengineercharlottenc": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Professional Services Engineer - Charlotte, NC",
 "company": "GitLab",
@@ -22625,12 +22453,13 @@
 "site": "https://about.gitlab.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "gitlab|seniorprofessionalservicesengineerjapan": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Professional Services Engineer, Japan",
 "company": "GitLab",
@@ -22693,7 +22522,8 @@
 "site": "https://about.gitlab.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "gitlab|seniorprofessionalservicesengineerpubsecchantillyva": {
 "first_seen": "2026-12-20",
@@ -22760,7 +22590,7 @@
 "gitlab|seniorprofessionalservicesengineerpubsecrestonva": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Professional Services Engineer - PubSec - Reston, VA",
 "company": "GitLab",
@@ -22817,12 +22647,13 @@
 "site": "https://about.gitlab.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "gitlab|seniorprofessionalservicesprojectmanageremea": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Professional Services Project Manager (EMEA)",
 "company": "GitLab",
@@ -22875,12 +22706,13 @@
 "site": "https://about.gitlab.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "gitlab|seniorprofessionalservicesprojectmanagerparis": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Professional Services Project Manager, Paris",
 "company": "GitLab",
@@ -22933,7 +22765,8 @@
 "site": "https://about.gitlab.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "gitlab|seniorsolutionsarchitectlatammultisector": {
 "first_seen": "2026-12-20",
@@ -23066,7 +22899,7 @@
 "gitlab|seniorsupportengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Support Engineer",
 "company": "GitLab",
@@ -23130,7 +22963,8 @@
 "site": "https://about.gitlab.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "gitlab|staffsecurityengineeriam": {
 "first_seen": "2026-12-20",
@@ -23202,7 +23036,7 @@
 "gitlab|staffsolutionsarchitectaisubjectmatterexpert": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Staff Solutions Architect, AI Subject Matter Expert",
 "company": "GitLab",
@@ -23262,12 +23096,13 @@
 "site": "https://about.gitlab.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "gitlab|stafftechnicalwriter": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Staff Technical Writer",
 "company": "GitLab",
@@ -23322,7 +23157,8 @@
 "site": "https://about.gitlab.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "cloudflare|customerengineermajors": {
 "first_seen": "2026-12-20",
@@ -23682,7 +23518,7 @@
 "cloudflare|principalcustomerengineermajors": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Principal Customer Engineer, Majors",
 "company": "Cloudflare",
@@ -23747,7 +23583,8 @@
 "site": "https://www.cloudflare.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "cloudflare|seniorcustomerengineerdenverlasvegasutah": {
 "first_seen": "2026-12-20",
@@ -23973,7 +23810,7 @@
 "cloudflare|seniorcustomerengineermajorsraleighnc": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Customer Engineer, Majors, Raleigh, NC",
 "company": "Cloudflare",
@@ -24037,12 +23874,13 @@
 "site": "https://www.cloudflare.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "cloudflare|seniorcustomerengineermajorssouthwest": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Customer Engineer, Majors - Southwest",
 "company": "Cloudflare",
@@ -24106,12 +23944,13 @@
 "site": "https://www.cloudflare.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "cloudflare|seniorcustomerengineernamedcincinnatioh": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Customer Engineer, Named - Cincinnati, OH",
 "company": "Cloudflare",
@@ -24175,12 +24014,13 @@
 "site": "https://www.cloudflare.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "cloudflare|seniorcustomerengineernamedseattle": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Customer Engineer, Named - Seattle",
 "company": "Cloudflare",
@@ -24252,7 +24092,8 @@
 "site": "https://www.cloudflare.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "cloudflare|seniorcustomerengineerpresalesshanghai": {
 "first_seen": "2026-12-20",
@@ -24387,7 +24228,7 @@
 "cloudflare|seniorcustomerengineersaskatchewanmanitoba": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Customer Engineer - Saskatchewan / Manitoba",
 "company": "Cloudflare",
@@ -24451,12 +24292,13 @@
 "site": "https://www.cloudflare.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "cloudflare|seniorcustomerengineerstartupai": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Customer Engineer, Start Up AI",
 "company": "Cloudflare",
@@ -24527,12 +24369,13 @@
 "site": "https://www.cloudflare.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "cloudflare|seniorcustomerengineerstrategicseattlewa": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Customer Engineer, Strategic - Seattle, WA",
 "company": "Cloudflare",
@@ -24596,12 +24439,13 @@
 "site": "https://www.cloudflare.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "cloudflare|seniorpresalescustomerengineerbasedincanberra": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Presales Customer Engineer (based in Canberra)",
 "company": "Cloudflare",
@@ -24665,7 +24509,8 @@
 "site": "https://www.cloudflare.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "cloudflare|seniorsolutionsengineercloudflareonesasessebrazil": {
 "first_seen": "2026-12-20",
@@ -24736,7 +24581,7 @@
 "cloudflare|seniorspecialistsolutionsengineercloudflareonerussianorhebrewspeaking": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Specialist Solutions Engineer, Cloudflare One - Russian or Hebrew speaking",
 "company": "Cloudflare",
@@ -24804,7 +24649,8 @@
 "site": "https://www.cloudflare.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "datadog|enterprisesalesengineer": {
 "first_seen": "2026-12-20",
@@ -24935,7 +24781,7 @@
 "datadog|enterprisesalesengineerrockies": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Enterprise Sales Engineer - Rockies",
 "company": "Datadog",
@@ -24993,12 +24839,13 @@
 "site": "https://www.datadoghq.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "datadog|seniorsalesengineeraiaccounts": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Sales Engineer - AI Accounts",
 "company": "Datadog",
@@ -25057,12 +24904,13 @@
 "site": "https://www.datadoghq.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "datadog|seniorsalesengineerfed": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Sales Engineer - FED",
 "company": "Datadog",
@@ -25120,7 +24968,8 @@
 "site": "https://www.datadoghq.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "datadog|seniorsalesengineerkeyaccounts": {
 "first_seen": "2026-12-20",
@@ -25129,12 +24978,8 @@
 "job": {
 "title": "Senior Sales Engineer - Key Accounts",
 "company": "Datadog",
-"url": "https://careers.datadoghq.com/detail/7516279/?gh_jid=7516279",
+"url": "https://careers.datadoghq.com/detail/8443242/?gh_jid=8443242",
 "apply_links": [
-{
-"source": "Greenhouse",
-"url": "https://careers.datadoghq.com/detail/7516279/?gh_jid=7516279"
-},
 {
 "source": "Greenhouse",
 "url": "https://careers.datadoghq.com/detail/8443242/?gh_jid=8443242"
@@ -25143,8 +24988,8 @@
 "sources": [
 "Greenhouse"
 ],
-"location": "Arizona, USA, Remote; California, USA, Remote; Nevada, USA, Remote; Oregon, USA, Remote; Washington, USA, Remote",
-"posted": "2026-01-10",
+"location": "Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Tennessee, USA, Remote; Texas, USA, Remote; Wisconsin, USA, Remote",
+"posted": "2026-12-05",
 "score": 34,
 "breakdown": {
 "skills": 14,
@@ -25318,7 +25163,7 @@
 "datadog|seniorsalesengineermajorscentral": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Sales Engineer - Majors (Central)",
 "company": "Datadog",
@@ -25376,12 +25221,13 @@
 "site": "https://www.datadoghq.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "datadog|seniorsalesengineermajorseast": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Sales Engineer - Majors (East)",
 "company": "Datadog",
@@ -25439,12 +25285,13 @@
 "site": "https://www.datadoghq.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "datadog|seniorsalesengineermajorsuknordicsnetherlands": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Sales Engineer - Majors (UK/Nordics/Netherlands)",
 "company": "Datadog",
@@ -25502,12 +25349,13 @@
 "site": "https://www.datadoghq.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "twilio|onboardingoperationsspecialist1": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Onboarding Operations Specialist 1",
 "company": "Twilio",
@@ -25565,7 +25413,8 @@
 "site": "https://www.twilio.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "twilio|personalizedsupportengineer2": {
 "first_seen": "2026-12-20",
@@ -25639,25 +25488,25 @@
 "job": {
 "title": "Presales Architect",
 "company": "Twilio",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8485441",
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8405801",
 "apply_links": [
 {
 "source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8485441"
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8405801"
 },
 {
 "source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8405801"
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8485441"
 }
 ],
 "sources": [
 "Greenhouse"
 ],
-"location": "Remote - Brazil",
+"location": "Remote - Singapore",
 "posted": "2026-11-24",
 "score": 41,
 "breakdown": {
-"skills": 23,
+"skills": 22,
 "role": 12,
 "level": 6,
 "location": 0,
@@ -25665,27 +25514,22 @@
 },
 "family": "Possible fit",
 "matched": [
-"Azure",
+"Troubleshooting",
 "APIs",
-"Knowledge base",
-"Training/coaching",
-"Business analysis",
-"Microsoft stack",
-"Customer-facing",
-"English"
+"Enterprise clients",
+"SaaS",
+"Workflow automation",
+"Business analysis"
 ],
 "missing": [
-"AWS",
-"Google Cloud",
 "Python",
 "JavaScript",
-"Java",
-"Spanish"
+"Java"
 ],
 "salary": null,
 "location_info": {
 "mode": "remote",
-"region_restricted": "LATAM only",
+"region_restricted": "Singapore only",
 "apac_friendly": false,
 "home_city": false
 },
@@ -25696,7 +25540,8 @@
 "type_reason": "from the company list",
 "industry": [
 "Communications API",
-"SaaS"
+"SaaS",
+"Healthcare"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.twilio.com",
@@ -25707,7 +25552,7 @@
 "twilio|presalesengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Presales Engineer",
 "company": "Twilio",
@@ -25769,12 +25614,13 @@
 "site": "https://www.twilio.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "twilio|principalpresalesengineerproductspecialist": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Principal Presales Engineer, Product Specialist",
 "company": "Twilio",
@@ -25832,12 +25678,13 @@
 "site": "https://www.twilio.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "twilio|seniorsecurityengineerincidentresponse": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Security Engineer, Incident Response",
 "company": "Twilio",
@@ -25901,12 +25748,13 @@
 "site": "https://www.twilio.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "twilio|softwareengineerdevopsobservability": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Software Engineer (DevOps Observability)",
 "company": "Twilio",
@@ -25964,7 +25812,8 @@
 "site": "https://www.twilio.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "twilio|softwareengineerl2": {
 "first_seen": "2026-12-20",
@@ -26046,7 +25895,7 @@
 "twilio|solutionengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Solution Engineer",
 "company": "Twilio",
@@ -26097,7 +25946,8 @@
 "site": "https://www.twilio.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "twilio|stafftechnicalaccountmanager": {
 "first_seen": "2026-12-20",
@@ -26111,17 +25961,13 @@
 {
 "source": "Greenhouse",
 "url": "https://job-boards.greenhouse.io/twilio/jobs/8384556"
-},
-{
-"source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8350197"
 }
 ],
 "sources": [
 "Greenhouse"
 ],
 "location": "Remote - US",
-"posted": "2026-11-05",
+"posted": "2026-11-20",
 "score": 54,
 "breakdown": {
 "skills": 29,
@@ -26317,18 +26163,14 @@
 {
 "source": "Greenhouse",
 "url": "https://job-boards.greenhouse.io/twilio/jobs/8486142"
-},
-{
-"source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8028473"
 }
 ],
 "sources": [
 "Greenhouse"
 ],
 "location": "Remote - Japan",
-"posted": "2026-11-05",
-"score": 63,
+"posted": "2026-12-02",
+"score": 62,
 "breakdown": {
 "skills": 31,
 "role": 25,
@@ -26576,7 +26418,7 @@
 "okta|seniorsolutionsengineerokta": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Solutions Engineer, Okta",
 "company": "Okta",
@@ -26638,12 +26480,13 @@
 "site": "https://www.okta.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "airtable|customersuccessmanager": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Customer Success Manager",
 "company": "Airtable",
@@ -26696,7 +26539,8 @@
 "site": "https://www.airtable.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "dropbox|fdeaiplatformengineeringmanagercorpit": {
 "first_seen": "2026-12-20",
@@ -26705,11 +26549,11 @@
 "job": {
 "title": "FDE & AI Platform Engineering Manager, Corp IT",
 "company": "Dropbox",
-"url": "https://jobs.dropbox.com/listing/8328489?gh_jid=8328489",
+"url": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492",
 "apply_links": [
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8328489?gh_jid=8328489"
+"url": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492"
 },
 {
 "source": "Greenhouse",
@@ -26717,13 +26561,13 @@
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492"
+"url": "https://jobs.dropbox.com/listing/8328489?gh_jid=8328489"
 }
 ],
 "sources": [
 "Greenhouse"
 ],
-"location": "Remote - Mexico",
+"location": "Remote - Canada: Select locations",
 "posted": "2026-12-11",
 "score": 38,
 "breakdown": {
@@ -26751,7 +26595,7 @@
 "salary": null,
 "location_info": {
 "mode": "remote",
-"region_restricted": "LATAM only",
+"region_restricted": "Canada only",
 "apac_friendly": false,
 "home_city": false
 },
@@ -26976,7 +26820,7 @@
 "fin|directorsolutionsengineering": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Director, Solutions Engineering",
 "company": "Fin",
@@ -27037,7 +26881,8 @@
 "site": "https://fin.ai",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "fin|principalcustomersuccessmanager": {
 "first_seen": "2026-12-20",
@@ -27112,7 +26957,7 @@
 "fin|seniormanagersolutionsengineering": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Manager, Solutions Engineering",
 "company": "Fin",
@@ -27173,7 +27018,8 @@
 "site": "https://fin.ai",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "discord|qaautomationengineeroracleerp": {
 "first_seen": "2026-12-20",
@@ -27246,7 +27092,7 @@
 "stripe|integrationengineerchicago": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Integration Engineer (Chicago)",
 "company": "Stripe",
@@ -27297,12 +27143,13 @@
 "site": "https://stripe.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "stripe|partnersolutionsengineerecosystem": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Partner Solutions Engineer, Ecosystem",
 "company": "Stripe",
@@ -27360,12 +27207,13 @@
 "site": "https://stripe.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "stripe|programmanagerriskopsenablement": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Program Manager, Risk Ops Enablement",
 "company": "Stripe",
@@ -27416,12 +27264,13 @@
 "site": "https://stripe.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "stripe|riskoperationsanalyst": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Risk Operations Analyst",
 "company": "Stripe",
@@ -27475,12 +27324,13 @@
 "site": "https://stripe.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "stripe|specialistsolutionsarchitectdata": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Specialist Solutions Architect, Data",
 "company": "Stripe",
@@ -27535,7 +27385,8 @@
 "site": "https://stripe.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "stripe|staffoffensivesecurityengineerproactivethreat": {
 "first_seen": "2026-12-20",
@@ -27606,7 +27457,7 @@
 "stripe|technicalsolutionsengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Technical Solutions Engineer",
 "company": "Stripe",
@@ -27667,12 +27518,13 @@
 "site": "https://stripe.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "databricks|deploymentstrategist": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Deployment Strategist",
 "company": "Databricks",
@@ -27731,7 +27583,8 @@
 "site": "https://www.databricks.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "databricks|solutionsarchitectpresaleskansairegion": {
 "first_seen": "2026-12-20",
@@ -27799,7 +27652,7 @@
 "databricks|solutionsarchitectstrategichightech": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Solutions Architect - Strategic High Tech",
 "company": "Databricks",
@@ -27859,12 +27712,13 @@
 "site": "https://www.databricks.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "databricks|srsolutionsarchitectdigitalnativebusinessstrategicaccounts": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Sr. Solutions Architect - Digital Native Business (Strategic Accounts)",
 "company": "Databricks",
@@ -27923,12 +27777,13 @@
 "site": "https://www.databricks.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "databricks|srsolutionsarchitecttravelandhospitality": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Sr. Solutions Architect - Travel and Hospitality",
 "company": "Databricks",
@@ -27987,12 +27842,13 @@
 "site": "https://www.databricks.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "databricks|srsolutionsengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Sr. Solutions Engineer",
 "company": "Databricks",
@@ -28049,12 +27905,13 @@
 "site": "https://www.databricks.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "databricks|staffsecurityengineerenterprisesecurity": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Staff Security Engineer, Enterprise Security",
 "company": "Databricks",
@@ -28117,12 +27974,13 @@
 "site": "https://www.databricks.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "databricks|staffsecurityengineerincidentresponse": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Staff Security Engineer, Incident Response",
 "company": "Databricks",
@@ -28181,12 +28039,13 @@
 "site": "https://www.databricks.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "grafanalabs|managersolutionsengineeringnorben": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Manager, Solutions Engineering | NorBen | Remote",
 "company": "Grafana Labs",
@@ -28243,12 +28102,13 @@
 "site": "https://grafana.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "grafanalabs|managersolutionsengineeringwestcoast": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Manager, Solutions Engineering | West Coast | Remote",
 "company": "Grafana Labs",
@@ -28308,7 +28168,8 @@
 "site": "https://grafana.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "grafanalabs|seniorobservabilityarchitectnetherlands": {
 "first_seen": "2026-12-20",
@@ -28447,7 +28308,7 @@
 "grafanalabs|seniorproductmanagerappo11ycanada": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Product Manager, App o11y | Canada | Remote",
 "company": "Grafana Labs",
@@ -28505,12 +28366,13 @@
 "site": "https://grafana.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "grafanalabs|seniorproductmanagerappo11yireland": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Product Manager, App o11y | Ireland | Remote",
 "company": "Grafana Labs",
@@ -28568,12 +28430,13 @@
 "site": "https://grafana.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "grafanalabs|seniorproductmanagerappo11yspain": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Product Manager, App o11y | Spain | Remote",
 "company": "Grafana Labs",
@@ -28631,12 +28494,13 @@
 "site": "https://grafana.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "grafanalabs|seniorproductmanagerappo11ysweden": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Product Manager, App o11y | Sweden | Remote",
 "company": "Grafana Labs",
@@ -28694,12 +28558,13 @@
 "site": "https://grafana.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "grafanalabs|seniorproductmanagerappo11yuk": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Product Manager, App o11y | UK | Remote",
 "company": "Grafana Labs",
@@ -28757,12 +28622,13 @@
 "site": "https://grafana.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "grafanalabs|seniorproductmanagerappo11yus": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Product Manager, App o11y | US | Remote",
 "company": "Grafana Labs",
@@ -28820,12 +28686,13 @@
 "site": "https://grafana.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "grafanalabs|seniorsolutionsengineeracquisitioncentral": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Solutions Engineer, Acquisition | Central | Remote",
 "company": "Grafana Labs",
@@ -28886,12 +28753,13 @@
 "site": "https://grafana.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "grafanalabs|seniorsolutionsengineeracquisitioneastcoast": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Solutions Engineer, Acquisition | East Coast | Remote",
 "company": "Grafana Labs",
@@ -28952,12 +28820,13 @@
 "site": "https://grafana.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "grafanalabs|seniorsolutionsengineeracquisitionmidatlanticorsoutheast": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Solutions Engineer, Acquisition | Mid Atlantic or Southeast | Remote",
 "company": "Grafana Labs",
@@ -29018,7 +28887,8 @@
 "site": "https://grafana.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "grafanalabs|seniorsolutionsengineeracquisitionwestcoast": {
 "first_seen": "2026-12-20",
@@ -29089,7 +28959,7 @@
 "grafanalabs|seniorsolutionsengineersweden": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Solutions Engineer | Sweden | Remote",
 "company": "Grafana Labs",
@@ -29142,7 +29012,8 @@
 "site": "https://grafana.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "grafanalabs|seniorsolutionsengineeruk": {
 "first_seen": "2026-12-20",
@@ -29213,7 +29084,7 @@
 "grafanalabs|solutionsengineereastcoast": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Solutions Engineer | East Coast | Remote",
 "company": "Grafana Labs",
@@ -29273,12 +29144,13 @@
 "site": "https://grafana.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "grafanalabs|staffsoftwareengineerdatabasessreireland": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Staff Software Engineer - Databases SRE | Ireland | Remote",
 "company": "Grafana Labs",
@@ -29343,12 +29215,13 @@
 "site": "https://grafana.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "grafanalabs|staffsoftwareengineerdatabasessrespain": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Staff Software Engineer - Databases SRE | Spain | Remote",
 "company": "Grafana Labs",
@@ -29413,12 +29286,13 @@
 "site": "https://grafana.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "grafanalabs|staffsoftwareengineerdatabasessresweden": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Staff Software Engineer - Databases SRE | Sweden | Remote",
 "company": "Grafana Labs",
@@ -29483,12 +29357,13 @@
 "site": "https://grafana.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "grafanalabs|staffsoftwareengineerdatabasessreuk": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Staff Software Engineer - Databases SRE | UK | Remote",
 "company": "Grafana Labs",
@@ -29553,12 +29428,13 @@
 "site": "https://grafana.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "pagerduty|accountmanagerus": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Account Manager (US)",
 "company": "PagerDuty",
@@ -29612,12 +29488,13 @@
 "site": "https://www.pagerduty.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "pagerduty|channelaccountmanagereastrole": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Channel Account Manager, East role",
 "company": "PagerDuty",
@@ -29673,12 +29550,13 @@
 "site": "https://www.pagerduty.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "pagerduty|seniordirectorfieldenablement": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Director, Field Enablement",
 "company": "PagerDuty",
@@ -29734,12 +29612,13 @@
 "site": "https://www.pagerduty.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "pagerduty|seniorsolutionsconsultant": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Solutions Consultant",
 "company": "PagerDuty",
@@ -29798,12 +29677,13 @@
 "site": "https://www.pagerduty.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "toast|principalsoftwareengineerinternationalintegrations": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Principal Software Engineer, International Integrations",
 "company": "Toast",
@@ -29863,7 +29743,8 @@
 "site": "https://pos.toasttab.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "toast|seniorprincipalprincipalsoftwareengineer": {
 "first_seen": "2026-12-20",
@@ -29996,7 +29877,7 @@
 "toast|staffsoftwareengineerandroid": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Staff Software Engineer, Android",
 "company": "Toast",
@@ -30054,7 +29935,8 @@
 "site": "https://pos.toasttab.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "samsara|enterprisecoresalesengineerdach": {
 "first_seen": "2026-12-20",
@@ -30185,7 +30067,7 @@
 "samsara|enterprisecoresalesengineermidwest": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Enterprise Core Sales Engineer - Midwest",
 "company": "Samsara",
@@ -30242,12 +30124,13 @@
 "site": "https://www.samsara.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "samsara|enterprisecoresalesengineernortheast": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Enterprise Core Sales Engineer - Northeast",
 "company": "Samsara",
@@ -30304,12 +30187,13 @@
 "site": "https://www.samsara.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "samsara|enterprisecoresalesengineersoutheast": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Enterprise Core Sales Engineer - Southeast",
 "company": "Samsara",
@@ -30366,12 +30250,13 @@
 "site": "https://www.samsara.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "samsara|enterprisecoresalesengineertola": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Enterprise Core Sales Engineer - TOLA",
 "company": "Samsara",
@@ -30428,12 +30313,13 @@
 "site": "https://www.samsara.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "samsara|enterprisecoresalesengineerwest": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Enterprise Core Sales Engineer - West",
 "company": "Samsara",
@@ -30490,12 +30376,13 @@
 "site": "https://www.samsara.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "samsara|enterprisecustomersuccessmanagerpublicsector": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Enterprise Customer Success Manager - Public Sector",
 "company": "Samsara",
@@ -30548,12 +30435,13 @@
 "site": "https://www.samsara.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "samsara|enterpriseimplementationresidentconsultant": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Enterprise Implementation Resident Consultant",
 "company": "Samsara",
@@ -30608,7 +30496,8 @@
 "site": "https://www.samsara.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "samsara|enterprisesalesengineernortheast": {
 "first_seen": "2026-12-20",
@@ -30676,7 +30565,7 @@
 "samsara|enterprisesalesengineerpublicsectorwest": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Enterprise Sales Engineer - Public Sector - West",
 "company": "Samsara",
@@ -30733,7 +30622,8 @@
 "site": "https://www.samsara.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "samsara|enterprisesalesengineertola": {
 "first_seen": "2026-12-20",
@@ -30801,7 +30691,7 @@
 "samsara|enterprisesalesengineerussoutheast": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Enterprise Sales Engineer - US Southeast",
 "company": "Samsara",
@@ -30859,7 +30749,8 @@
 "site": "https://www.samsara.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "samsara|financebillingsupportspecialist": {
 "first_seen": "2026-12-20",
@@ -30938,22 +30829,14 @@
 {
 "source": "Greenhouse",
 "url": "https://www.samsara.com/company/careers/roles/8435457?gh_jid=8435457"
-},
-{
-"source": "Greenhouse",
-"url": "https://www.samsara.com/company/careers/roles/8236004?gh_jid=8236004"
-},
-{
-"source": "Greenhouse",
-"url": "https://www.samsara.com/company/careers/roles/8367418?gh_jid=8367418"
 }
 ],
 "sources": [
 "Greenhouse"
 ],
 "location": "Remote - CA; Remote - IL; Remote - Seattle; Remote - TX",
-"posted": "2026-10-08",
-"score": 51,
+"posted": "2026-12-04",
+"score": 46,
 "breakdown": {
 "skills": 19,
 "role": 19,
@@ -31064,7 +30947,7 @@
 "samsara|managerimplementationservicescanada": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Manager, Implementation Services, Canada",
 "company": "Samsara",
@@ -31118,12 +31001,13 @@
 "site": "https://www.samsara.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "samsara|peopleanalyticsaiengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "People Analytics AI Engineer",
 "company": "Samsara",
@@ -31187,7 +31071,8 @@
 "site": "https://www.samsara.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "samsara|regionalsalesdirectorassettagsproductspecialists": {
 "first_seen": "2026-12-20",
@@ -31371,7 +31256,7 @@
 "samsara|seniordataengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Data Engineer",
 "company": "Samsara",
@@ -31434,12 +31319,13 @@
 "site": "https://www.samsara.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "samsara|seniordataengineerii": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Data Engineer II",
 "company": "Samsara",
@@ -31503,12 +31389,13 @@
 "site": "https://www.samsara.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "samsara|seniorenterpriseimplementationconsultant": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Enterprise Implementation Consultant",
 "company": "Samsara",
@@ -31563,12 +31450,13 @@
 "site": "https://www.samsara.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "samsara|seniorsalesengineerdach": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Sales Engineer, DACH",
 "company": "Samsara",
@@ -31625,7 +31513,8 @@
 "site": "https://www.samsara.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "samsara|seniorsalesengineerenterpriseuki": {
 "first_seen": "2026-12-20",
@@ -31695,7 +31584,7 @@
 "samsara|seniorsalesengineerfrance": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Sales Engineer, France",
 "company": "Samsara",
@@ -31752,12 +31641,13 @@
 "site": "https://www.samsara.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "samsara|seniorsecurityengineerenterprisesecurity": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Security Engineer - Enterprise Security",
 "company": "Samsara",
@@ -31819,7 +31709,8 @@
 "site": "https://www.samsara.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "samsara|solutionsintegrationengineerii": {
 "first_seen": "2026-12-20",
@@ -31893,7 +31784,7 @@
 "samsara|solutionsintegrationengineeriii": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Solutions Integration Engineer III",
 "company": "Samsara",
@@ -31958,12 +31849,13 @@
 "site": "https://www.samsara.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "samsara|solutionsintegrationengineeriv": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Solutions Integration Engineer IV",
 "company": "Samsara",
@@ -32027,12 +31919,13 @@
 "site": "https://www.samsara.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "samsara|srbillingarconsultant": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Sr Billing/AR Consultant",
 "company": "Samsara",
@@ -32092,12 +31985,13 @@
 "site": "https://www.samsara.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "samsara|srcustomerexperiencespecialistfinance": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Sr Customer Experience Specialist - Finance",
 "company": "Samsara",
@@ -32157,12 +32051,13 @@
 "site": "https://www.samsara.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "samsara|srcustomersuccessstrategymanagernewproducts": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Sr. Customer Success Strategy Manager, New Products",
 "company": "Samsara",
@@ -32216,12 +32111,13 @@
 "site": "https://www.samsara.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "samsara|srfinanceprogrammanager": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Sr Finance Program Manager",
 "company": "Samsara",
@@ -32281,7 +32177,8 @@
 "site": "https://www.samsara.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "samsara|srmanagerenterprisecustomersuccessselect": {
 "first_seen": "2026-12-20",
@@ -32290,12 +32187,8 @@
 "job": {
 "title": "Sr. Manager, Enterprise Customer Success - Select",
 "company": "Samsara",
-"url": "https://www.samsara.com/company/careers/roles/7702368?gh_jid=7702368",
+"url": "https://www.samsara.com/company/careers/roles/8384752?gh_jid=8384752",
 "apply_links": [
-{
-"source": "Greenhouse",
-"url": "https://www.samsara.com/company/careers/roles/7702368?gh_jid=7702368"
-},
 {
 "source": "Greenhouse",
 "url": "https://www.samsara.com/company/careers/roles/8384752?gh_jid=8384752"
@@ -32305,7 +32198,7 @@
 "Greenhouse"
 ],
 "location": "Remote - AZ; Remote - FL; Remote - GA; Remote - PA; Remote - TX",
-"posted": "2026-03-12",
+"posted": "2026-12-15",
 "score": 34,
 "breakdown": {
 "skills": 14,
@@ -32409,7 +32302,7 @@
 "samsara|strategiccustomersuccessmanageruspublicsector": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Strategic Customer Success Manager - US Public Sector",
 "company": "Samsara",
@@ -32462,12 +32355,13 @@
 "site": "https://www.samsara.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "samsara|strategicimplementationconsultant": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Strategic Implementation Consultant",
 "company": "Samsara",
@@ -32522,12 +32416,13 @@
 "site": "https://www.samsara.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "samsara|technicalaccountmanager": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Technical Account Manager",
 "company": "Samsara",
@@ -32588,12 +32483,13 @@
 "site": "https://www.samsara.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "samsara|technicalaccountmanagermexico": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Technical Account Manager (Mexico)",
 "company": "Samsara",
@@ -32659,7 +32555,8 @@
 "site": "https://www.samsara.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "zscaler|benefitsanalystams": {
 "first_seen": "2026-12-20",
@@ -32800,7 +32697,7 @@
 "zscaler|managermdrthreathunting": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Manager, MDR & Threat Hunting",
 "company": "Zscaler",
@@ -32857,12 +32754,13 @@
 "site": "https://www.zscaler.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "zscaler|principalaisecurityspecialistbeneluxnordics": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Principal AI Security Specialist, BeNeLux & Nordics",
 "company": "Zscaler",
@@ -32918,12 +32816,13 @@
 "site": "https://www.zscaler.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "zscaler|principalproductspecialist": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Principal Product Specialist",
 "company": "Zscaler",
@@ -32981,12 +32880,13 @@
 "site": "https://www.zscaler.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "zscaler|principalproductspecialistwebsecurityssezerotrust": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Principal Product Specialist-Web Security / SSE / Zero Trust",
 "company": "Zscaler",
@@ -33041,12 +32941,13 @@
 "site": "https://www.zscaler.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "zscaler|principalsalesengineerfederal": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Principal Sales Engineer - Federal",
 "company": "Zscaler",
@@ -33103,7 +33004,8 @@
 "site": "https://www.zscaler.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "zscaler|principalsalesengineerfrance": {
 "first_seen": "2026-12-20",
@@ -33168,7 +33070,7 @@
 "zscaler|principalspecialistsalesengineerdatasecuritymajorseast": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Principal Specialist Sales Engineer, Data Security - Majors, East",
 "company": "Zscaler",
@@ -33227,7 +33129,8 @@
 "site": "https://www.zscaler.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "zscaler|principalspecialistsalesengineerzerotrustbranchsoutheastmajors": {
 "first_seen": "2026-12-20",
@@ -33356,7 +33259,7 @@
 "zscaler|principalthreatresearcher": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Principal Threat Researcher",
 "company": "Zscaler",
@@ -33421,12 +33324,13 @@
 "site": "https://www.zscaler.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "zscaler|renewalsaccountmanager": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Renewals Account Manager",
 "company": "Zscaler",
@@ -33479,7 +33383,8 @@
 "site": "https://www.zscaler.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "zscaler|retentiongrowthmanagerlatam": {
 "first_seen": "2026-12-20",
@@ -33548,7 +33453,7 @@
 "zscaler|salesengineeruk": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Sales Engineer - UK",
 "company": "Zscaler",
@@ -33606,12 +33511,13 @@
 "site": "https://www.zscaler.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "zscaler|seniordirectorsalesengineeringmajors": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Director, Sales Engineering - Majors",
 "company": "Zscaler",
@@ -33667,12 +33573,13 @@
 "site": "https://www.zscaler.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "zscaler|seniormanageramsdealdesk": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Manager, AMS Deal Desk",
 "company": "Zscaler",
@@ -33730,7 +33637,8 @@
 "site": "https://www.zscaler.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "zscaler|seniormanagersalesengineeringenterprisewest": {
 "first_seen": "2026-12-20",
@@ -33798,7 +33706,7 @@
 "zscaler|seniorprofessionalservicesconsultant": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Professional Services Consultant",
 "company": "Zscaler",
@@ -33854,12 +33762,13 @@
 "site": "https://www.zscaler.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "zscaler|seniorprofessionalservicesconsultantaisecurity": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Professional Services Consultant - AI Security",
 "company": "Zscaler",
@@ -33924,12 +33833,13 @@
 "site": "https://www.zscaler.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "zscaler|seniorprofessionalservicesconsultantdspm": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Professional Services Consultant -DSPM",
 "company": "Zscaler",
@@ -33993,7 +33903,8 @@
 "site": "https://www.zscaler.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "zscaler|seniorprofessionalservicesconsultantzerotrustbranchspecialist": {
 "first_seen": "2026-12-20",
@@ -34063,7 +33974,7 @@
 "zscaler|seniorsalesengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Sales Engineer",
 "company": "Zscaler",
@@ -34123,7 +34034,8 @@
 "site": "https://www.zscaler.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "zscaler|seniorsalesengineereasterncanada": {
 "first_seen": "2026-12-20",
@@ -34250,7 +34162,7 @@
 "zscaler|seniorsalesengineerenterpriseminnesota": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Sales Engineer, Enterprise - Minnesota",
 "company": "Zscaler",
@@ -34308,7 +34220,8 @@
 "site": "https://www.zscaler.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "zscaler|seniorsalesengineerenterprisemiohpa": {
 "first_seen": "2026-12-20",
@@ -34371,7 +34284,7 @@
 "zscaler|seniorsalesengineerfederalnsacia": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Sales Engineer - Federal (NSA & CIA)",
 "company": "Zscaler",
@@ -34431,12 +34344,13 @@
 "site": "https://www.zscaler.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "zscaler|seniorsalesengineeritaly": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Sales Engineer - Italy",
 "company": "Zscaler",
@@ -34496,12 +34410,13 @@
 "site": "https://www.zscaler.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "zscaler|seniorsalesengineermajorscentralchicago": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Sales Engineer, Majors - Central (Chicago)",
 "company": "Zscaler",
@@ -34559,12 +34474,13 @@
 "site": "https://www.zscaler.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "zscaler|seniorsalesengineermajorscolorado": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Sales Engineer, Majors - Colorado",
 "company": "Zscaler",
@@ -34622,12 +34538,13 @@
 "site": "https://www.zscaler.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "zscaler|seniorsalesengineermajorsnewengland": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Sales Engineer - Majors, New England",
 "company": "Zscaler",
@@ -34682,12 +34599,13 @@
 "site": "https://www.zscaler.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "zscaler|seniorsalesengineermajorsnycfinancials": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Sales Engineer - Majors, NYC Financials",
 "company": "Zscaler",
@@ -34742,12 +34660,13 @@
 "site": "https://www.zscaler.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "zscaler|seniorsalesengineerperth": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Sales Engineer - Perth",
 "company": "Zscaler",
@@ -34803,7 +34722,8 @@
 "site": "https://www.zscaler.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "zscaler|seniorsalesengineersledtexas": {
 "first_seen": "2026-12-20",
@@ -34872,16 +34792,8 @@
 "job": {
 "title": "Senior Sales Engineer - UK",
 "company": "Zscaler",
-"url": "https://job-boards.greenhouse.io/zscaler/jobs/5252809007",
+"url": "https://job-boards.greenhouse.io/zscaler/jobs/5233794007",
 "apply_links": [
-{
-"source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/zscaler/jobs/5252809007"
-},
-{
-"source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/zscaler/jobs/5235796007"
-},
 {
 "source": "Greenhouse",
 "url": "https://job-boards.greenhouse.io/zscaler/jobs/5233794007"
@@ -34891,7 +34803,7 @@
 "Greenhouse"
 ],
 "location": "Remote - UK",
-"posted": "2026-10-20",
+"posted": "2026-11-20",
 "score": 35,
 "breakdown": {
 "skills": 15,
@@ -34999,7 +34911,7 @@
 "zscaler|seniorstaffsecurityresearcher": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Staff Security Researcher",
 "company": "Zscaler",
@@ -35067,12 +34979,13 @@
 "site": "https://www.zscaler.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "zscaler|seniortechnicalenablementengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Technical Enablement Engineer",
 "company": "Zscaler",
@@ -35128,12 +35041,13 @@
 "site": "https://www.zscaler.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "zscaler|seniortechnicalsupportengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Technical Support Engineer",
 "company": "Zscaler",
@@ -35196,7 +35110,8 @@
 "site": "https://www.zscaler.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "zscaler|seniortechnicalwriter": {
 "first_seen": "2026-12-20",
@@ -35333,7 +35248,7 @@
 "zscaler|staffsoftwaredevelopmentengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Staff Software Development Engineer",
 "company": "Zscaler",
@@ -35392,12 +35307,13 @@
 "site": "https://www.zscaler.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "zscaler|staffsoftwaredevelopmentengineerjavagodistributedsystems": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Staff Software Development Engineer - Java/Go + Distributed Systems",
 "company": "Zscaler",
@@ -35463,12 +35379,13 @@
 "site": "https://www.zscaler.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "zscaler|staffthreatresearcher": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Staff Threat Researcher",
 "company": "Zscaler",
@@ -35533,7 +35450,8 @@
 "site": "https://www.zscaler.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "smartsheet|directorglobalcustomersupport": {
 "first_seen": "2026-12-20",
@@ -35599,7 +35517,7 @@
 "smartsheet|directorrevenueenablementtechnicalskillsenablement": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Director, Revenue Enablement - Technical Skills Enablement (Remote Eligible)",
 "company": "Smartsheet",
@@ -35652,7 +35570,8 @@
 "site": "https://www.smartsheet.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "smartsheet|softwareengineeriiaiexperience": {
 "first_seen": "2026-12-20",
@@ -35863,7 +35782,7 @@
 "binance|webapptestengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Web/App Test Engineer",
 "company": "Binance",
@@ -35922,12 +35841,13 @@
 "site": "https://www.binance.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|aiconsultantpharmacovigilancesafetysystemsimplementation": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "AI Consultant - Pharmacovigilance/Safety Systems Implementation",
 "company": "Veeva Systems",
@@ -35989,12 +35909,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|associatetechnicalconsultantentrylevelconsulting": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Associate Technical Consultant - Entry-Level Consulting",
 "company": "Veeva Systems",
@@ -36066,12 +35987,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|consultantlifescienceseventsmanagementsoftwareimplementation": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Consultant - Life Sciences Events Management Software Implementation",
 "company": "Veeva Systems",
@@ -36140,12 +36062,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|consultantpharmacovigilancesafetysystemsimplementation": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Consultant - Pharmacovigilance/Safety Systems Implementation (Remote)",
 "company": "Veeva Systems",
@@ -36206,12 +36129,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|consultantpostimplementation": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Consultant - Post-Implementation (Remote)",
 "company": "Veeva Systems",
@@ -36280,12 +36204,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|consultantsoftwareimplementation": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Consultant - Software Implementation (Remote)",
 "company": "Veeva Systems",
@@ -36354,12 +36279,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|consultantveevarimprofessionalservices": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Consultant - Veeva RIM Professional Services",
 "company": "Veeva Systems",
@@ -36411,12 +36337,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|customersuccessmanagerquality": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Customer Success Manager - Quality",
 "company": "Veeva Systems",
@@ -36485,12 +36412,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|datamigrationconsultant": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Data Migration Consultant",
 "company": "Veeva Systems",
@@ -36566,12 +36494,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|implementationconsultantcommercial": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Implementation Consultant - Commercial (Remote or Onsite)",
 "company": "Veeva Systems",
@@ -36642,12 +36571,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|implementationprojectmanagerostro": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Implementation Project Manager - Ostro",
 "company": "Veeva Systems",
@@ -36708,12 +36638,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|itconsultantsolutionsarchitectveevapromomats": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "IT Consultant - Solutions Architect - Veeva Promomats (Remote)",
 "company": "Veeva Systems",
@@ -36774,12 +36705,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|itconsultantsystemanalystveevapromomats": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "IT Consultant - System Analyst - Veeva Promomats (Remote)",
 "company": "Veeva Systems",
@@ -36839,12 +36771,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|itleadconsultantservicedeliveryleadcloudcrm": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "IT Lead Consultant / Service Delivery Lead - Cloud CRM (Remote)",
 "company": "Veeva Systems",
@@ -36899,12 +36832,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|leadconsultantprojectmanagerqualitycloud": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Lead Consultant / Project Manager - Quality Cloud",
 "company": "Veeva Systems",
@@ -36962,12 +36896,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|leadconsultantprogramlead": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Lead Consultant/Program Lead (Remote)",
 "company": "Veeva Systems",
@@ -37026,12 +36961,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|migrationconsultant": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Migration Consultant",
 "company": "Veeva Systems",
@@ -37098,12 +37034,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|postimplementationconsultantmasterdatamanagementplatform": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Post-Implementation Consultant - Master Data Management Platform",
 "company": "Veeva Systems",
@@ -37171,12 +37108,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|postimplementationconsultantsalesterritorysoftware": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Post-Implementation Consultant - Sales Territory Software (Remote)",
 "company": "Veeva Systems",
@@ -37245,12 +37183,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|practicemanagerimplementationservices": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Practice Manager - Implementation Services",
 "company": "Veeva Systems",
@@ -37317,12 +37256,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|productmanagervaultcrmsuite": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Product Manager - Vault CRM Suite",
 "company": "Veeva Systems",
@@ -37404,12 +37344,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|productsupportengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Product Support Engineer",
 "company": "Veeva Systems",
@@ -37486,12 +37427,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|qaengineerostro": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "QA Engineer - Ostro",
 "company": "Veeva Systems",
@@ -37563,7 +37505,8 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|qaengineerformobile": {
 "first_seen": "2026-12-20",
@@ -37577,21 +37520,13 @@
 {
 "source": "Lever",
 "url": "https://jobs.lever.co/veeva/1d0dc58c-05db-43df-aac1-72d32f85d2fc"
-},
-{
-"source": "Lever",
-"url": "https://jobs.lever.co/veeva/4d708ace-365e-4125-9958-894bce6a29dc"
-},
-{
-"source": "Lever",
-"url": "https://jobs.lever.co/veeva/bf971e5d-6cb9-456e-911b-8010c7f7673c"
 }
 ],
 "sources": [
 "Lever"
 ],
 "location": "Portugal - Lisbon",
-"posted": "2026-02-21",
+"posted": "2026-11-26",
 "score": 34,
 "breakdown": {
 "skills": 16,
@@ -37636,7 +37571,7 @@
 "veevasystems|seniorconsultantclinicaldataprogramming": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Consultant - Clinical Data Programming",
 "company": "Veeva Systems",
@@ -37714,12 +37649,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|seniorconsultantlifescienceseventsmanagementsoftwareimplementation": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Consultant - Life Sciences Events Management Software Implementation",
 "company": "Veeva Systems",
@@ -37789,12 +37725,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|seniorconsultantmigrationarchitect": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Consultant - Migration Architect",
 "company": "Veeva Systems",
@@ -37863,12 +37800,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|seniorconsultantpharmacovigilancesafetysystemsimplementation": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Consultant - Pharmacovigilance/Safety Systems Implementation (Remote)",
 "company": "Veeva Systems",
@@ -37929,12 +37867,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|seniorconsultantsoftwareimplementation": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Consultant - Software Implementation (Remote)",
 "company": "Veeva Systems",
@@ -38004,7 +37943,8 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|seniorconsultantveevasafetyprofessionalservices": {
 "first_seen": "2026-12-20",
@@ -38067,7 +38007,7 @@
 "veevasystems|seniordatamigrationconsultant": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Data Migration Consultant",
 "company": "Veeva Systems",
@@ -38137,12 +38077,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|seniorimplementationconsultantpharmacovigilancereporting": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Implementation Consultant - Pharmacovigilance Reporting (Remote)",
 "company": "Veeva Systems",
@@ -38203,12 +38144,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|seniorimplementationconsultantpharmacovigilancesafetysystems": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Implementation Consultant – Pharmacovigilance / Safety Systems (Remote)",
 "company": "Veeva Systems",
@@ -38272,12 +38214,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|seniormigrationconsultantclinicaldataprogramming": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Migration Consultant - Clinical Data Programming",
 "company": "Veeva Systems",
@@ -38356,12 +38299,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|seniormigrationconsultantrd": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Migration Consultant - R&D (Remote)",
 "company": "Veeva Systems",
@@ -38435,12 +38379,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|seniorproductmanagervaultcrmsuite": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Product Manager - Vault CRM Suite",
 "company": "Veeva Systems",
@@ -38515,12 +38460,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|seniorprogrammanagermedicalcontentostro": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Program Manager - Medical Content - Ostro",
 "company": "Veeva Systems",
@@ -38583,12 +38529,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|seniorprojectmanagerostroimplementation": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Project Manager - Ostro Implementation",
 "company": "Veeva Systems",
@@ -38648,12 +38595,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|seniorqaengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior QA Engineer",
 "company": "Veeva Systems",
@@ -38724,12 +38672,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|seniorqualityengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Quality Engineer",
 "company": "Veeva Systems",
@@ -38807,12 +38756,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|seniorsoftwareengineersre": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Software Engineer - SRE",
 "company": "Veeva Systems",
@@ -38884,7 +38834,8 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|seniortechnicalconsultantfrontenddevelopment": {
 "first_seen": "2026-12-20",
@@ -38893,12 +38844,8 @@
 "job": {
 "title": "Senior Technical Consultant - Front-end Development",
 "company": "Veeva Systems",
-"url": "https://jobs.lever.co/veeva/2d9b1ed8-ce47-451b-86a1-c0ff974833ba",
+"url": "https://jobs.lever.co/veeva/3bb62c90-0494-40fc-b5d6-38555d309eaa",
 "apply_links": [
-{
-"source": "Lever",
-"url": "https://jobs.lever.co/veeva/2d9b1ed8-ce47-451b-86a1-c0ff974833ba"
-},
 {
 "source": "Lever",
 "url": "https://jobs.lever.co/veeva/3bb62c90-0494-40fc-b5d6-38555d309eaa"
@@ -38911,8 +38858,8 @@
 "sources": [
 "Lever"
 ],
-"location": "Massachusetts - Boston",
-"posted": "2026-01-27",
+"location": "New Jersey - Princeton",
+"posted": "2026-12-02",
 "score": 46,
 "breakdown": {
 "skills": 19,
@@ -38968,7 +38915,7 @@
 "veevasystems|seniortechnicalconsultantqualitysystems": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Technical Consultant - Quality Systems",
 "company": "Veeva Systems",
@@ -39027,12 +38974,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|seniortechnicalconsultantrdcloudsolutions": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Technical Consultant - R&D Cloud Solutions",
 "company": "Veeva Systems",
@@ -39092,12 +39040,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|technicalconsultantqualitysystems": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Technical Consultant - Quality Systems",
 "company": "Veeva Systems",
@@ -39156,12 +39105,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|technicalconsultantrdcloudsolutionshungaryremote": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Technical Consultant - R&D Cloud Solutions (Hungary - Remote)",
 "company": "Veeva Systems",
@@ -39217,12 +39167,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|technicalconsultantrdcloudsolutionspolandremote": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Technical Consultant - R&D Cloud Solutions (Poland - Remote)",
 "company": "Veeva Systems",
@@ -39278,12 +39229,13 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|technicalconsultantrtsm": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Technical Consultant - RTSM (Remote)",
 "company": "Veeva Systems",
@@ -39358,7 +39310,8 @@
 "site": "https://www.veeva.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "veevasystems|technicalsupportmanagerclinicalresearchsites": {
 "first_seen": "2026-12-20",
@@ -39436,7 +39389,7 @@
 "notion|forwarddeployedengineergtmamer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Forward Deployed Engineer, GTM, AMER",
 "company": "Notion",
@@ -39498,7 +39451,8 @@
 "site": "https://www.notion.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "notion|solutionsconsultantmanagercommercialsalesleadership": {
 "first_seen": "2026-12-20",
@@ -39562,7 +39516,7 @@
 "notion|commercialsolutionsconsultant": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Commercial Solutions Consultant",
 "company": "Notion",
@@ -39618,12 +39572,13 @@
 "site": "https://www.notion.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "notion|solutionsconsultantmanagerenterprisesalesleadership": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Solutions Consultant Manager, Enterprise (Sales Leadership)",
 "company": "Notion",
@@ -39677,12 +39632,13 @@
 "site": "https://www.notion.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "notion|enterprisetechnicalsupportengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Enterprise Technical Support Engineer",
 "company": "Notion",
@@ -39748,12 +39704,13 @@
 "site": "https://www.notion.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "notion|productsupportspecialist": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Product Support Specialist",
 "company": "Notion",
@@ -39813,12 +39770,13 @@
 "site": "https://www.notion.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "notion|enterprisesolutionsconsultantatlantaga": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Enterprise Solutions Consultant (Atlanta, GA)",
 "company": "Notion",
@@ -39871,12 +39829,13 @@
 "site": "https://www.notion.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "notion|enterprisesolutionsconsultant": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Enterprise Solutions Consultant",
 "company": "Notion",
@@ -39933,12 +39892,13 @@
 "site": "https://www.notion.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "notion|enterpriseoutcomesarchitectcustomersuccess": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Enterprise Outcomes Architect (Customer Success)",
 "company": "Notion",
@@ -39991,12 +39951,13 @@
 "site": "https://www.notion.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "notion|midmarketoutcomesarchitectcustomersuccess": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Mid-Market Outcomes Architect (Customer Success)",
 "company": "Notion",
@@ -40049,12 +40010,13 @@
 "site": "https://www.notion.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "notion|midmarketsolutionsconsultant": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Mid-Market Solutions Consultant",
 "company": "Notion",
@@ -40114,12 +40076,13 @@
 "site": "https://www.notion.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "notion|enablementprogrammanagerjapanandkorea": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Enablement Program Manager, Japan and Korea",
 "company": "Notion",
@@ -40176,12 +40139,13 @@
 "site": "https://www.notion.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "notion|solutionsconsultantmanagermidmarketsalesleadership": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Solutions Consultant Manager, Mid-Market (Sales Leadership)",
 "company": "Notion",
@@ -40235,7 +40199,8 @@
 "site": "https://www.notion.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "notion|enterprisetechnicalsupportspecialist": {
 "first_seen": "2026-12-20",
@@ -40310,7 +40275,7 @@
 "notion|forwarddeployedarchitect": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Forward Deployed Architect",
 "company": "Notion",
@@ -40369,12 +40334,13 @@
 "site": "https://www.notion.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "notion|globaldemoengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Global Demo Engineer",
 "company": "Notion",
@@ -40435,12 +40401,13 @@
 "site": "https://www.notion.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "notion|solutionsconsultantmanager": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Solutions Consultant Manager",
 "company": "Notion",
@@ -40491,12 +40458,13 @@
 "site": "https://www.notion.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "notion|cxsystemsautomationlead": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "CX Systems & Automation Lead",
 "company": "Notion",
@@ -40557,7 +40525,8 @@
 "site": "https://www.notion.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "notion|solutionsconsultantenterprisefrance": {
 "first_seen": "2026-12-20",
@@ -40862,7 +40831,7 @@
 "linear|productsupportspecialistpacificmountaintime": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Product Support Specialist, Pacific/Mountain Time",
 "company": "Linear",
@@ -40926,12 +40895,13 @@
 "site": "https://linear.app",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "linear|productsupportspecialist": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Product Support Specialist, APAC",
 "company": "Linear",
@@ -40992,21 +40962,18 @@
 "site": "https://linear.app",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "linear|solutionsengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
 "status": "open",
 "job": {
-"title": "Solutions Engineer, APAC",
+"title": "Solutions Engineer",
 "company": "Linear",
-"url": "https://jobs.ashbyhq.com/linear/d8890a6d-ce76-4c3d-aacc-34c1ed150d91",
+"url": "https://jobs.ashbyhq.com/linear/a8041e0e-350e-47d0-9190-454089216fb8",
 "apply_links": [
-{
-"source": "Ashby",
-"url": "https://jobs.ashbyhq.com/linear/d8890a6d-ce76-4c3d-aacc-34c1ed150d91"
-},
 {
 "source": "Ashby",
 "url": "https://jobs.ashbyhq.com/linear/a8041e0e-350e-47d0-9190-454089216fb8"
@@ -41015,8 +40982,8 @@
 "sources": [
 "Ashby"
 ],
-"location": "Singapore, Australia",
-"posted": "2026-10-21",
+"location": "North America",
+"posted": "2026-12-16",
 "score": 58,
 "breakdown": {
 "skills": 33,
@@ -41045,7 +41012,7 @@
 "salary": null,
 "location_info": {
 "mode": "remote",
-"region_restricted": "Australia/NZ only",
+"region_restricted": "US only",
 "apac_friendly": false,
 "home_city": false
 },
@@ -41056,7 +41023,8 @@
 "type_reason": "from the company list",
 "industry": [
 "Developer tools",
-"SaaS"
+"SaaS",
+"Fintech"
 ],
 "hq": "San Francisco, USA (remote-first)",
 "site": "https://linear.app",
@@ -41067,7 +41035,7 @@
 "linear|customersuccessmanager": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Customer Success Manager, APAC",
 "company": "Linear",
@@ -41121,7 +41089,8 @@
 "site": "https://linear.app",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "linear|salesenablement": {
 "first_seen": "2026-12-20",
@@ -41184,7 +41153,7 @@
 "ramp|customerexperienceassociatenewgrad": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Customer Experience Associate | New Grad",
 "company": "Ramp",
@@ -41250,12 +41219,13 @@
 "site": "https://ramp.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "ramp|solutionsconsultantenterprise": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Solutions Consultant | Enterprise",
 "company": "Ramp",
@@ -41324,12 +41294,13 @@
 "site": "https://ramp.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "ramp|customerexperienceassociateeveningshift": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Customer Experience Associate (Evening Shift)",
 "company": "Ramp",
@@ -41395,12 +41366,13 @@
 "site": "https://ramp.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "ramp|accountmanagerstrategic": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Account Manager | Strategic",
 "company": "Ramp",
@@ -41462,7 +41434,8 @@
 "site": "https://ramp.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "ramp|solutionsconsultantcommercial": {
 "first_seen": "2026-12-20",
@@ -41670,7 +41643,7 @@
 "ramp|accountmanagerenterprise": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Account Manager | Enterprise",
 "company": "Ramp",
@@ -41732,12 +41705,13 @@
 "site": "https://ramp.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "ramp|solutionsconsultantpostsalesmidmarket": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Solutions Consultant, Post Sales | Mid-Market",
 "company": "Ramp",
@@ -41802,12 +41776,13 @@
 "site": "https://ramp.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "ramp|solutionsconsultantpostsalescommercial": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Solutions Consultant, Post Sales | Commercial",
 "company": "Ramp",
@@ -41872,12 +41847,13 @@
 "site": "https://ramp.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "ramp|solutionsconsultantpostsalesenterprise": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Solutions Consultant, Post Sales | Enterprise",
 "company": "Ramp",
@@ -41943,12 +41919,13 @@
 "site": "https://ramp.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "ramp|customerexperienceassociate": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Customer Experience Associate",
 "company": "Ramp",
@@ -42014,7 +41991,8 @@
 "site": "https://ramp.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "ramp|solutionsconsultantstack": {
 "first_seen": "2026-12-20",
@@ -42086,7 +42064,7 @@
 "ramp|productoperationsprocurement": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Product Operations | Procurement",
 "company": "Ramp",
@@ -42150,7 +42128,8 @@
 "site": "https://ramp.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "ramp|solutionsconsultantpostsalesstrategic": {
 "first_seen": "2026-12-20",
@@ -42226,7 +42205,7 @@
 "ramp|customersuccessmanagermidmarket": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Customer Success Manager | Mid-Market",
 "company": "Ramp",
@@ -42285,12 +42264,13 @@
 "site": "https://ramp.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "ramp|customersuccessmanagerenterprise": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Customer Success Manager | Enterprise",
 "company": "Ramp",
@@ -42351,12 +42331,13 @@
 "site": "https://ramp.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "ramp|customersuccessmanagerstrategic": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Customer Success Manager | Strategic",
 "company": "Ramp",
@@ -42419,7 +42400,8 @@
 "site": "https://ramp.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "ramp|seniorpartneraccountmanagerembedded": {
 "first_seen": "2026-12-20",
@@ -42905,7 +42887,7 @@
 "supabase|supportengineeremea": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Support Engineer (EMEA)",
 "company": "Supabase",
@@ -42961,12 +42943,13 @@
 "site": "https://supabase.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "supabase|supportengineeramer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Support Engineer (AMER)",
 "company": "Supabase",
@@ -43022,12 +43005,13 @@
 "site": "https://supabase.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "supabase|supportengineerapac": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Support Engineer (APAC)",
 "company": "Supabase",
@@ -43083,12 +43067,13 @@
 "site": "https://supabase.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "supabase|supportengineerapacweekends": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Support Engineer (APAC - Weekends)",
 "company": "Supabase",
@@ -43143,12 +43128,13 @@
 "site": "https://supabase.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "supabase|supportengineeramerweekends": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Support Engineer (AMER - Weekends)",
 "company": "Supabase",
@@ -43203,12 +43189,13 @@
 "site": "https://supabase.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "supabase|supportengineeremeaweekends": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Support Engineer (EMEA - Weekends)",
 "company": "Supabase",
@@ -43263,7 +43250,8 @@
 "site": "https://supabase.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "supabase|multigresdeploymentengineer": {
 "first_seen": "2026-12-20",
@@ -43328,7 +43316,7 @@
 "supabase|technicalaccountmanagerapj": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Technical Account Manager (APJ)",
 "company": "Supabase",
@@ -43379,12 +43367,13 @@
 "site": "https://supabase.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "supabase|databasesupportengineeramer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Database Support Engineer (AMER)",
 "company": "Supabase",
@@ -43442,12 +43431,13 @@
 "site": "https://supabase.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "supabase|databasesupportengineeremea": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Database Support Engineer (EMEA)",
 "company": "Supabase",
@@ -43505,12 +43495,13 @@
 "site": "https://supabase.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "supabase|databasesupportengineerapac": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Database Support Engineer (APAC)",
 "company": "Supabase",
@@ -43568,12 +43559,13 @@
 "site": "https://supabase.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "supabase|partnersolutionsengineeraibuilder": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Partner Solutions Engineer, AI Builder",
 "company": "Supabase",
@@ -43627,12 +43619,13 @@
 "site": "https://supabase.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "supabase|databasesupportengineerjapanesespeaking": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Database Support Engineer (Japanese Speaking)",
 "company": "Supabase",
@@ -43691,12 +43684,13 @@
 "site": "https://supabase.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "supabase|billingsupportspecialist": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Billing Support Specialist",
 "company": "Supabase",
@@ -43750,7 +43744,8 @@
 "site": "https://supabase.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "supabase|commercialcounsel": {
 "first_seen": "2026-12-20",
@@ -44072,7 +44067,7 @@
 "1password|salesengineerfrenchsmb": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Sales Engineer (French) SMB",
 "company": "1Password",
@@ -44137,12 +44132,13 @@
 "site": "https://1password.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "1password|senioritengineeridentityandaccessmanagement": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior IT Engineer, Identity and Access Management",
 "company": "1Password",
@@ -44201,12 +44197,13 @@
 "site": "https://1password.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "1password|staffitengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Staff IT Engineer",
 "company": "1Password",
@@ -44264,12 +44261,13 @@
 "site": "https://1password.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "1password|staffsecurityengineersecurityincidentresponse": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Staff Security Engineer, Security Incident Response",
 "company": "1Password",
@@ -44324,12 +44322,13 @@
 "site": "https://1password.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "1password|seniorsalesengineerenterprisewest": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Sales Engineer - Enterprise (West)",
 "company": "1Password",
@@ -44384,12 +44383,13 @@
 "site": "https://1password.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "1password|seniorstaffcloudplatformengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Staff Cloud Platform Engineer",
 "company": "1Password",
@@ -44449,7 +44449,8 @@
 "site": "https://1password.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "1password|seniordevelopercustomerfacingrdapono": {
 "first_seen": "2026-12-20",
@@ -44520,7 +44521,7 @@
 "1password|seniorsalesengineercommercialenterprisesydneyaus": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Sales Engineer, Commercial/Enterprise-Sydney, AUS",
 "company": "1Password",
@@ -44575,12 +44576,13 @@
 "site": "https://1password.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "1password|securityengineergrc": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Security Engineer, GRC",
 "company": "1Password",
@@ -44637,12 +44639,13 @@
 "site": "https://1password.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "1password|seniorchannelaccountmanager": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Channel Account Manager",
 "company": "1Password",
@@ -44694,12 +44697,13 @@
 "site": "https://1password.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "1password|seniordirectorofimplementation": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Director of Implementation",
 "company": "1Password",
@@ -44752,7 +44756,8 @@
 "site": "https://1password.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "1password|itsupportengineer": {
 "first_seen": "2026-12-20",
@@ -44889,7 +44894,7 @@
 "airwallex|seniortechnicalaccountmanagermerchantservices": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Technical Account Manager, Merchant Services",
 "company": "Airwallex",
@@ -44950,12 +44955,13 @@
 "site": "https://www.airwallex.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "airwallex|solutionsarchitectpaymentspresales": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Solutions Architect- Payments (pre-sales)",
 "company": "Airwallex",
@@ -45013,12 +45019,13 @@
 "site": "https://www.airwallex.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "airwallex|directorsolutionsengineeringemea": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Director, Solutions Engineering EMEA",
 "company": "Airwallex",
@@ -45071,12 +45078,13 @@
 "site": "https://www.airwallex.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "airwallex|staffcorporatesecurityengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Staff Corporate Security Engineer",
 "company": "Airwallex",
@@ -45145,12 +45153,13 @@
 "site": "https://www.airwallex.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "airwallex|seniortechnicalaccountmanager": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Technical Account Manager",
 "company": "Airwallex",
@@ -45211,12 +45220,13 @@
 "site": "https://www.airwallex.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "airwallex|implementationmanagerspenderp": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Implementation Manager, Spend/ERP",
 "company": "Airwallex",
@@ -45273,12 +45283,13 @@
 "site": "https://www.airwallex.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "airwallex|implementationmanagerembeddedfinance": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Implementation Manager, Embedded Finance",
 "company": "Airwallex",
@@ -45332,12 +45343,13 @@
 "site": "https://www.airwallex.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "airwallex|senioritengineercorporateplatforms": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior IT Engineer, Corporate Platforms",
 "company": "Airwallex",
@@ -45400,12 +45412,13 @@
 "site": "https://www.airwallex.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "airwallex|corporatesecurityengineerii": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Corporate Security Engineer II",
 "company": "Airwallex",
@@ -45474,12 +45487,13 @@
 "site": "https://www.airwallex.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "airwallex|seniorsolutionsengineerspenderp": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Solutions Engineer, Spend/ERP",
 "company": "Airwallex",
@@ -45536,12 +45550,13 @@
 "site": "https://www.airwallex.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "airwallex|accountmanagersmegrowth": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Account Manager, SME & Growth",
 "company": "Airwallex",
@@ -45603,7 +45618,8 @@
 "site": "https://www.airwallex.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "airwallex|accountmanagersmegrowthau": {
 "first_seen": "2026-12-20",
@@ -45670,7 +45686,7 @@
 "airwallex|solutionsarchitectsolutionsengineerpayments": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Solutions Architect / Solutions Engineer, Payments",
 "company": "Airwallex",
@@ -45733,12 +45749,13 @@
 "site": "https://www.airwallex.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "airwallex|solutionsengineerembeddedfinance": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Solutions Engineer , Embedded Finance",
 "company": "Airwallex",
@@ -45794,12 +45811,13 @@
 "site": "https://www.airwallex.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "replit|supportengineerifcweekendshift": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Support Engineer I (FC, Weekend Shift)",
 "company": "Replit",
@@ -45861,12 +45879,13 @@
 "site": "https://replit.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "replit|engineeringmanagersitereliabilityengineering": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Engineering Manager, Site Reliability Engineering",
 "company": "Replit",
@@ -45928,12 +45947,13 @@
 "site": "https://replit.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "replit|securityengineerincidentresponse": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Security Engineer - Incident Response",
 "company": "Replit",
@@ -46006,7 +46026,8 @@
 "site": "https://replit.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "replit|premiumsupportengineerjapan": {
 "first_seen": "2026-12-20",
@@ -46078,7 +46099,7 @@
 "openai|seniorsupportengineersingapore": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Support Engineer - Singapore",
 "company": "OpenAI",
@@ -46137,12 +46158,13 @@
 "site": "https://openai.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "openai|enablementleadgovernment": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Enablement Lead, Government",
 "company": "OpenAI",
@@ -46208,12 +46230,13 @@
 "site": "https://openai.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "openai|customersuccessmanageradssolutionsnewyorkcity": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Customer Success Manager, Ads Solutions (New York City)",
 "company": "OpenAI",
@@ -46271,12 +46294,13 @@
 "site": "https://openai.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "openai|aisupportengineersingaporekoreanspeaking": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "AI Support Engineer - Singapore (Korean Speaking)",
 "company": "OpenAI",
@@ -46335,12 +46359,13 @@
 "site": "https://openai.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "openai|aisupportengineersingapore": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "AI Support Engineer - Singapore",
 "company": "OpenAI",
@@ -46398,12 +46423,13 @@
 "site": "https://openai.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "openai|aisupportengineertokyo": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "AI Support Engineer - Tokyo",
 "company": "OpenAI",
@@ -46462,12 +46488,13 @@
 "site": "https://openai.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "openai|earlyaccessdeploymentengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Early Access Deployment Engineer",
 "company": "OpenAI",
@@ -46529,12 +46556,13 @@
 "site": "https://openai.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "openai|strategicsourcingleadprofessionalserviceshumandata": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Strategic Sourcing Lead, Professional Services – Human Data",
 "company": "OpenAI",
@@ -46595,7 +46623,8 @@
 "site": "https://openai.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "openai|technicalsystemsprogrammanagersupport": {
 "first_seen": "2026-12-20",
@@ -46667,7 +46696,7 @@
 "openai|supportdeliveryleadtoronto": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Support Delivery Lead - Toronto",
 "company": "OpenAI",
@@ -46728,12 +46757,13 @@
 "site": "https://openai.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "openai|financialsystemsengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Financial Systems Engineer",
 "company": "OpenAI",
@@ -46799,12 +46829,13 @@
 "site": "https://openai.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "openai|networkengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Network Engineer",
 "company": "OpenAI",
@@ -46874,12 +46905,13 @@
 "site": "https://openai.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "openai|operationsanalystusersafetyriskoperations": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Operations Analyst, User Safety & Risk Operations",
 "company": "OpenAI",
@@ -46942,12 +46974,13 @@
 "site": "https://openai.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "openai|privacyoperationsanalyst": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Privacy Operations Analyst",
 "company": "OpenAI",
@@ -47001,12 +47034,13 @@
 "site": "https://openai.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "openai|customersuccessmanageradssolutionssanfrancisco": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Customer Success Manager, Ads Solutions (San Francisco)",
 "company": "OpenAI",
@@ -47064,12 +47098,13 @@
 "site": "https://openai.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "openai|customersuccessmanageradssolutionsseattle": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Customer Success Manager, Ads Solutions (Seattle)",
 "company": "OpenAI",
@@ -47127,12 +47162,13 @@
 "site": "https://openai.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "openai|headofdedicatedsupportengineering": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Head of Dedicated Support Engineering",
 "company": "OpenAI",
@@ -47195,12 +47231,13 @@
 "site": "https://openai.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "openai|dedicatedsupportengineersanfrancisco": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Dedicated Support Engineer - San Francisco",
 "company": "OpenAI",
@@ -47266,12 +47303,13 @@
 "site": "https://openai.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "openai|dedicatedsupportengineersingapore": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Dedicated Support Engineer - Singapore",
 "company": "OpenAI",
@@ -47330,12 +47368,13 @@
 "site": "https://openai.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "openai|dedicatedsupportengineertoronto": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Dedicated Support Engineer - Toronto",
 "company": "OpenAI",
@@ -47393,12 +47432,13 @@
 "site": "https://openai.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "openai|aisupportengineertorontoweekendshift": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "AI Support Engineer - Toronto (Weekend Shift)",
 "company": "OpenAI",
@@ -47455,12 +47495,13 @@
 "site": "https://openai.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "openai|aisupportengineersingaporeweekendshift": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "AI Support Engineer - Singapore (Weekend Shift)",
 "company": "OpenAI",
@@ -47518,12 +47559,13 @@
 "site": "https://openai.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "openai|strategicsourcingleaderprofessionalservices": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Strategic Sourcing Leader, Professional Services",
 "company": "OpenAI",
@@ -47584,7 +47626,8 @@
 "site": "https://openai.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "openai|enablementlead": {
 "first_seen": "2026-12-20",
@@ -47593,22 +47636,18 @@
 "job": {
 "title": "Enablement Lead",
 "company": "OpenAI",
-"url": "https://jobs.ashbyhq.com/openai/1790fe9e-2ac3-45df-894e-f731d243395f",
+"url": "https://jobs.ashbyhq.com/openai/8842f4d5-dabb-4b15-a339-36ab13a6db11",
 "apply_links": [
 {
 "source": "Ashby",
 "url": "https://jobs.ashbyhq.com/openai/8842f4d5-dabb-4b15-a339-36ab13a6db11"
-},
-{
-"source": "Ashby",
-"url": "https://jobs.ashbyhq.com/openai/1790fe9e-2ac3-45df-894e-f731d243395f"
 }
 ],
 "sources": [
 "Ashby"
 ],
-"location": "New York City, San Francisco",
-"posted": "2026-11-04",
+"location": "Seoul, South Korea",
+"posted": "2026-12-04",
 "score": 37,
 "breakdown": {
 "skills": 17,
@@ -47626,18 +47665,10 @@
 "Business analysis"
 ],
 "missing": [],
-"salary": {
-"min": 162000,
-"max": 230000,
-"currency": "USD",
-"period": "year",
-"text": "$162K – $230K • Offers Equity",
-"min_vnd": 351273622,
-"max_vnd": 498721810
-},
+"salary": null,
 "location_info": {
 "mode": "remote",
-"region_restricted": "US only",
+"region_restricted": "South Korea only",
 "apac_friendly": false,
 "home_city": false
 },
@@ -47658,7 +47689,7 @@
 "openai|itsystemsengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "IT Systems Engineer",
 "company": "OpenAI",
@@ -47729,12 +47760,13 @@
 "site": "https://openai.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "openai|supportvendormanager": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Support Vendor Manager, APAC",
 "company": "OpenAI",
@@ -47789,12 +47821,13 @@
 "site": "https://openai.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "openai|edaclouddeveloperinfrastructureengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "EDA Cloud & Developer Infrastructure Engineer",
 "company": "OpenAI",
@@ -47863,7 +47896,8 @@
 "site": "https://openai.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "openai|headofenablementleadsamer": {
 "first_seen": "2026-12-20",
@@ -47934,7 +47968,7 @@
 "openai|programmanagerinfrastructuresystemstransformation": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Program Manager, Infrastructure Systems Transformation",
 "company": "OpenAI",
@@ -47996,12 +48030,13 @@
 "site": "https://openai.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "openai|incidentcommanderdetectionresponseus": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Incident Commander, Detection & Response - US",
 "company": "OpenAI",
@@ -48061,12 +48096,13 @@
 "site": "https://openai.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "openai|securityincidentresponseteammanager": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Security Incident Response Team Manager",
 "company": "OpenAI",
@@ -48130,12 +48166,13 @@
 "site": "https://openai.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "openai|technicaloperationsanalystusersafetyriskoperations": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Technical Operations Analyst, User Safety & Risk Operations",
 "company": "OpenAI",
@@ -48197,12 +48234,13 @@
 "site": "https://openai.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "openai|dedicatedsupportengineeringlead": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Dedicated Support Engineering Lead",
 "company": "OpenAI",
@@ -48262,12 +48300,13 @@
 "site": "https://openai.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "openai|salesenablementlead": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Sales Enablement Lead",
 "company": "OpenAI",
@@ -48318,12 +48357,13 @@
 "site": "https://openai.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "openai|enablementleadedu": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Enablement Lead - EDU",
 "company": "OpenAI",
@@ -48386,7 +48426,8 @@
 "site": "https://openai.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "openai|supportdeliverylead": {
 "first_seen": "2026-12-20",
@@ -49094,7 +49135,7 @@
 "clickup|strategicsolutionsengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Strategic Solutions Engineer",
 "company": "ClickUp",
@@ -49150,12 +49191,13 @@
 "site": "https://clickup.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "clickup|technicalaccountmanager": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Technical Account Manager",
 "company": "ClickUp",
@@ -49211,12 +49253,13 @@
 "site": "https://clickup.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "clickup|seniortechnicalaccountmanagerstrategicservicesemea": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Technical Account Manager - Strategic Services (EMEA)",
 "company": "ClickUp",
@@ -49271,12 +49314,13 @@
 "site": "https://clickup.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "clickup|ithelpdeskspecialist": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "IT Helpdesk Specialist",
 "company": "ClickUp",
@@ -49340,12 +49384,13 @@
 "site": "https://clickup.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "clickup|seniorsolutionsengineercommercial": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Solutions Engineer, Commercial",
 "company": "ClickUp",
@@ -49408,7 +49453,8 @@
 "site": "https://clickup.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "clickup|seniortechnicalaccountmanageramer": {
 "first_seen": "2026-12-20",
@@ -49879,7 +49925,7 @@
 "docker|staffsalesengineerstrategicaccountsemea": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Staff Sales Engineer, Strategic Accounts (EMEA)",
 "company": "Docker",
@@ -49940,12 +49986,13 @@
 "site": "https://www.docker.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "docker|principalforwarddeployedengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Principal Forward Deployed Engineer",
 "company": "Docker",
@@ -50010,12 +50057,13 @@
 "site": "https://www.docker.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "docker|deliveryprogrammanagerprofessionalservices": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Delivery Program Manager, Professional Services",
 "company": "Docker",
@@ -50072,12 +50120,13 @@
 "site": "https://www.docker.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "docker|principalforwarddeployedengineeremea": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Principal Forward Deployed Engineer (EMEA)",
 "company": "Docker",
@@ -50142,12 +50191,13 @@
 "site": "https://www.docker.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "docker|principalsolutionsarchitectprofessionalservices": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Principal Solutions Architect, Professional Services",
 "company": "Docker",
@@ -50206,7 +50256,8 @@
 "site": "https://www.docker.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "docker|seniorprincipalforwarddeployedengineer": {
 "first_seen": "2026-12-20",
@@ -50339,7 +50390,7 @@
 "sentry|seniorsolutionsengineerenterprise": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Solutions Engineer, Enterprise",
 "company": "Sentry",
@@ -50403,12 +50454,13 @@
 "site": "https://sentry.io",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "sentry|seniortechnicalcustomersuccessmanager": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Technical Customer Success Manager",
 "company": "Sentry",
@@ -50468,12 +50520,13 @@
 "site": "https://sentry.io",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "sentry|seniortechnicalsupportengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Technical Support Engineer",
 "company": "Sentry",
@@ -50541,12 +50594,13 @@
 "site": "https://sentry.io",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "sentry|technicalsupportengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Technical Support Engineer",
 "company": "Sentry",
@@ -50614,7 +50668,8 @@
 "site": "https://sentry.io",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "n8n|seniorsolutionsengineer": {
 "first_seen": "2026-12-20",
@@ -50832,7 +50887,7 @@
 "n8n|internalcontextengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Internal Context Engineer",
 "company": "n8n",
@@ -50898,7 +50953,8 @@
 "site": "https://n8n.io",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "n8n|lowtouchcustomersuccessmanager": {
 "first_seen": "2026-12-20",
@@ -50966,7 +51022,7 @@
 "n8n|managercustomersuccess": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Manager, Customer Success (Remote - EMEA)",
 "company": "n8n",
@@ -51022,12 +51078,13 @@
 "site": "https://n8n.io",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "n8n|solutionsengineeringmanageruscentralwest": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Solutions Engineering Manager (US - Central/West)",
 "company": "n8n",
@@ -51083,12 +51140,13 @@
 "site": "https://n8n.io",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "n8n|solutionsengineeringmanagerbasedoutofemea": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Solutions Engineering Manager (Based out of EMEA)",
 "company": "n8n",
@@ -51144,7 +51202,8 @@
 "site": "https://n8n.io",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "n8n|seniorsolutionsengineerwestcoast": {
 "first_seen": "2026-12-20",
@@ -51228,7 +51287,7 @@
 "n8n|customersuccessprogramsenablementmanager": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Customer Success Programs & Enablement Manager",
 "company": "n8n",
@@ -51287,7 +51346,8 @@
 "site": "https://n8n.io",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "n8n|fdetraineremea": {
 "first_seen": "2026-12-20",
@@ -51598,7 +51658,7 @@
 "attio|solutionsengineerpreandpostsalesmidmarket": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Solutions Engineer [Pre and Post-Sales] - Mid-Market",
 "company": "Attio",
@@ -51664,7 +51724,8 @@
 "site": "https://attio.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "attio|solutionsengineerpreandpostsalessmb": {
 "first_seen": "2026-12-20",
@@ -51792,7 +51853,7 @@
 "freshworks|leadsolutionengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Lead - Solution Engineer",
 "company": "Freshworks",
@@ -51849,7 +51910,8 @@
 "site": "https://www.freshworks.com",
 "address": ""
 }
-}
+},
+"closed_on": "2026-12-20"
 },
 "sảnxuấtfirstsolarviệtnam|itservicedeskspecialistshiftwork": {
 "first_seen": "2026-12-20",
@@ -52359,5 +52421,5 @@
 }
 }
 },
-"updated": "2026-12-20T13:01+07:00"
+"updated": "2026-12-20T13:52+07:00"
 }
