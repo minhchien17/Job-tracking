@@ -263,10 +263,6 @@
 [
 "itsm",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
 "process": []
@@ -373,12 +369,12 @@
 7
 ],
 [
-"ai_tools",
-5
-],
-[
 "programming",
 4
+],
+[
+"ai_tools",
+2
 ],
 [
 "sql",
@@ -393,9 +389,7 @@
 1
 ]
 ],
-"process": [
-"Hiring & Team Building: Partner with Talent Acquisition to recruit, interview, and onboard exceptional engineering talent to expand your teams."
-]
+"process": []
 }
 },
 "intermedia|projectmanagerbusinessstrategycontract": {
@@ -568,16 +562,16 @@
 },
 "topics": [
 [
-"ai_tools",
-10
-],
-[
 "m365_admin",
 5
 ],
 [
 "customer",
 4
+],
+[
+"ai_tools",
+2
 ],
 [
 "web_debug",
@@ -588,9 +582,7 @@
 1
 ]
 ],
-"process": [
-"**Onsite interviews may be required for this role."
-]
+"process": []
 }
 },
 "unisys|seniorteamcenterapplicationsupportengineer": {
@@ -805,10 +797,6 @@
 [
 "m365_admin",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
 "process": []
@@ -913,10 +901,6 @@
 [
 "dynamics_erp",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
 "process": []
@@ -1001,10 +985,6 @@
 21
 ],
 [
-"ai_tools",
-10
-],
-[
 "security",
 8
 ],
@@ -1031,12 +1011,13 @@
 [
 "web_debug",
 2
+],
+[
+"monitoring",
+2
 ]
 ],
-"process": [
-"Own the change management process: change types, risk and customer-impact assessment, approval (CAB or equivalent), change calendar and maintenance windows.Â",
-"Â We use AI-powered tools (including transcription and automated note-taking) during portions of our interview process to support a consistent and thorough candidate experience."
-]
+"process": []
 }
 },
 "redhat|principaltechnicalsupportengineer": {
@@ -1257,9 +1238,7 @@
 1
 ]
 ],
-"process": [
-"All selected candidates must successfully complete a background check."
-]
+"process": []
 }
 },
 "saviynt|seniorsalesengineeratlantaga": {
@@ -1342,10 +1321,6 @@
 12
 ],
 [
-"ai_tools",
-5
-],
-[
 "m365_admin",
 3
 ],
@@ -1358,6 +1333,10 @@
 2
 ],
 [
+"ai_tools",
+2
+],
+[
 "web_debug",
 1
 ],
@@ -1366,11 +1345,7 @@
 1
 ]
 ],
-"process": [
-"You'll be the trusted voice guiding customers through complex technical challenges, ensuring they see the immense value and seamless integration of our solutions.",
-"* Enjoy the challenge of translating intricate technical concepts into clear, impactful presentations and demonstrations.",
-"* Strong presentation and demonstration skills, with the ability to adapt your message to the audience."
-]
+"process": []
 }
 },
 "saviynt|seniorsalesengineerohio": {
@@ -1453,10 +1428,6 @@
 12
 ],
 [
-"ai_tools",
-5
-],
-[
 "m365_admin",
 3
 ],
@@ -1469,6 +1440,10 @@
 2
 ],
 [
+"ai_tools",
+2
+],
+[
 "web_debug",
 1
 ],
@@ -1477,11 +1452,7 @@
 1
 ]
 ],
-"process": [
-"You'll be the trusted voice guiding customers through complex technical challenges, ensuring they see the immense value and seamless integration of our solutions.",
-"* Enjoy the challenge of translating intricate technical concepts into clear, impactful presentations and demonstrations.",
-"* Strong presentation and demonstration skills, with the ability to adapt your message to the audience."
-]
+"process": []
 }
 },
 "adobe|salessolutionsspecialist": {
@@ -1544,10 +1515,6 @@
 12
 ],
 [
-"ai_tools",
-6
-],
-[
 "m365_admin",
 2
 ],
@@ -1560,11 +1527,7 @@
 1
 ]
 ],
-"process": [
-"Should have exceptional verbal, written communication & presentation skills.",
-"AI Use Guidelines for Interviews: Our interviews are designed to reflect your own skills and thinking.",
-"As part of the hiring experience, we provide clear guidance on where AI is encouraged during the process and where itâs restricted during live interviews."
-]
+"process": []
 }
 },
 "motorolasolutions|systemtechnologist": {
@@ -1667,9 +1630,7 @@
 1
 ]
 ],
-"process": [
-"Basic knowledge of Motorola Flex software suite preferred This position is subject to working in high security areas governed by the US Department of Justice's \"Criminal Justice Information Services (CJIS) Security Policy\" and therefore requires successfully passing a more stringent fingerprint background check administered by Motorola Solutions Inc."
-]
+"process": []
 }
 },
 "browserstack|seniorsdecustomerengineeringautomationtestingseleniumpresalespostsales": {
@@ -1770,10 +1731,6 @@
 ],
 [
 "itsm",
-1
-],
-[
-"ai_tools",
 1
 ]
 ],
@@ -1915,10 +1872,6 @@
 11
 ],
 [
-"ai_tools",
-8
-],
-[
 "web_debug",
 3
 ],
@@ -1935,9 +1888,7 @@
 1
 ]
 ],
-"process": [
-"Fast, Skills-First Hiring: Skip resume screens and multi-round interviews—pass our brief starter assessment and Python coding qualification to start earning right away."
-]
+"process": []
 }
 },
 "expensify|customersuccessmanager": {
@@ -2136,10 +2087,7 @@
 2
 ]
 ],
-"process": [
-"Complete Assessments (multiple choice + video recording)",
-"Contractors must also successfully pass a criminal background check."
-]
+"process": []
 }
 },
 "fansapi|technicalsupportengineerlaravelphp": {
@@ -2220,10 +2168,6 @@
 [
 "customer",
 16
-],
-[
-"ai_tools",
-10
 ],
 [
 "itsm",
@@ -2330,14 +2274,9 @@
 [
 "m365_admin",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
 "process": [
-"We'll review applications in December, with interviews taking place in January:",
 "First interview: A conversation with your future manager and / or a senior teammate.",
 "Final interview: A brief conversation with our CEO."
 ]
@@ -2780,10 +2719,6 @@
 },
 "topics": [
 [
-"ai_tools",
-16
-],
-[
 "containers",
 5
 ],
@@ -2812,6 +2747,10 @@
 2
 ],
 [
+"ai_tools",
+2
+],
+[
 "identity",
 1
 ],
@@ -2820,10 +2759,7 @@
 1
 ]
 ],
-"process": [
-"All selected candidates must successfully complete background check.",
-"Note: Selected candidates will be required to complete fingerprinting at a government facility and undergo a background check as part of the hiring process."
-]
+"process": []
 }
 },
 "pinpoint|customersupportspecialist": {
@@ -2895,7 +2831,7 @@
 ],
 [
 "ai_tools",
-6
+3
 ],
 [
 "m365_admin",
@@ -2986,10 +2922,6 @@
 13
 ],
 [
-"ai_tools",
-12
-],
-[
 "m365_admin",
 7
 ],
@@ -3018,9 +2950,7 @@
 1
 ]
 ],
-"process": [
-"The interview process is designed to evaluate candidates across all four of these dimensions."
-]
+"process": []
 }
 },
 "okta|seniorsoftwareengineercoreserviceinterfaces": {
@@ -3103,10 +3033,6 @@
 10
 ],
 [
-"ai_tools",
-8
-],
-[
 "customer",
 5
 ],
@@ -3116,6 +3042,10 @@
 ],
 [
 "security",
+3
+],
+[
+"ai_tools",
 3
 ],
 [
@@ -3135,9 +3065,7 @@
 1
 ]
 ],
-"process": [
-"Notice for New York City Applicants & Employees: Okta may use Automated Employment Decision Tools (AEDT), as defined by New York City Local Law 144, that use artificial intelligence, machine learning, or other automated processes to assist in our recruitment and hiring process."
-]
+"process": []
 }
 },
 "thomsonreuters|managercustomersuccessmanagers": {
@@ -3231,10 +3159,6 @@
 [
 "security",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
 "process": []
@@ -3320,10 +3244,6 @@
 7
 ],
 [
-"ai_tools",
-7
-],
-[
 "m365_admin",
 4
 ],
@@ -3342,12 +3262,13 @@
 [
 "monitoring",
 1
+],
+[
+"ai_tools",
+1
 ]
 ],
-"process": [
-"Excellent written and verbal communication and presentation skills, with the ability to simplify complex topics for diverse audiences and to handle difficult conversations professionally.",
-"Ability to manage technical tasks for multiple projects simultaneously and set appropriate priorities between them."
-]
+"process": []
 }
 },
 "salesforce|customersuccessmanagerdigitalbrasilia": {
@@ -3417,10 +3338,6 @@
 26
 ],
 [
-"ai_tools",
-7
-],
-[
 "m365_admin",
 2
 ],
@@ -3435,12 +3352,13 @@
 [
 "web_debug",
 1
+],
+[
+"ai_tools",
+1
 ]
 ],
-"process": [
-"Exceptional communication and presentation skills with demonstrated ability to communicate and influence effectively at all levels of the organization, including executive and C-level.",
-"It also applies to recruiting, hiring, job assignment, compensation, promotion, benefits, training, assessment of job performance, discipline, termination, and everything in between."
-]
+"process": []
 }
 },
 "samsara|enterprisecustomersuccessmanagerii": {
@@ -3523,10 +3441,7 @@
 1
 ]
 ],
-"process": [
-"Fraudulent Employment Offers Samsara is aware of scams involving fake job interviews and offers.",
-"Please know we do not charge fees to applicants at any stage of the hiring process."
-]
+"process": []
 }
 },
 "disabledveteransolutions|customerserviceagentfullyremote": {
@@ -3616,9 +3531,7 @@
 1
 ]
 ],
-"process": [
-"A pre-employment drug screening and criminal background check are required prior to employment."
-]
+"process": []
 }
 },
 "samsara|enterprisecustomersuccessmanager": {
@@ -3704,10 +3617,7 @@
 1
 ]
 ],
-"process": [
-"Fraudulent Employment Offers Samsara is aware of scams involving fake job interviews and offers.",
-"Please know we do not charge fees to applicants at any stage of the hiring process."
-]
+"process": []
 }
 },
 "chenegaadvancedsolutionsandintelligenceservices|helpdesktechniciantier3": {
@@ -3888,10 +3798,6 @@
 24
 ],
 [
-"ai_tools",
-4
-],
-[
 "m365_admin",
 3
 ],
@@ -3912,11 +3818,7 @@
 1
 ]
 ],
-"process": [
-"Strong problem-solving, communication and presentation skills, and the ability to build trust with executives, users and internal teams.",
-"Fraudulent Employment Offers Samsara is aware of scams involving fake job interviews and offers.",
-"Please know we do not charge fees to applicants at any stage of the hiring process."
-]
+"process": []
 }
 },
 "trmlabs|customersuccesssystemsrevenueops": {
@@ -3984,12 +3886,12 @@
 },
 "topics": [
 [
-"ai_tools",
-22
-],
-[
 "customer",
 16
+],
+[
+"ai_tools",
+5
 ],
 [
 "dynamics_erp",
@@ -4025,7 +3927,6 @@
 ]
 ],
 "process": [
-"Interviewing with TRM Our process is designed to understand how you think, solve problems, and deliver impact, while allowing you to evaluate TRM.",
 "Most interview processes include a case study, an AI skills assessment, and a Leadership Principles interview.",
 "First Round: 1–2 interviews focused on the skills most critical to the role.",
 "Final Round: Hands-on case study."
@@ -4096,10 +3997,6 @@
 13
 ],
 [
-"ai_tools",
-6
-],
-[
 "itsm",
 4
 ],
@@ -4117,6 +4014,10 @@
 ],
 [
 "networking",
+1
+],
+[
+"ai_tools",
 1
 ]
 ],
@@ -4208,16 +4109,9 @@
 [
 "dynamics_erp",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
-"process": [
-"Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient.",
-"We do not make job offers without a formal interview process or conduct interviews exclusively through text-based messaging apps."
-]
+"process": []
 }
 },
 "smartsheet|technicalsupportspecialistii12monthftc": {
@@ -4312,9 +4206,7 @@
 1
 ]
 ],
-"process": [
-"If there are preparations we can make to help ensure you have a comfortable and positive interview experience, please let us know."
-]
+"process": []
 }
 },
 "rubrikjobboard|vicepresidentprofessionalservices": {
@@ -4387,10 +4279,6 @@
 10
 ],
 [
-"ai_tools",
-5
-],
-[
 "identity",
 2
 ],
@@ -4408,6 +4296,10 @@
 ],
 [
 "itsm",
+1
+],
+[
+"ai_tools",
 1
 ]
 ],
@@ -4504,19 +4396,13 @@
 2
 ],
 [
-"ai_tools",
-2
-],
-[
 "programming",
 1
 ]
 ],
 "process": [
-"Our team is especially excited to hear from folks with Technical Support backgrounds who have experience communicating technical tasks mostly over email—a strong ability to communicate in writing is more than nice to have.",
-"See full benefits here → Our Process No gotchas, no trick questions - just a clear, human process designed to help both of us make an informed decision.",
-"30-minute video interview with Recruiter",
-"A take-home assignment to prepare for your next interview"
+"A take-home assignment to prepare for your next interview",
+"60-minute video call with three potential teammates to go over the take-home assignment"
 ]
 }
 },
@@ -4619,10 +4505,6 @@
 6
 ],
 [
-"ai_tools",
-5
-],
-[
 "itsm",
 4
 ],
@@ -4647,10 +4529,7 @@
 1
 ]
 ],
-"process": [
-"Lead complex technical investigations for customers, platform partners, and developers in community forums, owning follow-through from impact assessment and reproduction through validated resolution and clear communication.",
-"Coordinate customer impact assessment, technical escalations, communication, and handoffs, and improve support readiness using lessons from incidents."
-]
+"process": []
 }
 },
 "gitlab|customersuccessengineermea": {
@@ -4732,10 +4611,6 @@
 2
 ],
 [
-"ai_tools",
-2
-],
-[
 "m365_admin",
 1
 ],
@@ -4748,9 +4623,7 @@
 1
 ]
 ],
-"process": [
-"Exceptional verbal, presentation, and written communication skills"
-]
+"process": []
 }
 },
 "glean|strategicsolutionsengineereast": {
@@ -4830,15 +4703,15 @@
 20
 ],
 [
-"ai_tools",
-18
-],
-[
 "security",
 7
 ],
 [
 "web_debug",
+3
+],
+[
+"ai_tools",
 3
 ],
 [
@@ -4867,7 +4740,6 @@
 ]
 ],
 "process": [
-"Develop ROI analyses, business justifications, and presentations that connect technical capabilities to business outcomes.",
 "As part of the interview process, you'll complete a brief AI-focused exercise or discussion so we can understand how you think about, design, and use AI to drive impact in your role."
 ]
 }
@@ -5061,9 +4933,7 @@
 1
 ]
 ],
-"process": [
-"You should be comfortable completing an assessment to check a client's data and just as comfortable leading a workflow mapping session with a Controller."
-]
+"process": []
 }
 },
 "samsara|customersuccessaccountmanager": {
@@ -5155,16 +5025,9 @@
 [
 "itsm",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
-"process": [
-"Fraudulent Employment Offers Samsara is aware of scams involving fake job interviews and offers.",
-"Please know we do not charge fees to applicants at any stage of the hiring process."
-]
+"process": []
 }
 },
 "valsoft|customersuccessmanager": {
@@ -5264,11 +5127,7 @@
 1
 ]
 ],
-"process": [
-"Our Hiring Process We believe hiring should be thoughtful, transparent, and fast.",
-"Our process typically includes:",
-"Customer Success case study or strategic account presentation"
-]
+"process": []
 }
 },
 "gitlab|directorofsuccessarchitects": {
@@ -5364,10 +5223,6 @@
 2
 ],
 [
-"ai_tools",
-2
-],
-[
 "identity",
 1
 ],
@@ -5454,7 +5309,7 @@
 "topics": [
 [
 "ai_tools",
-37
+15
 ],
 [
 "customer",
@@ -5493,10 +5348,7 @@
 1
 ]
 ],
-"process": [
-"Fraudulent Employment Offers Samsara is aware of scams involving fake job interviews and offers.",
-"Please know we do not charge fees to applicants at any stage of the hiring process."
-]
+"process": []
 }
 },
 "carrot|itsupportspecialist": {
@@ -5584,10 +5436,6 @@
 ],
 [
 "customer",
-7
-],
-[
-"ai_tools",
 7
 ],
 [
@@ -5736,9 +5584,7 @@
 1
 ]
 ],
-"process": [
-"Contributing to technical screening, interviewing and final selection of new team members"
-]
+"process": []
 }
 },
 "stripe|integrationengineermetronome": {
@@ -5904,12 +5750,12 @@
 34
 ],
 [
-"ai_tools",
-12
-],
-[
 "m365_admin",
 5
+],
+[
+"ai_tools",
+4
 ],
 [
 "web_debug",
@@ -5932,10 +5778,7 @@
 1
 ]
 ],
-"process": [
-"Fraudulent Employment Offers Samsara is aware of scams involving fake job interviews and offers.",
-"Please know we do not charge fees to applicants at any stage of the hiring process."
-]
+"process": []
 }
 },
 "samsara|customersuccessmanagerscale": {
@@ -6008,10 +5851,6 @@
 30
 ],
 [
-"ai_tools",
-6
-],
-[
 "m365_admin",
 3
 ],
@@ -6026,13 +5865,13 @@
 [
 "monitoring",
 2
+],
+[
+"ai_tools",
+2
 ]
 ],
-"process": [
-"You’re technical and curious: You’re comfortable getting hands-on with integrations, APIs, and complex product configurations — and you enjoy diagnosing technical challenges to find the right solution for a customer.",
-"Fraudulent Employment Offers Samsara is aware of scams involving fake job interviews and offers.",
-"Please know we do not charge fees to applicants at any stage of the hiring process."
-]
+"process": []
 }
 },
 "manara|technicalsupportspecialist": {
@@ -6107,10 +5946,6 @@
 ],
 [
 "web_debug",
-1
-],
-[
-"ai_tools",
 1
 ]
 ],
@@ -6223,10 +6058,7 @@
 1
 ]
 ],
-"process": [
-"This position might require a Biometric Background Check based on customer requirements.",
-"Work Hours/Shift: Work shift and exact hours would be discussed and agreed to during the interview process, shifts 8hours/day 5 days a week, depending on business needs."
-]
+"process": []
 }
 },
 "samsara|customersuccessadoptionspecialist": {
@@ -6308,10 +6140,6 @@
 4
 ],
 [
-"ai_tools",
-3
-],
-[
 "m365_admin",
 2
 ],
@@ -6332,11 +6160,7 @@
 1
 ]
 ],
-"process": [
-"Strong communication, presentation, and organizational skills.",
-"Fraudulent Employment Offers Samsara is aware of scams involving fake job interviews and offers.",
-"Please know we do not charge fees to applicants at any stage of the hiring process."
-]
+"process": []
 }
 },
 "sonatype|customersuccessmanager": {
@@ -6406,12 +6230,12 @@
 90
 ],
 [
-"ai_tools",
-17
-],
-[
 "security",
 12
+],
+[
+"ai_tools",
+7
 ],
 [
 "m365_admin",
@@ -6442,9 +6266,7 @@
 1
 ]
 ],
-"process": [
-"Apply GenAI to accelerate high-leverage work such as account research, meeting preparation, stakeholder analysis, success planning, renewal risk assessment, growth identification, follow-up, messaging, and internal summaries."
-]
+"process": []
 }
 },
 "gitlab|customersuccesslatam": {
@@ -6524,10 +6346,6 @@
 3
 ],
 [
-"ai_tools",
-2
-],
-[
 "m365_admin",
 1
 ],
@@ -6540,9 +6358,7 @@
 1
 ]
 ],
-"process": [
-"Grade level and salary ranges are determined through interviews and a review of education, experience, knowledge, skills, abilities of the applicant, equity with other team members, alignment with market data, and geographic location."
-]
+"process": []
 }
 },
 "tailscale|managersupportengineering": {
@@ -6639,10 +6455,6 @@
 2
 ],
 [
-"ai_tools",
-2
-],
-[
 "endpoint",
 1
 ],
@@ -6655,11 +6467,7 @@
 1
 ]
 ],
-"process": [
-"Tailscale is committed to providing an accessible and inclusive hiring process.",
-"Our hiring process uses AI-assisted tools to help screen and assess candidates.",
-"Please be aware that legitimate emails from Tailscale's talent team will only originate from @tailscale.com, @greenhouse.io, and @interviews.modernloop.io email addresses."
-]
+"process": []
 }
 },
 "twilio|personalizedsupportmanager": {
@@ -6760,16 +6568,9 @@
 [
 "programming",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
-"process": [
-"Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient.",
-"We do not make job offers without a formal interview process or conduct interviews exclusively through text-based messaging apps."
-]
+"process": []
 }
 },
 "veevasystems|consultantmasterdatamanagement": {
@@ -6887,12 +6688,7 @@
 1
 ]
 ],
-"process": [
-"Communication: Strong presentation and written communication skills, with the confidence to run client working sessions and build strong stakeholder relationships.",
-"Experience with ETL or integration platforms (such as Informatica, MuleSoft, or Talend) Interviewing with Veeva We value your time and believe in a transparent hiring process.",
-"Within 3 days, you will receive a link to a personality assessment administered by a third party, unless you have already completed it with Veeva previously.",
-"Once you complete the assessment, our team will review your full application package and follow up via email with our decision."
-]
+"process": []
 }
 },
 "gitlab|customersuccessengineersingapore": {
@@ -6978,10 +6774,6 @@
 2
 ],
 [
-"ai_tools",
-2
-],
-[
 "identity",
 1
 ],
@@ -6990,11 +6782,7 @@
 1
 ]
 ],
-"process": [
-"You'll also contribute back to the broader GitLab team by sharing learnings through documentation and enablement content, while mentoring team members and customers through complex technical challenges.",
-"Manage multiple customer engagements in parallel, prioritizing effectively and communicating status, risks, and next steps to keep implementations on track.",
-"Ability to manage multiple priorities in a remote, asynchronous environment while communicating status, risks, and next steps clearly."
-]
+"process": []
 }
 },
 "glean|strategicsolutionsengineerwest": {
@@ -7070,10 +6858,6 @@
 },
 "topics": [
 [
-"ai_tools",
-20
-],
-[
 "customer",
 14
 ],
@@ -7083,6 +6867,10 @@
 ],
 [
 "web_debug",
+3
+],
+[
+"ai_tools",
 3
 ],
 [
@@ -7111,7 +6899,6 @@
 ]
 ],
 "process": [
-"Develop ROI and business justification reports and presentations About you:",
 "As part of the interview process, you'll complete a brief AI-focused exercise or discussion so we can understand how you think about, design, and use AI to drive impact in your role."
 ]
 }
@@ -7197,9 +6984,7 @@
 1
 ]
 ],
-"process": [
-"Actual compensation within that range is based on factors unique to each candidate during the hiring process."
-]
+"process": []
 }
 },
 "californiamentalhealthservicesauthority|dmcodssystemsupportspecialist": {
@@ -7304,9 +7089,7 @@
 1
 ]
 ],
-"process": [
-"BACKGROUND CHECK ELIGIBLE DUTIES This position requires access to various systems and applications that house highly sensitive and confidential information, including county behavioral health records, Protected Health Information (PHI), client demographic data, clinical documentation, billing information, and employee data."
-]
+"process": []
 }
 },
 "samsara|customersuccessaccountmanagerbasic": {
@@ -7383,10 +7166,6 @@
 2
 ],
 [
-"ai_tools",
-2
-],
-[
 "web_debug",
 1
 ],
@@ -7403,11 +7182,7 @@
 1
 ]
 ],
-"process": [
-"Strong communication, presentation, and organizational skills.",
-"Fraudulent Employment Offers Samsara is aware of scams involving fake job interviews and offers.",
-"Please know we do not charge fees to applicants at any stage of the hiring process."
-]
+"process": []
 }
 },
 "anovia|platformoperationsengineer": {
@@ -7504,10 +7279,7 @@
 1
 ]
 ],
-"process": [
-"Triage, prioritize, document, and resolve queued work; communicate status, next steps, and completion details to requesters and relevant stakeholders.",
-"Immigration Program supporting immigration to Canada for eligible employees We thank all candidates for their interest, however, only those selected for an interview will be contacted."
-]
+"process": []
 }
 },
 "nielseniq|managercustomersuccessinnovationpractice": {
@@ -7583,10 +7355,6 @@
 26
 ],
 [
-"ai_tools",
-5
-],
-[
 "web_debug",
 3
 ],
@@ -7603,11 +7371,7 @@
 1
 ]
 ],
-"process": [
-"Lead client meetings, present study results, and conduct external presentations, as appropriate",
-"Join/lead presentations with clients and execute follow-up opportunities, as needed",
-"Employee-Assistance-Program (EAP) NIQ may utilize artificial intelligence (AI) tools at various stages of the recruitment process, including résumé screening, candidate assessments, interview scheduling, job matching, communication support, and certain administrative tasks that help streamline workflows."
-]
+"process": []
 }
 },
 "turnitin|technicalprojectmanagertechnicalsupporteasterntimezoneusaremote": {
@@ -7698,10 +7462,6 @@
 ],
 [
 "web_debug",
-1
-],
-[
-"ai_tools",
 1
 ]
 ],
@@ -7806,10 +7566,6 @@
 2
 ],
 [
-"ai_tools",
-2
-],
-[
 "web_debug",
 1
 ],
@@ -7818,9 +7574,7 @@
 1
 ]
 ],
-"process": [
-"Leading and driving the technical strategy behind a large-scale DevSecOps platform consolidation for a regulated Enterprise account or Government, including guiding enterprise customers on GitLab best practices across CI/CD, DevSecOps, cloud architecture, TCO, applying compliance and architecture as well as business case presentations to customer executives"
-]
+"process": []
 }
 },
 "tailscale|forwarddeployedengineer": {
@@ -7930,17 +7684,9 @@
 [
 "security",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
-"process": [
-"Tailscale is committed to providing an accessible and inclusive hiring process.",
-"Our hiring process uses AI-assisted tools to help screen and assess candidates.",
-"Please be aware that legitimate emails from Tailscale's talent team will only originate from @tailscale.com, @greenhouse.io, and @interviews.modernloop.io email addresses."
-]
+"process": []
 }
 },
 "nielseniq|managercustomersuccesssaisensoryproductdevelopment": {
@@ -8015,10 +7761,6 @@
 25
 ],
 [
-"ai_tools",
-5
-],
-[
 "web_debug",
 3
 ],
@@ -8035,11 +7777,7 @@
 1
 ]
 ],
-"process": [
-"Lead client meetings, present study results, and conduct external presentations, as appropriate.",
-"Join/lead presentations with clients and execute follow-up opportunities, as needed.",
-"Employee-Assistance-Program (EAP) NIQ may utilize artificial intelligence (AI) tools at various stages of the recruitment process, including résumé screening, candidate assessments, interview scheduling, job matching, communication support, and certain administrative tasks that help streamline workflows."
-]
+"process": []
 }
 },
 "glean|solutionsengineeringmanagercentral": {
@@ -8116,10 +7854,6 @@
 },
 "topics": [
 [
-"ai_tools",
-23
-],
-[
 "customer",
 17
 ],
@@ -8140,6 +7874,10 @@
 4
 ],
 [
+"ai_tools",
+4
+],
+[
 "web_debug",
 3
 ],
@@ -8157,8 +7895,6 @@
 ]
 ],
 "process": [
-"You have led complex enterprise opportunities and can coach teams through technical discovery, solution strategy, executive presentations, demonstrations, workshops, and pilots.",
-"You communicate technical concepts clearly to both technical and non-technical stakeholders and can deliver polished presentations.",
 "As part of the interview process, you'll complete a brief AI-focused exercise or discussion so we can understand how you think about, design, and use AI to drive impact in your role."
 ]
 }
@@ -8263,10 +7999,6 @@
 2
 ],
 [
-"ai_tools",
-2
-],
-[
 "web_debug",
 1
 ]
@@ -8354,10 +8086,6 @@
 26
 ],
 [
-"ai_tools",
-18
-],
-[
 "m365_admin",
 4
 ],
@@ -8378,6 +8106,10 @@
 3
 ],
 [
+"ai_tools",
+3
+],
+[
 "itsm",
 2
 ],
@@ -8391,8 +8123,6 @@
 ]
 ],
 "process": [
-"Clear Communicator: professional presentation and interaction skills with both customers and internal teams",
-"Communication: professional presentation and interaction skills with both customers and internal teams",
 "As part of the interview process, you'll complete a brief AI-focused exercise or discussion so we can understand how you think about, design, and use AI to drive impact in your role."
 ]
 }
@@ -8475,10 +8205,6 @@
 2
 ],
 [
-"ai_tools",
-2
-],
-[
 "m365_admin",
 1
 ],
@@ -8491,10 +8217,7 @@
 1
 ]
 ],
-"process": [
-"Strong communication, presentation, and organizational skills, with attention to detail and analytical thinking.",
-"Grade level and salary ranges are determined through interviews and a review of education, experience, knowledge, skills, abilities of the applicant, equity with other team members, alignment with market data, and geographic location."
-]
+"process": []
 }
 },
 "gitlab|customerexperienceenablementlead": {
@@ -8573,10 +8296,6 @@
 7
 ],
 [
-"ai_tools",
-6
-],
-[
 "security",
 2
 ],
@@ -8593,11 +8312,7 @@
 1
 ]
 ],
-"process": [
-"Develop CX training job aids, supporting materials, and assessments to enhance field effectiveness across the CX organization.",
-"Exceptional written/verbal communication and presentation skills.",
-"Grade level and salary ranges are determined through interviews and a review of education, experience, knowledge, skills, abilities of the applicant, equity with other team members, alignment with market data, and geographic location."
-]
+"process": []
 }
 },
 "zscaler|directorsalesengineeringsled": {
@@ -8676,11 +8391,11 @@
 6
 ],
 [
-"ai_tools",
-6
+"m365_admin",
+2
 ],
 [
-"m365_admin",
+"ai_tools",
 2
 ],
 [
@@ -8778,10 +8493,6 @@
 38
 ],
 [
-"ai_tools",
-27
-],
-[
 "web_debug",
 7
 ],
@@ -8795,6 +8506,10 @@
 ],
 [
 "monitoring",
+5
+],
+[
+"ai_tools",
 5
 ],
 [
@@ -8892,12 +8607,12 @@
 53
 ],
 [
-"ai_tools",
-8
-],
-[
 "m365_admin",
 7
+],
+[
+"ai_tools",
+3
 ],
 [
 "identity",
@@ -8916,10 +8631,7 @@
 1
 ]
 ],
-"process": [
-"Own the path to resolution, diagnosing the issue and bringing in Support, SEs, Product or Engineering at the right moment for complex technical challenges raised by the Customer, involving Product or Engineering only when truly needed.",
-"If there are preparations we can make to help ensure you have a comfortable and positive interview experience, please let us know."
-]
+"process": []
 }
 },
 "glean|foundingforwarddeployedengineer": {
@@ -8987,12 +8699,12 @@
 },
 "topics": [
 [
-"ai_tools",
-21
-],
-[
 "customer",
 9
+],
+[
+"ai_tools",
+6
 ],
 [
 "m365_admin",
@@ -9020,7 +8732,6 @@
 ]
 ],
 "process": [
-"Special Note: This range encompasses varying levels of the role, you will be assessed for your level during the interview process.",
 "As part of the interview process, you'll complete a brief AI-focused exercise or discussion so we can understand how you think about, design, and use AI to drive impact in your role."
 ]
 }
@@ -9103,7 +8814,7 @@
 ],
 [
 "ai_tools",
-8
+2
 ],
 [
 "identity",
@@ -9114,9 +8825,7 @@
 1
 ]
 ],
-"process": [
-"Create and deliver technical product presentations to prospective customers"
-]
+"process": []
 }
 },
 "tailscale|customerreliabilityengineer": {
@@ -9234,11 +8943,7 @@
 1
 ]
 ],
-"process": [
-"Tailscale is committed to providing an accessible and inclusive hiring process.",
-"Our hiring process uses AI-assisted tools to help screen and assess candidates.",
-"Please be aware that legitimate emails from Tailscale's talent team will only originate from @tailscale.com, @greenhouse.io, and @interviews.modernloop.io email addresses."
-]
+"process": []
 }
 },
 "customdataprocessing|retailsupportspecialist": {
@@ -9319,9 +9024,7 @@
 2
 ]
 ],
-"process": [
-"Actual compensation within that range is based on factors unique to each candidate during the hiring process."
-]
+"process": []
 }
 },
 "umaez|customersupportresolutionoutboundretentionspecialistvoice": {
@@ -9414,10 +9117,6 @@
 [
 "programming",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
 "process": []
@@ -9492,7 +9191,7 @@
 ],
 [
 "ai_tools",
-18
+6
 ],
 [
 "m365_admin",
@@ -9519,11 +9218,7 @@
 2
 ]
 ],
-"process": [
-"A genuine curiosity about Customer Success workflows and customer problems, not just the technical challenge",
-"Fraudulent Employment Offers Samsara is aware of scams involving fake job interviews and offers.",
-"Please know we do not charge fees to applicants at any stage of the hiring process."
-]
+"process": []
 }
 },
 "keepersecurity|customersuccessmanager": {
@@ -9629,12 +9324,7 @@
 1
 ]
 ],
-"process": [
-"Interview notes, assessments, communications",
-"Manage interviews and recruitment workflow",
-"Legitimate Interests (recruitment management, security and integrity of the hiring process)",
-"Applicant tracking, recruitment systems and assessment providers"
-]
+"process": []
 }
 },
 "resolvglobal|remotecustomersupportspecialist": {
@@ -9717,12 +9407,7 @@
 1
 ]
 ],
-"process": [
-"Microsoft Teams and Office 365 Applications that do not meet the minimum technical requirements may not move forward in the hiring process.",
-"﻿ ﻿Hiring Process All applicants must complete the following stages:",
-"Background Check Candidates must successfully complete the applicable hiring stages to be considered for the position.",
-"A background check might be required as part of the final hiring process."
-]
+"process": []
 }
 },
 "elationhealth|enterprisecustomersuccessmanager": {
@@ -9827,10 +9512,6 @@
 [
 "migration",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
 "process": []
@@ -9918,10 +9599,6 @@
 3
 ],
 [
-"ai_tools",
-2
-],
-[
 "identity",
 1
 ],
@@ -9930,10 +9607,7 @@
 1
 ]
 ],
-"process": [
-"A strong technical background supporting complex enterprise software or infrastructure, with the ability to assess technical challenges, recognize the value engineers deliver, and understand the implications for customer outcomes.",
-"Grade level and salary ranges are determined through interviews and a review of education, experience, knowledge, skills, abilities of the applicant, equity with other team members, alignment with market data, and geographic location."
-]
+"process": []
 }
 },
 "resolvglobal|bilingualcustomersupportspecialistenglishfrenchcanadian": {
@@ -10025,10 +9699,7 @@
 ]
 ],
 "process": [
-"Hiring Process Our hiring process includes multiple stages to ensure the right fit for both the role and the client environment.",
-"Live Interviews Important Information",
-"Candidates must complete both the pre-screen questionnaire and one-way video interview to be considered.",
-"Live interviews will be conducted via Microsoft Teams using a laptop or desktop computer."
+"Hiring Process Our hiring process includes multiple stages to ensure the right fit for both the role and the client environment."
 ]
 }
 },
@@ -10117,11 +9788,7 @@
 1
 ]
 ],
-"process": [
-"Prepare, update, and maintain reports, presentations, business documents, tracking spreadsheets, and administrative records.",
-"Support recruiting and human resources activities, including researching candidate sources, tracking job advertisements, coordinating candidate communications, and assisting with interview scheduling.",
-"Formal residency verification will be completed during the hiring process."
-]
+"process": []
 }
 },
 "trmlabs|enterprisesecurityengineer": {
@@ -10212,10 +9879,6 @@
 26
 ],
 [
-"ai_tools",
-22
-],
-[
 "identity",
 12
 ],
@@ -10244,12 +9907,15 @@
 3
 ],
 [
+"ai_tools",
+3
+],
+[
 "web_debug",
 2
 ]
 ],
 "process": [
-"Interviewing with TRM Our process is designed to understand how you think, solve problems, and deliver impact, while allowing you to evaluate TRM.",
 "Most interview processes include a case study, an AI skills assessment, and a Leadership Principles interview.",
 "First Round: 1–2 interviews focused on the skills most critical to the role.",
 "Final Round: Hands-on case study."
@@ -10271,11 +9937,11 @@
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8301489?gh_jid=8301489"
+"url": "https://jobs.dropbox.com/listing/8301490?gh_jid=8301490"
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8301490?gh_jid=8301490"
+"url": "https://jobs.dropbox.com/listing/8301489?gh_jid=8301489"
 }
 ],
 "sources": [
@@ -10330,10 +9996,6 @@
 },
 "topics": [
 [
-"ai_tools",
-14
-],
-[
 "itsm",
 5
 ],
@@ -10356,6 +10018,10 @@
 [
 "programming",
 2
+],
+[
+"ai_tools",
+1
 ]
 ],
 "process": []
@@ -10435,10 +10101,6 @@
 5
 ],
 [
-"ai_tools",
-3
-],
-[
 "cloud_aws_gcp",
 2
 ],
@@ -10461,14 +10123,13 @@
 [
 "migration",
 1
+],
+[
+"ai_tools",
+1
 ]
 ],
-"process": [
-"Excellent communication, presentation, and stakeholder management skills, with experience influencing senior leaders internally and externally",
-"LaunchDarkly will never make a job offer without conducting a formal interview process.",
-"Our interview process does not involve asking detailed questions by email.",
-"Please notify us of any fraudulent representation by submitting this form."
-]
+"process": []
 }
 },
 "fastly|seniorsitereliabilityengineer": {
@@ -10695,12 +10356,7 @@
 1
 ]
 ],
-"process": [
-"You will also collaborate regularly with Keeper’s Engineering and Product teams to address technical challenges, communicate deployment requirements and improve the installation and configuration experience.",
-"Conduct technical discovery and deployment readiness assessments to understand customer infrastructure, networking, security restrictions and system requirements",
-"Independently troubleshoot technical challenges and escalate to Engineering with detailed diagnostics and reproducible findings when necessary",
-"Interview notes, assessments, communications"
-]
+"process": []
 }
 },
 "jfrog|vicepresentationofprofessionalservices": {
@@ -10783,10 +10439,6 @@
 2
 ],
 [
-"ai_tools",
-2
-],
-[
 "m365_admin",
 1
 ],
@@ -10807,9 +10459,7 @@
 1
 ]
 ],
-"process": [
-"To apply: https://weworkremotely.com/remote-jobs/jfrog-vice-presentation-of-professional-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-]
+"process": []
 }
 },
 "keepersecurity|seniorsalesengineeridentitysecurity": {
@@ -10926,12 +10576,7 @@
 1
 ]
 ],
-"process": [
-"Deliver high-impact product demonstrations and technical presentations remotely, on-site with customers, or at Keeper facilities",
-"Maintain accurate opportunity activity, technical notes, risks, and next steps in Salesforce",
-"Excellent communication, presentation, and interpersonal skills, with the ability to influence both technical and executive audiences",
-"Interview notes, assessments, communications"
-]
+"process": []
 }
 },
 "sonatype|associatesalesengineer": {
@@ -11008,10 +10653,6 @@
 8
 ],
 [
-"ai_tools",
-6
-],
-[
 "m365_admin",
 4
 ],
@@ -11032,10 +10673,7 @@
 1
 ]
 ],
-"process": [
-"Support proofs of concept and technical evaluations, agreeing success criteria and coordinating next steps.",
-"Strong communication and presentation skills, with the ability to work closely with Account Executives and customer technical teams."
-]
+"process": []
 }
 },
 "sonatype|salesengineerstrategickeyaccounts": {
@@ -11112,10 +10750,6 @@
 10
 ],
 [
-"ai_tools",
-6
-],
-[
 "m365_admin",
 5
 ],
@@ -11136,10 +10770,7 @@
 1
 ]
 ],
-"process": [
-"Support proofs of concept and technical evaluations, agreeing success criteria and coordinating next steps.",
-"Strong communication and presentation skills, with the ability to work closely with Account Executives and customer technical teams."
-]
+"process": []
 }
 },
 "keepersecurity|seniorsalesengineeremea": {
@@ -11255,12 +10886,7 @@
 1
 ]
 ],
-"process": [
-"Own technical discovery for complex enterprise opportunities across EMEA, identifying customer requirements, technical challenges, and security priorities",
-"Design and deliver tailored product demonstrations and technical presentations to technical, security, and executive audiences",
-"Maintain accurate opportunity notes, technical risks, dependencies, and next steps in Salesforce",
-"Strong presentation skills with the ability to influence both deeply technical and executive audiences"
-]
+"process": []
 }
 },
 "pingidentity|vpglobalsupport": {
@@ -11458,15 +11084,15 @@
 19
 ],
 [
-"ai_tools",
-6
-],
-[
 "m365_admin",
 3
 ],
 [
 "containers",
+3
+],
+[
+"ai_tools",
 3
 ],
 [
@@ -11494,9 +11120,7 @@
 1
 ]
 ],
-"process": [
-"Whether you're exploring a career change or taking your next step, we look forward to reviewing your application."
-]
+"process": []
 }
 },
 "okta|staffsitereliabilityengineer": {
@@ -11578,10 +11202,6 @@
 8
 ],
 [
-"ai_tools",
-7
-],
-[
 "cloud_aws_gcp",
 4
 ],
@@ -11600,11 +11220,13 @@
 [
 "m365_admin",
 1
+],
+[
+"ai_tools",
+1
 ]
 ],
-"process": [
-"Notice for New York City Applicants & Employees: Okta may use Automated Employment Decision Tools (AEDT), as defined by New York City Local Law 144, that use artificial intelligence, machine learning, or other automated processes to assist in our recruitment and hiring process."
-]
+"process": []
 }
 },
 "valsoft|itoperationssecuritymanager": {
@@ -11714,10 +11336,7 @@
 1
 ]
 ],
-"process": [
-"Complete client security questionnaires and risk assessments, coordinate vulnerability remediation and deliver monthly security and compliance reports to the parent company.",
-"Practical security and compliance experience: SOC 2, vulnerability management, patching, client risk assessments."
-]
+"process": []
 }
 },
 "intermedia|devopsengineeraws": {
@@ -12262,9 +11881,7 @@
 1
 ]
 ],
-"process": [
-"Create and refine our process, ensuring that Support team needs are metCoordinate resources, providing internal and external executive communications You Have:"
-]
+"process": []
 }
 },
 "sezzle|seniorsitereliabilityengineer": {
@@ -12354,10 +11971,6 @@
 6
 ],
 [
-"ai_tools",
-6
-],
-[
 "programming",
 5
 ],
@@ -12379,6 +11992,10 @@
 ],
 [
 "customer",
+1
+],
+[
+"security",
 1
 ]
 ],
@@ -12569,10 +12186,6 @@
 6
 ],
 [
-"ai_tools",
-6
-],
-[
 "containers",
 5
 ],
@@ -12697,11 +12310,11 @@
 6
 ],
 [
-"ai_tools",
-5
+"cloud_aws_gcp",
+4
 ],
 [
-"cloud_aws_gcp",
+"ai_tools",
 4
 ],
 [
@@ -12721,12 +12334,7 @@
 2
 ]
 ],
-"process": [
-"Our team develops custom tooling, automation frameworks, and internal platforms that scale our offensive capabilities and enable repeatable, high-fidelity assessments.",
-"Beyond assessments, you'll design and build offensive tooling and automation that amplifies the team's impact.",
-"Perform assumed-breach and objective-based assessments to test detection and response capabilities in coordination with defensive teams",
-"Design, develop, and maintain custom offensive tools, scripts, and automation frameworks to enhance assessment efficiency and coverage"
-]
+"process": []
 }
 },
 "dropbox|senioratlassiancloudengineerjiraservicemanagement": {
@@ -12820,11 +12428,11 @@
 5
 ],
 [
-"ai_tools",
-5
+"security",
+4
 ],
 [
-"security",
+"ai_tools",
 4
 ],
 [
@@ -12939,10 +12547,6 @@
 5
 ],
 [
-"ai_tools",
-5
-],
-[
 "m365_admin",
 4
 ],
@@ -12957,14 +12561,13 @@
 [
 "customer",
 2
+],
+[
+"programming",
+2
 ]
 ],
-"process": [
-"Interview notes, assessments, communications",
-"Manage interviews and recruitment workflow",
-"Legitimate Interests (recruitment management, security and integrity of the hiring process)",
-"Applicant tracking, recruitment systems and assessment providers"
-]
+"process": []
 }
 },
 "solvative|dataengineerimmediatejoiningneeded": {
@@ -13297,12 +12900,7 @@
 1
 ]
 ],
-"process": [
-"Outstanding presentation skills and the ability to build and demonstrate a high quality product overview to both technical and executive level audiences",
-"Interview notes, assessments, communications",
-"Manage interviews and recruitment workflow",
-"Legitimate Interests (recruitment management, security and integrity of the hiring process)"
-]
+"process": []
 }
 },
 "keepersecurity|salesengineeremea": {
@@ -13415,12 +13013,7 @@
 1
 ]
 ],
-"process": [
-"Conduct product demonstrations and technical presentations remotely, at customer locations, or on-site at a Keeper facility",
-"Create and deliver technical product presentations and/or training sessions to channel partners and customers",
-"Outstanding presentation skills and the ability to build and demonstrate a high quality product overview to both technical and executive level audiences",
-"Interview notes, assessments, communications"
-]
+"process": []
 }
 },
 "docker|seniorsecurityengineerdetectionandresponse": {
@@ -13513,10 +13106,6 @@
 21
 ],
 [
-"ai_tools",
-10
-],
-[
 "cloud_aws_gcp",
 4
 ],
@@ -13537,13 +13126,15 @@
 2
 ],
 [
+"ai_tools",
+2
+],
+[
 "web_debug",
 1
 ]
 ],
-"process": [
-"Interview recordings: Candidates will be invited to opt in to interview recordings to support interviewer calibration and consistent evaluations."
-]
+"process": []
 }
 },
 "datadog|seniorsalesengineersocal": {
@@ -13624,10 +13215,6 @@
 16
 ],
 [
-"ai_tools",
-7
-],
-[
 "containers",
 3
 ],
@@ -13654,13 +13241,13 @@
 [
 "networking",
 1
+],
+[
+"cloud_azure",
+1
 ]
 ],
-"process": [
-"Lead customer discovery to uncover technical challenges, business goals, and success criteria, then translate those needs into tailored Datadog solutions and measurable business outcomes",
-"Deliver engaging product demos, technical presentations, and solution workshops that connect platform capabilities to customer outcomes for diverse stakeholder audiences including executives",
-"For information on our AI policy, please visit Interviewing at Datadog AI Guidelines."
-]
+"process": []
 }
 },
 "upstart|seniorengineeringmanagersitereliability": {
@@ -13752,17 +13339,11 @@
 2
 ],
 [
-"ai_tools",
-2
-],
-[
 "cloud_aws_gcp",
 1
 ]
 ],
-"process": [
-"Your recruiter can share more about the specific salary range for your preferred location during the hiring process."
-]
+"process": []
 }
 },
 "datadog|enterprisesalesengineersled": {
@@ -13843,10 +13424,6 @@
 15
 ],
 [
-"ai_tools",
-7
-],
-[
 "containers",
 3
 ],
@@ -13873,13 +13450,13 @@
 [
 "networking",
 1
+],
+[
+"cloud_azure",
+1
 ]
 ],
-"process": [
-"Lead customer discovery to uncover technical challenges, business goals, and success criteria, then translate those needs into tailored Datadog solutions",
-"Deliver engaging product demos, technical presentations, and workshops that connect platform capabilities to customer outcomes",
-"For information on our AI policy, please visit Interviewing at Datadog AI Guidelines."
-]
+"process": []
 }
 },
 "keepersecurity|channelaccountmanagercanada": {
@@ -13964,18 +13541,9 @@
 [
 "networking",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
-"process": [
-"Interview notes, assessments, communications",
-"Manage interviews and recruitment workflow",
-"Legitimate Interests (recruitment management, security and integrity of the hiring process)",
-"Applicant tracking, recruitment systems and assessment providers"
-]
+"process": []
 }
 },
 "mercury|seniordetectionandresponseengineer": {
@@ -14091,9 +13659,7 @@
 1
 ]
 ],
-"process": [
-"Team: Break projects into tickets that other engineers execute, review detection pull requests, mentor teammates, and interview candidates."
-]
+"process": []
 }
 },
 "pingidentity|seniordirectorsitereliabilityengineering": {
@@ -14307,18 +13873,9 @@
 [
 "dynamics_erp",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
-"process": [
-"Interview notes, assessments, communications",
-"Manage interviews and recruitment workflow",
-"Legitimate Interests (recruitment management, security and integrity of the hiring process)",
-"Applicant tracking, recruitment systems and assessment providers"
-]
+"process": []
 }
 },
 "pingidentity|professionalservicesengagementmanager": {
@@ -14476,10 +14033,6 @@
 5
 ],
 [
-"ai_tools",
-5
-],
-[
 "security",
 4
 ],
@@ -14501,6 +14054,10 @@
 ],
 [
 "monitoring",
+1
+],
+[
+"ai_tools",
 1
 ]
 ],
@@ -14588,10 +14145,6 @@
 8
 ],
 [
-"ai_tools",
-7
-],
-[
 "containers",
 3
 ],
@@ -14614,13 +14167,13 @@
 [
 "networking",
 1
+],
+[
+"cloud_azure",
+1
 ]
 ],
-"process": [
-"Lead customer discovery to uncover technical challenges, business goals, and success criteria, then translate those needs into tailored Datadog solutions and measurable business outcomes",
-"Deliver engaging product demos, technical presentations, and solution workshops that connect platform capabilities to customer outcomes for diverse stakeholder audiences including executives",
-"For information on our AI policy, please visit Interviewing at Datadog AI Guidelines."
-]
+"process": []
 }
 },
 "pingidentity|directorsalesengineeringsoutherneurope": {
@@ -14723,17 +14276,15 @@
 2
 ],
 [
-"ai_tools",
-2
+"powershell",
+1
 ],
 [
-"powershell",
+"cloud_azure",
 1
 ]
 ],
-"process": [
-"Act as an escalation point for technical challenges during critical deal phases"
-]
+"process": []
 }
 },
 "metamask|seniorsystemsadministrator": {
@@ -14837,18 +14388,15 @@
 2
 ],
 [
-"ai_tools",
-2
+"web_debug",
+1
 ],
 [
-"web_debug",
+"cloud_azure",
 1
 ]
 ],
-"process": [
-"Compensation for candidates based outside the US (including Canada, EMEA, and LATAM) will be determined based on location, experience, and skills during the interview process, and may differ from the listed US range.",
-"MetaMask may use artificial intelligence (AI) tools to support parts of our recruitment process, such as reviewing applications, screening resumes, or conducting initial candidate assessments."
-]
+"process": []
 }
 },
 "pingidentity|incidentescalationsmanager": {
@@ -15072,12 +14620,7 @@
 1
 ]
 ],
-"process": [
-"Interview notes, assessments, communications",
-"Manage interviews and recruitment workflow",
-"Legitimate Interests (recruitment management, security and integrity of the hiring process)",
-"Applicant tracking, recruitment systems and assessment providers"
-]
+"process": []
 }
 },
 "jfrog|professionalservicesdevopsarchitect": {
@@ -15284,10 +14827,6 @@
 12
 ],
 [
-"ai_tools",
-10
-],
-[
 "cloud_aws_gcp",
 9
 ],
@@ -15308,6 +14847,10 @@
 4
 ],
 [
+"ai_tools",
+4
+],
+[
 "networking",
 2
 ],
@@ -15316,9 +14859,7 @@
 2
 ]
 ],
-"process": [
-"You'll leverage your programming and scripting skills, hands-on operations experience, and understanding of APIs, IAM permissions, and security best practices to solve complex technical challenges."
-]
+"process": []
 }
 },
 "elementbiosciences|managerfieldservicesapj": {
@@ -15410,9 +14951,7 @@
 1
 ]
 ],
-"process": [
-"Conduct service proficiency assessments of Channel Partner personnel and maintain appropriate training, certification, and annual assessment records"
-]
+"process": []
 }
 },
 "tensorpass|supportspecialist": {
@@ -15482,10 +15021,6 @@
 },
 "topics": [
 [
-"ai_tools",
-10
-],
-[
 "customer",
 2
 ],
@@ -15495,6 +15030,10 @@
 ],
 [
 "itsm",
+1
+],
+[
+"ai_tools",
 1
 ]
 ],
@@ -15674,12 +15213,12 @@
 13
 ],
 [
-"ai_tools",
-12
-],
-[
 "customer",
 10
+],
+[
+"ai_tools",
+6
 ],
 [
 "m365_admin",
@@ -15841,9 +15380,7 @@
 1
 ]
 ],
-"process": [
-"Our hiring process utilizes artificial intelligence tools to assist in candidate screening and assessment."
-]
+"process": []
 }
 },
 "micro1|telecommunicationscustomersupportspecialist": {
@@ -15922,10 +15459,6 @@
 [
 "customer",
 36
-],
-[
-"ai_tools",
-4
 ],
 [
 "m365_admin",
@@ -16024,10 +15557,6 @@
 },
 "topics": [
 [
-"ai_tools",
-9
-],
-[
 "customer",
 6
 ],
@@ -16041,6 +15570,10 @@
 ],
 [
 "itsm",
+3
+],
+[
+"ai_tools",
 3
 ],
 [
@@ -16221,15 +15754,15 @@
 33
 ],
 [
-"ai_tools",
-14
-],
-[
 "itsm",
 8
 ],
 [
 "web_debug",
+4
+],
+[
+"ai_tools",
 4
 ],
 [
@@ -16424,10 +15957,6 @@
 3
 ],
 [
-"ai_tools",
-3
-],
-[
 "sql",
 2
 ],
@@ -16440,11 +15969,7 @@
 1
 ]
 ],
-"process": [
-"AI interview based on your resume",
-"For details about the interview process and platform information, please check:",
-"Please complete your AI interview and application steps to be considered for this opportunity."
-]
+"process": []
 }
 },
 "invisibletechnologies|welshaudiospecialistfreelanceaitrainerproject": {
@@ -16519,10 +16044,6 @@
 "address": ""
 },
 "topics": [
-[
-"ai_tools",
-16
-],
 [
 "customer",
 7
@@ -16642,9 +16163,7 @@
 1
 ]
 ],
-"process": [
-"Notice about phishing scams Be cautious of phishing scams impersonating Databento that offer fake job interviews and request purchases."
-]
+"process": []
 }
 },
 "pearster|midlevelsysadmin": {
@@ -16849,10 +16368,6 @@
 2
 ],
 [
-"ai_tools",
-2
-],
-[
 "networking",
 1
 ]
@@ -16956,10 +16471,6 @@
 ],
 [
 "networking",
-2
-],
-[
-"ai_tools",
 2
 ],
 [
@@ -17083,10 +16594,6 @@
 2
 ],
 [
-"ai_tools",
-2
-],
-[
 "identity",
 1
 ],
@@ -17201,10 +16708,6 @@
 2
 ],
 [
-"ai_tools",
-2
-],
-[
 "m365_admin",
 1
 ],
@@ -17225,9 +16728,7 @@
 1
 ]
 ],
-"process": [
-"Ability to travel internationally twice a year, for company events up to two weeks long Noting that we require and will perform a background check for this role."
-]
+"process": []
 }
 },
 "worldvision|sharepointplatformengineer": {
@@ -17341,9 +16842,7 @@
 1
 ]
 ],
-"process": [
-"Promote the use of columns, views, metadata navigation, and dynamic content presentation over traditional folder-based approaches."
-]
+"process": []
 }
 },
 "psicro|microsoft365administratorapac": {
@@ -17964,12 +17463,7 @@
 1
 ]
 ],
-"process": [
-"Trainers will deliver sessions and prepare presentations using supplied training content.",
-"Review the supplied English-language training and prepare your own presentation in the relevant delivery language.",
-"Preserve the supplied content and organization-specific messaging when adapting presentations.",
-"Ability to prepare and deliver presentations using supplied English-language content."
-]
+"process": []
 }
 },
 "bosch|digitalcustomerservicecenterspecialistmobilityaftermarketdivision": {
@@ -18050,11 +17544,11 @@
 29
 ],
 [
-"ai_tools",
-7
+"web_debug",
+3
 ],
 [
-"web_debug",
+"ai_tools",
 3
 ],
 [
@@ -18082,9 +17576,7 @@
 1
 ]
 ],
-"process": [
-"Bosch does not charge any fees from candidates for interview participation under any circumstances"
-]
+"process": []
 }
 },
 "valsoft|onboardingspecialisthotelsapacfulltimecontract": {
@@ -18150,10 +17642,6 @@
 [
 "customer",
 8
-],
-[
-"ai_tools",
-4
 ],
 [
 "itsm",
@@ -18243,10 +17731,6 @@
 [
 "web_debug",
 5
-],
-[
-"ai_tools",
-2
 ]
 ],
 "process": []
@@ -18626,10 +18110,6 @@
 30
 ],
 [
-"ai_tools",
-6
-],
-[
 "m365_admin",
 3
 ],
@@ -18727,15 +18207,15 @@
 17
 ],
 [
-"ai_tools",
-9
-],
-[
 "m365_admin",
 1
 ],
 [
 "itsm",
+1
+],
+[
+"ai_tools",
 1
 ]
 ],
@@ -18914,12 +18394,12 @@
 35
 ],
 [
-"ai_tools",
-8
-],
-[
 "itsm",
 3
+],
+[
+"ai_tools",
+2
 ],
 [
 "m365_admin",
@@ -19120,15 +18600,9 @@
 [
 "monitoring",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
-"process": [
-"Excellent communication/presentation skills and ability to build relationships."
-]
+"process": []
 }
 },
 "jumpfactor|senioraccountmanagerclientgrowthretention": {
@@ -19204,17 +18678,9 @@
 [
 "dynamics_erp",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
-"process": [
-"NEXT STEPS: If you're excited about this opportunity and believe you're a strong fit, we invite you to apply.",
-"Successful candidates will undergo a series of short assessments to further evaluate their potential.",
-"Jumpfactor may use AI-enabled tools to assist with certain aspects of the recruitment process, such as application review and candidate screening; however, final hiring decisions are made by our team."
-]
+"process": []
 }
 },
 "canonical|customersuccessteammanager": {
@@ -19301,10 +18767,6 @@
 ],
 [
 "linux",
-2
-],
-[
-"ai_tools",
 2
 ],
 [
@@ -19575,10 +19037,7 @@
 ]
 ],
 "process": [
-"Pay is set in local terms for the country you work from; we discuss it with you during the interviews.",
-"Whether you join as an employee or a contractor, and the start date, depend on the role and your location; we cover both in the later rounds.",
-"How we hire Three conversations: a 30-minute screening call, a technical interview, and an interview with management.",
-"You pick the time of the first call from our interviewers' free slots."
+"How we hire Three conversations: a 30-minute screening call, a technical interview, and an interview with management."
 ]
 }
 },
@@ -19656,12 +19115,7 @@
 3
 ]
 ],
-"process": [
-"Purpose and Objectives Purpose: to provide MMA's Steering Committee, Core Team, and membership with an independent, evidence-based assessment of progress in implementing the 2025-2030 Strategy and to generate practical, forward-looking learning to strengthen ongoing, adaptive implementation.",
-"Assess progress toward the medium-term outcomes under each Strategic Priority, prioritising assessment of MMA's plans for advocacy influence and contribution to policy, financing, and leadership change.",
-"Key informant interviews (10-12) with select members of the Steering Committee, Core Team, and a purposive sample of member organisations.",
-"A short online survey to the wider MMA membership to complement interview data."
-]
+"process": []
 }
 },
 "centricsoftware|technicalconsultantpxm": {
@@ -19809,7 +19263,7 @@
 "topics": [
 [
 "ai_tools",
-26
+4
 ],
 [
 "m365_admin",
@@ -20136,10 +19590,6 @@
 },
 "topics": [
 [
-"ai_tools",
-14
-],
-[
 "customer",
 11
 ],
@@ -20149,6 +19599,10 @@
 ],
 [
 "web_debug",
+1
+],
+[
+"ai_tools",
 1
 ]
 ],
@@ -20229,12 +19683,12 @@
 22
 ],
 [
-"ai_tools",
-15
-],
-[
 "web_debug",
 7
+],
+[
+"ai_tools",
+5
 ],
 [
 "cloud_aws_gcp",
@@ -20257,9 +19711,7 @@
 1
 ]
 ],
-"process": [
-"Production performance remediation experience: turning health and scale assessments into shipped fixes (UNABLE_TO_LOCK_ROW contention, data skew in large orgs) and owning stalled archiving initiatives."
-]
+"process": []
 }
 },
 "bugcrowd|technicalsolutionsengineer": {
@@ -20339,10 +19791,6 @@
 3
 ],
 [
-"ai_tools",
-2
-],
-[
 "identity",
 1
 ],
@@ -20351,12 +19799,7 @@
 1
 ]
 ],
-"process": [
-"Founded in 2012, Bugcrowd is the preemptive security platform that unifies exposure discovery and assessment, offensive testing, and intelligence shaped by AI and human insight to help organizations avoid, discover, and validate real-world risk.",
-"Develop and deliver tailored product demonstrations, proofs of value, and technical presentations to audiences ranging from security practitioners to executive stakeholders.",
-"The company is authorized to obtain background checks for employment purposes under state and federal law.",
-"Background checks will be conducted for positions that involve access to confidential or proprietary information (including trade secrets)."
-]
+"process": []
 }
 },
 "allot|salesengineer": {
@@ -20443,10 +19886,6 @@
 8
 ],
 [
-"ai_tools",
-3
-],
-[
 "m365_admin",
 2
 ],
@@ -20461,13 +19900,13 @@
 [
 "containers",
 2
+],
+[
+"ai_tools",
+1
 ]
 ],
-"process": [
-"Own the technical sales cycle from qualification and architecture through presentations, demonstrations, proof-of-concepts, technical closure, and delivery handover.",
-"Prepare solution architectures, bills of materials, sizing assumptions, compliance responses, proposals, scope documents, implementation of prerequisites, and executive presentations.",
-"Partner with APAC sales teams to develop technical account plans, opportunity strategies, qualification criteria, and measurable next steps."
-]
+"process": []
 }
 },
 "g2i|devopsengineer": {
@@ -20660,10 +20099,6 @@
 3
 ],
 [
-"ai_tools",
-3
-],
-[
 "networking",
 2
 ],
@@ -20681,6 +20116,10 @@
 ],
 [
 "security",
+1
+],
+[
+"migration",
 1
 ]
 ],
@@ -20828,7 +20267,7 @@
 "topics": [
 [
 "ai_tools",
-6
+5
 ],
 [
 "customer",
@@ -20918,7 +20357,7 @@
 "topics": [
 [
 "ai_tools",
-31
+6
 ],
 [
 "monitoring",
@@ -20952,8 +20391,7 @@
 "process": [
 "Initial interview: a structured conversation to understand your experience, thinking, and motivations.",
 "Paid collaborative project: instead of a contrived take-home test, you'll work on a real-scope assignment alongside other candidates over a ~2-week window, so you can fit it around your schedule.",
-"Final interview: a conversation with the CEO of Aktor AI and the Head of Solution Delivery.",
-"What We Offer Hiring Process Our hiring process uses AI-assisted tools for application screening and includes an AI-powered interview stage."
+"Final interview: a conversation with the CEO of Aktor AI and the Head of Solution Delivery."
 ]
 }
 },
@@ -21172,10 +20610,6 @@
 6
 ],
 [
-"ai_tools",
-5
-],
-[
 "cloud_azure",
 4
 ],
@@ -21192,9 +20626,7 @@
 1
 ]
 ],
-"process": [
-"Excellent communication, presentation, and interpersonal skills, with the ability to convey complex technical concepts to both technical and non-technical audiences."
-]
+"process": []
 }
 },
 "fivetran|salesengineercommercial": {
@@ -21315,9 +20747,7 @@
 1
 ]
 ],
-"process": [
-"Enable Fivetran staff, partner teams, and the data engineering community at large on data concepts, product features, competitive positioning, and best practices; this may take a variety of forms including but not limited to written articles, group presentations, bespoke training sessions, recorded videos, one-to-one coaching, etc."
-]
+"process": []
 }
 },
 "trustonic|salesengineer": {
@@ -21409,10 +20839,6 @@
 3
 ],
 [
-"ai_tools",
-2
-],
-[
 "itsm",
 1
 ],
@@ -21421,10 +20847,7 @@
 1
 ]
 ],
-"process": [
-"Deliver tailored product demonstrations and technical presentations.",
-"Excellent presentation and product demonstration skills."
-]
+"process": []
 }
 },
 "datacor|seniorsolutionengineerglobal": {
@@ -21500,20 +20923,15 @@
 6
 ],
 [
-"ai_tools",
-2
+"m365_admin",
+1
 ],
 [
-"m365_admin",
+"ai_tools",
 1
 ]
 ],
-"process": [
-"Surface case study opportunities to Marketing based on themes that come up in demos and discovery",
-"Deliver live product presentations at events alongside regional Account Executives",
-"Use of AI During Interviews: At Datacor, we value thoughtful problem-solving and authentic perspectives.",
-"To ensure a fair and consistent evaluation process, we ask that candidates do not use generative AI tools or outside assistance during live interviews unless explicitly stated otherwise."
-]
+"process": []
 }
 },
 "forcepoint|srsalesengineer": {
@@ -21763,7 +21181,6 @@
 ]
 ],
 "process": [
-"Collaborate with development and product teams to address complex technical challenges.",
 "HR Interview: An initial interview with our HR team to assess cultural fit and discuss your experience.",
 "Online Test: A technical assessment to evaluate your skills and problem-solving abilities.",
 "Technical Interview: A live deep-dive interview with our technical experts to discuss your approach to real-world scenarios and challenges."
@@ -21855,10 +21272,6 @@
 3
 ],
 [
-"ai_tools",
-2
-],
-[
 "m365_admin",
 1
 ],
@@ -21871,9 +21284,7 @@
 1
 ]
 ],
-"process": [
-"Professional written and spoken English with excellent presentation skills"
-]
+"process": []
 }
 },
 "canonical|enterprisecustomersuccessmanager": {
@@ -21973,10 +21384,6 @@
 2
 ],
 [
-"ai_tools",
-2
-],
-[
 "identity",
 1
 ],
@@ -21995,11 +21402,13 @@
 [
 "security",
 1
+],
+[
+"migration",
+1
 ]
 ],
-"process": [
-"Excellent presentation skills with the ability to guide a conversation about complex software."
-]
+"process": []
 }
 },
 "spotterlabs|driversupportspecialist": {
@@ -22145,10 +21554,6 @@
 [
 "itsm",
 3
-],
-[
-"ai_tools",
-2
 ]
 ],
 "process": []
@@ -22240,10 +21645,7 @@
 1
 ]
 ],
-"process": [
-"Execute quarterly business reviews aligned to the Growth Program governance model, providing transparent, data-driven assessments of progress against revenue, contract, and pipeline targets.",
-"Exceptional communication, negotiation, and executive presentation skills."
-]
+"process": []
 }
 },
 "defysecurity|strategicpartneraccountmanager": {
@@ -22334,9 +21736,7 @@
 1
 ]
 ],
-"process": [
-"Excellent communication, presentation, and relationship-building skills."
-]
+"process": []
 }
 },
 "axon|sitereliabilityengineeraustraliaremote": {
@@ -22448,10 +21848,7 @@
 1
 ]
 ],
-"process": [
-"Phishing alert: Axon will never ask you to pay for any part of the hiring process, including training, equipment, or background checks.",
-"We do not make job offers via text message, WhatsApp, or instant messaging platforms without a formal interview process."
-]
+"process": []
 }
 },
 "payoneer|seniorsolutionsconsultant": {
@@ -22624,10 +22021,6 @@
 },
 "topics": [
 [
-"ai_tools",
-24
-],
-[
 "customer",
 8
 ],
@@ -22662,14 +22055,13 @@
 [
 "web_debug",
 2
+],
+[
+"ai_tools",
+2
 ]
 ],
-"process": [
-"This approach extends to our hiring process—candidates are welcome to use AI tools responsibly and thoughtfully during the application process.",
-"To us, this means we do ask that you join live interviews without using AI tools so we can get to know how you communicate, solve problems, and collaborate with others.",
-"Successful applicants will be required to complete a background check that may consist of prior employment verification, reference checks, education confirmation, criminal background, publicly available social media, credit history, or other information, as permitted by local law.",
-"1Password uses artificial intelligence (AI) and machine learning (ML) technologies, including natural language processing and predictive analytics, to assist in the initial screening of employment applications and improve our recruitment process."
-]
+"process": []
 }
 },
 "fieldguide|seniorsoftwareengineerproductionsupport": {
@@ -22837,10 +22229,6 @@
 5
 ],
 [
-"ai_tools",
-5
-],
-[
 "m365_admin",
 2
 ],
@@ -22865,12 +22253,7 @@
 1
 ]
 ],
-"process": [
-"This includes presentations, demonstrations, and hands on development of prototypes.",
-"The round was led by Princeville Capital, with new strategic investors Databricks Ventures, ServiceNow Ventures, and Workday Ventures participating alongside returning investors Altimeter Capital, Avenir Growth Capital, D1 Capital Partners, K5 Global, NewView Capital, Spark Capital, Sutter Hill Ventures, and XN.",
-"Our Privacy Practices When you submit a job application on this site, Sigma processes your personal data for the purposes of evaluating your candidacy for employment at Sigma and as otherwise needed throughout the recruitment and hiring process.",
-"Sigma’s use of AI This hiring process utilizes artificial intelligence tools to assist in candidate screening and assessment."
-]
+"process": []
 }
 },
 "datadog|seniorsalesengineermajorswest": {
@@ -22947,10 +22330,6 @@
 16
 ],
 [
-"ai_tools",
-7
-],
-[
 "security",
 3
 ],
@@ -22979,10 +22358,7 @@
 1
 ]
 ],
-"process": [
-"Deliver engaging product demos, technical presentations, solution workshops, etc.",
-"For information on our AI policy, please visit Interviewing at Datadog AI Guidelines."
-]
+"process": []
 }
 },
 "safesecurity|solutionarchitectnorthamerica": {
@@ -23061,10 +22437,6 @@
 4
 ],
 [
-"ai_tools",
-4
-],
-[
 "web_debug",
 2
 ],
@@ -23089,9 +22461,7 @@
 1
 ]
 ],
-"process": [
-"Keep stage, blockers, and next steps current in our CRM and presales systems so the forecast holds."
-]
+"process": []
 }
 },
 "softgic|atlassianadministrator1726": {
@@ -23312,9 +22682,7 @@
 1
 ]
 ],
-"process": [
-"Notice about phishing scams Be cautious of phishing scams impersonating Databento that offer fake job interviews and request purchases."
-]
+"process": []
 }
 },
 "pleo|digitalonboardingspecialistilisbonmadrid": {
@@ -23388,11 +22756,7 @@
 2
 ]
 ],
-"process": [
-"Monitor escalation channels, handle live chats during coverage hours, diagnose blockers, and agree next steps with customers.",
-"Work closely with the Digital Onboarding Solutions Manager to improve our processes by flagging inefficiencies and proposing fixes.",
-"A clear, structured approach to diagnosing problems: you ask the right questions, find the real blocker, and agree a next step."
-]
+"process": []
 }
 },
 "rfa|servicedeskengineer": {
@@ -23489,10 +22853,6 @@
 12
 ],
 [
-"ai_tools",
-12
-],
-[
 "m365_admin",
 7
 ],
@@ -23510,6 +22870,10 @@
 ],
 [
 "cloud_azure",
+3
+],
+[
+"ai_tools",
 3
 ]
 ],
@@ -23601,10 +22965,6 @@
 12
 ],
 [
-"ai_tools",
-12
-],
-[
 "security",
 10
 ],
@@ -23626,6 +22986,10 @@
 ],
 [
 "networking",
+3
+],
+[
+"ai_tools",
 3
 ],
 [
@@ -23714,22 +23078,19 @@
 6
 ],
 [
-"ai_tools",
-5
-],
-[
 "monitoring",
 2
 ],
 [
 "security",
 2
+],
+[
+"ai_tools",
+1
 ]
 ],
-"process": [
-"Variable pay, bonuses, and other cash compensation will be discussed throughout the interview process.",
-"Your recruiter can share more about the specific salary range applicable to your location during the hiring process."
-]
+"process": []
 }
 },
 "upbound|seniorcustomersupportengineer": {
@@ -23804,10 +23165,6 @@
 6
 ],
 [
-"ai_tools",
-6
-],
-[
 "containers",
 3
 ],
@@ -23825,6 +23182,10 @@
 ],
 [
 "security",
+2
+],
+[
+"ai_tools",
 2
 ],
 [
@@ -23904,12 +23265,12 @@
 },
 "topics": [
 [
-"ai_tools",
-25
-],
-[
 "customer",
 18
+],
+[
+"ai_tools",
+13
 ],
 [
 "itsm",
@@ -23940,9 +23301,7 @@
 1
 ]
 ],
-"process": [
-"Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates."
-]
+"process": []
 }
 },
 "flex|customerexperiencespecialist": {
@@ -24033,17 +23392,11 @@
 3
 ],
 [
-"ai_tools",
-2
-],
-[
 "networking",
 1
 ]
 ],
-"process": [
-"You've supported B2B SaaS or fintech products (not consumer support) Compensation Final compensation within this range will be based on experience, qualifications, and interview performance."
-]
+"process": []
 }
 },
 "socket|technicalsupportengineer": {
@@ -24224,10 +23577,6 @@
 10
 ],
 [
-"ai_tools",
-3
-],
-[
 "itsm",
 2
 ],
@@ -24244,9 +23593,7 @@
 1
 ]
 ],
-"process": [
-"Inspiring presentation and public speaking experience (executive level audience)"
-]
+"process": []
 }
 },
 "cordance|onboardingspecialist": {
@@ -24324,10 +23671,6 @@
 6
 ],
 [
-"ai_tools",
-4
-],
-[
 "web_debug",
 2
 ],
@@ -24344,9 +23687,7 @@
 1
 ]
 ],
-"process": [
-"Final candidate must be able to pass a background check."
-]
+"process": []
 }
 },
 "cordance|customersupportspecialist": {
@@ -24444,15 +23785,9 @@
 [
 "networking",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
-"process": [
-"Final candidate must be able to pass a background check."
-]
+"process": []
 }
 },
 "teamsnap|accountmanager": {
@@ -24533,17 +23868,11 @@
 2
 ],
 [
-"ai_tools",
-2
-],
-[
 "dynamics_erp",
 1
 ]
 ],
-"process": [
-"AI Notice We may use AI tools to support parts of the hiring process, such as reviewing applications and resumes or assessing responses."
-]
+"process": []
 }
 },
 "verse|customersuccessmanager": {
@@ -24608,10 +23937,6 @@
 [
 "customer",
 26
-],
-[
-"ai_tools",
-3
 ],
 [
 "m365_admin",
@@ -24716,10 +24041,6 @@
 2
 ],
 [
-"ai_tools",
-2
-],
-[
 "m365_admin",
 1
 ],
@@ -24804,15 +24125,9 @@
 [
 "m365_admin",
 2
-],
-[
-"ai_tools",
-1
 ]
 ],
-"process": [
-"Please note; some interviews or new-hire training sessions may be held in person at one of our global offices."
-]
+"process": []
 }
 },
 "armorcode|customersuccessengineercsesrcseus": {
@@ -24887,12 +24202,12 @@
 41
 ],
 [
-"ai_tools",
-17
-],
-[
 "security",
 6
+],
+[
+"ai_tools",
+5
 ],
 [
 "identity",
@@ -24915,9 +24230,7 @@
 2
 ]
 ],
-"process": [
-"Use AI-assisted analysis of usage and onboarding data to spot adoption gaps and stalled deployments early, and turn them into specific next steps."
-]
+"process": []
 }
 },
 "axon|fielddeploymentengineernortherneurope": {
@@ -25016,10 +24329,7 @@
 1
 ]
 ],
-"process": [
-"Phishing alert: Axon will never ask you to pay for any part of the hiring process, including training, equipment, or background checks.",
-"We do not make job offers via text message, WhatsApp, or instant messaging platforms without a formal interview process."
-]
+"process": []
 }
 },
 "axon|regionalsupportmanagernortherneurope": {
@@ -25118,10 +24428,7 @@
 1
 ]
 ],
-"process": [
-"Phishing alert: Axon will never ask you to pay for any part of the hiring process, including training, equipment, or background checks.",
-"We do not make job offers via text message, WhatsApp, or instant messaging platforms without a formal interview process."
-]
+"process": []
 }
 },
 "foundryforgood|clientsuccessspecialist": {
@@ -25196,9 +24503,7 @@
 1
 ]
 ],
-"process": [
-"Troubleshoot issues and identify appropriate solutions or next steps"
-]
+"process": []
 }
 },
 "hudl|implementationconsultant": {
@@ -25273,11 +24578,11 @@
 3
 ],
 [
-"ai_tools",
-3
+"programming",
+1
 ],
 [
-"programming",
+"ai_tools",
 1
 ]
 ],
@@ -25377,10 +24682,7 @@
 1
 ]
 ],
-"process": [
-"Strong interpersonal, verbal, written, and presentation skills, with the ability to communicate clearly and influence internal and external stakeholders.",
-"Maven Clinic interview requests and job offers only originate from an @mavenclinic.com email address (e.g jsmith@mavenclinic.com)."
-]
+"process": []
 }
 },
 "saas|juniorenterpriseaccountmanager": {
@@ -25449,10 +24751,6 @@
 19
 ],
 [
-"ai_tools",
-3
-],
-[
 "m365_admin",
 1
 ],
@@ -25465,9 +24763,7 @@
 1
 ]
 ],
-"process": [
-"Salary ranges at saas.group are location-adjusted, targeting local market medians for a remote-first environment, and will be shared with our potential future employees in writing before your first interview - so you have everything you need to evaluate the opportunity."
-]
+"process": []
 }
 },
 "grafanalabs|observabilityarchitectfrance": {
@@ -25554,10 +24850,6 @@
 4
 ],
 [
-"ai_tools",
-3
-],
-[
 "itsm",
 2
 ],
@@ -25574,11 +24866,7 @@
 1
 ]
 ],
-"process": [
-"You will love solving technical challenges and thrive on bringing creative solutions to our customers Bonus Points For:",
-"Actual compensation may vary based on level, experience, and skillset as assessed throughout the interview process.",
-"Grafana Labs may utilize AI tools in its recruitment process to assist in matching information provided in CVs to job postings."
-]
+"process": []
 }
 },
 "mercury|customersupportspecialist": {
@@ -25650,9 +24938,7 @@
 1
 ]
 ],
-"process": [
-"Openings will be covered early in the interview process"
-]
+"process": []
 }
 },
 "valdera|customersuccessmanagernorthamerica": {
@@ -25725,10 +25011,6 @@
 4
 ],
 [
-"ai_tools",
-4
-],
-[
 "identity",
 1
 ],
@@ -25741,9 +25023,7 @@
 1
 ]
 ],
-"process": [
-"Excellent written, verbal, and presentation skills, with experience building credibility with leaders, directly supporting end users, and driving cross-functional collaboration."
-]
+"process": []
 }
 },
 "kinsta|supportengineer": {
@@ -25936,10 +25216,6 @@
 2
 ],
 [
-"ai_tools",
-2
-],
-[
 "m365_admin",
 1
 ],
@@ -25948,10 +25224,7 @@
 1
 ]
 ],
-"process": [
-"Professional written and spoken English with excellent presentation skills",
-"Ability to navigate effectively stack traces and logs, and advise on next steps."
-]
+"process": []
 }
 },
 "bloomreach|seniorsolutionsconsultant": {
@@ -26024,7 +25297,7 @@
 ],
 [
 "ai_tools",
-18
+4
 ],
 [
 "m365_admin",
@@ -26047,9 +25320,7 @@
 1
 ]
 ],
-"process": [
-"We've embedded them in our processes like recruitment, onboarding, feedback, personal development, performance review and internal communication."
-]
+"process": []
 }
 },
 "playson|seniorintegrationengineer": {
@@ -26152,10 +25423,7 @@
 ]
 ],
 "process": [
-"Work closely with internal teams to ensure smooth integrations and resolve technical challenges along the way",
-"Regular Company Events *Benefits may vary depending on location and contractual agreement Recruitment Process",
-"Technical & Hiring Manager Interview (90 minutes)",
-"Final Interview with C-level (60 mins) By submitting your application, you acknowledge that your personal data will be processed in accordance with our Privacy Policy."
+"Technical & Hiring Manager Interview (90 minutes)"
 ]
 }
 },
@@ -26333,10 +25601,6 @@
 14
 ],
 [
-"ai_tools",
-9
-],
-[
 "networking",
 5
 ],
@@ -26363,12 +25627,13 @@
 [
 "web_debug",
 1
+],
+[
+"cloud_azure",
+1
 ]
 ],
-"process": [
-"Solve real-world technical challenges by offering exceptional support for cutting-edge vulnerability assessment and compliance auditing software.",
-"Recreate customer software issues in a lab environment for engineering assessment"
-]
+"process": []
 }
 },
 "amplemarket|scalecustomersuccessmanager": {
@@ -26440,12 +25705,12 @@
 6
 ],
 [
-"ai_tools",
-5
-],
-[
 "dynamics_erp",
 4
+],
+[
+"ai_tools",
+3
 ],
 [
 "web_debug",
@@ -26460,10 +25725,7 @@
 1
 ]
 ],
-"process": [
-"We will never request personal financial information (such as bank account details) during the initial application or interview process.",
-"Our hiring process does not involve transferring money or making payments of any kind to secure a position."
-]
+"process": []
 }
 },
 "kong|staffcustomersuccessmanager": {
@@ -26527,10 +25789,6 @@
 [
 "customer",
 18
-],
-[
-"ai_tools",
-8
 ],
 [
 "web_debug",
@@ -26626,11 +25884,11 @@
 10
 ],
 [
-"ai_tools",
-10
+"containers",
+5
 ],
 [
-"containers",
+"ai_tools",
 5
 ],
 [
@@ -26658,11 +25916,7 @@
 2
 ]
 ],
-"process": [
-"Own hiring for the support team, including workforce planning, interviewing and onboarding, in partnership with Talent Acquisition and People Operations.",
-"Reasonable Adjustments We are committed to ensuring an inclusive and accessible recruitment process.",
-"If you require any reasonable adjustments, at any stage across the application, interview & assessment processes then please let us know."
-]
+"process": []
 }
 },
 "gitlab|customersuccessarchitectfrance": {
@@ -26749,18 +26003,11 @@
 2
 ],
 [
-"ai_tools",
-2
-],
-[
 "identity",
 1
 ]
 ],
-"process": [
-"Strong communication skills, including clear written and verbal communication, effective presentations, and the ability to explain technical topics to varied audiences.",
-"Analytical and problem-solving skills to interpret customer data, identify risks or opportunities, and recommend actionable next steps."
-]
+"process": []
 }
 },
 "socket|technicalaccountmanageremea": {
@@ -26868,8 +26115,6 @@
 ]
 ],
 "process": [
-"Conduct architecture reviews and security posture assessments",
-"Contributions to open-source projects Tools You'll Use Slack, GitHub, Zendesk, Vitally, HubSpot, Grafana Our Interview Process",
 "Final interview with our Founder & CEO"
 ]
 }
@@ -26948,10 +26193,6 @@
 ],
 [
 "itsm",
-2
-],
-[
-"ai_tools",
 2
 ],
 [
@@ -27041,10 +26282,6 @@
 [
 "dynamics_erp",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
 "process": []
@@ -27128,9 +26365,7 @@
 1
 ]
 ],
-"process": [
-"If adjustments would help you participate fully in the interview process, please let us know."
-]
+"process": []
 }
 },
 "spreedly|supportengineer": {
@@ -27216,10 +26451,6 @@
 5
 ],
 [
-"ai_tools",
-4
-],
-[
 "identity",
 1
 ],
@@ -27238,14 +26469,13 @@
 [
 "programming",
 1
+],
+[
+"ai_tools",
+1
 ]
 ],
-"process": [
-"Our Tier 1 team provides round-the-clock support, while Tier 2 handles deeper technical investigations.",
-"That expansion and any future team leadership role are subject to leadership approval, rather than guaranteed next steps.",
-"We actively work to drive out even unintentional discrimination in our hiring processes via practices like blindly graded work samples, structured interviews, and diversity awareness training.",
-"Due to the sensitive nature of what Spreedly does - handling payment data - finalist candidates must complete a successful background and reference check."
-]
+"process": []
 }
 },
 "nash|technicalsupportspecialistau": {
@@ -27340,15 +26570,9 @@
 [
 "networking",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
-"process": [
-"When an issue needs Engineering or Enterprise Operations, you own the handoff — clear reproduction steps, investigation performed, impact assessment, and severity."
-]
+"process": []
 }
 },
 "binance|techicalsupportengineer": {
@@ -27449,10 +26673,6 @@
 3
 ],
 [
-"ai_tools",
-3
-],
-[
 "web_debug",
 2
 ],
@@ -27463,11 +26683,13 @@
 [
 "powershell",
 1
+],
+[
+"sql",
+1
 ]
 ],
-"process": [
-"We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information."
-]
+"process": []
 }
 },
 "alphasights|applicationsupportengineerus": {
@@ -27625,10 +26847,6 @@
 3
 ],
 [
-"ai_tools",
-2
-],
-[
 "web_debug",
 1
 ],
@@ -27638,10 +26856,8 @@
 ]
 ],
 "process": [
-"Our team is especially excited to hear from folks with Technical Support backgrounds who have experience communicating technical tasks mostly over email—a strong ability to communicate in writing is more than nice to have.",
-"See full benefits here → Our Process No gotchas, no trick questions - just a clear, human process designed to help both of us make an informed decision.",
-"30-minute video interview with Recruiter",
-"A take-home assignment to prepare for your next interview"
+"A take-home assignment to prepare for your next interview",
+"60-minute video call with three potential teammates to go over the take-home assignment"
 ]
 }
 },
@@ -27743,10 +26959,7 @@
 1
 ]
 ],
-"process": [
-"If you require reasonable adjustments during the recruitment process, please inform our Talent Acquisition team.",
-"Proof of working rights (e.g., VEVO check or passport) may be requested during the recruitment process."
-]
+"process": []
 }
 },
 "extrahop|seniorservicedeliverycoordinator": {
@@ -28037,10 +27250,6 @@
 [
 "containers",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
 "process": []
@@ -28120,7 +27329,7 @@
 "topics": [
 [
 "ai_tools",
-21
+13
 ],
 [
 "security",
@@ -28232,10 +27441,6 @@
 6
 ],
 [
-"ai_tools",
-4
-],
-[
 "m365_admin",
 3
 ],
@@ -28264,10 +27469,7 @@
 1
 ]
 ],
-"process": [
-"Create content and deliver presentation and demonstrations to varying numbers and levels of decision makers, virtually and in person",
-"Any misrepresentation, omission, or falsification may result in disqualification from consideration or, if discovered after employment begins, termination of employment."
-]
+"process": []
 }
 },
 "flex|senioritcorporateengineering": {
@@ -28366,10 +27568,6 @@
 3
 ],
 [
-"ai_tools",
-3
-],
-[
 "programming",
 2
 ],
@@ -28380,11 +27578,13 @@
 [
 "web_debug",
 1
+],
+[
+"networking",
+1
 ]
 ],
-"process": [
-"Compensation Final compensation within this range will be based on experience, qualifications, and interview performance."
-]
+"process": []
 }
 },
 "mattermost|grcmanager": {
@@ -28459,10 +27659,6 @@
 33
 ],
 [
-"ai_tools",
-9
-],
-[
 "customer",
 8
 ],
@@ -28479,6 +27675,10 @@
 2
 ],
 [
+"ai_tools",
+2
+],
+[
 "powershell",
 1
 ],
@@ -28491,11 +27691,7 @@
 1
 ]
 ],
-"process": [
-"Operate the risk management program end to end — from identification and assessment through treatment and acceptance",
-"Own the third-party and vendor risk management program, including security assessments and supply chain risk",
-"CMMC Level 2 gap assessment and readiness roadmap delivered within first 90 days"
-]
+"process": []
 }
 },
 "mattermost|accountmanagerfederal": {
@@ -28670,10 +27866,7 @@
 2
 ]
 ],
-"process": [
-"Conduct needs assessments and gap analyses to identify risks, bottlenecks, compliance gaps, and improvement opportunities within operational processes.",
-"Our hiring process always includes direct engagement with a recruiter or hiring manager, and we will never ask for sensitive personal information early in the process."
-]
+"process": []
 }
 },
 "ultimagenomics|srsoftwareintegrationengineer": {
@@ -28844,10 +28037,6 @@
 },
 "topics": [
 [
-"ai_tools",
-7
-],
-[
 "customer",
 3
 ],
@@ -28856,12 +28045,15 @@
 2
 ],
 [
+"ai_tools",
+2
+],
+[
 "m365_admin",
 1
 ]
 ],
 "process": [
-"Here's how it works: a first call with a recruiter, then a virtual interview with the hiring manager.",
 "You'll then complete a take-home case study, followed by a meet with future colleagues to discuss it together."
 ]
 }
@@ -28944,10 +28136,6 @@
 5
 ],
 [
-"ai_tools",
-4
-],
-[
 "m365_admin",
 3
 ],
@@ -28969,7 +28157,6 @@
 ]
 ],
 "process": [
-"Here's how it works: a first call with a recruiter, then a virtual interview with the hiring manager.",
 "You'll then complete a take-home case study, followed by a meet with future colleagues to discuss it together."
 ]
 }
@@ -29143,7 +28330,7 @@
 "topics": [
 [
 "ai_tools",
-36
+17
 ],
 [
 "cloud_azure",
@@ -29182,10 +28369,7 @@
 1
 ]
 ],
-"process": [
-"Your recruiter can share more information about our total rewards package during the hiring process.",
-"As part of our commitment to a streamlined and equitable hiring experience, PointClickCare uses AI tools to assist with candidate screening and assessment."
-]
+"process": []
 }
 },
 "baringa|principaldataengineer": {
@@ -29273,10 +28457,6 @@
 4
 ],
 [
-"ai_tools",
-3
-],
-[
 "identity",
 2
 ],
@@ -29291,11 +28471,13 @@
 [
 "monitoring",
 2
+],
+[
+"migration",
+2
 ]
 ],
-"process": [
-"We operate an inclusive recruitment process, ensuring reasonable adjustments where needed."
-]
+"process": []
 }
 },
 "huntress|principalthreatintelincidentcommander": {
@@ -29387,10 +28569,6 @@
 2
 ],
 [
-"ai_tools",
-2
-],
-[
 "identity",
 1
 ],
@@ -29401,12 +28579,13 @@
 [
 "web_debug",
 1
+],
+[
+"networking",
+1
 ]
 ],
-"process": [
-"</em></p> <p><em><span style=\"font-weight: 400;\"><em data-stringify-type=\"italic\">Huntress uses artificial intelligence tools to assist in reviewing and evaluating job applications, including resume screening, skills assessment, and candidate matching and comparisons.",
-"By submitting your application, you acknowledge this use of AI in our recruitment process."
-]
+"process": []
 }
 },
 "camunda|technicalaccountmanagerbenelux": {
@@ -29478,10 +28657,6 @@
 15
 ],
 [
-"ai_tools",
-6
-],
-[
 "programming",
 3
 ],
@@ -29508,14 +28683,13 @@
 [
 "security",
 1
+],
+[
+"ai_tools",
+1
 ]
 ],
-"process": [
-"In this highly impactful role, you’ll be “in the boat together” with clients from day one – navigating technical challenges, providing expert guidance, and ensuring smooth adoption of our platform at scale.",
-"Singapore: S$186,400.00 to S$279,600.00 If you’re based elsewhere, you’ll be hired via Remote.com (our global employer partner), and your Talent Acquisition Partner will provide a personalized Total Rewards Calculator after your first interview.",
-"AI in our hiring process: Camunda may use AI tools to aid the screening of applications and during the interview process.",
-"We will never ask candidates for bank account details, checks, payment, or other sensitive financial information as part of our hiring process."
-]
+"process": []
 }
 },
 "n8n|partnerenablementmanager": {
@@ -29587,10 +28761,6 @@
 },
 "topics": [
 [
-"ai_tools",
-10
-],
-[
 "customer",
 7
 ],
@@ -29619,9 +28789,7 @@
 1
 ]
 ],
-"process": [
-"🧭 Scalable enablement programs: You've built and owned a partner, customer or sales enablement program in a software business, with self-service learning journeys and assessments that external audiences use on their own."
-]
+"process": []
 }
 },
 "virtual7|seniorgcainfrastructureengineermwd": {
@@ -29804,10 +28972,6 @@
 28
 ],
 [
-"ai_tools",
-10
-],
-[
 "dynamics_erp",
 2
 ],
@@ -29825,6 +28989,10 @@
 ],
 [
 "security",
+1
+],
+[
+"ai_tools",
 1
 ]
 ],
@@ -30203,10 +29371,6 @@
 [
 "web_debug",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
 "process": []
@@ -30412,18 +29576,15 @@
 3
 ],
 [
-"ai_tools",
-2
+"dynamics_erp",
+1
 ],
 [
-"dynamics_erp",
+"ai_tools",
 1
 ]
 ],
-"process": [
-"Deliver technical presentations to both business and technical stakeholders",
-"Resourceful self-starter who can operate autonomously You’ll Thrive Here If… You’re a curious, skilled listener who genuinely enjoys untangling a prospect’s technical challenges."
-]
+"process": []
 }
 },
 "fortanix|salesengineerdachregion": {
@@ -30502,10 +29663,6 @@
 8
 ],
 [
-"ai_tools",
-4
-],
-[
 "powershell",
 2
 ],
@@ -30531,6 +29688,10 @@
 ],
 [
 "cloud_aws_gcp",
+1
+],
+[
+"itsm",
 1
 ]
 ],
@@ -31633,10 +30794,6 @@
 [
 "customer",
 10
-],
-[
-"ai_tools",
-2
 ]
 ],
 "process": []
@@ -31806,10 +30963,6 @@
 5
 ],
 [
-"ai_tools",
-5
-],
-[
 "cloud_aws_gcp",
 4
 ],
@@ -31820,6 +30973,10 @@
 [
 "dynamics_erp",
 3
+],
+[
+"ai_tools",
+2
 ],
 [
 "m365_admin",
@@ -31838,9 +30995,7 @@
 1
 ]
 ],
-"process": [
-"Grade level and salary ranges are determined through interviews and a review of education, experience, knowledge, skills, abilities of the applicant, equity with other team members, alignment with market data, and geographic location."
-]
+"process": []
 }
 },
 "gitlab|directorofengineeringdatabaseexcellence": {
@@ -32050,10 +31205,6 @@
 4
 ],
 [
-"ai_tools",
-4
-],
-[
 "security",
 3
 ],
@@ -32066,10 +31217,7 @@
 1
 ]
 ],
-"process": [
-"Brief GitLab leadership with concise summaries that distinguish what's known, what's unknown, and next steps.",
-"We operate a follow-the-sun model anchored in the Americas, Europe, the Middle East and Africa, and Asia-Pacific, providing year-round, 24-hour coverage for enterprise customers."
-]
+"process": []
 }
 },
 "gitlab|intermediatesecurityengineersecurityincidentresponseteamsirt": {
@@ -32148,10 +31296,6 @@
 19
 ],
 [
-"ai_tools",
-5
-],
-[
 "m365_admin",
 2
 ],
@@ -32172,9 +31316,7 @@
 1
 ]
 ],
-"process": [
-"Grade level and salary ranges are determined through interviews and a review of education, experience, knowledge, skills, abilities of the applicant, equity with other team members, alignment with market data, and geographic location."
-]
+"process": []
 }
 },
 "gitlab|migrationengineergitlabdedicated": {
@@ -32326,10 +31468,6 @@
 2
 ],
 [
-"ai_tools",
-2
-],
-[
 "identity",
 1
 ],
@@ -32412,10 +31550,6 @@
 ],
 [
 "security",
-2
-],
-[
-"ai_tools",
 2
 ],
 [
@@ -32960,10 +32094,6 @@
 4
 ],
 [
-"ai_tools",
-2
-],
-[
 "identity",
 1
 ],
@@ -32976,9 +32106,7 @@
 1
 ]
 ],
-"process": [
-"Grade level and salary ranges are determined through interviews and a review of education, experience, knowledge, skills, abilities of the applicant, equity with other team members, alignment with market data, and geographic location."
-]
+"process": []
 }
 },
 "gitlab|seniorpartnersolutionsmanagerstrategicpartnerships": {
@@ -33267,17 +32395,11 @@
 2
 ],
 [
-"ai_tools",
-2
-],
-[
 "identity",
 1
 ]
 ],
-"process": [
-"Grade level and salary ranges are determined through interviews and a review of education, experience, knowledge, skills, abilities of the applicant, equity with other team members, alignment with market data, and geographic location."
-]
+"process": []
 }
 },
 "gitlab|seniorprofessionalservicesengineerpubsecrestonva": {
@@ -33428,10 +32550,6 @@
 2
 ],
 [
-"ai_tools",
-2
-],
-[
 "identity",
 1
 ]
@@ -33574,10 +32692,6 @@
 6
 ],
 [
-"ai_tools",
-5
-],
-[
 "m365_admin",
 1
 ],
@@ -33586,9 +32700,7 @@
 1
 ]
 ],
-"process": [
-"Act as the technical DRI for complex evaluations, workshops, audits, tenders and value-stream assessments, including public sector tenders and regulated-industry evaluations."
-]
+"process": []
 }
 },
 "gitlab|seniorsolutionsarchitectlatampublicsector": {
@@ -33665,10 +32777,6 @@
 [
 "customer",
 13
-],
-[
-"ai_tools",
-8
 ],
 [
 "m365_admin",
@@ -33827,10 +32935,6 @@
 24
 ],
 [
-"ai_tools",
-16
-],
-[
 "containers",
 14
 ],
@@ -33841,6 +32945,10 @@
 [
 "cloud_aws_gcp",
 13
+],
+[
+"ai_tools",
+6
 ],
 [
 "migration",
@@ -33863,9 +32971,7 @@
 1
 ]
 ],
-"process": [
-"Grade level and salary ranges are determined through interviews and a review of education, experience, knowledge, skills, abilities of the applicant, equity with other team members, alignment with market data, and geographic location."
-]
+"process": []
 }
 },
 "gitlab|staffsolutionsarchitectaisubjectmatterexpert": {
@@ -34073,15 +33179,15 @@
 14
 ],
 [
-"ai_tools",
-12
-],
-[
 "security",
 10
 ],
 [
 "web_debug",
+5
+],
+[
+"ai_tools",
 5
 ],
 [
@@ -34105,12 +33211,7 @@
 2
 ]
 ],
-"process": [
-"Deliver tailored technical presentations, architectural diagrams, and demonstrations that show how Cloudflare solves specific performance, security, and reliability challenges.",
-"Communication: Exceptional presentation and stakeholder management skills, capable of bridging the gap between deep technical implementation details and high-level C-suite business strategy.",
-"Please note that applicants who progress to the offer stage of the interview process may be asked to attend an in-person interview within one of the Cloudflare Offices or Cloudflare Hubs.",
-"More details about this will be available at that stage of the interview process."
-]
+"process": []
 }
 },
 "cloudflare|forwarddeployedengineerprofessionalservicesappservicesdev": {
@@ -34190,10 +33291,6 @@
 7
 ],
 [
-"ai_tools",
-5
-],
-[
 "security",
 3
 ],
@@ -34214,10 +33311,7 @@
 1
 ]
 ],
-"process": [
-"Please note that applicants who progress to the offer stage of the interview process may be asked to attend an in-person interview within one of the Cloudflare Offices or Cloudflare Hubs.",
-"More details about this will be available at that stage of the interview process."
-]
+"process": []
 }
 },
 "cloudflare|forwarddeployedengineerprofessionalserviceszerotrustcf1": {
@@ -34326,22 +33420,19 @@
 3
 ],
 [
-"ai_tools",
-3
-],
-[
 "m365_admin",
 2
 ],
 [
 "web_debug",
 2
+],
+[
+"powershell",
+1
 ]
 ],
-"process": [
-"Please note that applicants who progress to the offer stage of the interview process may be asked to attend an in-person interview within one of the Cloudflare Offices or Cloudflare Hubs.",
-"More details about this will be available at that stage of the interview process."
-]
+"process": []
 }
 },
 "cloudflare|presalescustomerengineerbasedinbrisbane": {
@@ -34421,15 +33512,15 @@
 14
 ],
 [
-"ai_tools",
-12
-],
-[
 "security",
 10
 ],
 [
 "web_debug",
+5
+],
+[
+"ai_tools",
 5
 ],
 [
@@ -34453,12 +33544,7 @@
 2
 ]
 ],
-"process": [
-"Deliver tailored technical presentations, architectural diagrams, and demonstrations that show how Cloudflare solves specific performance, security, and reliability challenges.",
-"Communication: Exceptional presentation and stakeholder management skills, capable of bridging the gap between deep technical implementation details and high-level C-suite business strategy.",
-"Please note that applicants who progress to the offer stage of the interview process may be asked to attend an in-person interview within one of the Cloudflare Offices or Cloudflare Hubs.",
-"More details about this will be available at that stage of the interview process."
-]
+"process": []
 }
 },
 "cloudflare|presalescustomerengineerbasedinnewzealand": {
@@ -34538,15 +33624,15 @@
 14
 ],
 [
-"ai_tools",
-12
-],
-[
 "security",
 10
 ],
 [
 "web_debug",
+5
+],
+[
+"ai_tools",
 5
 ],
 [
@@ -34570,12 +33656,7 @@
 2
 ]
 ],
-"process": [
-"Deliver tailored technical presentations, architectural diagrams, and demonstrations that show how Cloudflare solves specific performance, security, and reliability challenges.",
-"Communication: Exceptional presentation and stakeholder management skills, capable of bridging the gap between deep technical implementation details and high-level C-suite business strategy.",
-"Please note that applicants who progress to the offer stage of the interview process may be asked to attend an in-person interview within one of the Cloudflare Offices or Cloudflare Hubs.",
-"More details about this will be available at that stage of the interview process."
-]
+"process": []
 }
 },
 "cloudflare|principalcustomerengineermajors": {
@@ -34733,15 +33814,15 @@
 16
 ],
 [
-"ai_tools",
-15
-],
-[
 "security",
 10
 ],
 [
 "web_debug",
+5
+],
+[
+"ai_tools",
 5
 ],
 [
@@ -34765,12 +33846,7 @@
 2
 ]
 ],
-"process": [
-"Deliver tailored technical presentations, architectural diagrams, and demonstrations that show how Cloudflare solves specific performance, security, and reliability challenges.",
-"Communication: Exceptional presentation and stakeholder management skills, capable of bridging the gap between deep technical implementation details and high-level C-suite business strategy.",
-"Please note that applicants who progress to the offer stage of the interview process may be asked to attend an in-person interview within one of the Cloudflare Offices or Cloudflare Hubs.",
-"More details about this will be available at that stage of the interview process."
-]
+"process": []
 }
 },
 "cloudflare|seniorcustomerengineerdigitalnatives": {
@@ -34853,10 +33929,6 @@
 40
 ],
 [
-"ai_tools",
-37
-],
-[
 "networking",
 16
 ],
@@ -34877,6 +33949,10 @@
 4
 ],
 [
+"ai_tools",
+4
+],
+[
 "powershell",
 3
 ],
@@ -34889,12 +33965,7 @@
 2
 ]
 ],
-"process": [
-"Deliver tailored technical presentations, architectural diagrams, and demonstrations that show how Cloudflare solves specific performance, security, reliability, and scale challenges.",
-"Communication: Exceptional presentation and stakeholder management skills, capable of bridging the gap between deep technical implementation details and high-level C-suite business strategy.",
-"Please note that applicants who progress to the offer stage of the interview process may be asked to attend an in-person interview within one of the Cloudflare Offices or Cloudflare Hubs.",
-"More details about this will be available at that stage of the interview process."
-]
+"process": []
 }
 },
 "cloudflare|seniorcustomerengineerenterprisenorthcentral": {
@@ -34974,10 +34045,6 @@
 14
 ],
 [
-"ai_tools",
-12
-],
-[
 "security",
 10
 ],
@@ -34987,6 +34054,10 @@
 ],
 [
 "web_debug",
+5
+],
+[
+"ai_tools",
 5
 ],
 [
@@ -35006,12 +34077,7 @@
 2
 ]
 ],
-"process": [
-"Deliver tailored technical presentations, architectural diagrams, and demonstrations that show how Cloudflare solves specific performance, security, and reliability challenges.",
-"Communication: Exceptional presentation and stakeholder management skills, capable of bridging the gap between deep technical implementation details and high-level C-suite business strategy.",
-"Please note that applicants who progress to the offer stage of the interview process may be asked to attend an in-person interview within one of the Cloudflare Offices or Cloudflare Hubs.",
-"More details about this will be available at that stage of the interview process."
-]
+"process": []
 }
 },
 "cloudflare|seniorcustomerengineermajorsraleighnc": {
@@ -35371,15 +34437,15 @@
 21
 ],
 [
-"ai_tools",
-12
-],
-[
 "networking",
 6
 ],
 [
 "security",
+3
+],
+[
+"ai_tools",
 3
 ],
 [
@@ -35403,11 +34469,7 @@
 1
 ]
 ],
-"process": [
-"Communication: Exceptional presentation and stakeholder management skills, capable of bridging the gap between deep technical implementation details and high-level C-suite business strategy.",
-"Please note that applicants who progress to the offer stage of the interview process may be asked to attend an in-person interview within one of the Cloudflare Offices or Cloudflare Hubs.",
-"More details about this will be available at that stage of the interview process."
-]
+"process": []
 }
 },
 "cloudflare|seniorcustomerengineerpresalessouthchina": {
@@ -35479,15 +34541,15 @@
 21
 ],
 [
-"ai_tools",
-12
-],
-[
 "networking",
 6
 ],
 [
 "security",
+3
+],
+[
+"ai_tools",
 3
 ],
 [
@@ -35511,11 +34573,7 @@
 1
 ]
 ],
-"process": [
-"Communication: Exceptional presentation and stakeholder management skills, capable of bridging the gap between deep technical implementation details and high-level C-suite business strategy.",
-"Please note that applicants who progress to the offer stage of the interview process may be asked to attend an in-person interview within one of the Cloudflare Offices or Cloudflare Hubs.",
-"More details about this will be available at that stage of the interview process."
-]
+"process": []
 }
 },
 "cloudflare|seniorcustomerengineersaskatchewanmanitoba": {
@@ -35875,10 +34933,6 @@
 21
 ],
 [
-"ai_tools",
-15
-],
-[
 "networking",
 13
 ],
@@ -35905,12 +34959,13 @@
 [
 "cloud_azure",
 1
+],
+[
+"ai_tools",
+1
 ]
 ],
-"process": [
-"Please note that applicants who progress to the offer stage of the interview process may be asked to attend an in-person interview within one of the Cloudflare Offices or Cloudflare Hubs.",
-"More details about this will be available at that stage of the interview process."
-]
+"process": []
 }
 },
 "cloudflare|seniorspecialistsolutionsengineercloudflareonerussianorhebrewspeaking": {
@@ -36058,10 +35113,6 @@
 15
 ],
 [
-"ai_tools",
-7
-],
-[
 "security",
 3
 ],
@@ -36090,11 +35141,7 @@
 1
 ]
 ],
-"process": [
-"Lead customer discovery to uncover technical challenges, business goals, and success criteria, then translate those needs into tailored Datadog solutions",
-"Deliver engaging product demos, technical presentations, and workshops that connect platform capabilities to customer outcomes",
-"For information on our AI policy, please visit Interviewing at Datadog AI Guidelines."
-]
+"process": []
 }
 },
 "datadog|enterprisesalesengineeritaly": {
@@ -36168,10 +35215,6 @@
 15
 ],
 [
-"ai_tools",
-7
-],
-[
 "security",
 3
 ],
@@ -36200,11 +35243,7 @@
 1
 ]
 ],
-"process": [
-"Lead customer discovery to uncover technical challenges, business goals, and success criteria, then translate those needs into tailored Datadog solutions",
-"Deliver engaging product demos, technical presentations, and workshops that connect platform capabilities to customer outcomes",
-"For information on our AI policy, please visit Interviewing at Datadog AI Guidelines."
-]
+"process": []
 }
 },
 "datadog|enterprisesalesengineerrockies": {
@@ -36471,10 +35510,6 @@
 16
 ],
 [
-"ai_tools",
-7
-],
-[
 "security",
 3
 ],
@@ -36503,11 +35538,7 @@
 1
 ]
 ],
-"process": [
-"Lead customer discovery to uncover technical challenges, business goals, and success criteria, then translate those needs into tailored Datadog solutions and measurable business outcomes",
-"Deliver engaging product demos, technical presentations, solution workshops, etc.",
-"For information on our AI policy, please visit Interviewing at Datadog AI Guidelines."
-]
+"process": []
 }
 },
 "datadog|seniorsalesengineerkeyaccountscanada": {
@@ -36581,10 +35612,6 @@
 16
 ],
 [
-"ai_tools",
-7
-],
-[
 "security",
 3
 ],
@@ -36613,11 +35640,7 @@
 1
 ]
 ],
-"process": [
-"Lead customer discovery to uncover technical challenges, business goals, and success criteria, then translate those needs into tailored Datadog solutions and measurable business outcomes",
-"Deliver engaging product demos, technical presentations, solution workshops, etc.",
-"For information on our AI policy, please visit Interviewing at Datadog AI Guidelines."
-]
+"process": []
 }
 },
 "datadog|seniorsalesengineermajors": {
@@ -36691,10 +35714,6 @@
 15
 ],
 [
-"ai_tools",
-7
-],
-[
 "security",
 3
 ],
@@ -36723,10 +35742,7 @@
 1
 ]
 ],
-"process": [
-"Deliver engaging product demos, technical presentations, solution workshops, etc.",
-"For information on our AI policy, please visit Interviewing at Datadog AI Guidelines."
-]
+"process": []
 }
 },
 "datadog|seniorsalesengineermajorscentral": {
@@ -37072,16 +36088,9 @@
 [
 "web_debug",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
-"process": [
-"Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient.",
-"We do not make job offers without a formal interview process or conduct interviews exclusively through text-based messaging apps."
-]
+"process": []
 }
 },
 "twilio|presalesarchitect": {
@@ -37091,25 +36100,25 @@
 "job": {
 "title": "Presales Architect",
 "company": "Twilio",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8405801",
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8485441",
 "apply_links": [
 {
 "source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8405801"
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8485441"
 },
 {
 "source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8485441"
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8405801"
 }
 ],
 "sources": [
 "Greenhouse"
 ],
-"location": "Remote - Singapore",
+"location": "Remote - Brazil",
 "posted": "2026-11-24",
 "score": 41,
 "breakdown": {
-"skills": 22,
+"skills": 23,
 "role": 12,
 "level": 6,
 "location": 0,
@@ -37117,22 +36126,27 @@
 },
 "family": "Possible fit",
 "matched": [
-"Troubleshooting",
+"Azure",
 "APIs",
-"Enterprise clients",
-"SaaS",
-"Workflow automation",
-"Business analysis"
+"Knowledge base",
+"Training/coaching",
+"Business analysis",
+"Microsoft stack",
+"Customer-facing",
+"English"
 ],
 "missing": [
+"AWS",
+"Google Cloud",
 "Python",
 "JavaScript",
-"Java"
+"Java",
+"Spanish"
 ],
 "salary": null,
 "location_info": {
 "mode": "remote",
-"region_restricted": "Singapore only",
+"region_restricted": "LATAM only",
 "apac_friendly": false,
 "home_city": false
 },
@@ -37143,8 +36157,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Communications API",
-"SaaS",
-"Healthcare"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.twilio.com",
@@ -37153,26 +36166,34 @@
 "topics": [
 [
 "customer",
-12
-],
-[
-"web_debug",
-4
+29
 ],
 [
 "programming",
+6
+],
+[
+"cloud_aws_gcp",
 4
 ],
 [
-"security",
+"web_debug",
 3
+],
+[
+"identity",
+2
+],
+[
+"cloud_azure",
+2
 ],
 [
 "m365_admin",
 1
 ],
 [
-"identity",
+"security",
 1
 ],
 [
@@ -37180,11 +36201,7 @@
 1
 ]
 ],
-"process": [
-"Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient.",
-"Soft Skills: Exceptional presentation and communication skills, with a proven ability to distill complex cloud architecture, web security, and enterprise integration concepts for both technical and C-level non-technical stakeholders.",
-"We do not make job offers without a formal interview process or conduct interviews exclusively through text-based messaging apps."
-]
+"process": []
 }
 },
 "twilio|presalesengineer": {
@@ -37531,7 +36548,7 @@
 "topics": [
 [
 "ai_tools",
-17
+9
 ],
 [
 "customer",
@@ -37570,12 +36587,7 @@
 1
 ]
 ],
-"process": [
-"Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient.",
-"Evidence of technical leadership/impact, such as contributions to open-source projects and/or published technical presentations or blog posts.",
-"Compensation for candidates in other locations will be discussed during the hiring process.",
-"We do not make job offers without a formal interview process or conduct interviews exclusively through text-based messaging apps."
-]
+"process": []
 }
 },
 "twilio|solutionengineer": {
@@ -37725,16 +36737,9 @@
 [
 "programming",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
-"process": [
-"Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient.",
-"We do not make job offers without a formal interview process or conduct interviews exclusively through text-based messaging apps."
-]
+"process": []
 }
 },
 "twilio|technicalaccountmanager": {
@@ -37823,17 +36828,9 @@
 [
 "itsm",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
-"process": [
-"Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient.",
-"You will stay calm and effective under heavy workloads while excelling at prioritization and urgency assessment.",
-"We do not make job offers without a formal interview process or conduct interviews exclusively through text-based messaging apps."
-]
+"process": []
 }
 },
 "twilio|technicalaccountmanager3": {
@@ -37924,16 +36921,9 @@
 [
 "programming",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
-"process": [
-"Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient.",
-"We do not make job offers without a formal interview process or conduct interviews exclusively through text-based messaging apps."
-]
+"process": []
 }
 },
 "twilio|technicalsupportengineer2": {
@@ -38036,16 +37026,9 @@
 [
 "identity",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
-"process": [
-"Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient.",
-"We do not make job offers without a formal interview process or conduct interviews exclusively through text-based messaging apps."
-]
+"process": []
 }
 },
 "twilio|technicalsupportengineer3": {
@@ -38140,17 +37123,9 @@
 [
 "sql",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
-"process": [
-"Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient.",
-"Compensation for candidates in other locations will be discussed during the hiring process.",
-"We do not make job offers without a formal interview process or conduct interviews exclusively through text-based messaging apps."
-]
+"process": []
 }
 },
 "twilio|technicalsupportexpert2": {
@@ -38233,10 +37208,6 @@
 3
 ],
 [
-"ai_tools",
-2
-],
-[
 "identity",
 1
 ],
@@ -38253,10 +37224,7 @@
 1
 ]
 ],
-"process": [
-"Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient.",
-"We do not make job offers without a formal interview process or conduct interviews exclusively through text-based messaging apps."
-]
+"process": []
 }
 },
 "okta|seniorsolutionsengineerauth0tolaorbayareasourcing": {
@@ -38339,16 +37307,16 @@
 8
 ],
 [
-"ai_tools",
-8
-],
-[
 "web_debug",
 6
 ],
 [
 "programming",
 5
+],
+[
+"ai_tools",
+4
 ],
 [
 "networking",
@@ -38367,12 +37335,7 @@
 1
 ]
 ],
-"process": [
-"By applying, you will be prioritized for early evaluation and interview scheduling as roles officially open.",
-"Dedicated to the Auth0 platform, our team partners with flagship enterprise prospects and customers virtually and in-person through architectural presentations, executive whiteboarding sessions, and code-level design reviews.",
-"We are looking for strategic, builder-minded teammates who can deliver high-impact presentations and customized, code-backed product demonstrations to educate Okta’s largest customers—from principal software engineers and enterprise architects to product leaders and C-level executives (CTOs, CISOs, CPOs)—on customer identity best practices.",
-"Notice for New York City Applicants & Employees: Okta may use Automated Employment Decision Tools (AEDT), as defined by New York City Local Law 144, that use artificial intelligence, machine learning, or other automated processes to assist in our recruitment and hiring process."
-]
+"process": []
 }
 },
 "okta|seniorsolutionsengineerokta": {
@@ -38509,11 +37472,11 @@
 "job": {
 "title": "FDE & AI Platform Engineering Manager, Corp IT",
 "company": "Dropbox",
-"url": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492",
+"url": "https://jobs.dropbox.com/listing/8328489?gh_jid=8328489",
 "apply_links": [
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492"
+"url": "https://jobs.dropbox.com/listing/8328489?gh_jid=8328489"
 },
 {
 "source": "Greenhouse",
@@ -38521,13 +37484,13 @@
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8328489?gh_jid=8328489"
+"url": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492"
 }
 ],
 "sources": [
 "Greenhouse"
 ],
-"location": "Remote - Canada: Select locations",
+"location": "Remote - Mexico",
 "posted": "2026-12-11",
 "score": 38,
 "breakdown": {
@@ -38555,7 +37518,7 @@
 "salary": null,
 "location_info": {
 "mode": "remote",
-"region_restricted": "Canada only",
+"region_restricted": "LATAM only",
 "apac_friendly": false,
 "home_city": false
 },
@@ -38575,10 +37538,6 @@
 },
 "topics": [
 [
-"ai_tools",
-16
-],
-[
 "identity",
 8
 ],
@@ -38589,6 +37548,10 @@
 [
 "security",
 3
+],
+[
+"ai_tools",
+2
 ],
 [
 "web_debug",
@@ -38675,10 +37638,6 @@
 3
 ],
 [
-"ai_tools",
-3
-],
-[
 "cloud_aws_gcp",
 2
 ],
@@ -38695,9 +37654,7 @@
 1
 ]
 ],
-"process": [
-"When an issue needs deeper investigation, you will gather useful evidence, route it to Support Engineering, and keep the customer informed of ownership and next steps."
-]
+"process": []
 }
 },
 "dropbox|seniorsolutionsengineerdbxagentcloud": {
@@ -38783,10 +37740,6 @@
 8
 ],
 [
-"ai_tools",
-8
-],
-[
 "web_debug",
 5
 ],
@@ -38809,12 +37762,13 @@
 [
 "m365_admin",
 2
+],
+[
+"containers",
+2
 ]
 ],
-"process": [
-"You will be responsible for S3 API and SDK customer dependencies, feature logging, and assessments of security, retention, recovery and migration requirements.",
-"Lead production-readiness assessments, understanding compatibility, performance, reliability, security, data integrity, migration and rollback, monitoring, capacity, support and escalation needs."
-]
+"process": []
 }
 },
 "dropbox|technicalaccountmanagertigrisagentcloud": {
@@ -38896,10 +37850,6 @@
 ],
 [
 "web_debug",
-4
-],
-[
-"ai_tools",
 4
 ],
 [
@@ -39071,10 +38021,6 @@
 44
 ],
 [
-"ai_tools",
-13
-],
-[
 "dynamics_erp",
 9
 ],
@@ -39087,13 +38033,15 @@
 2
 ],
 [
+"ai_tools",
+2
+],
+[
 "identity",
 1
 ]
 ],
-"process": [
-"It also applies to recruiting, hiring, job assignment, compensation, promotion, benefits, training, assessment of job performance, discipline, termination, and everything in between."
-]
+"process": []
 }
 },
 "fin|seniormanagersolutionsengineering": {
@@ -39263,11 +38211,7 @@
 1
 ]
 ],
-"process": [
-"Lead feature enhancement reviews as part of quarterly patch assessment cycles and new enhancement projects.",
-"Knowledge of Oracle quarterly release cycles and technical impact assessments.",
-"Please see our Applicant and Candidate Privacy Policy for details regarding Discord’s collection and usage of personal information relating to the application and recruitment process by clicking HERE."
-]
+"process": []
 }
 },
 "stripe|integrationengineerchicago": {
@@ -39675,12 +38619,7 @@
 1
 ]
 ],
-"process": [
-"We build custom tooling, automation frameworks, and internal platforms that scale our offensive work and make our assessments repeatable and high-fidelity.",
-"Lead the team's most complex engagements yourself: objective-based red team operations, assumed-breach exercises, and deep assessments of critical payment, money-movement, cloud, CI/CD, and corporate systems",
-"Shape hiring for the team, including interview design and calibration",
-"This range will be refined during the interview process based on experience, qualifications, and location."
-]
+"process": []
 }
 },
 "stripe|technicalsolutionsengineer": {
@@ -39882,10 +38821,6 @@
 10
 ],
 [
-"ai_tools",
-7
-],
-[
 "cloud_aws_gcp",
 3
 ],
@@ -39915,8 +38850,7 @@
 ]
 ],
 "process": [
-"Industry domain expertise Interview Process (2-3 weeks): Recruiter Screen → Hiring Manager Screen → Design and Architecture Interview → Vibe Coding Interview → Build, Demo, Pitch!",
-"Presentation → Reference Check About Databricks Databricks is the Data and AI company."
+"Industry domain expertise Interview Process (2-3 weeks): Recruiter Screen → Hiring Manager Screen → Design and Architecture Interview → Vibe Coding Interview → Build, Demo, Pitch!"
 ]
 }
 },
@@ -40517,10 +39451,6 @@
 4
 ],
 [
-"ai_tools",
-3
-],
-[
 "itsm",
 2
 ],
@@ -40537,11 +39467,7 @@
 1
 ]
 ],
-"process": [
-"You will love solving technical challenges and thrive on bringing creative solutions to our customers Bonus Points For:",
-"Actual compensation may vary based on level, experience, and skillset as assessed throughout the interview process.",
-"Grafana Labs may utilize AI tools in its recruitment process to assist in matching information provided in CVs to job postings."
-]
+"process": []
 }
 },
 "grafanalabs|seniorobservabilityarchitectuk": {
@@ -40627,10 +39553,6 @@
 4
 ],
 [
-"ai_tools",
-3
-],
-[
 "itsm",
 2
 ],
@@ -40647,11 +39569,7 @@
 1
 ]
 ],
-"process": [
-"You will love solving technical challenges and thrive on bringing creative solutions to our customers Bonus Points For:",
-"Actual compensation may vary based on level, experience, and skillset as assessed throughout the interview process.",
-"Grafana Labs may utilize AI tools in its recruitment process to assist in matching information provided in CVs to job postings."
-]
+"process": []
 }
 },
 "grafanalabs|seniorproductmanagerappo11ycanada": {
@@ -41317,10 +40235,6 @@
 5
 ],
 [
-"ai_tools",
-3
-],
-[
 "identity",
 1
 ],
@@ -41333,12 +40247,7 @@
 1
 ]
 ],
-"process": [
-"We share our technical and product expertise with customers through demos, hands-on enablement, presentations, technical evaluations and ongoing interaction.",
-"Deliver product and technical presentations to potential and existing customers",
-"You will love solving technical challenges and thrive on bringing creative solutions to our customers",
-"Actual compensation may vary based on level, experience, and skillset as assessed throughout the interview process."
-]
+"process": []
 }
 },
 "grafanalabs|seniorsolutionsengineersweden": {
@@ -41478,10 +40387,6 @@
 5
 ],
 [
-"ai_tools",
-3
-],
-[
 "identity",
 1
 ],
@@ -41494,12 +40399,7 @@
 1
 ]
 ],
-"process": [
-"We share our technical and product expertise with customers through demos, hands on enablement, presentations, technical evaluations and ongoing interaction.",
-"Delivering product and technical presentations to potential and existing customers",
-"You love solving technical challenges and thrive on bringing creative solutions to our customers",
-"Actual compensation may vary based on level, experience, and skillset as assessed throughout the interview process."
-]
+"process": []
 }
 },
 "grafanalabs|solutionsengineereastcoast": {
@@ -42234,10 +41134,6 @@
 },
 "topics": [
 [
-"ai_tools",
-17
-],
-[
 "m365_admin",
 11
 ],
@@ -42262,6 +41158,10 @@
 2
 ],
 [
+"ai_tools",
+2
+],
+[
 "cloud_aws_gcp",
 1
 ],
@@ -42274,12 +41174,7 @@
 1
 ]
 ],
-"process": [
-"Zone A $230,000—$453,000 USD Zone B $200,000—$394,000 USD Zone C $180,000—$355,000 USD How Toast Uses AI in its Hiring Process Throughout the hiring process, our goal is to get to know you.",
-"We use AI tools to support our recruiters and interviewers with tasks like note-taking, summarization, and documentation of interviews to ensure they can be fully focused on your conversation.",
-"We ask that you complete interviews and assessments on your own, without real-time AI tools, recording, or transcription bots, unless we tell you otherwise in advance.",
-"Toast is committed to creating an accessible and inclusive hiring process."
-]
+"process": []
 }
 },
 "toast|srcustomersuccessmanageriient": {
@@ -42347,10 +41242,6 @@
 28
 ],
 [
-"ai_tools",
-6
-],
-[
 "web_debug",
 3
 ],
@@ -42367,12 +41258,7 @@
 1
 ]
 ],
-"process": [
-"Strong communication and presentation skills that meet expectations of corporate teams and C-suite executives.",
-"Pay Range $100,000—$160,000 USD How Toast Uses AI in its Hiring Process Throughout the hiring process, our goal is to get to know you.",
-"We use AI tools to support our recruiters and interviewers with tasks like note-taking, summarization, and documentation of interviews to ensure they can be fully focused on your conversation.",
-"We ask that you complete interviews and assessments on your own, without real-time AI tools, recording, or transcription bots, unless we tell you otherwise in advance."
-]
+"process": []
 }
 },
 "toast|staffsoftwareengineerandroid": {
@@ -42522,10 +41408,7 @@
 1
 ]
 ],
-"process": [
-"Fraudulent Employment Offers Samsara is aware of scams involving fake job interviews and offers.",
-"Please know we do not charge fees to applicants at any stage of the hiring process."
-]
+"process": []
 }
 },
 "samsara|enterprisecoresalesengineerfrance": {
@@ -42611,10 +41494,7 @@
 1
 ]
 ],
-"process": [
-"Fraudulent Employment Offers Samsara is aware of scams involving fake job interviews and offers.",
-"Please know we do not charge fees to applicants at any stage of the hiring process."
-]
+"process": []
 }
 },
 "samsara|enterprisecoresalesengineermidwest": {
@@ -43145,17 +42025,9 @@
 [
 "m365_admin",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
-"process": [
-"Deliver executive-level demos and presentations that lead with business outcomes, and adapt your talk track in the moment for each person, with different answers for an operations manager and a CFO.",
-"Fraudulent Employment Offers Samsara is aware of scams involving fake job interviews and offers.",
-"Please know we do not charge fees to applicants at any stage of the hiring process."
-]
+"process": []
 }
 },
 "samsara|enterprisesalesengineerpublicsectorwest": {
@@ -43318,17 +42190,9 @@
 [
 "security",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
-"process": [
-"Deliver executive-level demos and presentations that lead with business outcomes, and adapt your talk track in the moment for each person, with different answers for an operations manager and a CFO.",
-"Fraudulent Employment Offers Samsara is aware of scams involving fake job interviews and offers.",
-"Please know we do not charge fees to applicants at any stage of the hiring process."
-]
+"process": []
 }
 },
 "samsara|enterprisesalesengineerussoutheast": {
@@ -43476,10 +42340,6 @@
 4
 ],
 [
-"ai_tools",
-3
-],
-[
 "identity",
 2
 ],
@@ -43492,10 +42352,7 @@
 1
 ]
 ],
-"process": [
-"Fraudulent Employment Offers Samsara is aware of scams involving fake job interviews and offers.",
-"Please know we do not charge fees to applicants at any stage of the hiring process."
-]
+"process": []
 }
 },
 "samsara|implementationconsultant": {
@@ -43566,7 +42423,7 @@
 ],
 [
 "ai_tools",
-9
+5
 ],
 [
 "m365_admin",
@@ -43585,11 +42442,7 @@
 1
 ]
 ],
-"process": [
-"You’re technical and curious: You’re comfortable getting hands-on with integrations, APIs, and complex product configurations — and you enjoy diagnosing technical challenges to find the right solution for a customer.",
-"Fraudulent Employment Offers Samsara is aware of scams involving fake job interviews and offers.",
-"Please know we do not charge fees to applicants at any stage of the hiring process."
-]
+"process": []
 }
 },
 "samsara|managerenterprisecoresalesengineeringmidwest": {
@@ -43686,18 +42539,9 @@
 [
 "security",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
-"process": [
-"Step into demos, installations, trials, or presentations when needed to model best practices, provide coverage, or advance an account, strengthening the SE’s skills, confidence, and ownership of the technical sale.",
-"Translate customer needs into clear requirements, align stakeholders on next steps, and turn recurring issues into product feedback and team learning.",
-"Strong communication, presentation, and interpersonal skills, including the executive presence to build credibility with senior business leaders and technical stakeholders.",
-"Fraudulent Employment Offers Samsara is aware of scams involving fake job interviews and offers."
-]
+"process": []
 }
 },
 "samsara|managerimplementationservicescanada": {
@@ -43910,10 +42754,7 @@
 1
 ]
 ],
-"process": [
-"Fraudulent Employment Offers Samsara is aware of scams involving fake job interviews and offers.",
-"Please know we do not charge fees to applicants at any stage of the hiring process."
-]
+"process": []
 }
 },
 "samsara|regionalsalesdirectorconnectedassetmaintenanceproductspecialists": {
@@ -43995,10 +42836,7 @@
 1
 ]
 ],
-"process": [
-"Fraudulent Employment Offers Samsara is aware of scams involving fake job interviews and offers.",
-"Please know we do not charge fees to applicants at any stage of the hiring process."
-]
+"process": []
 }
 },
 "samsara|scaledimplementationconsultantcanada": {
@@ -44077,10 +42915,7 @@
 1
 ]
 ],
-"process": [
-"Fraudulent Employment Offers Samsara is aware of scams involving fake job interviews and offers.",
-"Please know we do not charge fees to applicants at any stage of the hiring process."
-]
+"process": []
 }
 },
 "samsara|seniordataengineer": {
@@ -44443,10 +43278,7 @@
 1
 ]
 ],
-"process": [
-"Fraudulent Employment Offers Samsara is aware of scams involving fake job interviews and offers.",
-"Please know we do not charge fees to applicants at any stage of the hiring process."
-]
+"process": []
 }
 },
 "samsara|seniorsalesengineerfrance": {
@@ -44658,7 +43490,7 @@
 ],
 [
 "ai_tools",
-10
+7
 ],
 [
 "identity",
@@ -44689,10 +43521,7 @@
 3
 ]
 ],
-"process": [
-"Fraudulent Employment Offers Samsara is aware of scams involving fake job interviews and offers.",
-"Please know we do not charge fees to applicants at any stage of the hiring process."
-]
+"process": []
 }
 },
 "samsara|solutionsintegrationengineeriii": {
@@ -45168,10 +43997,7 @@
 1
 ]
 ],
-"process": [
-"Fraudulent Employment Offers Samsara is aware of scams involving fake job interviews and offers.",
-"Please know we do not charge fees to applicants at any stage of the hiring process."
-]
+"process": []
 }
 },
 "samsara|srpartnerspecialistseoem": {
@@ -45261,16 +44087,9 @@
 [
 "itsm",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
-"process": [
-"Fraudulent Employment Offers Samsara is aware of scams involving fake job interviews and offers.",
-"Please know we do not charge fees to applicants at any stage of the hiring process."
-]
+"process": []
 }
 },
 "samsara|strategiccustomersuccessmanageruspublicsector": {
@@ -45593,10 +44412,6 @@
 },
 "topics": [
 [
-"ai_tools",
-7
-],
-[
 "customer",
 6
 ],
@@ -45614,6 +44429,10 @@
 ],
 [
 "itsm",
+1
+],
+[
+"ai_tools",
 1
 ]
 ],
@@ -45715,10 +44534,6 @@
 7
 ],
 [
-"ai_tools",
-6
-],
-[
 "cloud_azure",
 4
 ],
@@ -45733,11 +44548,13 @@
 [
 "containers",
 2
+],
+[
+"identity",
+1
 ]
 ],
-"process": [
-"You are a problem-solver who seeks out complex technical challenges and is energized by delivering high-impact solutions."
-]
+"process": []
 }
 },
 "zscaler|managermdrthreathunting": {
@@ -46121,10 +44938,6 @@
 8
 ],
 [
-"ai_tools",
-7
-],
-[
 "m365_admin",
 4
 ],
@@ -46137,9 +44950,7 @@
 2
 ]
 ],
-"process": [
-"Engage stakeholders from the C-level down to the Head of Department, while working with account teams to solve critical technical challenges at the individual practitioner level"
-]
+"process": []
 }
 },
 "zscaler|principalspecialistsalesengineerdatasecuritymajorseast": {
@@ -46283,7 +45094,7 @@
 ],
 [
 "ai_tools",
-6
+2
 ],
 [
 "identity",
@@ -46294,9 +45105,7 @@
 1
 ]
 ],
-"process": [
-"Create and deliver technical product presentations to prospective customers"
-]
+"process": []
 }
 },
 "zscaler|principalspecialitysalesengineeruk": {
@@ -46364,10 +45173,6 @@
 15
 ],
 [
-"ai_tools",
-9
-],
-[
 "customer",
 5
 ],
@@ -46381,6 +45186,10 @@
 ],
 [
 "identity",
+1
+],
+[
+"ai_tools",
 1
 ]
 ],
@@ -46585,15 +45394,15 @@
 13
 ],
 [
-"ai_tools",
-6
-],
-[
 "security",
 5
 ],
 [
 "m365_admin",
+2
+],
+[
+"ai_tools",
 2
 ],
 [
@@ -46869,15 +45678,15 @@
 7
 ],
 [
-"ai_tools",
-7
-],
-[
 "security",
 6
 ],
 [
 "networking",
+2
+],
+[
+"ai_tools",
 2
 ],
 [
@@ -47168,10 +45977,6 @@
 9
 ],
 [
-"ai_tools",
-6
-],
-[
 "web_debug",
 5
 ],
@@ -47194,12 +45999,13 @@
 [
 "powershell",
 1
+],
+[
+"programming",
+1
 ]
 ],
-"process": [
-"Lead end-to-end customer engagements from discovery and architectural assessment through design, wave-based rollouts, cutover, and operational handover",
-"Hands-on network troubleshooting experience using tools such as Wireshark, tcpdump, traceroute, or MTR, paired with strong customer-facing communication and presentation skills What Will Make You Stand Out (Preferred Qualifications)"
-]
+"process": []
 }
 },
 "zscaler|seniorsalesengineer": {
@@ -47345,16 +46151,14 @@
 ],
 [
 "ai_tools",
-6
+2
 ],
 [
 "identity",
 1
 ]
 ],
-"process": [
-"Create and deliver technical product presentations to prospective customers"
-]
+"process": []
 }
 },
 "zscaler|seniorsalesengineerenterprisechicago": {
@@ -47417,10 +46221,6 @@
 [
 "customer",
 9
-],
-[
-"ai_tools",
-8
 ],
 [
 "security",
@@ -47566,10 +46366,6 @@
 [
 "customer",
 9
-],
-[
-"ai_tools",
-8
 ],
 [
 "security",
@@ -48103,10 +46899,6 @@
 6
 ],
 [
-"ai_tools",
-6
-],
-[
 "networking",
 5
 ],
@@ -48188,22 +46980,19 @@
 9
 ],
 [
-"ai_tools",
-8
-],
-[
 "networking",
 4
 ],
 [
 "identity",
 1
+],
+[
+"ai_tools",
+1
 ]
 ],
-"process": [
-"Gather customer technical requirements and promote the value proposition in POV, presentations, and demos Who You Are (Success Profile)",
-"Proven experience partnering with sales to deliver high-impact presentations, demos, and proof of concept engagements"
-]
+"process": []
 }
 },
 "zscaler|seniorsecurityautomationengineeraibusinessprocesses": {
@@ -48275,11 +47064,11 @@
 23
 ],
 [
-"ai_tools",
-18
+"customer",
+5
 ],
 [
-"customer",
+"ai_tools",
 5
 ],
 [
@@ -48303,11 +47092,7 @@
 1
 ]
 ],
-"process": [
-"Design, build, and maintain AI-driven automations for corporate security business processes, including intake, assessments, approvals, evidence collection, and reporting",
-"Deliver automations end to end in Corporate Security domains areas, such as Supply Chain Risk Management, Exception Management, Risk Assessments, approval workflows, evidence collection, and reporting",
-"Working knowledge of corporate security business processes, such as risk assessments, exception handling, or supplier security reviews, sufficient to turn them into automated workflows"
-]
+"process": []
 }
 },
 "zscaler|seniorstaffsecurityresearcher": {
@@ -48577,10 +47362,6 @@
 },
 "topics": [
 [
-"ai_tools",
-7
-],
-[
 "customer",
 6
 ],
@@ -48602,6 +47383,10 @@
 ],
 [
 "itsm",
+1
+],
+[
+"ai_tools",
 1
 ]
 ],
@@ -48678,10 +47463,6 @@
 },
 "topics": [
 [
-"ai_tools",
-16
-],
-[
 "containers",
 13
 ],
@@ -48699,6 +47480,10 @@
 ],
 [
 "cloud_aws_gcp",
+3
+],
+[
+"ai_tools",
 3
 ],
 [
@@ -48998,10 +47783,6 @@
 7
 ],
 [
-"ai_tools",
-2
-],
-[
 "identity",
 1
 ],
@@ -49016,12 +47797,13 @@
 [
 "itsm",
 1
+],
+[
+"ai_tools",
+1
 ]
 ],
-"process": [
-"Exceptional business acumen and world-class presentation and customer interaction skills that have been acquired through deep technical knowledge and well-developed process management",
-"If there are preparations we can make to help ensure you have a comfortable and positive interview experience, please let us know."
-]
+"process": []
 }
 },
 "smartsheet|directorrevenueenablementtechnicalskillsenablement": {
@@ -49149,12 +47931,12 @@
 },
 "topics": [
 [
-"ai_tools",
-19
-],
-[
 "customer",
 8
+],
+[
+"ai_tools",
+4
 ],
 [
 "m365_admin",
@@ -49185,9 +47967,7 @@
 1
 ]
 ],
-"process": [
-"If there are preparations we can make to help ensure you have a comfortable and positive interview experience, please let us know."
-]
+"process": []
 }
 },
 "smartsheet|srsoftwareengineeriiaiexperience": {
@@ -49259,15 +48039,15 @@
 },
 "topics": [
 [
-"ai_tools",
-20
-],
-[
 "programming",
 5
 ],
 [
 "customer",
+4
+],
+[
+"ai_tools",
 4
 ],
 [
@@ -49299,9 +48079,7 @@
 1
 ]
 ],
-"process": [
-"If there are preparations we can make to help ensure you have a comfortable and positive interview experience, please let us know."
-]
+"process": []
 }
 },
 "smartsheet|srsystemsengineerii": {
@@ -49415,9 +48193,7 @@
 1
 ]
 ],
-"process": [
-"If there are preparations we can make to help ensure you have a comfortable and positive interview experience, please let us know."
-]
+"process": []
 }
 },
 "binance|webapptestengineer": {
@@ -51217,10 +49993,6 @@
 6
 ],
 [
-"ai_tools",
-5
-],
-[
 "networking",
 3
 ],
@@ -51234,6 +50006,10 @@
 ],
 [
 "itsm",
+1
+],
+[
+"ai_tools",
 1
 ]
 ],
@@ -52643,12 +51419,7 @@
 1
 ]
 ],
-"process": [
-"Good presentation skills and ability to learn quickly",
-"Demonstrated contributions to open-source JavaScript projects We value your time and believe in a transparent hiring process.",
-"Assessment: Complete the Rembrandt Personality Assessment within 3 days of receiving it (~30 mins; required for consideration).",
-"It is part of our hiring process and required for consideration."
-]
+"process": []
 }
 },
 "veevasystems|seniortechnicalconsultantqualitysystems": {
@@ -53141,12 +51912,7 @@
 1
 ]
 ],
-"process": [
-"Business operations experience We value your time and believe in a transparent hiring process.",
-"Within 3 days, you will receive a link to a personality assessment administered by a third party, unless you have already completed it with Veeva previously.",
-"Once you complete the assessment, our team will review your full application package and follow up via email with our decision.",
-"If moving to the interview stage, the process is as follows:"
-]
+"process": []
 }
 },
 "notion|forwarddeployedengineergtmamer": {
@@ -53276,10 +52042,6 @@
 },
 "topics": [
 [
-"ai_tools",
-12
-],
-[
 "customer",
 6
 ],
@@ -53293,6 +52055,10 @@
 ],
 [
 "identity",
+1
+],
+[
+"ai_tools",
 1
 ]
 ],
@@ -54062,10 +52828,6 @@
 13
 ],
 [
-"ai_tools",
-9
-],
-[
 "m365_admin",
 4
 ],
@@ -54095,6 +52857,10 @@
 ],
 [
 "linux",
+1
+],
+[
+"monitoring",
 1
 ]
 ],
@@ -54421,10 +53187,6 @@
 16
 ],
 [
-"ai_tools",
-11
-],
-[
 "m365_admin",
 3
 ],
@@ -54438,6 +53200,10 @@
 ],
 [
 "identity",
+1
+],
+[
+"ai_tools",
 1
 ]
 ],
@@ -54500,10 +53266,6 @@
 },
 "topics": [
 [
-"ai_tools",
-13
-],
-[
 "customer",
 12
 ],
@@ -54517,6 +53279,10 @@
 ],
 [
 "identity",
+1
+],
+[
+"ai_tools",
 1
 ]
 ],
@@ -54590,10 +53356,6 @@
 15
 ],
 [
-"ai_tools",
-11
-],
-[
 "m365_admin",
 6
 ],
@@ -54607,6 +53369,10 @@
 ],
 [
 "dynamics_erp",
+1
+],
+[
+"ai_tools",
 1
 ]
 ],
@@ -54673,10 +53439,6 @@
 12
 ],
 [
-"ai_tools",
-12
-],
-[
 "m365_admin",
 4
 ],
@@ -54686,6 +53448,10 @@
 ],
 [
 "identity",
+1
+],
+[
+"ai_tools",
 1
 ]
 ],
@@ -54757,10 +53523,6 @@
 },
 "topics": [
 [
-"ai_tools",
-11
-],
-[
 "customer",
 9
 ],
@@ -54782,6 +53544,10 @@
 ],
 [
 "dynamics_erp",
+1
+],
+[
+"ai_tools",
 1
 ]
 ],
@@ -55024,18 +53790,15 @@
 2
 ],
 [
-"ai_tools",
-2
+"powershell",
+1
 ],
 [
-"powershell",
+"sql",
 1
 ]
 ],
-"process": [
-"Articulate Linear’s architecture, data model, and integration patterns to engineering and product teams; deliver tailored technical presentations and deep-dive demos for key stakeholders.",
-"Our hiring process: How we hire at Linear https://linear.app/now/how-we-hire-at-linear"
-]
+"process": []
 }
 },
 "linear|customersuccessmanager": {
@@ -55168,21 +53931,19 @@
 7
 ],
 [
-"ai_tools",
-3
-],
-[
 "identity",
 1
 ],
 [
 "security",
 1
+],
+[
+"ai_tools",
+1
 ]
 ],
-"process": [
-"You can create clear training materials and can deliver helpful presentations."
-]
+"process": []
 }
 },
 "ramp|customerexperienceassociatenewgrad": {
@@ -55560,11 +54321,7 @@
 1
 ]
 ],
-"process": [
-"This role requires strong technical skills, alongside strong presentation and value selling skills.",
-"Evaluate customer requirements for new opportunities, determining Ramp's suitability through use-case analysis, ROI assessments, and technical evaluations during customer discovery",
-"Beware of recruiting scams: Ramp will only contact you through official @Ramp.com http://Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process."
-]
+"process": []
 }
 },
 "ramp|aisolutionsengineer": {
@@ -55632,10 +54389,6 @@
 },
 "topics": [
 [
-"ai_tools",
-21
-],
-[
 "customer",
 17
 ],
@@ -55654,12 +54407,13 @@
 [
 "identity",
 2
+],
+[
+"ai_tools",
+1
 ]
 ],
-"process": [
-"Excellent executive communication and presentation skills, including the ability to make complex concepts clear and relevant to different audiences.",
-"Beware of recruiting scams: Ramp will only contact you through official @Ramp.com http://Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process."
-]
+"process": []
 }
 },
 "ramp|customerexperienceassociatelondon": {
@@ -55736,10 +54490,6 @@
 17
 ],
 [
-"ai_tools",
-16
-],
-[
 "web_debug",
 6
 ],
@@ -55756,6 +54506,10 @@
 2
 ],
 [
+"ai_tools",
+2
+],
+[
 "identity",
 1
 ],
@@ -55768,10 +54522,7 @@
 1
 ]
 ],
-"process": [
-"We will require evidence of your right to work as part of the recruitment process in accordance with the Immigration, Asylum and Nationality Act 2006.",
-"Beware of recruiting scams: Ramp will only contact you through official @Ramp.com http://Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process."
-]
+"process": []
 }
 },
 "ramp|accountmanagerenterprise": {
@@ -56203,10 +54954,6 @@
 4
 ],
 [
-"ai_tools",
-4
-],
-[
 "web_debug",
 2
 ],
@@ -56223,9 +54970,7 @@
 1
 ]
 ],
-"process": [
-"Beware of recruiting scams: Ramp will only contact you through official @Ramp.com http://Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process."
-]
+"process": []
 }
 },
 "ramp|productoperationsprocurement": {
@@ -56389,10 +55134,7 @@
 1
 ]
 ],
-"process": [
-"Evaluate customer requirements for expansion opportunities, assessing fit through use-case analysis, ROI assessments, and technical scoping",
-"Beware of recruiting scams: Ramp will only contact you through official @Ramp.com http://Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process."
-]
+"process": []
 }
 },
 "ramp|customersuccessmanagermidmarket": {
@@ -56676,15 +55418,9 @@
 [
 "identity",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
-"process": [
-"Beware of recruiting scams: Ramp will only contact you through official @Ramp.com http://Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process."
-]
+"process": []
 }
 },
 "ramp|technicalconsultantworkdayfinancialplanningenterprise": {
@@ -56781,9 +55517,7 @@
 1
 ]
 ],
-"process": [
-"Beware of recruiting scams: Ramp will only contact you through official @Ramp.com http://Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process."
-]
+"process": []
 }
 },
 "ramp|technicalconsultantnetsuitecommercial": {
@@ -56883,10 +55617,7 @@
 1
 ]
 ],
-"process": [
-"Partner with Customer Activation on technical workstreams, clearly communicating progress, tradeoffs, owners, and next steps while the implementation team leads the overall customer implementation.",
-"Beware of recruiting scams: Ramp will only contact you through official @Ramp.com http://Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process."
-]
+"process": []
 }
 },
 "ramp|technicalconsultantsageintacctmidmarket": {
@@ -56977,10 +55708,7 @@
 1
 ]
 ],
-"process": [
-"Partner with Customer Activation on the technical workstream, clearly communicating recommendations, open questions, owners, and next steps while Customer Activation leads the overall implementation.",
-"Beware of recruiting scams: Ramp will only contact you through official @Ramp.com http://Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process."
-]
+"process": []
 }
 },
 "ramp|technicalconsultantbusinesscentralmidmarket": {
@@ -57077,10 +55805,7 @@
 1
 ]
 ],
-"process": [
-"Partner with Customer Activation on the technical workstream, clearly communicating recommendations, open questions, owners, and next steps while Customer Activation leads the overall implementation.",
-"Beware of recruiting scams: Ramp will only contact you through official @Ramp.com http://Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process."
-]
+"process": []
 }
 },
 "ramp|technicalconsultants4hanaenterprise": {
@@ -57173,9 +55898,7 @@
 1
 ]
 ],
-"process": [
-"Beware of recruiting scams: Ramp will only contact you through official @Ramp.com http://Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process."
-]
+"process": []
 }
 },
 "ramp|technicalconsultantnetsuitestrategic": {
@@ -57266,9 +55989,7 @@
 1
 ]
 ],
-"process": [
-"Beware of recruiting scams: Ramp will only contact you through official @Ramp.com http://Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process."
-]
+"process": []
 }
 },
 "supabase|supportengineeremea": {
@@ -58227,10 +56948,6 @@
 8
 ],
 [
-"ai_tools",
-4
-],
-[
 "m365_admin",
 2
 ],
@@ -58422,7 +57139,7 @@
 ],
 [
 "ai_tools",
-3
+2
 ],
 [
 "m365_admin",
@@ -58536,15 +57253,9 @@
 [
 "dynamics_erp",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
-"process": [
-"You are motivated to build a career in technical support and excited by the opportunity to progressively take on more complex technical challenges as your skills develop."
-]
+"process": []
 }
 },
 "posthog|sitereliabilityengineeruspacificmountaintime": {
@@ -58644,17 +57355,15 @@
 3
 ],
 [
-"ai_tools",
-3
-],
-[
 "sql",
 2
+],
+[
+"linux",
+1
 ]
 ],
-"process": [
-"Familiarity with multi-region infrastructure and the consistency/availability tradeoffs that come with it We are committed to ensuring a fair and accessible interview process."
-]
+"process": []
 }
 },
 "1password|salesengineerfrenchsmb": {
@@ -59115,10 +57824,6 @@
 19
 ],
 [
-"ai_tools",
-17
-],
-[
 "security",
 7
 ],
@@ -59132,6 +57837,10 @@
 ],
 [
 "identity",
+4
+],
+[
+"ai_tools",
 4
 ],
 [
@@ -59151,12 +57860,7 @@
 1
 ]
 ],
-"process": [
-"Join prospect and customer conversations to understand their environments, constraints, and technical challenges.",
-"This approach extends to our hiring process—candidates are welcome to use AI tools responsibly and thoughtfully during the application process.",
-"To us, this means we do ask that you join live interviews without using AI tools so we can get to know how you communicate, solve problems, and collaborate with others.",
-"Successful applicants will be required to complete a background check that may consist of prior employment verification, reference checks, education confirmation, criminal background, publicly available social media, credit history, or other information, as permitted by local law."
-]
+"process": []
 }
 },
 "1password|seniorsalesengineercommercialenterprisesydneyaus": {
@@ -59463,10 +58167,6 @@
 },
 "topics": [
 [
-"ai_tools",
-22
-],
-[
 "security",
 6
 ],
@@ -59487,6 +58187,10 @@
 3
 ],
 [
+"ai_tools",
+3
+],
+[
 "m365_admin",
 2
 ],
@@ -59499,12 +58203,7 @@
 1
 ]
 ],
-"process": [
-"This approach extends to our hiring process—candidates are welcome to use AI tools responsibly and thoughtfully during the application process.",
-"To us, this means we do ask that you join live interviews without using AI tools so we can get to know how you communicate, solve problems, and collaborate with others.",
-"Successful applicants will be required to complete a background check that may consist of prior employment verification, reference checks, education confirmation, criminal background, publicly available social media, credit history, or other information, as permitted by local law.",
-"1Password uses artificial intelligence (AI) and machine learning (ML) technologies, including natural language processing and predictive analytics, to assist in the initial screening of employment applications and improve our recruitment process."
-]
+"process": []
 }
 },
 "multiverse|businesstechnologypartner": {
@@ -59576,10 +58275,6 @@
 },
 "topics": [
 [
-"ai_tools",
-14
-],
-[
 "security",
 11
 ],
@@ -59600,6 +58295,10 @@
 3
 ],
 [
+"ai_tools",
+3
+],
+[
 "m365_admin",
 2
 ],
@@ -59616,11 +58315,7 @@
 1
 ]
 ],
-"process": [
-"We closed our latest fundraising round in April 2026, with $500m+ raised in total from VC partners including Index Ventures, General Catalyst, Schroders Capital and Lightspeed.",
-"Own the technical side of ISO 27001 and Cyber Essentials Plus: implement controls and keep evidence audit-ready year-round",
-"Experience delivering the technology side of a merger or acquisition, from early assessment to integration"
-]
+"process": []
 }
 },
 "airwallex|seniortechnicalaccountmanagermerchantservices": {
@@ -60437,16 +59132,9 @@
 [
 "security",
 1
-],
-[
-"ai_tools",
-1
 ]
 ],
-"process": [
-"Maintain disciplined pipeline management and accurate forecasting in Salesforce, ensuring opportunities, next steps, risks and close plans are visible and actionable.",
-"passport), or any form of payment during the application or interview process."
-]
+"process": []
 }
 },
 "airwallex|solutionsarchitectsolutionsengineerpayments": {
@@ -60874,21 +59562,19 @@
 4
 ],
 [
-"ai_tools",
-4
-],
-[
 "m365_admin",
 2
 ],
 [
 "programming",
 2
+],
+[
+"ai_tools",
+1
 ]
 ],
-"process": [
-"Build Open-Source Apps https://replit.com/build/open-source-app-builder Interviewing + Culture at Replit"
-]
+"process": []
 }
 },
 "openai|seniorsupportengineersingapore": {
@@ -61488,12 +60174,12 @@
 },
 "topics": [
 [
-"ai_tools",
-16
-],
-[
 "customer",
 11
+],
+[
+"ai_tools",
+9
 ],
 [
 "dynamics_erp",
@@ -61516,9 +60202,7 @@
 1
 ]
 ],
-"process": [
-"Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates."
-]
+"process": []
 }
 },
 "openai|supportdeliveryleadtoronto": {
@@ -62514,12 +61198,12 @@
 },
 "topics": [
 [
-"ai_tools",
-26
-],
-[
 "customer",
 21
+],
+[
+"ai_tools",
+17
 ],
 [
 "web_debug",
@@ -62534,10 +61218,7 @@
 2
 ]
 ],
-"process": [
-"Possess exceptional presentation and communication skills, particularly when conveying the value of technical concepts clearly to senior and executive-level audiences.",
-"Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates."
-]
+"process": []
 }
 },
 "openai|itsystemsengineer": {
@@ -62824,7 +61505,7 @@
 ],
 [
 "ai_tools",
-21
+12
 ],
 [
 "m365_admin",
@@ -62839,9 +61520,7 @@
 2
 ]
 ],
-"process": [
-"Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates."
-]
+"process": []
 }
 },
 "openai|programmanagerinfrastructuresystemstransformation": {
@@ -63374,12 +62053,12 @@
 },
 "topics": [
 [
-"ai_tools",
-20
-],
-[
 "customer",
 17
+],
+[
+"ai_tools",
+13
 ],
 [
 "m365_admin",
@@ -63398,9 +62077,7 @@
 1
 ]
 ],
-"process": [
-"Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates."
-]
+"process": []
 }
 },
 "openai|managerstrategicenablementleads": {
@@ -63470,12 +62147,12 @@
 },
 "topics": [
 [
-"ai_tools",
-21
-],
-[
 "customer",
 17
+],
+[
+"ai_tools",
+13
 ],
 [
 "web_debug",
@@ -63494,9 +62171,7 @@
 1
 ]
 ],
-"process": [
-"Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates."
-]
+"process": []
 }
 },
 "openai|managergovernmentenablement": {
@@ -63565,12 +62240,12 @@
 },
 "topics": [
 [
-"ai_tools",
-21
-],
-[
 "customer",
 15
+],
+[
+"ai_tools",
+11
 ],
 [
 "m365_admin",
@@ -63585,9 +62260,7 @@
 5
 ]
 ],
-"process": [
-"Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates."
-]
+"process": []
 }
 },
 "openai|strategicenablementlead": {
@@ -63655,12 +62328,12 @@
 },
 "topics": [
 [
-"ai_tools",
-23
-],
-[
 "customer",
 14
+],
+[
+"ai_tools",
+13
 ],
 [
 "web_debug",
@@ -63675,9 +62348,7 @@
 2
 ]
 ],
-"process": [
-"Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates."
-]
+"process": []
 }
 },
 "openai|managercyberappliedaiarchitectemea": {
@@ -63742,16 +62413,16 @@
 },
 "topics": [
 [
-"ai_tools",
-24
-],
-[
 "customer",
 16
 ],
 [
 "security",
 13
+],
+[
+"ai_tools",
+10
 ],
 [
 "web_debug",
@@ -63774,9 +62445,7 @@
 1
 ]
 ],
-"process": [
-"Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates."
-]
+"process": []
 }
 },
 "openai|technicalsalesenablementleadappliedaiarchitectureemea": {
@@ -63835,12 +62504,12 @@
 },
 "topics": [
 [
-"ai_tools",
-20
-],
-[
 "customer",
 15
+],
+[
+"ai_tools",
+9
 ],
 [
 "web_debug",
@@ -63855,9 +62524,7 @@
 1
 ]
 ],
-"process": [
-"Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates."
-]
+"process": []
 }
 },
 "openai|technicalprogrammanagerhardwarenpilaboperationssupport": {
@@ -63926,7 +62593,7 @@
 "topics": [
 [
 "ai_tools",
-15
+9
 ],
 [
 "web_debug",
@@ -63949,9 +62616,7 @@
 1
 ]
 ],
-"process": [
-"Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates."
-]
+"process": []
 }
 },
 "openai|solutionsengineeradssolutions": {
@@ -64018,7 +62683,7 @@
 "topics": [
 [
 "ai_tools",
-16
+12
 ],
 [
 "customer",
@@ -64053,9 +62718,7 @@
 1
 ]
 ],
-"process": [
-"Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates."
-]
+"process": []
 }
 },
 "openai|solutionsengineeradssolutionsportuguesespeakingnyc": {
@@ -64126,7 +62789,7 @@
 "topics": [
 [
 "ai_tools",
-16
+12
 ],
 [
 "customer",
@@ -64161,9 +62824,7 @@
 1
 ]
 ],
-"process": [
-"Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates."
-]
+"process": []
 }
 },
 "openai|aisupportengineeradssingapore": {
@@ -64230,7 +62891,7 @@
 "topics": [
 [
 "ai_tools",
-27
+16
 ],
 [
 "customer",
@@ -64262,9 +62923,7 @@
 ]
 ],
 "process": [
-"Please note that your resume must be submitted in English, and the interview process will be conducted in English.",
-"Lead live troubleshooting calls and give Engineering clear reproduction steps and an assessment of advertiser impact.",
-"Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates."
+"Please note that your resume must be submitted in English, and the interview process will be conducted in English."
 ]
 }
 },
@@ -64332,7 +62991,7 @@
 "topics": [
 [
 "ai_tools",
-27
+16
 ],
 [
 "customer",
@@ -64364,9 +63023,7 @@
 ]
 ],
 "process": [
-"Please note that your resume must be submitted in English, and the interview process will be conducted in English.",
-"Lead live troubleshooting calls and give Engineering clear reproduction steps and an assessment of advertiser impact.",
-"Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates."
+"Please note that your resume must be submitted in English, and the interview process will be conducted in English."
 ]
 }
 },
@@ -64768,16 +63425,16 @@
 20
 ],
 [
-"ai_tools",
-15
-],
-[
 "web_debug",
 6
 ],
 [
 "m365_admin",
 4
+],
+[
+"ai_tools",
+3
 ],
 [
 "identity",
@@ -64792,9 +63449,7 @@
 1
 ]
 ],
-"process": [
-"Every team member is expected to leverage AI daily, and we evaluate AI fluency as part of our hiring process."
-]
+"process": []
 }
 },
 "clickup|seniortechnicalaccountmanageremea": {
@@ -64863,16 +63518,16 @@
 20
 ],
 [
-"ai_tools",
-15
-],
-[
 "web_debug",
 6
 ],
 [
 "m365_admin",
 4
+],
+[
+"ai_tools",
+3
 ],
 [
 "identity",
@@ -64887,9 +63542,7 @@
 1
 ]
 ],
-"process": [
-"Every team member is expected to leverage AI daily, and we evaluate AI fluency as part of our hiring process."
-]
+"process": []
 }
 },
 "clickup|strategicsolutionsengineerenterpriseboston": {
@@ -64960,10 +63613,6 @@
 },
 "topics": [
 [
-"ai_tools",
-14
-],
-[
 "customer",
 13
 ],
@@ -64986,11 +63635,13 @@
 [
 "migration",
 1
+],
+[
+"ai_tools",
+1
 ]
 ],
-"process": [
-"Every team member is expected to leverage AI daily, and we evaluate AI fluency as part of our hiring process."
-]
+"process": []
 }
 },
 "clickup|strategicsolutionsengineerenterprisechicago": {
@@ -65061,10 +63712,6 @@
 },
 "topics": [
 [
-"ai_tools",
-14
-],
-[
 "customer",
 13
 ],
@@ -65087,11 +63734,13 @@
 [
 "migration",
 1
+],
+[
+"ai_tools",
+1
 ]
 ],
-"process": [
-"Every team member is expected to leverage AI daily, and we evaluate AI fluency as part of our hiring process."
-]
+"process": []
 }
 },
 "clickup|strategicsolutionsengineerenterpriseseattle": {
@@ -65162,10 +63811,6 @@
 },
 "topics": [
 [
-"ai_tools",
-14
-],
-[
 "customer",
 13
 ],
@@ -65188,11 +63833,13 @@
 [
 "migration",
 1
+],
+[
+"ai_tools",
+1
 ]
 ],
-"process": [
-"Every team member is expected to leverage AI daily, and we evaluate AI fluency as part of our hiring process."
-]
+"process": []
 }
 },
 "clickup|strategicsolutionsengineerenterprisesandiego": {
@@ -65263,10 +63910,6 @@
 },
 "topics": [
 [
-"ai_tools",
-14
-],
-[
 "customer",
 13
 ],
@@ -65289,11 +63932,13 @@
 [
 "migration",
 1
+],
+[
+"ai_tools",
+1
 ]
 ],
-"process": [
-"Every team member is expected to leverage AI daily, and we evaluate AI fluency as part of our hiring process."
-]
+"process": []
 }
 },
 "docker|directorpartnersolutionengineer": {
@@ -65366,10 +64011,6 @@
 8
 ],
 [
-"ai_tools",
-8
-],
-[
 "customer",
 7
 ],
@@ -65396,12 +64037,13 @@
 [
 "cloud_azure",
 1
+],
+[
+"ai_tools",
+1
 ]
 ],
-"process": [
-"Excellent communication and executive presentation skills, with the ability to build trust across technical and business audiences at both partner and customer organizations.",
-"Interview recordings: Candidates will be invited to opt in to interview recordings to support interviewer calibration and consistent evaluations."
-]
+"process": []
 }
 },
 "docker|staffsalesengineerstrategicaccountsemea": {
@@ -65818,10 +64460,6 @@
 26
 ],
 [
-"ai_tools",
-16
-],
-[
 "security",
 10
 ],
@@ -65848,11 +64486,13 @@
 [
 "programming",
 2
+],
+[
+"ai_tools",
+2
 ]
 ],
-"process": [
-"Interview recordings: Candidates will be invited to opt in to interview recordings to support interviewer calibration and consistent evaluations."
-]
+"process": []
 }
 },
 "docker|seniortechnicalaccountmanager": {
@@ -65922,10 +64562,6 @@
 27
 ],
 [
-"ai_tools",
-6
-],
-[
 "m365_admin",
 4
 ],
@@ -65938,9 +64574,7 @@
 1
 ]
 ],
-"process": [
-"Interview recordings: Candidates will be invited to opt in to interview recordings to support interviewer calibration and consistent evaluations."
-]
+"process": []
 }
 },
 "sentry|seniorsolutionsengineerenterprise": {
@@ -66302,10 +64936,6 @@
 17
 ],
 [
-"ai_tools",
-7
-],
-[
 "containers",
 6
 ],
@@ -66331,6 +64961,10 @@
 ],
 [
 "programming",
+2
+],
+[
+"ai_tools",
 2
 ],
 [
@@ -66424,10 +65058,6 @@
 17
 ],
 [
-"ai_tools",
-7
-],
-[
 "identity",
 6
 ],
@@ -66453,6 +65083,10 @@
 ],
 [
 "programming",
+2
+],
+[
+"ai_tools",
 2
 ],
 [
@@ -66539,10 +65173,6 @@
 ],
 [
 "security",
-2
-],
-[
-"ai_tools",
 2
 ],
 [
@@ -66702,10 +65332,6 @@
 [
 "web_debug",
 5
-],
-[
-"ai_tools",
-4
 ],
 [
 "m365_admin",
@@ -67004,10 +65630,6 @@
 17
 ],
 [
-"ai_tools",
-7
-],
-[
 "containers",
 6
 ],
@@ -67033,6 +65655,10 @@
 ],
 [
 "programming",
+2
+],
+[
+"ai_tools",
 2
 ],
 [
@@ -67181,10 +65807,6 @@
 3
 ],
 [
-"ai_tools",
-3
-],
-[
 "m365_admin",
 2
 ],
@@ -67199,13 +65821,13 @@
 [
 "security",
 1
+],
+[
+"ai_tools",
+1
 ]
 ],
-"process": [
-"Work with our central education team to design exams and hands-on, scenario-based assessments with clear rubrics that test whether people can do the work, not just recall it.",
-"📝 Assessment Design: You know how to set a pass bar and build practical, scenario-based assessments that show whether someone can actually do the work.",
-"📐 Assessment Expertise: You have a formal background in exam or assessment design."
-]
+"process": []
 }
 },
 "n8n|strategiccustomersuccessmanagereastcoast": {
@@ -67276,10 +65898,6 @@
 5
 ],
 [
-"ai_tools",
-5
-],
-[
 "identity",
 4
 ],
@@ -67301,6 +65919,10 @@
 ],
 [
 "dynamics_erp",
+1
+],
+[
+"ai_tools",
 1
 ]
 ],
@@ -67371,10 +65993,6 @@
 [
 "customer",
 15
-],
-[
-"ai_tools",
-12
 ],
 [
 "itsm",
@@ -67480,10 +66098,6 @@
 5
 ],
 [
-"ai_tools",
-5
-],
-[
 "identity",
 4
 ],
@@ -67501,6 +66115,10 @@
 ],
 [
 "dynamics_erp",
+1
+],
+[
+"ai_tools",
 1
 ]
 ],
@@ -67576,10 +66194,6 @@
 [
 "web_debug",
 5
-],
-[
-"ai_tools",
-4
 ],
 [
 "m365_admin",
@@ -67759,10 +66373,6 @@
 2
 ],
 [
-"ai_tools",
-2
-],
-[
 "sql",
 1
 ],
@@ -67772,8 +66382,6 @@
 ]
 ],
 "process": [
-"We hire builders who thrive on complex technical challenges, hold themselves to a high bar, and genuinely care about delighting the people who use what they build.",
-"(We've been to Barcelona, Lisbon, Malta, and Split so far) WHAT DOES THE HIRING PROCESS LOOK LIKE?",
 "Our hiring process is designed to help us identify people with critical thinking and analytical problem solving abilities."
 ]
 }
@@ -68378,9 +66986,7 @@
 1
 ]
 ],
-"process": [
-"TÓM TẮT VỊ TRÍ (JOB SUMMARY) Technical Account Manager (TAM) là đầu mối kỹ thuật chiến lược cấp khu vực của Zyxel Networks, chịu trách nhiệm xuyên suốt vòng đời kỹ thuật của các dự án trọng điểm (Key Projects) và khách hàng/đối tác chiến lược (Key Accounts) từ giai đoạn Pre-Sales đến Post-Sales...."
-]
+"process": []
 }
 },
 "mitsubishielectric|itsystemnetworkadminassistantmanagerenglishfluently": {
@@ -68479,10 +67085,6 @@
 ],
 [
 "monitoring",
-1
-],
-[
-"ai_tools",
 1
 ]
 ],
@@ -68653,10 +67255,6 @@
 10
 ],
 [
-"ai_tools",
-9
-],
-[
 "security",
 7
 ],
@@ -68678,6 +67276,10 @@
 ],
 [
 "web_debug",
+1
+],
+[
+"ai_tools",
 1
 ]
 ],
@@ -68744,10 +67346,6 @@
 },
 "topics": [
 [
-"ai_tools",
-22
-],
-[
 "customer",
 10
 ],
@@ -68762,11 +67360,13 @@
 [
 "security",
 2
+],
+[
+"ai_tools",
+1
 ]
 ],
-"process": [
-"Our mission is to transform the tax advisory profession and support our customers' success year-round, equipping them to be strategic business partners to their clients."
-]
+"process": []
 }
 },
 "saviynt|seniorcustomersuccessmanagerdach": {
@@ -68840,15 +67440,15 @@
 8
 ],
 [
-"ai_tools",
-3
-],
-[
 "cloud_aws_gcp",
 2
 ],
 [
 "m365_admin",
+1
+],
+[
+"ai_tools",
 1
 ]
 ],
@@ -68856,5 +67456,5 @@
 }
 }
 },
-"updated": "2026-12-20T16:40+07:00"
+"updated": "2026-12-20T16:46+07:00"
 }
