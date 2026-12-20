@@ -110,8 +110,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 3337,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-07"
+]
 },
 "cloudbeds|advancedsupportlead": {
 "first_seen": "2026-12-20",
@@ -181,8 +186,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 1866,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-19"
+]
 },
 "browserstack|sdecustomerengineeringautomationtestingseleniumpresalespostsales": {
 "first_seen": "2026-12-20",
@@ -265,8 +275,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 4931,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "nectar|seniorengineeringmanager": {
 "first_seen": "2026-12-20",
@@ -389,8 +404,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5553,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "intermedia|projectmanagerbusinessstrategycontract": {
 "first_seen": "2026-12-20",
@@ -496,8 +516,15 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6901,
+"text_flags": [
+"buzzwords"
+]
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "ninjaone|seniorsoftwareengineeraienablement": {
 "first_seen": "2026-12-20",
@@ -582,8 +609,15 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 3049,
+"text_flags": [
+"buzzwords"
+]
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "unisys|seniorteamcenterapplicationsupportengineer": {
 "first_seen": "2026-12-20",
@@ -697,8 +731,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5941,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-17"
+]
 },
 "thomsonreuters|applicationssupportanalyst": {
 "first_seen": "2026-12-20",
@@ -799,8 +838,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8642,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-17"
+]
 },
 "motorolasolutions|specialistsolutionsii": {
 "first_seen": "2026-12-20",
@@ -903,8 +947,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6878,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-17"
+]
 },
 "valsoft|serviceoperationslead": {
 "first_seen": "2026-12-20",
@@ -1017,8 +1066,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 10619,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-17"
+]
 },
 "redhat|principaltechnicalsupportengineer": {
 "first_seen": "2026-12-20",
@@ -1126,8 +1180,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6810,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-16"
+]
 },
 "vetsez|healthshareengineer": {
 "first_seen": "2026-12-20",
@@ -1238,8 +1297,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 3973,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-16"
+]
 },
 "saviynt|seniorsalesengineeratlantaga": {
 "first_seen": "2026-12-20",
@@ -1345,8 +1409,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6012,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-16"
+]
 },
 "saviynt|seniorsalesengineerohio": {
 "first_seen": "2026-12-20",
@@ -1452,8 +1521,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6018,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-16"
+]
 },
 "adobe|salessolutionsspecialist": {
 "first_seen": "2026-12-20",
@@ -1891,8 +1965,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 1826,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-20"
+]
 },
 "expensify|customersuccessmanager": {
 "first_seen": "2026-12-20",
@@ -2090,8 +2169,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 3092,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-17"
+]
 },
 "fansapi|technicalsupportengineerlaravelphp": {
 "first_seen": "2026-12-20",
@@ -2201,8 +2285,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5909,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-15"
+]
 },
 "meowtel|communityspecialistsupportsocialmedia": {
 "first_seen": "2026-12-20",
@@ -2282,8 +2371,13 @@
 "process": [
 "First interview: A conversation with your future manager and / or a senior teammate.",
 "Final interview: A brief conversation with our CEO."
+],
+"desc_len": 9254,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-02"
 ]
-}
 },
 "ignition|mspmachelpdeskguruworkfromhome": {
 "first_seen": "2026-12-20",
@@ -2451,8 +2545,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9256,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-15"
+]
 },
 "thenielsen|itsupportspecialistii": {
 "first_seen": "2026-12-20",
@@ -2565,8 +2664,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6024,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-19"
+]
 },
 "hirasmus|seniorproductmanagerintegrations": {
 "first_seen": "2026-12-20",
@@ -2655,8 +2759,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8842,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-19"
+]
 },
 "vetsez|softwareproductengineer": {
 "first_seen": "2026-12-20",
@@ -2762,8 +2871,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5529,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-19"
+]
 },
 "pinpoint|customersupportspecialist": {
 "first_seen": "2026-12-20",
@@ -2849,8 +2963,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5782,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "databricks|lakebaseassociatedirectorpublicsector": {
 "first_seen": "2026-12-20",
@@ -2953,8 +3072,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9137,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-13"
+]
 },
 "okta|seniorsoftwareengineercoreserviceinterfaces": {
 "first_seen": "2026-12-20",
@@ -3068,8 +3192,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6937,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-11"
+]
 },
 "thomsonreuters|managercustomersuccessmanagers": {
 "first_seen": "2026-12-20",
@@ -3164,8 +3293,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9647,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-16"
+]
 },
 "rootstocksoftware|projectmanager": {
 "first_seen": "2026-12-20",
@@ -3271,8 +3405,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 10326,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-15"
+]
 },
 "salesforce|customersuccessmanagerdigitalbrasilia": {
 "first_seen": "2026-12-20",
@@ -3361,8 +3500,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9407,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-14"
+]
 },
 "samsara|enterprisecustomersuccessmanagerii": {
 "first_seen": "2026-12-20",
@@ -3444,8 +3588,15 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9594,
+"text_flags": [
+"buzzwords"
+]
+},
+"posted_seen": [
+"2026-12-14"
+]
 },
 "disabledveteransolutions|customerserviceagentfullyremote": {
 "first_seen": "2026-12-20",
@@ -3534,8 +3685,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5862,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-13"
+]
 },
 "samsara|enterprisecustomersuccessmanager": {
 "first_seen": "2026-12-20",
@@ -3620,8 +3776,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9581,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-13"
+]
 },
 "chenegaadvancedsolutionsandintelligenceservices|helpdesktechniciantier3": {
 "first_seen": "2026-12-20",
@@ -3721,8 +3882,15 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8768,
+"text_flags": [
+"buzzwords"
+]
+},
+"posted_seen": [
+"2026-12-12"
+]
 },
 "samsara|customersuccessaccountmanagermidmarket": {
 "first_seen": "2026-12-20",
@@ -3821,8 +3989,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9055,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-30"
+]
 },
 "trmlabs|customersuccesssystemsrevenueops": {
 "first_seen": "2026-12-20",
@@ -3933,8 +4106,13 @@
 "Most interview processes include a case study, an AI skills assessment, and a Leadership Principles interview.",
 "First Round: 1–2 interviews focused on the skills most critical to the role.",
 "Final Round: Hands-on case study."
+],
+"desc_len": 12013,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-12"
 ]
-}
 },
 "henryscheinone|supporttechnicianv": {
 "first_seen": "2026-12-20",
@@ -4024,8 +4202,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6285,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-11"
+]
 },
 "twilio|seniormanagercustomersuccess": {
 "first_seen": "2026-12-20",
@@ -4114,8 +4297,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7977,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-11"
+]
 },
 "smartsheet|technicalsupportspecialistii12monthftc": {
 "first_seen": "2026-12-20",
@@ -4209,8 +4397,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 3777,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-09"
+]
 },
 "rubrikjobboard|vicepresidentprofessionalservices": {
 "first_seen": "2026-12-20",
@@ -4306,8 +4499,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9047,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-09"
+]
 },
 "customerio|technicalsupportengineercanada": {
 "first_seen": "2026-12-20",
@@ -4406,8 +4604,15 @@
 "process": [
 "A take-home assignment to prepare for your next interview",
 "60-minute video call with three potential teammates to go over the take-home assignment"
+],
+"desc_len": 6564,
+"text_flags": [
+"pay_risk"
 ]
-}
+},
+"posted_seen": [
+"2026-12-09"
+]
 },
 "dropbox|seniordevelopersupportengineerobjectstorage": {
 "first_seen": "2026-12-20",
@@ -4532,8 +4737,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6919,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-04"
+]
 },
 "gitlab|customersuccessengineermea": {
 "first_seen": "2026-12-20",
@@ -4626,8 +4836,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6127,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-08"
+]
 },
 "glean|strategicsolutionsengineereast": {
 "first_seen": "2026-12-20",
@@ -4744,8 +4959,13 @@
 ],
 "process": [
 "As part of the interview process, you'll complete a brief AI-focused exercise or discussion so we can understand how you think about, design, and use AI to drive impact in your role."
+],
+"desc_len": 7410,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-08"
 ]
-}
 },
 "ottimate|enablementconsultant": {
 "first_seen": "2026-12-20",
@@ -4833,8 +5053,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6215,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-08"
+]
 },
 "ottimate|implementationlead": {
 "first_seen": "2026-12-20",
@@ -4936,8 +5161,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7544,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-08"
+]
 },
 "samsara|customersuccessaccountmanager": {
 "first_seen": "2026-12-20",
@@ -5030,8 +5260,15 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8715,
+"text_flags": [
+"buzzwords"
+]
+},
+"posted_seen": [
+"2026-12-08"
+]
 },
 "valsoft|customersuccessmanager": {
 "first_seen": "2026-12-20",
@@ -5130,8 +5367,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 11849,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-08"
+]
 },
 "gitlab|directorofsuccessarchitects": {
 "first_seen": "2026-12-20",
@@ -5238,8 +5480,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8007,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-07"
+]
 },
 "samsara|directorgtmaiengineering": {
 "first_seen": "2026-12-20",
@@ -5351,8 +5598,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 12035,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-06"
+]
 },
 "carrot|itsupportspecialist": {
 "first_seen": "2026-12-20",
@@ -5466,8 +5718,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8486,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-05"
+]
 },
 "pingidentity|seniortechnicalsupportengineer": {
 "first_seen": "2026-12-20",
@@ -5587,8 +5844,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7952,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-05"
+]
 },
 "stripe|integrationengineermetronome": {
 "first_seen": "2026-12-20",
@@ -5682,8 +5944,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 4816,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-03"
+]
 },
 "samsara|digitalcustomersuccessmanageraiautomation": {
 "first_seen": "2026-12-20",
@@ -5781,8 +6048,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 11122,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-04"
+]
 },
 "samsara|customersuccessmanagerscale": {
 "first_seen": "2026-12-20",
@@ -5874,8 +6146,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9755,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-26"
+]
 },
 "manara|technicalsupportspecialist": {
 "first_seen": "2026-12-20",
@@ -5952,8 +6229,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 2885,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-04"
+]
 },
 "netrixglobal|servicedeskanalysti": {
 "first_seen": "2026-12-20",
@@ -6061,8 +6343,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7888,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-04"
+]
 },
 "samsara|customersuccessadoptionspecialist": {
 "first_seen": "2026-12-20",
@@ -6163,8 +6450,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 11222,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-21"
+]
 },
 "sonatype|customersuccessmanager": {
 "first_seen": "2026-12-20",
@@ -6269,8 +6561,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 14011,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-03"
+]
 },
 "gitlab|customersuccesslatam": {
 "first_seen": "2026-12-20",
@@ -6361,8 +6658,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9538,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-03"
+]
 },
 "tailscale|managersupportengineering": {
 "first_seen": "2026-12-20",
@@ -6470,8 +6772,15 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8437,
+"text_flags": [
+"buzzwords"
+]
+},
+"posted_seen": [
+"2026-12-03"
+]
 },
 "twilio|personalizedsupportmanager": {
 "first_seen": "2026-12-20",
@@ -6573,8 +6882,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7136,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-03"
+]
 },
 "veevasystems|consultantmasterdatamanagement": {
 "first_seen": "2026-12-20",
@@ -6691,8 +7005,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6266,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-03"
+]
 },
 "gitlab|customersuccessengineersingapore": {
 "first_seen": "2026-12-20",
@@ -6785,8 +7104,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8410,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-03"
+]
 },
 "glean|strategicsolutionsengineerwest": {
 "first_seen": "2026-12-20",
@@ -6903,8 +7227,13 @@
 ],
 "process": [
 "As part of the interview process, you'll complete a brief AI-focused exercise or discussion so we can understand how you think about, design, and use AI to drive impact in your role."
+],
+"desc_len": 6560,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-03"
 ]
-}
 },
 "customdataprocessing|srretailsupportspecialist": {
 "first_seen": "2026-12-20",
@@ -6987,8 +7316,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5543,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-02"
+]
 },
 "californiamentalhealthservicesauthority|dmcodssystemsupportspecialist": {
 "first_seen": "2026-12-20",
@@ -7092,8 +7426,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 15048,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-02"
+]
 },
 "samsara|customersuccessaccountmanagerbasic": {
 "first_seen": "2026-12-20",
@@ -7185,8 +7524,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 10844,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-02"
+]
 },
 "anovia|platformoperationsengineer": {
 "first_seen": "2026-12-20",
@@ -7282,8 +7626,15 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7548,
+"text_flags": [
+"buzzwords"
+]
+},
+"posted_seen": [
+"2026-12-02"
+]
 },
 "nielseniq|managercustomersuccessinnovationpractice": {
 "first_seen": "2026-12-20",
@@ -7374,8 +7725,15 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7377,
+"text_flags": [
+"unnamed_client"
+]
+},
+"posted_seen": [
+"2026-12-02"
+]
 },
 "turnitin|technicalprojectmanagertechnicalsupporteasterntimezoneusaremote": {
 "first_seen": "2026-12-20",
@@ -7468,8 +7826,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7586,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-02"
+]
 },
 "gitlab|customersuccessarchitectjapan": {
 "first_seen": "2026-12-20",
@@ -7577,8 +7940,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 15113,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-02"
+]
 },
 "tailscale|forwarddeployedengineer": {
 "first_seen": "2026-12-20",
@@ -7689,8 +8057,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8484,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-02"
+]
 },
 "nielseniq|managercustomersuccesssaisensoryproductdevelopment": {
 "first_seen": "2026-12-20",
@@ -7780,8 +8153,15 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7834,
+"text_flags": [
+"unnamed_client"
+]
+},
+"posted_seen": [
+"2026-12-01"
+]
 },
 "glean|solutionsengineeringmanagercentral": {
 "first_seen": "2026-12-20",
@@ -7899,8 +8279,13 @@
 ],
 "process": [
 "As part of the interview process, you'll complete a brief AI-focused exercise or discussion so we can understand how you think about, design, and use AI to drive impact in your role."
+],
+"desc_len": 9132,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-01"
 ]
-}
 },
 "gitlab|customersuccessarchitectaustralia": {
 "first_seen": "2026-12-20",
@@ -8006,8 +8391,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9053,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-30"
+]
 },
 "glean|solutionsarchitect": {
 "first_seen": "2026-12-20",
@@ -8127,8 +8517,13 @@
 ],
 "process": [
 "As part of the interview process, you'll complete a brief AI-focused exercise or discussion so we can understand how you think about, design, and use AI to drive impact in your role."
+],
+"desc_len": 8931,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-30"
 ]
-}
 },
 "gitlab|customersuccessarchitect": {
 "first_seen": "2026-12-20",
@@ -8220,8 +8615,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8769,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-30"
+]
 },
 "gitlab|customerexperienceenablementlead": {
 "first_seen": "2026-12-20",
@@ -8315,8 +8715,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9174,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-30"
+]
 },
 "zscaler|directorsalesengineeringsled": {
 "first_seen": "2026-12-20",
@@ -8414,8 +8819,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7927,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-30"
+]
 },
 "glean|residentsolutionsarchitect": {
 "first_seen": "2026-12-20",
@@ -8534,8 +8944,13 @@
 ],
 "process": [
 "As part of the interview process, you'll complete a brief AI-focused exercise or discussion so we can understand how you think about, design, and use AI to drive impact in your role."
+],
+"desc_len": 12759,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-29"
 ]
-}
 },
 "smartsheet|srcustomersuccessmanagereast": {
 "first_seen": "2026-12-20",
@@ -8634,8 +9049,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 11114,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-26"
+]
 },
 "glean|foundingforwarddeployedengineer": {
 "first_seen": "2026-12-20",
@@ -8736,8 +9156,13 @@
 ],
 "process": [
 "As part of the interview process, you'll complete a brief AI-focused exercise or discussion so we can understand how you think about, design, and use AI to drive impact in your role."
+],
+"desc_len": 9580,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-29"
 ]
-}
 },
 "zscaler|commercialsalesengineereast": {
 "first_seen": "2026-12-20",
@@ -8828,8 +9253,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7513,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-28"
+]
 },
 "tailscale|customerreliabilityengineer": {
 "first_seen": "2026-12-20",
@@ -8946,8 +9376,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7877,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-25"
+]
 },
 "customdataprocessing|retailsupportspecialist": {
 "first_seen": "2026-12-20",
@@ -9027,8 +9462,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5501,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-25"
+]
 },
 "umaez|customersupportresolutionoutboundretentionspecialistvoice": {
 "first_seen": "2026-12-20",
@@ -9122,8 +9562,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6265,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-24"
+]
 },
 "samsara|aiengineercustomersuccess": {
 "first_seen": "2026-12-20",
@@ -9221,8 +9666,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 12673,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-23"
+]
 },
 "keepersecurity|customersuccessmanager": {
 "first_seen": "2026-12-20",
@@ -9327,8 +9777,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 10480,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-23"
+]
 },
 "resolvglobal|remotecustomersupportspecialist": {
 "first_seen": "2026-12-20",
@@ -9410,8 +9865,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6213,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-22"
+]
 },
 "elationhealth|enterprisecustomersuccessmanager": {
 "first_seen": "2026-12-20",
@@ -9517,8 +9977,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5993,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-21"
+]
 },
 "gitlab|srmanagersupportengineeringpublicsector": {
 "first_seen": "2026-12-20",
@@ -9610,8 +10075,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 10291,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-21"
+]
 },
 "resolvglobal|bilingualcustomersupportspecialistenglishfrenchcanadian": {
 "first_seen": "2026-12-20",
@@ -9703,8 +10173,13 @@
 ],
 "process": [
 "Hiring Process Our hiring process includes multiple stages to ensure the right fit for both the role and the client environment."
+],
+"desc_len": 3991,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-21"
 ]
-}
 },
 "globaldimensions|parttimehubzonebusinessoperationssupportspecialist": {
 "first_seen": "2026-12-20",
@@ -9791,8 +10266,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6178,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-21"
+]
 },
 "trmlabs|enterprisesecurityengineer": {
 "first_seen": "2026-12-20",
@@ -9922,8 +10402,13 @@
 "Most interview processes include a case study, an AI skills assessment, and a Leadership Principles interview.",
 "First Round: 1–2 interviews focused on the skills most critical to the role.",
 "Final Round: Hands-on case study."
+],
+"desc_len": 12619,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-15"
 ]
-}
 },
 "dropbox|senioratlassiancloudengineerconfluenceaienablement": {
 "first_seen": "2026-12-20",
@@ -9940,11 +10425,11 @@
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8301489?gh_jid=8301489"
+"url": "https://jobs.dropbox.com/listing/8301490?gh_jid=8301490"
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8301490?gh_jid=8301490"
+"url": "https://jobs.dropbox.com/listing/8301489?gh_jid=8301489"
 }
 ],
 "sources": [
@@ -10027,8 +10512,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 3985,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-11"
+]
 },
 "launchdarkly|seniorpartneraccountmanagersigsi": {
 "first_seen": "2026-12-20",
@@ -10132,8 +10622,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7836,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-12"
+]
 },
 "fastly|seniorsitereliabilityengineer": {
 "first_seen": "2026-12-20",
@@ -10245,8 +10740,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8224,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-11"
+]
 },
 "keepersecurity|technicalimplementationspecialistairgappedsolutions": {
 "first_seen": "2026-12-20",
@@ -10359,8 +10859,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 12963,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-11"
+]
 },
 "jfrog|vicepresentationofprofessionalservices": {
 "first_seen": "2026-12-20",
@@ -10462,8 +10967,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7268,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-10"
+]
 },
 "keepersecurity|seniorsalesengineeridentitysecurity": {
 "first_seen": "2026-12-20",
@@ -10579,8 +11089,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 10387,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-10"
+]
 },
 "sonatype|associatesalesengineer": {
 "first_seen": "2026-12-20",
@@ -10676,8 +11191,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5554,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-09"
+]
 },
 "sonatype|salesengineerstrategickeyaccounts": {
 "first_seen": "2026-12-20",
@@ -10773,8 +11293,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6251,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-09"
+]
 },
 "keepersecurity|seniorsalesengineeremea": {
 "first_seen": "2026-12-20",
@@ -10889,8 +11414,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 11400,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-09"
+]
 },
 "pingidentity|vpglobalsupport": {
 "first_seen": "2026-12-20",
@@ -11007,8 +11537,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8874,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-09"
+]
 },
 "pagerduty|seniorsolutionconsultantpubsec": {
 "first_seen": "2026-12-20",
@@ -11123,8 +11658,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8411,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-09"
+]
 },
 "okta|staffsitereliabilityengineer": {
 "first_seen": "2026-12-20",
@@ -11229,8 +11769,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6473,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-09"
+]
 },
 "valsoft|itoperationssecuritymanager": {
 "first_seen": "2026-12-20",
@@ -11339,8 +11884,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7868,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-08"
+]
 },
 "intermedia|devopsengineeraws": {
 "first_seen": "2026-12-20",
@@ -11447,8 +11997,15 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 4458,
+"text_flags": [
+"buzzwords"
+]
+},
+"posted_seen": [
+"2026-12-08"
+]
 },
 "intermedia|srdevopsengineer2uniteservices": {
 "first_seen": "2026-12-20",
@@ -11561,8 +12118,15 @@
 5
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8058,
+"text_flags": [
+"buzzwords"
+]
+},
+"posted_seen": [
+"2026-12-08"
+]
 },
 "dropbox|seniorcorporateenterpriseplatformengineerwindows": {
 "first_seen": "2026-12-20",
@@ -11675,8 +12239,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5436,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-08"
+]
 },
 "pingidentity|technicalaccountmanager": {
 "first_seen": "2026-12-20",
@@ -11785,8 +12354,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6143,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-08"
+]
 },
 "pingidentity|supportaccountmanager": {
 "first_seen": "2026-12-20",
@@ -11884,8 +12458,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5853,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-07"
+]
 },
 "sezzle|seniorsitereliabilityengineer": {
 "first_seen": "2026-12-20",
@@ -12002,8 +12581,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7746,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-07"
+]
 },
 "dropbox|seniorclientplatformengineerendpointplatformautomation": {
 "first_seen": "2026-12-20",
@@ -12116,8 +12700,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 4868,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-07"
+]
 },
 "zscaler|principalsitereliabilityengineer": {
 "first_seen": "2026-12-20",
@@ -12217,8 +12806,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6757,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-07"
+]
 },
 "stripe|offensivesecurityengineer": {
 "first_seen": "2026-12-20",
@@ -12337,8 +12931,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8024,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-07"
+]
 },
 "dropbox|senioratlassiancloudengineerjiraservicemanagement": {
 "first_seen": "2026-12-20",
@@ -12459,8 +13058,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 4974,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-01"
+]
 },
 "keepersecurity|seniordevopsengineeremea": {
 "first_seen": "2026-12-20",
@@ -12570,8 +13174,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 10698,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-06"
+]
 },
 "solvative|dataengineerimmediatejoiningneeded": {
 "first_seen": "2026-12-20",
@@ -12679,8 +13288,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5109,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-05"
+]
 },
 "jibble|sitereliabilityengineerdevops": {
 "first_seen": "2026-12-20",
@@ -12788,8 +13402,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 4973,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-05"
+]
 },
 "keepersecurity|salesengineermanagedserviceprovidersmspmssp": {
 "first_seen": "2026-12-20",
@@ -12903,8 +13522,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 10555,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-05"
+]
 },
 "keepersecurity|salesengineeremea": {
 "first_seen": "2026-12-20",
@@ -13016,8 +13640,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9527,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-05"
+]
 },
 "docker|seniorsecurityengineerdetectionandresponse": {
 "first_seen": "2026-12-20",
@@ -13137,8 +13766,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9802,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-04"
+]
 },
 "datadog|seniorsalesengineersocal": {
 "first_seen": "2026-12-20",
@@ -13250,8 +13884,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6517,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-03"
+]
 },
 "upstart|seniorengineeringmanagersitereliability": {
 "first_seen": "2026-12-20",
@@ -13346,8 +13985,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 12377,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-03"
+]
 },
 "datadog|enterprisesalesengineersled": {
 "first_seen": "2026-12-20",
@@ -13459,8 +14103,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6113,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-02"
+]
 },
 "keepersecurity|channelaccountmanagercanada": {
 "first_seen": "2026-12-20",
@@ -13546,8 +14195,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8697,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-02"
+]
 },
 "mercury|seniordetectionandresponseengineer": {
 "first_seen": "2026-12-20",
@@ -13662,8 +14316,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5612,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-02"
+]
 },
 "pingidentity|seniordirectorsitereliabilityengineering": {
 "first_seen": "2026-12-20",
@@ -13782,8 +14441,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8956,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-30"
+]
 },
 "keepersecurity|implementationspecialist": {
 "first_seen": "2026-12-20",
@@ -13878,8 +14542,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8848,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-29"
+]
 },
 "pingidentity|professionalservicesengagementmanager": {
 "first_seen": "2026-12-20",
@@ -13966,8 +14635,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5671,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-27"
+]
 },
 "pingidentity|principaltechnicalaccountmanager": {
 "first_seen": "2026-12-20",
@@ -14064,8 +14738,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6140,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-27"
+]
 },
 "datadog|seniorsecuritysalesengineer": {
 "first_seen": "2026-12-20",
@@ -14176,8 +14855,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6331,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-27"
+]
 },
 "pingidentity|directorsalesengineeringsoutherneurope": {
 "first_seen": "2026-12-20",
@@ -14287,8 +14971,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8181,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-26"
+]
 },
 "metamask|seniorsystemsadministrator": {
 "first_seen": "2026-12-20",
@@ -14399,8 +15088,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6269,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-26"
+]
 },
 "pingidentity|incidentescalationsmanager": {
 "first_seen": "2026-12-20",
@@ -14509,8 +15203,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6443,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-25"
+]
 },
 "keepersecurity|bilingualsystemssupportengineerspanishwednesdaysunday": {
 "first_seen": "2026-12-20",
@@ -14623,8 +15322,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8568,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-23"
+]
 },
 "jfrog|professionalservicesdevopsarchitect": {
 "first_seen": "2026-12-20",
@@ -14739,8 +15443,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 4436,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-22"
+]
 },
 "upgrade|principaldevsecopsengineer": {
 "first_seen": "2026-12-20",
@@ -14862,8 +15571,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 4698,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-21"
+]
 },
 "elementbiosciences|managerfieldservicesapj": {
 "first_seen": "2026-12-20",
@@ -14954,8 +15668,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6996,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-11"
+]
 },
 "tensorpass|supportspecialist": {
 "first_seen": "2026-12-20",
@@ -15042,8 +15761,13 @@
 ],
 "process": [
 "A take home exercise of two hours at most: answers to five user messages we send you about a public AI app."
+],
+"desc_len": 2184,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-10"
 ]
-}
 },
 "akuity|technicalsupportengineerapacoceania": {
 "first_seen": "2026-12-20",
@@ -15138,8 +15862,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 4168,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-03"
+]
 },
 "holocene|productsupportspecialist": {
 "first_seen": "2026-12-20",
@@ -15252,8 +15981,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5250,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-22"
+]
 },
 "micro1|itoperationsengineer": {
 "first_seen": "2026-12-20",
@@ -15383,8 +16117,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5567,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-12"
+]
 },
 "micro1|telecommunicationscustomersupportspecialist": {
 "first_seen": "2026-12-20",
@@ -15476,8 +16215,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 2464,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-20"
+]
 },
 "kintsugiai|itengineergeneralist": {
 "first_seen": "2026-12-20",
@@ -15600,8 +16344,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 4955,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-14"
+]
 },
 "hercules|technicalcustomersupportengineerapacweekendcoverage": {
 "first_seen": "2026-12-20",
@@ -15785,8 +16534,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7009,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-20"
+]
 },
 "toplent|technicalsupportexpert": {
 "first_seen": "2026-12-20",
@@ -15873,8 +16627,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 2018,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-12"
+]
 },
 "mercor|customersuccessengineersaasexpert": {
 "first_seen": "2026-12-20",
@@ -15972,8 +16731,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 1833,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-01"
+]
 },
 "invisibletechnologies|welshaudiospecialistfreelanceaitrainerproject": {
 "first_seen": "2026-12-20",
@@ -16056,8 +16820,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 3162,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-14"
+]
 },
 "databento|technicalsupportengineerl1frontlinesupport": {
 "first_seen": "2026-12-20",
@@ -16166,8 +16935,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 3850,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-20"
+]
 },
 "pearster|midlevelsysadmin": {
 "first_seen": "2026-12-20",
@@ -16289,8 +17063,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 3854,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-02"
+]
 },
 "leolabs|customeroperationspresalesenablementmanager": {
 "first_seen": "2026-12-20",
@@ -16375,8 +17154,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 3619,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-20"
+]
 },
 "canonical|softwaresupportengineer": {
 "first_seen": "2026-12-20",
@@ -16489,8 +17273,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5867,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-20"
+]
 },
 "canonical|softwareengineerl3support": {
 "first_seen": "2026-12-20",
@@ -16609,8 +17398,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5872,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-20"
+]
 },
 "canonical|associatelinuxsupportengineer": {
 "first_seen": "2026-12-20",
@@ -16731,8 +17525,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6576,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-20"
+]
 },
 "worldvision|sharepointplatformengineer": {
 "first_seen": "2026-12-20",
@@ -16845,8 +17644,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6740,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-14"
+]
 },
 "psicro|microsoft365administratorapac": {
 "first_seen": "2026-12-20",
@@ -17004,8 +17808,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 1088,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-17"
+]
 },
 "peopleprofilers|seniordynamics365bcfunctionalconsultant": {
 "first_seen": "2026-12-20",
@@ -17106,8 +17915,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 2266,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-08"
+]
 },
 "dikshatek|seniordynamics365developerremotework": {
 "first_seen": "2026-12-20",
@@ -17186,8 +18000,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 915,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-17"
+]
 },
 "peopleprofilers|seniord365fotechnicalconsultant": {
 "first_seen": "2026-12-20",
@@ -17281,8 +18100,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 2335,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-08"
+]
 },
 "codertrove|d365fodeveloperx": {
 "first_seen": "2026-12-20",
@@ -17383,8 +18207,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 4359,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-05"
+]
 },
 "infoprolearning|freelancevirtualmicrosoftandzoomtechnologytrainersaspacandlatamregio": {
 "first_seen": "2026-12-20",
@@ -17466,8 +18295,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 3179,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-12"
+]
 },
 "bosch|digitalcustomerservicecenterspecialistmobilityaftermarketdivision": {
 "first_seen": "2026-12-20",
@@ -17579,8 +18413,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6590,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-04"
+]
 },
 "valsoft|onboardingspecialisthotelsapacfulltimecontract": {
 "first_seen": "2026-12-20",
@@ -17659,8 +18498,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6080,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-20"
+]
 },
 "shotstack|customersuccessmanager": {
 "first_seen": "2026-12-20",
@@ -17736,8 +18580,13 @@
 5
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 1927,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-05"
+]
 },
 "alpaca|seniorcustomersuccessmanager": {
 "first_seen": "2026-12-20",
@@ -17816,8 +18665,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 4987,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-28"
+]
 },
 "alliants|customersuccessexecutiveapacmiddleeast": {
 "first_seen": "2026-12-20",
@@ -17913,8 +18767,13 @@
 4
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6037,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-25"
+]
 },
 "itcandigitalmarketingtechnology|customersuccessdirectorparttimeremote": {
 "first_seen": "2026-12-20",
@@ -18133,8 +18992,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 4953,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-26"
+]
 },
 "searchatlas|seocustomersuccessteamlead": {
 "first_seen": "2026-12-20",
@@ -18222,8 +19086,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 3479,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-20"
+]
 },
 "viseven|accountmanagerpharmamartechdomain": {
 "first_seen": "2026-12-20",
@@ -18318,8 +19187,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6084,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-07"
+]
 },
 "elsaspeak|customersuccessanalyst": {
 "first_seen": "2026-12-20",
@@ -18417,8 +19291,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 4353,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-01"
+]
 },
 "capconasia|seniorcustomersuccessaccountmanager": {
 "first_seen": "2026-12-20",
@@ -18507,8 +19386,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 2139,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-09"
+]
 },
 "pricelabs|japanesesolutionsconsultantsalesfocused": {
 "first_seen": "2026-12-20",
@@ -18605,8 +19489,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 4678,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-17"
+]
 },
 "jumpfactor|senioraccountmanagerclientgrowthretention": {
 "first_seen": "2026-12-20",
@@ -18683,8 +19572,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 4542,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-12"
+]
 },
 "canonical|customersuccessteammanager": {
 "first_seen": "2026-12-20",
@@ -18781,8 +19675,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6920,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-01"
+]
 },
 "solutionstravel|corporatetravelcustomersuccessadvocateleadapac": {
 "first_seen": "2026-12-20",
@@ -18868,8 +19767,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 3483,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-02"
+]
 },
 "owow|netsuitefunctionalconsultant": {
 "first_seen": "2026-12-20",
@@ -18959,8 +19863,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 1351,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-19"
+]
 },
 "modaliconsulting|seniorivaluaimplementationpm": {
 "first_seen": "2026-12-20",
@@ -19041,8 +19950,13 @@
 ],
 "process": [
 "How we hire Three conversations: a 30-minute screening call, a technical interview, and an interview with management."
+],
+"desc_len": 2372,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-19"
 ]
-}
 },
 "internationalrescuecommittee|externalevaluationofthemmastrategyimplementation20252030": {
 "first_seen": "2026-12-20",
@@ -19118,8 +20032,13 @@
 3
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 14855,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-17"
+]
 },
 "centricsoftware|technicalconsultantpxm": {
 "first_seen": "2026-12-20",
@@ -19285,8 +20204,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 3227,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-30"
+]
 },
 "itc2|projectdirectorassistantpmo": {
 "first_seen": "2026-12-20",
@@ -19433,8 +20357,13 @@
 3
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 1112,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-16"
+]
 },
 "bayapps|technofunctionalconsultantthomsonreutersfororacleebsimplementation": {
 "first_seen": "2026-12-20",
@@ -19519,8 +20448,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 1465,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-12"
+]
 },
 "tensorpass|solutionsengineer": {
 "first_seen": "2026-12-20",
@@ -19611,8 +20545,13 @@
 ],
 "process": [
 "A take home exercise of two hours at most: the audit and the scope of AI features for a public website of your choice."
+],
+"desc_len": 2465,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-10"
 ]
-}
 },
 "liftedanupwork|143508seniorsalesforceaiintegrationengineerarchitectagentforceape": {
 "first_seen": "2026-12-20",
@@ -19714,8 +20653,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5476,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-06"
+]
 },
 "bugcrowd|technicalsolutionsengineer": {
 "first_seen": "2026-12-20",
@@ -19802,8 +20746,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7079,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-05"
+]
 },
 "allot|salesengineer": {
 "first_seen": "2026-12-20",
@@ -19909,8 +20858,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 4583,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-05"
+]
 },
 "g2i|devopsengineer": {
 "first_seen": "2026-12-20",
@@ -20005,8 +20959,15 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 3105,
+"text_flags": [
+"unnamed_client"
+]
+},
+"posted_seen": [
+"2026-12-01"
+]
 },
 "colonist|devopsengineer": {
 "first_seen": "2026-12-20",
@@ -20126,8 +21087,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 4966,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-30"
+]
 },
 "zrgpartners|softwarearchitect": {
 "first_seen": "2026-12-20",
@@ -20285,8 +21251,15 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 4146,
+"text_flags": [
+"unnamed_client"
+]
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "aktor|senioraisolutionsengineerremoteeuropeasia": {
 "first_seen": "2026-12-20",
@@ -20395,8 +21368,13 @@
 "Initial interview: a structured conversation to understand your experience, thinking, and motivations.",
 "Paid collaborative project: instead of a contrived take-home test, you'll work on a real-scope assignment alongside other candidates over a ~2-week window, so you can fit it around your schedule.",
 "Final interview: a conversation with the CEO of Aktor AI and the Head of Solution Delivery."
+],
+"desc_len": 6548,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-17"
 ]
-}
 },
 "dikshatek|technicalmanager": {
 "first_seen": "2026-12-20",
@@ -20513,8 +21491,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 4276,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-17"
+]
 },
 "cyera|salesengineeridentitysecurityapj": {
 "first_seen": "2026-12-20",
@@ -20629,8 +21612,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5141,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-13"
+]
 },
 "fivetran|salesengineercommercial": {
 "first_seen": "2026-12-20",
@@ -20750,8 +21738,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6489,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-02"
+]
 },
 "trustonic|salesengineer": {
 "first_seen": "2026-12-20",
@@ -20850,8 +21843,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8259,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-20"
+]
 },
 "datacor|seniorsolutionengineerglobal": {
 "first_seen": "2026-12-20",
@@ -20934,8 +21932,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6712,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-09"
+]
 },
 "forcepoint|srsalesengineer": {
 "first_seen": "2026-12-20",
@@ -21087,8 +22090,13 @@
 3
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 3081,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-08"
+]
 },
 "snicsolutions|manufacturingsoftwaresupportspecialist": {
 "first_seen": "2026-12-20",
@@ -21187,8 +22195,13 @@
 "HR Interview: An initial interview with our HR team to assess cultural fit and discuss your experience.",
 "Online Test: A technical assessment to evaluate your skills and problem-solving abilities.",
 "Technical Interview: A live deep-dive interview with our technical experts to discuss your approach to real-world scenarios and challenges."
+],
+"desc_len": 4522,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-26"
 ]
-}
 },
 "canonical|embeddeddevicessoftwaresolutionsalesaccountmanager": {
 "first_seen": "2026-12-20",
@@ -21287,8 +22300,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6515,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-09"
+]
 },
 "canonical|enterprisecustomersuccessmanager": {
 "first_seen": "2026-12-20",
@@ -21411,8 +22429,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6395,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-20"
+]
 },
 "spotterlabs|driversupportspecialist": {
 "first_seen": "2026-12-20",
@@ -21486,8 +22509,13 @@
 10
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 1716,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-17"
+]
 },
 "tripactions|navanpremierteamlead": {
 "first_seen": "2026-12-20",
@@ -21559,8 +22587,13 @@
 3
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7022,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-20"
+]
 },
 "defysecurity|growthpartneraccountmanager": {
 "first_seen": "2026-12-20",
@@ -21648,8 +22681,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5291,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-20"
+]
 },
 "defysecurity|strategicpartneraccountmanager": {
 "first_seen": "2026-12-20",
@@ -21739,8 +22777,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6282,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-20"
+]
 },
 "axon|sitereliabilityengineeraustraliaremote": {
 "first_seen": "2026-12-20",
@@ -21851,8 +22894,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6160,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-20"
+]
 },
 "payoneer|seniorsolutionsconsultant": {
 "first_seen": "2026-12-20",
@@ -21950,8 +22998,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 4645,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-20"
+]
 },
 "1password|staffgtmengineer": {
 "first_seen": "2026-12-20",
@@ -22064,8 +23117,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 11421,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-20"
+]
 },
 "fieldguide|seniorsoftwareengineerproductionsupport": {
 "first_seen": "2026-12-20",
@@ -22160,8 +23218,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 2712,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-20"
+]
 },
 "sigmacomputing|enterprisesolutionengineermidatlantic": {
 "first_seen": "2026-12-20",
@@ -22362,8 +23425,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6798,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-20"
+]
 },
 "safesecurity|solutionarchitectnorthamerica": {
 "first_seen": "2026-12-20",
@@ -22465,8 +23533,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6576,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-20"
+]
 },
 "softgic|atlassianadministrator1726": {
 "first_seen": "2026-12-20",
@@ -22579,8 +23652,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 4825,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-20"
+]
 },
 "databento|technicalsupportengineerl1frontlinesupporteurope": {
 "first_seen": "2026-12-20",
@@ -22686,8 +23764,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 4145,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-19"
+]
 },
 "pleo|digitalonboardingspecialistilisbonmadrid": {
 "first_seen": "2026-12-20",
@@ -22760,8 +23843,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7055,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-19"
+]
 },
 "rfa|servicedeskengineer": {
 "first_seen": "2026-12-20",
@@ -22881,8 +23969,15 @@
 3
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6028,
+"text_flags": [
+"buzzwords"
+]
+},
+"posted_seen": [
+"2026-12-19"
+]
 },
 "rfa|seniorservicedeskengineer": {
 "first_seen": "2026-12-20",
@@ -23001,8 +24096,15 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5392,
+"text_flags": [
+"buzzwords"
+]
+},
+"posted_seen": [
+"2026-12-19"
+]
 },
 "assetwatch|directorofcustomersupport": {
 "first_seen": "2026-12-20",
@@ -23094,8 +24196,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7101,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-19"
+]
 },
 "upbound|seniorcustomersupportengineer": {
 "first_seen": "2026-12-20",
@@ -23201,8 +24308,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6325,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-19"
+]
 },
 "openai|aisupportengineertoronto": {
 "first_seen": "2026-12-20",
@@ -23305,8 +24417,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7051,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-19"
+]
 },
 "flex|customerexperiencespecialist": {
 "first_seen": "2026-12-20",
@@ -23400,8 +24517,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6465,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-19"
+]
 },
 "socket|technicalsupportengineer": {
 "first_seen": "2026-12-20",
@@ -23512,8 +24634,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5460,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-19"
+]
 },
 "edb|seniorcustomersuccessmanager": {
 "first_seen": "2026-12-20",
@@ -23597,8 +24724,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7534,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-19"
+]
 },
 "cordance|onboardingspecialist": {
 "first_seen": "2026-12-20",
@@ -23691,8 +24823,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9293,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "cordance|customersupportspecialist": {
 "first_seen": "2026-12-20",
@@ -23791,8 +24928,15 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7835,
+"text_flags": [
+"buzzwords"
+]
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "teamsnap|accountmanager": {
 "first_seen": "2026-12-20",
@@ -23876,8 +25020,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6090,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "verse|customersuccessmanager": {
 "first_seen": "2026-12-20",
@@ -23951,8 +25100,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5139,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "pingidentity|seniortechnicalaccountmanager": {
 "first_seen": "2026-12-20",
@@ -24057,8 +25211,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5936,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "motive|associatemanagersupportdelivery": {
 "first_seen": "2026-12-20",
@@ -24131,8 +25290,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 4528,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "armorcode|customersuccessengineercsesrcseus": {
 "first_seen": "2026-12-20",
@@ -24234,8 +25398,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8826,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "axon|fielddeploymentengineernortherneurope": {
 "first_seen": "2026-12-20",
@@ -24333,8 +25502,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6593,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "axon|regionalsupportmanagernortherneurope": {
 "first_seen": "2026-12-20",
@@ -24432,8 +25606,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6598,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "foundryforgood|clientsuccessspecialist": {
 "first_seen": "2026-12-20",
@@ -24507,8 +25686,15 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5569,
+"text_flags": [
+"unnamed_client"
+]
+},
+"posted_seen": [
+"2026-12-17"
+]
 },
 "hudl|implementationconsultant": {
 "first_seen": "2026-12-20",
@@ -24590,8 +25776,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5208,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-17"
+]
 },
 "mavenclinic|clientsuccessoperationsmanager": {
 "first_seen": "2026-12-20",
@@ -24686,8 +25877,15 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9685,
+"text_flags": [
+"unnamed_client"
+]
+},
+"posted_seen": [
+"2026-12-17"
+]
 },
 "saas|juniorenterpriseaccountmanager": {
 "first_seen": "2026-12-20",
@@ -24767,8 +25965,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6598,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-17"
+]
 },
 "grafanalabs|observabilityarchitectfrance": {
 "first_seen": "2026-12-20",
@@ -24870,8 +26073,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9634,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-16"
+]
 },
 "mercury|customersupportspecialist": {
 "first_seen": "2026-12-20",
@@ -24942,8 +26150,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 4638,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-17"
+]
 },
 "valdera|customersuccessmanagernorthamerica": {
 "first_seen": "2026-12-20",
@@ -25027,8 +26240,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5853,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-17"
+]
 },
 "kinsta|supportengineer": {
 "first_seen": "2026-12-20",
@@ -25127,8 +26345,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 3681,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-17"
+]
 },
 "canonical|dedicatedlinuxdesktopdevicessupportengineersingapore": {
 "first_seen": "2026-12-20",
@@ -25228,8 +26451,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5982,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-17"
+]
 },
 "bloomreach|seniorsolutionsconsultant": {
 "first_seen": "2026-12-20",
@@ -25324,8 +26552,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 11867,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-17"
+]
 },
 "playson|seniorintegrationengineer": {
 "first_seen": "2026-12-20",
@@ -25428,8 +26661,13 @@
 ],
 "process": [
 "Technical & Hiring Manager Interview (90 minutes)"
+],
+"desc_len": 3337,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-17"
 ]
-}
 },
 "chainguard|staffcustomersuccessmanagermajorsfinancialservices": {
 "first_seen": "2026-12-20",
@@ -25520,8 +26758,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8577,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-17"
+]
 },
 "tenable|technicalsupportengineerbilingualenglishportuguesebrasilsãopaulo": {
 "first_seen": "2026-12-20",
@@ -25637,8 +26880,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6050,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-16"
+]
 },
 "amplemarket|scalecustomersuccessmanager": {
 "first_seen": "2026-12-20",
@@ -25729,8 +26977,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7815,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-16"
+]
 },
 "kong|staffcustomersuccessmanager": {
 "first_seen": "2026-12-20",
@@ -25803,8 +27056,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 3309,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-16"
+]
 },
 "sapiosciences|engineeringmanagercustomersupport": {
 "first_seen": "2026-12-20",
@@ -25920,8 +27178,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8227,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-16"
+]
 },
 "gitlab|customersuccessarchitectfrance": {
 "first_seen": "2026-12-20",
@@ -26011,8 +27274,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8225,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-16"
+]
 },
 "socket|technicalaccountmanageremea": {
 "first_seen": "2026-12-20",
@@ -26120,8 +27388,13 @@
 ],
 "process": [
 "Final interview with our Founder & CEO"
+],
+"desc_len": 5459,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-16"
 ]
-}
 },
 "mercury|customersupportmanager": {
 "first_seen": "2026-12-20",
@@ -26204,8 +27477,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6023,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-16"
+]
 },
 "h1|principalcustomersuccessmanagerpharma": {
 "first_seen": "2026-12-20",
@@ -26288,8 +27566,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6833,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-16"
+]
 },
 "anima|customersupportoperations": {
 "first_seen": "2026-12-20",
@@ -26369,8 +27652,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5135,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-15"
+]
 },
 "spreedly|supportengineer": {
 "first_seen": "2026-12-20",
@@ -26479,8 +27767,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9225,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-15"
+]
 },
 "nash|technicalsupportspecialistau": {
 "first_seen": "2026-12-20",
@@ -26576,8 +27869,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5522,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-15"
+]
 },
 "binance|techicalsupportengineer": {
 "first_seen": "2026-12-20",
@@ -26693,8 +27991,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 3390,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-14"
+]
 },
 "alphasights|applicationsupportengineerus": {
 "first_seen": "2026-12-20",
@@ -26769,8 +28072,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 2864,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-14"
+]
 },
 "customerio|technicalsupportengineersingapore": {
 "first_seen": "2026-12-20",
@@ -26964,8 +28272,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8415,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-19"
+]
 },
 "extrahop|seniorservicedeliverycoordinator": {
 "first_seen": "2026-12-20",
@@ -27045,8 +28358,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6240,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-16"
+]
 },
 "supabase|sitereliabilityengineer": {
 "first_seen": "2026-12-20",
@@ -27145,8 +28463,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5384,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-16"
+]
 },
 "kalshi|itadministrator": {
 "first_seen": "2026-12-20",
@@ -27257,8 +28580,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6041,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "rfa|automationengineer": {
 "first_seen": "2026-12-20",
@@ -27373,8 +28701,15 @@
 3
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5903,
+"text_flags": [
+"buzzwords"
+]
+},
+"posted_seen": [
+"2026-12-17"
+]
 },
 "veeamsoftware|srsalessystemsengineer": {
 "first_seen": "2026-12-20",
@@ -27474,8 +28809,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 4904,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-19"
+]
 },
 "flex|senioritcorporateengineering": {
 "first_seen": "2026-12-20",
@@ -27589,8 +28929,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 12820,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-19"
+]
 },
 "mattermost|grcmanager": {
 "first_seen": "2026-12-20",
@@ -27696,8 +29041,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6547,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-19"
+]
 },
 "mattermost|accountmanagerfederal": {
 "first_seen": "2026-12-20",
@@ -27783,8 +29133,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 4616,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-19"
+]
 },
 "alimentiv|clinicaloperationsprocessmanager": {
 "first_seen": "2026-12-20",
@@ -27871,8 +29226,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6727,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "ultimagenomics|srsoftwareintegrationengineer": {
 "first_seen": "2026-12-20",
@@ -27981,8 +29341,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 4966,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "workleap|seniordemandgenerationmanagerworkleap": {
 "first_seen": "2026-12-20",
@@ -28060,8 +29425,13 @@
 ],
 "process": [
 "You'll then complete a take-home case study, followed by a meet with future colleagues to discuss it together."
+],
+"desc_len": 5471,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-15"
 ]
-}
 },
 "workleap|seniorapplicationsecurityspecialist": {
 "first_seen": "2026-12-20",
@@ -28163,8 +29533,13 @@
 ],
 "process": [
 "You'll then complete a take-home case study, followed by a meet with future colleagues to discuss it together."
+],
+"desc_len": 5737,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-15"
 ]
-}
 },
 "vandenboom038associates|projectmanager": {
 "first_seen": "2026-12-20",
@@ -28264,8 +29639,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6333,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-15"
+]
 },
 "pointclickcare|aisolutionengineertechnologysupport": {
 "first_seen": "2026-12-20",
@@ -28374,8 +29754,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8164,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-15"
+]
 },
 "baringa|principaldataengineer": {
 "first_seen": "2026-12-20",
@@ -28482,7 +29867,11 @@
 2
 ]
 ],
-"process": []
+"process": [],
+"desc_len": 18562,
+"text_flags": [
+"pay_risk"
+]
 }
 },
 "huntress|principalthreatintelincidentcommander": {
@@ -28589,7 +29978,9 @@
 1
 ]
 ],
-"process": []
+"process": [],
+"desc_len": 8300,
+"text_flags": []
 }
 },
 "camunda|technicalaccountmanagerbenelux": {
@@ -28692,7 +30083,9 @@
 1
 ]
 ],
-"process": []
+"process": [],
+"desc_len": 8981,
+"text_flags": []
 }
 },
 "n8n|partnerenablementmanager": {
@@ -28792,8 +30185,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8765,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "virtual7|seniorgcainfrastructureengineermwd": {
 "first_seen": "2026-12-20",
@@ -28814,9 +30212,9 @@
 ],
 "location": "Homeoffice",
 "posted": null,
-"score": 42,
+"score": 43,
 "breakdown": {
-"skills": 34,
+"skills": 35,
 "role": 0,
 "level": 8,
 "location": 0,
@@ -28829,7 +30227,8 @@
 "Troubleshooting",
 "ITSM/ticketing",
 "Knowledge base",
-"Training/coaching"
+"Training/coaching",
+"English"
 ],
 "missing": [
 "ServiceNow",
@@ -28887,6 +30286,10 @@
 2
 ],
 [
+"customer",
+2
+],
+[
 "security",
 2
 ],
@@ -28895,15 +30298,13 @@
 1
 ],
 [
-"customer",
-1
-],
-[
 "programming",
 1
 ]
 ],
-"process": []
+"process": [],
+"desc_len": 3975,
+"text_flags": []
 }
 },
 "qiibee|headofcustomersuccessloyaltyandpartnerplatformsb2b": {
@@ -28998,7 +30399,9 @@
 1
 ]
 ],
-"process": []
+"process": [],
+"desc_len": 3813,
+"text_flags": []
 }
 },
 "eyesecurity|staffcybersecurityspecialistincidentresponseremotefromnetherlandsorgermanymfx": {
@@ -29109,7 +30512,9 @@
 1
 ]
 ],
-"process": []
+"process": [],
+"desc_len": 4551,
+"text_flags": []
 }
 },
 "cosuno|implementationconsultantmwd": {
@@ -29131,9 +30536,9 @@
 ],
 "location": "Berlin/Remote",
 "posted": null,
-"score": 31,
+"score": 30,
 "breakdown": {
-"skills": 4,
+"skills": 3,
 "role": 19,
 "level": 8,
 "location": 0,
@@ -29141,8 +30546,7 @@
 },
 "family": "Related role",
 "matched": [
-"Enterprise clients",
-"English"
+"Enterprise clients"
 ],
 "missing": [
 "Salesforce",
@@ -29170,7 +30574,7 @@
 "topics": [
 [
 "customer",
-7
+6
 ],
 [
 "dynamics_erp",
@@ -29181,7 +30585,9 @@
 1
 ]
 ],
-"process": []
+"process": [],
+"desc_len": 5019,
+"text_flags": []
 }
 },
 "lumiform|seniordevopsengineer": {
@@ -29292,7 +30698,9 @@
 2
 ]
 ],
-"process": []
+"process": [],
+"desc_len": 4710,
+"text_flags": []
 }
 },
 "digistore24|clientsuccessmanager100remotemwd": {
@@ -29356,7 +30764,7 @@
 "topics": [
 [
 "customer",
-7
+8
 ],
 [
 "m365_admin",
@@ -29375,7 +30783,9 @@
 1
 ]
 ],
-"process": []
+"process": [],
+"desc_len": 10314,
+"text_flags": []
 }
 },
 "group24|automationengineermwd": {
@@ -29486,7 +30896,9 @@
 1
 ]
 ],
-"process": []
+"process": [],
+"desc_len": 2133,
+"text_flags": []
 }
 },
 "constructor|salesengineeremea": {
@@ -29697,7 +31109,9 @@
 1
 ]
 ],
-"process": []
+"process": [],
+"desc_len": 5701,
+"text_flags": []
 }
 },
 "angstpfister|globalservicedeskagentitsupporteuropeantimezone": {
@@ -29790,8 +31204,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 741,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-17"
+]
 },
 "bảohiểmnhânthọasahiviệtnam|headofinfrastructure": {
 "first_seen": "2026-12-20",
@@ -29891,8 +31310,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 1020,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-30"
+]
 },
 "dieboldnixdorfviệtnam|technicalsupport": {
 "first_seen": "2026-12-20",
@@ -29963,8 +31387,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 776,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-11"
+]
 },
 "momentumindustrial|itengineerinfrastructuresupportautomation": {
 "first_seen": "2026-12-20",
@@ -30049,8 +31478,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 568,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-09"
+]
 },
 "boschglobalsoftwaretechnologies|seniorapplicationpackagingengineer": {
 "first_seen": "2026-12-20",
@@ -30125,8 +31559,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 904,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-08"
+]
 },
 "belgàviệtnam|chuyênviênititspecialist": {
 "first_seen": "2026-12-20",
@@ -30182,8 +31621,13 @@
 "address": "KCN Lộc Sơn, P. B'Lao, TP Bảo Lộc, Lâm Đồng; Ho Chi Minh, Vietnam"
 },
 "topics": [],
-"process": []
-}
+"process": [],
+"desc_len": 524,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-08"
+]
 },
 "sumitomomitsuibankingsmbc|ithelpdeskonsitesupportengineer12monthcontractor": {
 "first_seen": "2026-12-20",
@@ -30273,8 +31717,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 838,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-01"
+]
 },
 "kionsouthasia|technicalservicesupportcumprojectengineerhochiminh": {
 "first_seen": "2026-12-20",
@@ -30346,8 +31795,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 891,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-27"
+]
 },
 "zarubezhneftepbv|seniordatabaseadministratordbaapplicationsupportengineer": {
 "first_seen": "2026-12-20",
@@ -30425,8 +31879,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 879,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-20"
+]
 },
 "sps|sitereliabilityobservabilityengineer": {
 "first_seen": "2026-12-20",
@@ -30527,8 +31986,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 798,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-17"
+]
 },
 "vietpay|customersuccessmanager": {
 "first_seen": "2026-12-20",
@@ -30601,8 +32065,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 839,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "shinhanfinance|applicationsupportassistantmanagercoresystem": {
 "first_seen": "2026-12-20",
@@ -30665,8 +32134,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 896,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-15"
+]
 },
 "cpxuấtnhậpkhẩubếntre|applicationsupportspecialist": {
 "first_seen": "2026-12-20",
@@ -30729,8 +32203,13 @@
 7
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 580,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-25"
+]
 },
 "truecommerce|implementationconsultantenglishlogicalthinking": {
 "first_seen": "2026-12-20",
@@ -30798,8 +32277,13 @@
 10
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 821,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-23"
+]
 },
 "tổngkhoanvàdịchvụkhoandầukhípvdrilling|chuyênviênquảntrịhệthống": {
 "first_seen": "2026-12-20",
@@ -30886,8 +32370,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 631,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-03"
+]
 },
 "gitlab|directorecosystemoperations": {
 "first_seen": "2026-12-20",
@@ -30997,8 +32486,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 11259,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-09"
+]
 },
 "gitlab|directorofengineeringdatabaseexcellence": {
 "first_seen": "2026-12-20",
@@ -31219,8 +32713,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7766,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-07"
+]
 },
 "gitlab|intermediatesecurityengineersecurityincidentresponseteamsirt": {
 "first_seen": "2026-12-20",
@@ -31318,8 +32817,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8485,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-24"
+]
 },
 "gitlab|migrationengineergitlabdedicated": {
 "first_seen": "2026-12-20",
@@ -31478,8 +32982,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5978,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-02"
+]
 },
 "gitlab|professionalservicestechnicalarchitectksa": {
 "first_seen": "2026-12-20",
@@ -31563,8 +33072,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5964,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-10"
+]
 },
 "gitlab|publicsectorenablementlead": {
 "first_seen": "2026-12-20",
@@ -32108,8 +33622,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7937,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-15"
+]
 },
 "gitlab|seniorpartnersolutionsmanagerstrategicpartnerships": {
 "first_seen": "2026-12-20",
@@ -32401,8 +33920,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8582,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-24"
+]
 },
 "gitlab|seniorprofessionalservicesengineerpubsecrestonva": {
 "first_seen": "2026-12-20",
@@ -32555,7 +34079,9 @@
 1
 ]
 ],
-"process": []
+"process": [],
+"desc_len": 8164,
+"text_flags": []
 }
 },
 "gitlab|seniorprofessionalservicesprojectmanagerparis": {
@@ -32701,8 +34227,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8564,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-12"
+]
 },
 "gitlab|seniorsolutionsarchitectlatampublicsector": {
 "first_seen": "2026-12-20",
@@ -32792,8 +34323,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 12092,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-16"
+]
 },
 "gitlab|seniorsupportengineer": {
 "first_seen": "2026-12-20",
@@ -32972,8 +34508,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9393,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-08"
+]
 },
 "gitlab|staffsolutionsarchitectaisubjectmatterexpert": {
 "first_seen": "2026-12-20",
@@ -33212,8 +34753,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 12476,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-17"
+]
 },
 "cloudflare|forwarddeployedengineerprofessionalservicesappservicesdev": {
 "first_seen": "2026-12-20",
@@ -33312,8 +34858,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8131,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-15"
+]
 },
 "cloudflare|forwarddeployedengineerprofessionalserviceszerotrustcf1": {
 "first_seen": "2026-12-20",
@@ -33433,8 +34984,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9516,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-15"
+]
 },
 "cloudflare|presalescustomerengineerbasedinbrisbane": {
 "first_seen": "2026-12-20",
@@ -33545,8 +35101,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 12350,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-11"
+]
 },
 "cloudflare|presalescustomerengineerbasedinnewzealand": {
 "first_seen": "2026-12-20",
@@ -33657,8 +35218,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 12342,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-11"
+]
 },
 "cloudflare|principalcustomerengineermajors": {
 "first_seen": "2026-12-20",
@@ -33847,8 +35413,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 15572,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-05"
+]
 },
 "cloudflare|seniorcustomerengineerdigitalnatives": {
 "first_seen": "2026-12-20",
@@ -33966,8 +35537,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 16234,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-03"
+]
 },
 "cloudflare|seniorcustomerengineerenterprisenorthcentral": {
 "first_seen": "2026-12-20",
@@ -34078,8 +35654,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 13811,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-08"
+]
 },
 "cloudflare|seniorcustomerengineermajorsraleighnc": {
 "first_seen": "2026-12-20",
@@ -34470,8 +36051,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8806,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-04"
+]
 },
 "cloudflare|seniorcustomerengineerpresalessouthchina": {
 "first_seen": "2026-12-20",
@@ -34574,8 +36160,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8806,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-04"
+]
 },
 "cloudflare|seniorcustomerengineersaskatchewanmanitoba": {
 "first_seen": "2026-12-20",
@@ -34966,8 +36557,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 11251,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-25"
+]
 },
 "cloudflare|seniorspecialistsolutionsengineercloudflareonerussianorhebrewspeaking": {
 "first_seen": "2026-12-20",
@@ -35142,8 +36738,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5835,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-15"
+]
 },
 "datadog|enterprisesalesengineeritaly": {
 "first_seen": "2026-12-20",
@@ -35244,8 +36845,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5225,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-15"
+]
 },
 "datadog|enterprisesalesengineerrockies": {
 "first_seen": "2026-12-20",
@@ -35539,8 +37145,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6705,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-05"
+]
 },
 "datadog|seniorsalesengineerkeyaccountscanada": {
 "first_seen": "2026-12-20",
@@ -35641,8 +37252,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6106,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-12"
+]
 },
 "datadog|seniorsalesengineermajors": {
 "first_seen": "2026-12-20",
@@ -35743,8 +37359,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6211,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-08"
+]
 },
 "datadog|seniorsalesengineermajorscentral": {
 "first_seen": "2026-12-20",
@@ -36091,8 +37712,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6342,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-21"
+]
 },
 "twilio|presalesarchitect": {
 "first_seen": "2026-12-20",
@@ -36101,25 +37727,25 @@
 "job": {
 "title": "Presales Architect",
 "company": "Twilio",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8405801",
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8485441",
 "apply_links": [
 {
 "source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8405801"
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8485441"
 },
 {
 "source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8485441"
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8405801"
 }
 ],
 "sources": [
 "Greenhouse"
 ],
-"location": "Remote - Singapore",
+"location": "Remote - Brazil",
 "posted": "2026-11-24",
 "score": 41,
 "breakdown": {
-"skills": 22,
+"skills": 23,
 "role": 12,
 "level": 6,
 "location": 0,
@@ -36127,22 +37753,27 @@
 },
 "family": "Possible fit",
 "matched": [
-"Troubleshooting",
+"Azure",
 "APIs",
-"Enterprise clients",
-"SaaS",
-"Workflow automation",
-"Business analysis"
+"Knowledge base",
+"Training/coaching",
+"Business analysis",
+"Microsoft stack",
+"Customer-facing",
+"English"
 ],
 "missing": [
+"AWS",
+"Google Cloud",
 "Python",
 "JavaScript",
-"Java"
+"Java",
+"Spanish"
 ],
 "salary": null,
 "location_info": {
 "mode": "remote",
-"region_restricted": "Singapore only",
+"region_restricted": "LATAM only",
 "apac_friendly": false,
 "home_city": false
 },
@@ -36153,8 +37784,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Communications API",
-"SaaS",
-"Healthcare"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.twilio.com",
@@ -36163,31 +37793,48 @@
 "topics": [
 [
 "customer",
-12
-],
-[
-"web_debug",
-4
+29
 ],
 [
 "programming",
+6
+],
+[
+"cloud_aws_gcp",
 4
 ],
 [
-"security",
+"web_debug",
 3
+],
+[
+"identity",
+2
+],
+[
+"cloud_azure",
+2
 ],
 [
 "m365_admin",
 1
 ],
 [
-"identity",
+"security",
+1
+],
+[
+"ai_tools",
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8969,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-24"
+]
 },
 "twilio|presalesengineer": {
 "first_seen": "2026-12-20",
@@ -36572,8 +38219,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9770,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-12"
+]
 },
 "twilio|solutionengineer": {
 "first_seen": "2026-12-20",
@@ -36724,8 +38376,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8124,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-20"
+]
 },
 "twilio|technicalaccountmanager": {
 "first_seen": "2026-12-20",
@@ -36815,8 +38472,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6949,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-20"
+]
 },
 "twilio|technicalaccountmanager3": {
 "first_seen": "2026-12-20",
@@ -36908,8 +38570,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6361,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-21"
+]
 },
 "twilio|technicalsupportengineer2": {
 "first_seen": "2026-12-20",
@@ -37013,8 +38680,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5973,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-02"
+]
 },
 "twilio|technicalsupportengineer3": {
 "first_seen": "2026-12-20",
@@ -37110,8 +38782,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9089,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-19"
+]
 },
 "twilio|technicalsupportexpert2": {
 "first_seen": "2026-12-20",
@@ -37209,8 +38886,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6592,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-08"
+]
 },
 "okta|seniorsolutionsengineerauth0tolaorbayareasourcing": {
 "first_seen": "2026-12-20",
@@ -37320,8 +39002,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8673,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "okta|seniorsolutionsengineerokta": {
 "first_seen": "2026-12-20",
@@ -37457,11 +39144,11 @@
 "job": {
 "title": "FDE & AI Platform Engineering Manager, Corp IT",
 "company": "Dropbox",
-"url": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492",
+"url": "https://jobs.dropbox.com/listing/8328489?gh_jid=8328489",
 "apply_links": [
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492"
+"url": "https://jobs.dropbox.com/listing/8328489?gh_jid=8328489"
 },
 {
 "source": "Greenhouse",
@@ -37469,13 +39156,13 @@
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8328489?gh_jid=8328489"
+"url": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492"
 }
 ],
 "sources": [
 "Greenhouse"
 ],
-"location": "Remote - Canada: Select locations",
+"location": "Remote - Mexico",
 "posted": "2026-12-11",
 "score": 38,
 "breakdown": {
@@ -37503,7 +39190,7 @@
 "salary": null,
 "location_info": {
 "mode": "remote",
-"region_restricted": "Canada only",
+"region_restricted": "LATAM only",
 "apac_friendly": false,
 "home_city": false
 },
@@ -37547,8 +39234,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 4097,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-11"
+]
 },
 "dropbox|productsupportrepresentativedbxagentcloud": {
 "first_seen": "2026-12-20",
@@ -37639,8 +39331,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5240,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-15"
+]
 },
 "dropbox|seniorsolutionsengineerdbxagentcloud": {
 "first_seen": "2026-12-20",
@@ -37753,8 +39450,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8278,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-03"
+]
 },
 "dropbox|technicalaccountmanagertigrisagentcloud": {
 "first_seen": "2026-12-20",
@@ -37862,8 +39564,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7488,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-04"
+]
 },
 "fin|directorsolutionsengineering": {
 "first_seen": "2026-12-20",
@@ -38026,8 +39733,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9409,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-15"
+]
 },
 "fin|seniormanagersolutionsengineering": {
 "first_seen": "2026-12-20",
@@ -38196,8 +39908,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5697,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-16"
+]
 },
 "stripe|integrationengineerchicago": {
 "first_seen": "2026-12-20",
@@ -38604,8 +40321,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8646,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-23"
+]
 },
 "stripe|technicalsolutionsengineer": {
 "first_seen": "2026-12-20",
@@ -38836,8 +40558,13 @@
 ],
 "process": [
 "Industry domain expertise Interview Process (2-3 weeks): Recruiter Screen → Hiring Manager Screen → Design and Architecture Interview → Vibe Coding Interview → Build, Demo, Pitch!"
+],
+"desc_len": 5086,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-30"
 ]
-}
 },
 "databricks|solutionsarchitectstrategichightech": {
 "first_seen": "2026-12-20",
@@ -39452,8 +41179,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9580,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "grafanalabs|seniorobservabilityarchitectuk": {
 "first_seen": "2026-12-20",
@@ -39554,8 +41286,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9560,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "grafanalabs|seniorproductmanagerappo11ycanada": {
 "first_seen": "2026-12-20",
@@ -40232,8 +41969,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7381,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-11"
+]
 },
 "grafanalabs|seniorsolutionsengineersweden": {
 "first_seen": "2026-12-20",
@@ -40384,8 +42126,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6872,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-15"
+]
 },
 "grafanalabs|solutionsengineereastcoast": {
 "first_seen": "2026-12-20",
@@ -41159,8 +42906,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 10638,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-15"
+]
 },
 "toast|srcustomersuccessmanageriient": {
 "first_seen": "2026-12-20",
@@ -41243,8 +42995,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6607,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-19"
+]
 },
 "toast|staffsoftwareengineerandroid": {
 "first_seen": "2026-12-20",
@@ -41393,8 +43150,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9700,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-26"
+]
 },
 "samsara|enterprisecoresalesengineerfrance": {
 "first_seen": "2026-12-20",
@@ -41479,8 +43241,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9704,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-26"
+]
 },
 "samsara|enterprisecoresalesengineermidwest": {
 "first_seen": "2026-12-20",
@@ -42012,8 +43779,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 13215,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-11"
+]
 },
 "samsara|enterprisesalesengineerpublicsectorwest": {
 "first_seen": "2026-12-20",
@@ -42177,8 +43949,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 12218,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-01"
+]
 },
 "samsara|enterprisesalesengineerussoutheast": {
 "first_seen": "2026-12-20",
@@ -42337,8 +44114,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9250,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-12"
+]
 },
 "samsara|implementationconsultant": {
 "first_seen": "2026-12-20",
@@ -42427,8 +44209,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 11167,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-04"
+]
 },
 "samsara|managerenterprisecoresalesengineeringmidwest": {
 "first_seen": "2026-12-20",
@@ -42526,8 +44313,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 13036,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-11"
+]
 },
 "samsara|managerimplementationservicescanada": {
 "first_seen": "2026-12-20",
@@ -42739,8 +44531,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9168,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "samsara|regionalsalesdirectorconnectedassetmaintenanceproductspecialists": {
 "first_seen": "2026-12-20",
@@ -42821,8 +44618,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9391,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "samsara|scaledimplementationconsultantcanada": {
 "first_seen": "2026-12-20",
@@ -42900,8 +44702,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 10025,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "samsara|seniordataengineer": {
 "first_seen": "2026-12-20",
@@ -43263,8 +45070,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9072,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-25"
+]
 },
 "samsara|seniorsalesengineerfrance": {
 "first_seen": "2026-12-20",
@@ -43506,8 +45318,13 @@
 3
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 10315,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-26"
+]
 },
 "samsara|solutionsintegrationengineeriii": {
 "first_seen": "2026-12-20",
@@ -43982,8 +45799,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9934,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-15"
+]
 },
 "samsara|srpartnerspecialistseoem": {
 "first_seen": "2026-12-20",
@@ -44074,8 +45896,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 12270,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-02"
+]
 },
 "samsara|strategiccustomersuccessmanageruspublicsector": {
 "first_seen": "2026-12-20",
@@ -44421,8 +46248,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7874,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "zscaler|globalescalationsspecialist": {
 "first_seen": "2026-12-20",
@@ -44539,8 +46371,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7741,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-03"
+]
 },
 "zscaler|managermdrthreathunting": {
 "first_seen": "2026-12-20",
@@ -44935,8 +46772,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7488,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-01"
+]
 },
 "zscaler|principalspecialistsalesengineerdatasecuritymajorseast": {
 "first_seen": "2026-12-20",
@@ -45090,8 +46932,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6729,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-16"
+]
 },
 "zscaler|principalspecialitysalesengineeruk": {
 "first_seen": "2026-12-20",
@@ -45178,8 +47025,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7471,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-25"
+]
 },
 "zscaler|principalthreatresearcher": {
 "first_seen": "2026-12-20",
@@ -45403,8 +47255,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7373,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-04"
+]
 },
 "zscaler|salesengineeruk": {
 "first_seen": "2026-12-20",
@@ -45679,8 +47536,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6926,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-16"
+]
 },
 "zscaler|seniorprofessionalservicesconsultant": {
 "first_seen": "2026-12-20",
@@ -45990,8 +47852,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8345,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-24"
+]
 },
 "zscaler|seniorsalesengineer": {
 "first_seen": "2026-12-20",
@@ -46143,8 +48010,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6487,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-05"
+]
 },
 "zscaler|seniorsalesengineerenterprisechicago": {
 "first_seen": "2026-12-20",
@@ -46224,8 +48096,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6181,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "zscaler|seniorsalesengineerenterpriseminnesota": {
 "first_seen": "2026-12-20",
@@ -46369,8 +48246,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6239,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "zscaler|seniorsalesengineerfederalnsacia": {
 "first_seen": "2026-12-20",
@@ -46896,8 +48778,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6315,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-20"
+]
 },
 "zscaler|seniorsalesengineeruk": {
 "first_seen": "2026-12-20",
@@ -46977,8 +48864,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6320,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-20"
+]
 },
 "zscaler|seniorsecurityautomationengineeraibusinessprocesses": {
 "first_seen": "2026-12-20",
@@ -47077,8 +48969,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7313,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-08"
+]
 },
 "zscaler|seniorstaffsecurityresearcher": {
 "first_seen": "2026-12-20",
@@ -47375,8 +49272,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6953,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-10"
+]
 },
 "zscaler|staffdevopsengineerplatformengineeringaisecurity": {
 "first_seen": "2026-12-20",
@@ -47488,8 +49390,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7334,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-01"
+]
 },
 "zscaler|staffsoftwaredevelopmentengineer": {
 "first_seen": "2026-12-20",
@@ -47788,8 +49695,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6989,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-25"
+]
 },
 "smartsheet|directorrevenueenablementtechnicalskillsenablement": {
 "first_seen": "2026-12-20",
@@ -47952,8 +49864,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9820,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-24"
+]
 },
 "smartsheet|srsoftwareengineeriiaiexperience": {
 "first_seen": "2026-12-20",
@@ -48064,8 +49981,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 10732,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-02"
+]
 },
 "smartsheet|srsystemsengineerii": {
 "first_seen": "2026-12-20",
@@ -48178,8 +50100,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5654,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-09"
+]
 },
 "binance|webapptestengineer": {
 "first_seen": "2026-12-20",
@@ -49998,8 +51925,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6215,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-26"
+]
 },
 "veevasystems|seniorconsultantclinicaldataprogramming": {
 "first_seen": "2026-12-20",
@@ -50461,8 +52393,15 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5476,
+"text_flags": [
+"unnamed_client"
+]
+},
+"posted_seen": [
+"2026-12-10"
+]
 },
 "veevasystems|seniordatamigrationconsultant": {
 "first_seen": "2026-12-20",
@@ -51404,8 +53343,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5098,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-02"
+]
 },
 "veevasystems|seniortechnicalconsultantqualitysystems": {
 "first_seen": "2026-12-20",
@@ -51897,8 +53841,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6649,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-09"
+]
 },
 "notion|forwarddeployedengineergtmamer": {
 "first_seen": "2026-12-20",
@@ -52047,8 +53996,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6985,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-25"
+]
 },
 "notion|commercialsolutionsconsultant": {
 "first_seen": "2026-12-20",
@@ -52849,8 +54803,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5646,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-07"
+]
 },
 "notion|forwarddeployedarchitect": {
 "first_seen": "2026-12-20",
@@ -53192,8 +55151,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8211,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-20"
+]
 },
 "notion|managercommercialsolutionsconsultant": {
 "first_seen": "2026-12-20",
@@ -53271,8 +55235,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7675,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-30"
+]
 },
 "notion|managermidmarketsolutionsconsultants": {
 "first_seen": "2026-12-20",
@@ -53361,8 +55330,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7734,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-01"
+]
 },
 "notion|managercommercialsolutionsconsultants": {
 "first_seen": "2026-12-20",
@@ -53440,8 +55414,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7896,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-01"
+]
 },
 "notion|billingsupportspecialistcx": {
 "first_seen": "2026-12-20",
@@ -53536,8 +55515,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6452,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-19"
+]
 },
 "linear|productsupportspecialistpacificmountaintime": {
 "first_seen": "2026-12-20",
@@ -53783,8 +55767,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5762,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-16"
+]
 },
 "linear|customersuccessmanager": {
 "first_seen": "2026-12-20",
@@ -53928,8 +55917,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7688,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-02"
+]
 },
 "ramp|customerexperienceassociatenewgrad": {
 "first_seen": "2026-12-20",
@@ -54306,8 +56300,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5939,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-26"
+]
 },
 "ramp|aisolutionsengineer": {
 "first_seen": "2026-12-20",
@@ -54398,8 +56397,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9738,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-23"
+]
 },
 "ramp|customerexperienceassociatelondon": {
 "first_seen": "2026-12-20",
@@ -54507,8 +56511,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 10956,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-08"
+]
 },
 "ramp|accountmanagerenterprise": {
 "first_seen": "2026-12-20",
@@ -54955,8 +56964,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5873,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-09"
+]
 },
 "ramp|productoperationsprocurement": {
 "first_seen": "2026-12-20",
@@ -55119,8 +57133,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6859,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-20"
+]
 },
 "ramp|customersuccessmanagermidmarket": {
 "first_seen": "2026-12-20",
@@ -55405,8 +57424,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6230,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-25"
+]
 },
 "ramp|technicalconsultantworkdayfinancialplanningenterprise": {
 "first_seen": "2026-12-20",
@@ -55502,8 +57526,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6386,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-04"
+]
 },
 "ramp|technicalconsultantnetsuitecommercial": {
 "first_seen": "2026-12-20",
@@ -55602,8 +57631,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6635,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-04"
+]
 },
 "ramp|technicalconsultantsageintacctmidmarket": {
 "first_seen": "2026-12-20",
@@ -55693,8 +57727,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6385,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-04"
+]
 },
 "ramp|technicalconsultantbusinesscentralmidmarket": {
 "first_seen": "2026-12-20",
@@ -55790,8 +57829,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6633,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-04"
+]
 },
 "ramp|technicalconsultants4hanaenterprise": {
 "first_seen": "2026-12-20",
@@ -55883,8 +57927,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6407,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-04"
+]
 },
 "ramp|technicalconsultantnetsuitestrategic": {
 "first_seen": "2026-12-20",
@@ -55974,8 +58023,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6907,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-04"
+]
 },
 "supabase|supportengineeremea": {
 "first_seen": "2026-12-20",
@@ -56430,8 +58484,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 4299,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-20"
+]
 },
 "supabase|technicalaccountmanagerapj": {
 "first_seen": "2026-12-20",
@@ -56949,8 +59008,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6068,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-03"
+]
 },
 "supabase|softwareengineerpipelines": {
 "first_seen": "2026-12-20",
@@ -57046,8 +59110,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6195,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-02"
+]
 },
 "supabase|supportmanager": {
 "first_seen": "2026-12-20",
@@ -57135,8 +59204,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5331,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-19"
+]
 },
 "supabase|supportassociate": {
 "first_seen": "2026-12-20",
@@ -57240,8 +59314,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6794,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-19"
+]
 },
 "posthog|sitereliabilityengineeruspacificmountaintime": {
 "first_seen": "2026-12-20",
@@ -57348,8 +59427,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7929,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-26"
+]
 },
 "1password|salesengineerfrenchsmb": {
 "first_seen": "2026-12-20",
@@ -57845,8 +59929,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9863,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-20"
+]
 },
 "1password|seniorsalesengineercommercialenterprisesydneyaus": {
 "first_seen": "2026-12-20",
@@ -58188,8 +60277,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 10265,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-17"
+]
 },
 "multiverse|businesstechnologypartner": {
 "first_seen": "2026-12-20",
@@ -58300,8 +60394,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7950,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-11"
+]
 },
 "airwallex|seniortechnicalaccountmanagermerchantservices": {
 "first_seen": "2026-12-20",
@@ -59119,8 +61218,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8608,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "airwallex|solutionsarchitectsolutionsengineerpayments": {
 "first_seen": "2026-12-20",
@@ -59559,8 +61663,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 4755,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-20"
+]
 },
 "openai|seniorsupportengineersingapore": {
 "first_seen": "2026-12-20",
@@ -60187,8 +62296,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6290,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-19"
+]
 },
 "openai|supportdeliveryleadtoronto": {
 "first_seen": "2026-12-20",
@@ -61203,8 +63317,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7745,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-04"
+]
 },
 "openai|itsystemsengineer": {
 "first_seen": "2026-12-20",
@@ -61505,8 +63624,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9316,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-01"
+]
 },
 "openai|programmanagerinfrastructuresystemstransformation": {
 "first_seen": "2026-12-20",
@@ -61660,8 +63784,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6080,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-20"
+]
 },
 "openai|securityincidentresponseteammanager": {
 "first_seen": "2026-12-20",
@@ -61759,8 +63888,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8575,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-20"
+]
 },
 "openai|technicaloperationsanalystusersafetyriskoperations": {
 "first_seen": "2026-12-20",
@@ -62112,8 +64246,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7319,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-08"
+]
 },
 "openai|managerstrategicenablementleads": {
 "first_seen": "2026-12-20",
@@ -62206,8 +64345,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7634,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-11"
+]
 },
 "openai|managergovernmentenablement": {
 "first_seen": "2026-12-20",
@@ -62295,8 +64439,13 @@
 5
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7475,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-11"
+]
 },
 "openai|strategicenablementlead": {
 "first_seen": "2026-12-20",
@@ -62383,8 +64532,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7578,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-11"
+]
 },
 "openai|managercyberappliedaiarchitectemea": {
 "first_seen": "2026-12-20",
@@ -62480,8 +64634,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6620,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-16"
+]
 },
 "openai|technicalsalesenablementleadappliedaiarchitectureemea": {
 "first_seen": "2026-12-20",
@@ -62559,8 +64718,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6062,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-16"
+]
 },
 "openai|technicalprogrammanagerhardwarenpilaboperationssupport": {
 "first_seen": "2026-12-20",
@@ -62651,8 +64815,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6527,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-16"
+]
 },
 "openai|solutionsengineeradssolutions": {
 "first_seen": "2026-12-20",
@@ -62753,8 +64922,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6462,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "openai|solutionsengineeradssolutionsportuguesespeakingnyc": {
 "first_seen": "2026-12-20",
@@ -62859,8 +65033,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6453,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "openai|aisupportengineeradssingapore": {
 "first_seen": "2026-12-20",
@@ -62959,8 +65138,13 @@
 ],
 "process": [
 "Please note that your resume must be submitted in English, and the interview process will be conducted in English."
+],
+"desc_len": 7468,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-19"
 ]
-}
 },
 "openai|aisupportengineeradssingaporeweekendshift": {
 "first_seen": "2026-12-20",
@@ -63059,8 +65243,13 @@
 ],
 "process": [
 "Please note that your resume must be submitted in English, and the interview process will be conducted in English."
+],
+"desc_len": 7664,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-19"
 ]
-}
 },
 "clickup|strategicsolutionsengineer": {
 "first_seen": "2026-12-20",
@@ -63484,8 +65673,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6880,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-25"
+]
 },
 "clickup|seniortechnicalaccountmanageremea": {
 "first_seen": "2026-12-20",
@@ -63577,8 +65771,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6880,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-25"
+]
 },
 "clickup|strategicsolutionsengineerenterpriseboston": {
 "first_seen": "2026-12-20",
@@ -63676,8 +65875,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6238,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-16"
+]
 },
 "clickup|strategicsolutionsengineerenterprisechicago": {
 "first_seen": "2026-12-20",
@@ -63775,8 +65979,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6240,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-16"
+]
 },
 "clickup|strategicsolutionsengineerenterpriseseattle": {
 "first_seen": "2026-12-20",
@@ -63874,8 +66083,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6240,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-16"
+]
 },
 "clickup|strategicsolutionsengineerenterprisesandiego": {
 "first_seen": "2026-12-20",
@@ -63973,8 +66187,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6244,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-16"
+]
 },
 "docker|directorpartnersolutionengineer": {
 "first_seen": "2026-12-20",
@@ -64078,8 +66297,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 12952,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-04"
+]
 },
 "docker|staffsalesengineerstrategicaccountsemea": {
 "first_seen": "2026-12-20",
@@ -64527,8 +66751,13 @@
 2
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 12910,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-25"
+]
 },
 "docker|seniortechnicalaccountmanager": {
 "first_seen": "2026-12-20",
@@ -64609,8 +66838,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8099,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "sentry|seniorsolutionsengineerenterprise": {
 "first_seen": "2026-12-20",
@@ -65007,8 +67241,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8735,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-26"
+]
 },
 "n8n|seniorsolutionsengineereastcoastcentral": {
 "first_seen": "2026-12-20",
@@ -65129,8 +67368,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8801,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-02"
+]
 },
 "n8n|teamleadoffdeus": {
 "first_seen": "2026-12-20",
@@ -65223,8 +67467,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 10405,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-01"
+]
 },
 "n8n|internalcontextengineer": {
 "first_seen": "2026-12-20",
@@ -65393,8 +67642,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8739,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-30"
+]
 },
 "n8n|managercustomersuccess": {
 "first_seen": "2026-12-20",
@@ -65701,8 +67955,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8787,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-02"
+]
 },
 "n8n|customersuccessprogramsenablementmanager": {
 "first_seen": "2026-12-20",
@@ -65862,8 +68121,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9050,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-14"
+]
 },
 "n8n|strategiccustomersuccessmanagereastcoast": {
 "first_seen": "2026-12-20",
@@ -65961,8 +68225,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 10336,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-04"
+]
 },
 "n8n|headofsupportengineering": {
 "first_seen": "2026-12-20",
@@ -66062,8 +68331,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 8130,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-09"
+]
 },
 "n8n|strategiccustomersuccessmanagerdach": {
 "first_seen": "2026-12-20",
@@ -66157,8 +68431,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 10110,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-05"
+]
 },
 "n8n|lowtouchcustomersuccessmanagerdach": {
 "first_seen": "2026-12-20",
@@ -66255,8 +68534,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9033,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-05"
+]
 },
 "attio|solutionsengineerpreandpostsalesmidmarket": {
 "first_seen": "2026-12-20",
@@ -66418,8 +68702,13 @@
 ],
 "process": [
 "Our hiring process is designed to help us identify people with critical thinking and analytical problem solving abilities."
+],
+"desc_len": 3492,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-04"
 ]
-}
 },
 "freshworks|leadaccountmanagernolacustomerexpansionretention": {
 "first_seen": "2026-12-20",
@@ -66498,8 +68787,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 5495,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-01"
+]
 },
 "freshworks|leadsolutionengineer": {
 "first_seen": "2026-12-20",
@@ -66630,8 +68924,13 @@
 6
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 877,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-04"
+]
 },
 "uobassetmanagement|itspecialist": {
 "first_seen": "2026-12-20",
@@ -66728,8 +69027,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 864,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-01"
+]
 },
 "cyberlogitec|globalcustomersupportlogisticssystem": {
 "first_seen": "2026-12-20",
@@ -66809,8 +69113,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 866,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-23"
+]
 },
 "leinternationalpaperpackaging|technicalspecialistprintingpackaging": {
 "first_seen": "2026-12-20",
@@ -66868,8 +69177,13 @@
 "address": "2nd  Floor, River Garden Bldg., No 170, Nguyen Van Huong Street, An Khanh Ward, Ho Chi Minh City, Vietnam"
 },
 "topics": [],
-"process": []
-}
+"process": [],
+"desc_len": 859,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-23"
+]
 },
 "zarubezhneftepbv|itsystemssupportspecialist": {
 "first_seen": "2026-12-20",
@@ -66949,8 +69263,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 796,
+"text_flags": []
+},
+"posted_seen": [
+"2026-11-20"
+]
 },
 "zyxelnetworks|technicalaccountmanagertam": {
 "first_seen": "2026-12-20",
@@ -67021,8 +69340,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 592,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-13"
+]
 },
 "mitsubishielectric|itsystemnetworkadminassistantmanagerenglishfluently": {
 "first_seen": "2026-12-20",
@@ -67123,8 +69447,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 891,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-08"
+]
 },
 "metacrew|seniordevopsengineer": {
 "first_seen": "2026-12-20",
@@ -67219,8 +69548,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 770,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-18"
+]
 },
 "highlevel|peopleoperationslead": {
 "first_seen": "2026-12-20",
@@ -67318,8 +69652,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 9488,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-19"
+]
 },
 "thomsonreuters|aisolutionsspecialisteditor": {
 "first_seen": "2026-12-20",
@@ -67401,8 +69740,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 10120,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-19"
+]
 },
 "saviynt|seniorcustomersuccessmanagerdach": {
 "first_seen": "2026-12-20",
@@ -67487,7 +69831,9 @@
 1
 ]
 ],
-"process": []
+"process": [],
+"desc_len": 5727,
+"text_flags": []
 }
 },
 "rackspace|azurecloudengineeri": {
@@ -67593,8 +69939,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 3625,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-19"
+]
 },
 "cdw|principalsecurityengineerâthreatdetectionresponse": {
 "first_seen": "2026-12-20",
@@ -67704,8 +70055,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 12065,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-19"
+]
 },
 "mom8217smeals|seniordataengineer": {
 "first_seen": "2026-12-20",
@@ -67813,8 +70169,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 7760,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-20"
+]
 },
 "filigran|solutionengineersemea": {
 "first_seen": "2026-12-20",
@@ -67898,8 +70259,13 @@
 1
 ]
 ],
-"process": []
-}
+"process": [],
+"desc_len": 6513,
+"text_flags": []
+},
+"posted_seen": [
+"2026-12-20"
+]
 },
 "gitlab|engineeringmanagersscssupplychain": {
 "first_seen": "2026-12-20",
@@ -68000,9 +70366,11 @@
 1
 ]
 ],
-"process": []
+"process": [],
+"desc_len": 10427,
+"text_flags": []
 }
 }
 },
-"updated": "2026-12-20T19:01+07:00"
+"updated": "2026-12-20T19:13+07:00"
 }
