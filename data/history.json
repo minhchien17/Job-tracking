@@ -126,7 +126,6 @@
 "type_reason": "ad describes the company's own product",
 "industry": [
 "Healthcare",
-"AI",
 "Travel"
 ],
 "hq": "",
@@ -185,12 +184,7 @@
 "type": "enterprise",
 "type_label": "In-house (enterprise IT)",
 "type_reason": "in-house role at a non-software business",
-"industry": [
-"Fintech",
-"Healthcare",
-"AI",
-"Insurance"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -282,9 +276,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
-"AI",
-"Developer tools"
+"AI"
 ],
 "hq": "",
 "site": "",
@@ -420,9 +412,7 @@
 "type": "unknown",
 "type_label": "Type unclear",
 "type_reason": "not enough information",
-"industry": [
-"AI"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -493,8 +483,7 @@
 "type_reason": "from the company list",
 "industry": [
 "IT services",
-"Cybersecurity",
-"Healthcare"
+"Cybersecurity"
 ],
 "hq": "Blue Bell, USA",
 "site": "https://www.unisys.com",
@@ -561,8 +550,7 @@
 "industry": [
 "Data",
 "Legal tech",
-"Healthcare",
-"AI"
+"Insurance"
 ],
 "hq": "Toronto, Canada",
 "site": "https://www.thomsonreuters.com",
@@ -627,10 +615,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"Fintech",
-"Healthcare",
-"AI",
-"Travel"
+"Healthcare"
 ],
 "hq": "",
 "site": "",
@@ -702,12 +687,7 @@
 "type": "product",
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
-"industry": [
-"Cybersecurity",
-"Healthcare",
-"AI",
-"Manufacturing"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -773,9 +753,7 @@
 "type": "agency",
 "type_label": "Recruitment agency / talent platform",
 "type_reason": "ad is posted for a client",
-"industry": [
-"Healthcare"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -843,9 +821,7 @@
 "type_reason": "in-house role at a non-software business",
 "industry": [
 "SaaS",
-"Healthcare",
-"EdTech",
-"Developer tools"
+"Healthcare"
 ],
 "hq": "",
 "site": "",
@@ -913,9 +889,7 @@
 "type_reason": "ad describes the company's own product",
 "industry": [
 "Cybersecurity",
-"Healthcare",
-"AI",
-"Insurance"
+"AI"
 ],
 "hq": "",
 "site": "",
@@ -983,9 +957,7 @@
 "type_reason": "ad describes the company's own product",
 "industry": [
 "Cybersecurity",
-"Healthcare",
-"AI",
-"Insurance"
+"AI"
 ],
 "hq": "",
 "site": "",
@@ -1042,10 +1014,7 @@
 "type": "unknown",
 "type_label": "Type unclear",
 "type_reason": "not enough information",
-"industry": [
-"E-commerce",
-"AI"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -1108,9 +1077,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"Fintech",
-"Healthcare",
-"Travel"
+"Healthcare"
 ],
 "hq": "",
 "site": "",
@@ -1176,12 +1143,7 @@
 "type": "product",
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
-"industry": [
-"SaaS",
-"Fintech",
-"Healthcare",
-"AI"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -1246,11 +1208,7 @@
 "type": "product",
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
-"industry": [
-"SaaS",
-"AI",
-"Developer tools"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -1315,9 +1273,7 @@
 "type": "enterprise",
 "type_label": "In-house (enterprise IT)",
 "type_reason": "in-house role at a non-software business",
-"industry": [
-"AI"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -1379,10 +1335,8 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
 "Fintech",
-"Healthcare",
-"AI"
+"Healthcare"
 ],
 "hq": "",
 "site": "",
@@ -1444,9 +1398,7 @@
 "type": "enterprise",
 "type_label": "In-house (enterprise IT)",
 "type_reason": "in-house role at a non-software business",
-"industry": [
-"Banking"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -1503,9 +1455,7 @@
 "type": "unknown",
 "type_label": "Type unclear",
 "type_reason": "not enough information",
-"industry": [
-"EdTech"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -1577,10 +1527,7 @@
 "type": "product",
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
-"industry": [
-"SaaS",
-"AI"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -1639,9 +1586,7 @@
 "type": "outsourcing",
 "type_label": "IT outsourcing / services",
 "type_reason": "ad mentions client projects / outsourcing",
-"industry": [
-"EdTech"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -1706,10 +1651,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
-"Cybersecurity",
-"EdTech",
-"AI"
+"Cybersecurity"
 ],
 "hq": "",
 "site": "",
@@ -1772,9 +1714,7 @@
 "type_reason": "in-house role at a non-software business",
 "industry": [
 "Cybersecurity",
-"EdTech",
-"AI",
-"Logistics"
+"EdTech"
 ],
 "hq": "",
 "site": "",
@@ -1846,9 +1786,7 @@
 "type": "unknown",
 "type_label": "Type unclear",
 "type_reason": "not enough information",
-"industry": [
-"Cybersecurity"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -1918,7 +1856,6 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
 "Healthcare"
 ],
 "hq": "",
@@ -1983,10 +1920,7 @@
 "type_label": "In-house (enterprise IT)",
 "type_reason": "in-house role at a non-software business",
 "industry": [
-"Healthcare",
-"EdTech",
-"AI",
-"Developer tools"
+"Healthcare"
 ],
 "hq": "",
 "site": "",
@@ -2046,9 +1980,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
-"Healthcare",
-"AI"
+"Healthcare"
 ],
 "hq": "",
 "site": "",
@@ -2113,9 +2045,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Data & AI",
-"Cloud",
-"SaaS",
-"AI"
+"Cloud"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.databricks.com",
@@ -2187,9 +2117,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Identity",
-"Cybersecurity",
-"Healthcare",
-"AI"
+"Cybersecurity"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.okta.com",
@@ -2258,7 +2186,6 @@
 "industry": [
 "Data",
 "Legal tech",
-"SaaS",
 "EdTech"
 ],
 "hq": "Toronto, Canada",
@@ -2331,9 +2258,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"AI",
-"Logistics",
-"Manufacturing"
+"Logistics"
 ],
 "hq": "",
 "site": "",
@@ -2393,10 +2318,7 @@
 "type": "product",
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
-"industry": [
-"SaaS",
-"AI"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -2460,9 +2382,7 @@
 "type_reason": "from the company list",
 "industry": [
 "IoT",
-"SaaS",
-"EdTech",
-"Travel"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -2526,10 +2446,7 @@
 "type": "bpo",
 "type_label": "BPO / support outsourcing",
 "type_reason": "ad mentions BPO / contact centre work",
-"industry": [
-"Healthcare",
-"Insurance"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -2600,9 +2517,7 @@
 "type_reason": "from the company list",
 "industry": [
 "IoT",
-"SaaS",
-"Travel",
-"Manufacturing"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -2741,7 +2656,6 @@
 "industry": [
 "IoT",
 "SaaS",
-"AI",
 "Logistics"
 ],
 "hq": "San Francisco, USA",
@@ -2807,9 +2721,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
-"AI",
-"Logistics"
+"AI"
 ],
 "hq": "",
 "site": "",
@@ -2870,10 +2782,7 @@
 "type": "product",
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
-"industry": [
-"EdTech",
-"AI"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -2940,9 +2849,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Communications API",
-"SaaS",
-"Healthcare",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.twilio.com",
@@ -3006,8 +2913,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Work management",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "Bellevue, USA",
 "site": "https://www.smartsheet.com",
@@ -3069,8 +2975,7 @@
 "industry": [
 "SaaS",
 "Cybersecurity",
-"EdTech",
-"AI"
+"EdTech"
 ],
 "hq": "",
 "site": "",
@@ -3144,9 +3049,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Marketing tech",
-"SaaS",
-"Healthcare",
-"AI"
+"SaaS"
 ],
 "hq": "Portland, USA (remote-first)",
 "site": "https://customer.io",
@@ -3233,7 +3136,6 @@
 "industry": [
 "Cloud storage",
 "SaaS",
-"AI",
 "Developer tools"
 ],
 "hq": "San Francisco, USA (remote-first)",
@@ -3301,9 +3203,7 @@
 "type_reason": "from the company list",
 "industry": [
 "DevOps",
-"SaaS",
-"Healthcare",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA (all-remote)",
 "site": "https://about.gitlab.com",
@@ -3376,8 +3276,7 @@
 "industry": [
 "AI",
 "Enterprise search",
-"SaaS",
-"Healthcare"
+"SaaS"
 ],
 "hq": "Palo Alto, USA",
 "site": "https://www.glean.com",
@@ -3444,12 +3343,7 @@
 "type": "product",
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
-"industry": [
-"SaaS",
-"Fintech",
-"Healthcare",
-"EdTech"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -3520,10 +3414,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
-"Fintech",
-"Healthcare",
-"Travel"
+"Fintech"
 ],
 "hq": "",
 "site": "",
@@ -3595,9 +3486,7 @@
 "type_reason": "from the company list",
 "industry": [
 "IoT",
-"SaaS",
-"AI",
-"Travel"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -3740,7 +3629,6 @@
 "industry": [
 "DevOps",
 "SaaS",
-"AI",
 "Developer tools"
 ],
 "hq": "San Francisco, USA (all-remote)",
@@ -3816,8 +3704,7 @@
 "industry": [
 "IoT",
 "SaaS",
-"AI",
-"Developer tools"
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -3893,9 +3780,7 @@
 "type_reason": "ad describes the company's own product",
 "industry": [
 "SaaS",
-"Cybersecurity",
-"Healthcare",
-"AI"
+"Healthcare"
 ],
 "hq": "",
 "site": "",
@@ -3973,9 +3858,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Identity",
-"Cybersecurity",
-"SaaS",
-"Banking"
+"Cybersecurity"
 ],
 "hq": "Denver, USA",
 "site": "https://www.pingidentity.com",
@@ -4052,9 +3935,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Fintech",
-"Payments",
-"SaaS",
-"Travel"
+"Payments"
 ],
 "hq": "San Francisco, USA / Dublin, Ireland",
 "site": "https://stripe.com",
@@ -4123,7 +4004,6 @@
 "industry": [
 "IoT",
 "SaaS",
-"EdTech",
 "AI"
 ],
 "hq": "San Francisco, USA",
@@ -4190,7 +4070,6 @@
 "industry": [
 "IoT",
 "SaaS",
-"EdTech",
 "AI"
 ],
 "hq": "San Francisco, USA",
@@ -4250,8 +4129,7 @@
 "type_label": "Type unclear",
 "type_reason": "not enough information",
 "industry": [
-"EdTech",
-"AI"
+"EdTech"
 ],
 "hq": "",
 "site": "",
@@ -4388,9 +4266,7 @@
 "type_reason": "from the company list",
 "industry": [
 "IoT",
-"SaaS",
-"AI",
-"Logistics"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -4454,9 +4330,7 @@
 "type": "product",
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
-"industry": [
-"AI"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -4525,7 +4399,6 @@
 "industry": [
 "DevOps",
 "SaaS",
-"AI",
 "Developer tools"
 ],
 "hq": "San Francisco, USA (all-remote)",
@@ -4596,9 +4469,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Networking",
-"Cybersecurity",
-"SaaS",
-"AI"
+"Cybersecurity"
 ],
 "hq": "Toronto, Canada (remote-first)",
 "site": "https://tailscale.com",
@@ -4671,9 +4542,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Communications API",
-"SaaS",
-"Fintech",
-"Banking"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.twilio.com",
@@ -4756,10 +4625,7 @@
 "type_label": "IT outsourcing / services",
 "type_reason": "ad mentions client projects / outsourcing",
 "industry": [
-"SaaS",
-"Healthcare",
-"EdTech",
-"Travel"
+"Healthcare"
 ],
 "hq": "",
 "site": "",
@@ -4831,7 +4697,6 @@
 "industry": [
 "DevOps",
 "SaaS",
-"AI",
 "Consulting"
 ],
 "hq": "San Francisco, USA (all-remote)",
@@ -4905,8 +4770,7 @@
 "industry": [
 "AI",
 "Enterprise search",
-"SaaS",
-"Healthcare"
+"SaaS"
 ],
 "hq": "Palo Alto, USA",
 "site": "https://www.glean.com",
@@ -4971,8 +4835,7 @@
 "type_label": "Type unclear",
 "type_reason": "not enough information",
 "industry": [
-"Fintech",
-"Travel"
+"Fintech"
 ],
 "hq": "",
 "site": "",
@@ -5039,9 +4902,7 @@
 "type": "unknown",
 "type_label": "Type unclear",
 "type_reason": "not enough information",
-"industry": [
-"Healthcare"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -5107,9 +4968,7 @@
 "type_reason": "from the company list",
 "industry": [
 "IoT",
-"SaaS",
-"Logistics",
-"Manufacturing"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -5172,9 +5031,7 @@
 "type": "enterprise",
 "type_label": "In-house (enterprise IT)",
 "type_reason": "in-house role at a non-software business",
-"industry": [
-"Telecom"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -5242,8 +5099,7 @@
 "industry": [
 "Data",
 "Market research",
-"EdTech",
-"AI"
+"Insurance"
 ],
 "hq": "Chicago, USA",
 "site": "https://nielseniq.com",
@@ -5318,9 +5174,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
-"EdTech",
-"AI"
+"EdTech"
 ],
 "hq": "",
 "site": "",
@@ -5395,8 +5249,7 @@
 "type_reason": "from the company list",
 "industry": [
 "DevOps",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA (all-remote)",
 "site": "https://about.gitlab.com",
@@ -5469,9 +5322,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Networking",
-"Cybersecurity",
-"SaaS",
-"Developer tools"
+"Cybersecurity"
 ],
 "hq": "Toronto, Canada (remote-first)",
 "site": "https://tailscale.com",
@@ -5539,8 +5390,7 @@
 "industry": [
 "Data",
 "Market research",
-"EdTech",
-"AI"
+"Insurance"
 ],
 "hq": "Chicago, USA",
 "site": "https://nielseniq.com",
@@ -5691,9 +5541,7 @@
 "type_reason": "from the company list",
 "industry": [
 "DevOps",
-"SaaS",
-"EdTech",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA (all-remote)",
 "site": "https://about.gitlab.com",
@@ -5769,8 +5617,7 @@
 "industry": [
 "AI",
 "Enterprise search",
-"SaaS",
-"EdTech"
+"SaaS"
 ],
 "hq": "Palo Alto, USA",
 "site": "https://www.glean.com",
@@ -5837,9 +5684,7 @@
 "type_reason": "from the company list",
 "industry": [
 "DevOps",
-"SaaS",
-"EdTech",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA (all-remote)",
 "site": "https://about.gitlab.com",
@@ -5908,7 +5753,6 @@
 "industry": [
 "DevOps",
 "SaaS",
-"AI",
 "Developer tools"
 ],
 "hq": "San Francisco, USA (all-remote)",
@@ -5978,7 +5822,6 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"EdTech",
 "AI"
 ],
 "hq": "San Jose, USA",
@@ -6054,9 +5897,7 @@
 "type_reason": "from the company list",
 "industry": [
 "AI",
-"Enterprise search",
-"SaaS",
-"Developer tools"
+"Enterprise search"
 ],
 "hq": "Palo Alto, USA",
 "site": "https://www.glean.com",
@@ -6190,8 +6031,7 @@
 "type_reason": "from the company list",
 "industry": [
 "AI",
-"Enterprise search",
-"SaaS"
+"Enterprise search"
 ],
 "hq": "Palo Alto, USA",
 "site": "https://www.glean.com",
@@ -6336,8 +6176,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Networking",
-"Cybersecurity",
-"SaaS"
+"Cybersecurity"
 ],
 "hq": "Toronto, Canada (remote-first)",
 "site": "https://tailscale.com",
@@ -6403,8 +6242,7 @@
 "type_reason": "not enough information",
 "industry": [
 "Fintech",
-"E-commerce",
-"Travel"
+"E-commerce"
 ],
 "hq": "",
 "site": "",
@@ -6468,8 +6306,7 @@
 "type_reason": "ad describes the company's own product",
 "industry": [
 "Fintech",
-"E-commerce",
-"AI"
+"E-commerce"
 ],
 "hq": "",
 "site": "",
@@ -6538,9 +6375,7 @@
 "type_reason": "from the company list",
 "industry": [
 "IoT",
-"SaaS",
-"EdTech",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -6603,8 +6438,6 @@
 "type_reason": "from the company list",
 "industry": [
 "Cybersecurity",
-"SaaS",
-"Healthcare",
 "Insurance"
 ],
 "hq": "Chicago, USA",
@@ -6666,9 +6499,7 @@
 "type": "bpo",
 "type_label": "BPO / support outsourcing",
 "type_reason": "ad mentions BPO / contact centre work",
-"industry": [
-"Fintech"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -6743,8 +6574,7 @@
 "type_reason": "ad describes the company's own product",
 "industry": [
 "SaaS",
-"Healthcare",
-"AI"
+"Healthcare"
 ],
 "hq": "",
 "site": "",
@@ -6811,8 +6641,7 @@
 "type_reason": "from the company list",
 "industry": [
 "DevOps",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA (all-remote)",
 "site": "https://about.gitlab.com",
@@ -6934,9 +6763,7 @@
 "type": "unknown",
 "type_label": "Type unclear",
 "type_reason": "not enough information",
-"industry": [
-"EdTech"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -7093,9 +6920,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Cloud storage",
-"SaaS",
-"AI",
-"Developer tools"
+"SaaS"
 ],
 "hq": "San Francisco, USA (remote-first)",
 "site": "https://www.dropbox.com",
@@ -7156,9 +6981,8 @@
 "type_reason": "ad mentions client projects / outsourcing",
 "industry": [
 "SaaS",
-"E-commerce",
-"AI",
-"Developer tools"
+"Developer tools",
+"Consulting"
 ],
 "hq": "",
 "site": "",
@@ -7228,10 +7052,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
-"E-commerce",
-"Developer tools",
-"Travel"
+"SaaS"
 ],
 "hq": "",
 "site": "",
@@ -7302,9 +7123,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Cybersecurity",
-"AI",
-"Travel"
+"Cybersecurity"
 ],
 "hq": "Chicago, USA",
 "site": "https://www.keepersecurity.com",
@@ -7371,10 +7190,8 @@
 "type_label": "Type unclear",
 "type_reason": "not enough information",
 "industry": [
-"SaaS",
-"EdTech",
-"AI",
-"Developer tools"
+"Developer tools",
+"Logistics"
 ],
 "hq": "",
 "site": "",
@@ -7448,8 +7265,7 @@
 "industry": [
 "Cybersecurity",
 "SaaS",
-"Healthcare",
-"AI"
+"Insurance"
 ],
 "hq": "Chicago, USA",
 "site": "https://www.keepersecurity.com",
@@ -7511,8 +7327,6 @@
 "type_label": "Type unclear",
 "type_reason": "not enough information",
 "industry": [
-"AI",
-"Developer tools",
 "Logistics"
 ],
 "hq": "",
@@ -7575,8 +7389,6 @@
 "type_label": "Type unclear",
 "type_reason": "not enough information",
 "industry": [
-"AI",
-"Developer tools",
 "Logistics"
 ],
 "hq": "",
@@ -7650,10 +7462,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Cybersecurity",
-"SaaS",
-"AI",
-"Travel"
+"Cybersecurity"
 ],
 "hq": "Chicago, USA",
 "site": "https://www.keepersecurity.com",
@@ -7728,9 +7537,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Identity",
-"Cybersecurity",
-"SaaS",
-"Banking"
+"Cybersecurity"
 ],
 "hq": "Denver, USA",
 "site": "https://www.pingidentity.com",
@@ -7803,9 +7610,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Incident management",
-"SaaS",
-"AI",
-"Developer tools"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.pagerduty.com",
@@ -7876,9 +7681,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Identity",
-"Cybersecurity",
-"SaaS",
-"AI"
+"Cybersecurity"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.okta.com",
@@ -7945,9 +7748,7 @@
 "type_label": "In-house (enterprise IT)",
 "type_reason": "in-house role at a non-software business",
 "industry": [
-"Fintech",
-"Cybersecurity",
-"AI"
+"Cybersecurity"
 ],
 "hq": "",
 "site": "",
@@ -8083,7 +7884,6 @@
 "type_label": "Type unclear",
 "type_reason": "not enough information",
 "industry": [
-"AI",
 "Developer tools"
 ],
 "hq": "",
@@ -8164,9 +7964,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Cloud storage",
-"SaaS",
-"AI",
-"Developer tools"
+"SaaS"
 ],
 "hq": "San Francisco, USA (remote-first)",
 "site": "https://www.dropbox.com",
@@ -8233,9 +8031,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Identity",
-"Cybersecurity",
-"Banking",
-"Healthcare"
+"Cybersecurity"
 ],
 "hq": "Denver, USA",
 "site": "https://www.pingidentity.com",
@@ -8303,9 +8099,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Identity",
-"Cybersecurity",
-"Banking",
-"Healthcare"
+"Cybersecurity"
 ],
 "hq": "Denver, USA",
 "site": "https://www.pingidentity.com",
@@ -8380,9 +8174,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"Fintech",
-"AI",
-"Logistics"
+"Fintech"
 ],
 "hq": "",
 "site": "",
@@ -8466,9 +8258,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Cloud storage",
-"SaaS",
-"AI",
-"Developer tools"
+"SaaS"
 ],
 "hq": "San Francisco, USA (remote-first)",
 "site": "https://www.dropbox.com",
@@ -8539,7 +8329,6 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"Healthcare",
 "EdTech"
 ],
 "hq": "San Jose, USA",
@@ -8622,8 +8411,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Fintech",
-"Payments",
-"SaaS"
+"Payments"
 ],
 "hq": "San Francisco, USA / Dublin, Ireland",
 "site": "https://stripe.com",
@@ -8710,8 +8498,7 @@
 "industry": [
 "Cloud storage",
 "SaaS",
-"AI",
-"Developer tools"
+"AI"
 ],
 "hq": "San Francisco, USA (remote-first)",
 "site": "https://www.dropbox.com",
@@ -8779,8 +8566,6 @@
 "type_reason": "from the company list",
 "industry": [
 "Cybersecurity",
-"SaaS",
-"AI",
 "Developer tools"
 ],
 "hq": "Chicago, USA",
@@ -8848,12 +8633,7 @@
 "type": "enterprise",
 "type_label": "In-house (enterprise IT)",
 "type_reason": "in-house role at a non-software business",
-"industry": [
-"E-commerce",
-"Healthcare",
-"Developer tools",
-"Insurance"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -8990,9 +8770,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Cybersecurity",
-"SaaS",
-"Healthcare",
-"AI"
+"Insurance"
 ],
 "hq": "Chicago, USA",
 "site": "https://www.keepersecurity.com",
@@ -9062,10 +8840,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Cybersecurity",
-"SaaS",
-"Healthcare",
-"AI"
+"Cybersecurity"
 ],
 "hq": "Chicago, USA",
 "site": "https://www.keepersecurity.com",
@@ -9142,8 +8917,8 @@
 "industry": [
 "Developer tools",
 "SaaS",
-"Cybersecurity",
-"AI"
+"AI",
+"Logistics"
 ],
 "hq": "Palo Alto, USA (remote-first)",
 "site": "https://www.docker.com",
@@ -9213,9 +8988,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Observability",
-"SaaS",
-"Cybersecurity",
-"Healthcare"
+"SaaS"
 ],
 "hq": "New York, USA",
 "site": "https://www.datadoghq.com",
@@ -9277,11 +9050,7 @@
 "type": "product",
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
-"industry": [
-"Fintech",
-"E-commerce",
-"AI"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -9350,9 +9119,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Observability",
-"SaaS",
-"Cybersecurity",
-"Healthcare"
+"SaaS"
 ],
 "hq": "New York, USA",
 "site": "https://www.datadoghq.com",
@@ -9412,9 +9179,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Cybersecurity",
-"SaaS",
-"EdTech",
-"AI"
+"HR tech"
 ],
 "hq": "Chicago, USA",
 "site": "https://www.keepersecurity.com",
@@ -9487,7 +9252,7 @@
 "SaaS",
 "Fintech",
 "Cybersecurity",
-"AI"
+"Logistics"
 ],
 "hq": "",
 "site": "",
@@ -9564,7 +9329,7 @@
 "Identity",
 "Cybersecurity",
 "SaaS",
-"Banking"
+"Developer tools"
 ],
 "hq": "Denver, USA",
 "site": "https://www.pingidentity.com",
@@ -9629,8 +9394,7 @@
 "industry": [
 "Cybersecurity",
 "SaaS",
-"Healthcare",
-"AI"
+"Insurance"
 ],
 "hq": "Chicago, USA",
 "site": "https://www.keepersecurity.com",
@@ -9691,9 +9455,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Identity",
-"Cybersecurity",
-"Banking",
-"Healthcare"
+"Cybersecurity"
 ],
 "hq": "Denver, USA",
 "site": "https://www.pingidentity.com",
@@ -9752,9 +9514,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Identity",
-"Cybersecurity",
-"Banking",
-"Healthcare"
+"Cybersecurity"
 ],
 "hq": "Denver, USA",
 "site": "https://www.pingidentity.com",
@@ -9836,9 +9596,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Observability",
-"SaaS",
-"Cybersecurity",
-"Healthcare"
+"SaaS"
 ],
 "hq": "New York, USA",
 "site": "https://www.datadoghq.com",
@@ -9906,7 +9664,6 @@
 "industry": [
 "Identity",
 "Cybersecurity",
-"SaaS",
 "Banking"
 ],
 "hq": "Denver, USA",
@@ -9976,9 +9733,7 @@
 "type_reason": "ad describes the company's own product",
 "industry": [
 "SaaS",
-"Fintech",
-"Crypto",
-"Healthcare"
+"Crypto"
 ],
 "hq": "",
 "site": "",
@@ -10045,9 +9800,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Identity",
-"Cybersecurity",
-"SaaS",
-"Banking"
+"Cybersecurity"
 ],
 "hq": "Denver, USA",
 "site": "https://www.pingidentity.com",
@@ -10118,8 +9871,6 @@
 "type_reason": "from the company list",
 "industry": [
 "Cybersecurity",
-"Healthcare",
-"AI",
 "Insurance"
 ],
 "hq": "Chicago, USA",
@@ -10193,10 +9944,7 @@
 "type_label": "In-house (enterprise IT)",
 "type_reason": "in-house role at a non-software business",
 "industry": [
-"Fintech",
-"Healthcare",
-"Developer tools",
-"Manufacturing"
+"Developer tools"
 ],
 "hq": "",
 "site": "",
@@ -10275,8 +10023,6 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
-"Healthcare",
 "AI",
 "Developer tools"
 ],
@@ -10347,7 +10093,6 @@
 "type_label": "Type unclear",
 "type_reason": "not enough information",
 "industry": [
-"Healthcare",
 "EdTech"
 ],
 "hq": "",
@@ -10415,9 +10160,7 @@
 "type_label": "Type unclear",
 "type_reason": "not enough information",
 "industry": [
-"Fintech",
-"AI",
-"Developer tools"
+"Fintech"
 ],
 "hq": "",
 "site": "",
@@ -10487,9 +10230,7 @@
 "type": "product",
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
-"industry": [
-"Healthcare"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -10559,7 +10300,6 @@
 "industry": [
 "SaaS",
 "AI",
-"Developer tools",
 "Logistics"
 ],
 "hq": "",
@@ -10648,8 +10388,7 @@
 "industry": [
 "AI talent platform",
 "SaaS",
-"Cybersecurity",
-"AI"
+"Logistics"
 ],
 "hq": "Remote",
 "site": "https://www.micro1.ai",
@@ -10723,7 +10462,6 @@
 "type_reason": "from the company list",
 "industry": [
 "AI talent platform",
-"AI",
 "Telecom"
 ],
 "hq": "Remote",
@@ -10804,7 +10542,6 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
 "Fintech",
 "AI"
 ],
@@ -10883,11 +10620,7 @@
 "type": "product",
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
-"industry": [
-"Healthcare",
-"AI",
-"Developer tools"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -10960,11 +10693,7 @@
 "type": "unknown",
 "type_label": "Type unclear",
 "type_reason": "not enough information",
-"industry": [
-"Healthcare",
-"AI",
-"Logistics"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -11109,10 +10838,7 @@
 "type": "product",
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
-"industry": [
-"SaaS",
-"AI"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -11185,12 +10911,7 @@
 "type": "enterprise",
 "type_label": "In-house (enterprise IT)",
 "type_reason": "in-house role at a non-software business",
-"industry": [
-"AI",
-"Travel",
-"Telecom",
-"Insurance"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -11341,9 +11062,7 @@
 "type": "unknown",
 "type_label": "Type unclear",
 "type_reason": "not enough information",
-"industry": [
-"Fintech"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -11414,10 +11133,7 @@
 "type": "product",
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
-"industry": [
-"SaaS",
-"AI"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -11803,8 +11519,7 @@
 "type_label": "Type unclear",
 "type_reason": "not enough information",
 "industry": [
-"Healthcare",
-"AI"
+"Healthcare"
 ],
 "hq": "",
 "site": "",
@@ -11937,10 +11652,7 @@
 "type_label": "Recruitment agency / talent platform",
 "type_reason": "recruitment agency name",
 "industry": [
-"Travel",
-"Logistics",
-"Manufacturing",
-"Microsoft partner"
+"Manufacturing"
 ],
 "hq": "",
 "site": "",
@@ -12140,8 +11852,7 @@
 "type_label": "In-house (enterprise IT)",
 "type_reason": "in-house role at a non-software business",
 "industry": [
-"Developer tools",
-"Insurance"
+"Developer tools"
 ],
 "hq": "",
 "site": "",
@@ -12279,9 +11990,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Manufacturing",
-"Engineering",
-"AI",
-"Insurance"
+"Engineering"
 ],
 "hq": "Gerlingen, Germany (Bosch Vietnam: Ho Chi Minh City)",
 "site": "https://www.bosch.com",
@@ -12343,9 +12052,7 @@
 "type": "enterprise",
 "type_label": "In-house (enterprise IT)",
 "type_reason": "in-house role at a non-software business",
-"industry": [
-"AI"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -12411,10 +12118,7 @@
 "type": "product",
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
-"industry": [
-"SaaS",
-"AI"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -12474,8 +12178,6 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
-"Fintech",
 "Crypto"
 ],
 "hq": "",
@@ -12616,9 +12318,7 @@
 "type": "unknown",
 "type_label": "Type unclear",
 "type_reason": "not enough information",
-"industry": [
-"AI"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -12683,10 +12383,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
-"Fintech",
-"E-commerce",
-"AI"
+"E-commerce"
 ],
 "hq": "",
 "site": "",
@@ -12751,11 +12448,7 @@
 "type": "product",
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
-"industry": [
-"Fintech",
-"AI",
-"Travel"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -12823,7 +12516,6 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
 "AI",
 "Insurance"
 ],
@@ -12902,9 +12594,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
-"Healthcare",
-"Insurance"
+"Healthcare"
 ],
 "hq": "",
 "site": "",
@@ -13043,10 +12733,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
-"Banking",
-"Cybersecurity",
-"AI"
+"SaaS"
 ],
 "hq": "",
 "site": "",
@@ -13124,9 +12811,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
 "Healthcare",
-"AI",
 "Travel"
 ],
 "hq": "",
@@ -13191,9 +12876,7 @@
 "type": "outsourcing",
 "type_label": "IT outsourcing / services",
 "type_reason": "ad mentions client projects / outsourcing",
-"industry": [
-"AI"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -13332,10 +13015,7 @@
 "type": "product",
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
-"industry": [
-"Healthcare",
-"Travel"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -13518,9 +13198,7 @@
 "type": "enterprise",
 "type_label": "In-house (enterprise IT)",
 "type_reason": "in-house role at a non-software business",
-"industry": [
-"EdTech"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -13600,7 +13278,7 @@
 "Retail tech",
 "SaaS",
 "E-commerce",
-"AI"
+"Manufacturing"
 ],
 "hq": "Campbell, USA",
 "site": "https://www.centricsoftware.com",
@@ -13733,10 +13411,7 @@
 "type_label": "In-house (enterprise IT)",
 "type_reason": "in-house role at a non-software business",
 "industry": [
-"Fintech",
-"E-commerce",
-"Healthcare",
-"Developer tools"
+"E-commerce"
 ],
 "hq": "",
 "site": "",
@@ -13802,9 +13477,7 @@
 "type": "enterprise",
 "type_label": "In-house (enterprise IT)",
 "type_reason": "in-house role at a non-software business",
-"industry": [
-"Manufacturing"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -13936,9 +13609,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
 "Fintech",
-"AI",
 "Developer tools"
 ],
 "hq": "",
@@ -14071,10 +13742,8 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
 "Cybersecurity",
-"EdTech",
-"AI"
+"EdTech"
 ],
 "hq": "",
 "site": "",
@@ -14150,8 +13819,6 @@
 "type_reason": "ad mentions client projects / outsourcing",
 "industry": [
 "Cybersecurity",
-"AI",
-"Travel",
 "Telecom"
 ],
 "hq": "",
@@ -14229,7 +13896,6 @@
 "type_label": "Recruitment agency / talent platform",
 "type_reason": "ad is posted for a client",
 "industry": [
-"Gaming",
 "Developer tools"
 ],
 "hq": "",
@@ -14308,7 +13974,6 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"AI",
 "Developer tools"
 ],
 "hq": "",
@@ -14382,10 +14047,7 @@
 "type": "unknown",
 "type_label": "Type unclear",
 "type_reason": "not enough information",
-"industry": [
-"EdTech",
-"AI"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -14451,7 +14113,6 @@
 "type_label": "In-house (enterprise IT)",
 "type_reason": "in-house role at a non-software business",
 "industry": [
-"EdTech",
 "AI"
 ],
 "hq": "",
@@ -14687,9 +14348,6 @@
 "type_label": "In-house (enterprise IT)",
 "type_reason": "in-house role at a non-software business",
 "industry": [
-"Cybersecurity",
-"AI",
-"Travel",
 "Insurance"
 ],
 "hq": "",
@@ -14769,10 +14427,7 @@
 "type": "enterprise",
 "type_label": "In-house (enterprise IT)",
 "type_reason": "in-house role at a non-software business",
-"industry": [
-"Healthcare",
-"Insurance"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -14847,9 +14502,8 @@
 "type_reason": "ad describes the company's own product",
 "industry": [
 "SaaS",
-"Healthcare",
-"AI",
-"Travel"
+"Telecom",
+"Manufacturing"
 ],
 "hq": "",
 "site": "",
@@ -14914,7 +14568,6 @@
 "type_label": "In-house (enterprise IT)",
 "type_reason": "in-house role at a non-software business",
 "industry": [
-"Travel",
 "Manufacturing"
 ],
 "hq": "",
@@ -15056,9 +14709,6 @@
 "type_label": "Recruitment agency / talent platform",
 "type_reason": "recruitment agency name",
 "industry": [
-"Banking",
-"Healthcare",
-"Travel",
 "Insurance"
 ],
 "hq": "",
@@ -15128,9 +14778,6 @@
 "type_label": "In-house (enterprise IT)",
 "type_reason": "in-house role at a non-software business",
 "industry": [
-"EdTech",
-"Travel",
-"Logistics",
 "Manufacturing"
 ],
 "hq": "",
@@ -15412,9 +15059,7 @@
 "type": "enterprise",
 "type_label": "In-house (enterprise IT)",
 "type_reason": "in-house role at a non-software business",
-"industry": [
-"Travel"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -15475,9 +15120,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
-"Cybersecurity",
-"Travel"
+"Cybersecurity"
 ],
 "hq": "",
 "site": "",
@@ -15540,10 +15183,8 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
 "E-commerce",
-"Cybersecurity",
-"Travel"
+"Cybersecurity"
 ],
 "hq": "",
 "site": "",
@@ -15612,9 +15253,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
-"Healthcare",
-"Insurance"
+"SaaS"
 ],
 "hq": "",
 "site": "",
@@ -15678,9 +15317,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
-"Fintech",
-"Travel"
+"Fintech"
 ],
 "hq": "",
 "site": "",
@@ -15756,8 +15393,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Cybersecurity",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "Toronto, Canada (remote-first)",
 "site": "https://1password.com",
@@ -15823,10 +15459,7 @@
 "type": "product",
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
-"industry": [
-"SaaS",
-"Logistics"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -15887,11 +15520,7 @@
 "type": "product",
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
-"industry": [
-"SaaS",
-"AI",
-"Travel"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -15961,9 +15590,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Observability",
-"SaaS",
-"Cybersecurity",
-"Healthcare"
+"SaaS"
 ],
 "hq": "New York, USA",
 "site": "https://www.datadoghq.com",
@@ -16028,12 +15655,7 @@
 "type": "product",
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
-"industry": [
-"Cybersecurity",
-"Healthcare",
-"AI",
-"Insurance"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -16104,12 +15726,7 @@
 "type": "unknown",
 "type_label": "Type unclear",
 "type_reason": "not enough information",
-"industry": [
-"E-commerce",
-"Healthcare",
-"EdTech",
-"Developer tools"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -16177,9 +15794,7 @@
 "type": "enterprise",
 "type_label": "In-house (enterprise IT)",
 "type_reason": "in-house role at a non-software business",
-"industry": [
-"Insurance"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -16238,9 +15853,7 @@
 "type": "unknown",
 "type_label": "Type unclear",
 "type_reason": "not enough information",
-"industry": [
-"Healthcare"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -16317,7 +15930,6 @@
 "industry": [
 "SaaS",
 "Cybersecurity",
-"Healthcare",
 "AI"
 ],
 "hq": "",
@@ -16394,7 +16006,6 @@
 "type_label": "IT outsourcing / services",
 "type_reason": "ad mentions client projects / outsourcing",
 "industry": [
-"SaaS",
 "Cybersecurity",
 "AI"
 ],
@@ -16462,7 +16073,6 @@
 "type_reason": "ad describes the company's own product",
 "industry": [
 "SaaS",
-"AI",
 "Manufacturing"
 ],
 "hq": "",
@@ -16528,12 +16138,7 @@
 "type": "product",
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
-"industry": [
-"SaaS",
-"E-commerce",
-"AI",
-"Developer tools"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -16607,8 +16212,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"AI",
-"SaaS"
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://openai.com",
@@ -16675,10 +16279,8 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
 "Fintech",
-"Banking",
-"Healthcare"
+"Banking"
 ],
 "hq": "",
 "site": "",
@@ -16748,10 +16350,7 @@
 "type": "product",
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
-"industry": [
-"SaaS",
-"Logistics"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -16809,9 +16408,7 @@
 "type": "agency",
 "type_label": "Recruitment agency / talent platform",
 "type_reason": "ad is posted for a client",
-"industry": [
-"AI"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -16877,8 +16474,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "",
 "site": "",
@@ -16947,8 +16543,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "",
 "site": "",
@@ -17011,12 +16606,7 @@
 "type": "product",
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
-"industry": [
-"SaaS",
-"Healthcare",
-"AI",
-"Travel"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -17075,10 +16665,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
-"Healthcare",
-"AI",
-"Travel"
+"Consulting"
 ],
 "hq": "",
 "site": "",
@@ -17145,9 +16732,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Identity",
-"Cybersecurity",
-"Banking",
-"Healthcare"
+"Cybersecurity"
 ],
 "hq": "Denver, USA",
 "site": "https://www.pingidentity.com",
@@ -17207,11 +16792,7 @@
 "type": "enterprise",
 "type_label": "In-house (enterprise IT)",
 "type_reason": "in-house role at a non-software business",
-"industry": [
-"AI",
-"Logistics",
-"Manufacturing"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -17278,9 +16859,7 @@
 "type_reason": "ad describes the company's own product",
 "industry": [
 "SaaS",
-"Cybersecurity",
-"AI",
-"Logistics"
+"AI"
 ],
 "hq": "",
 "site": "",
@@ -17345,10 +16924,7 @@
 "type": "product",
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
-"industry": [
-"SaaS",
-"Travel"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -17412,10 +16988,7 @@
 "type": "product",
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
-"industry": [
-"SaaS",
-"Travel"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -17474,7 +17047,6 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"EdTech",
 "Non-profit"
 ],
 "hq": "",
@@ -17539,10 +17111,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
-"Healthcare",
-"EdTech",
-"AI"
+"EdTech"
 ],
 "hq": "",
 "site": "",
@@ -17606,10 +17175,8 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
 "Fintech",
-"Healthcare",
-"EdTech"
+"Healthcare"
 ],
 "hq": "",
 "site": "",
@@ -17671,10 +17238,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
-"E-commerce",
-"AI",
-"Travel"
+"SaaS"
 ],
 "hq": "",
 "site": "",
@@ -17746,9 +17310,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Observability",
-"AI",
-"Travel"
+"Observability"
 ],
 "hq": "New York, USA (remote-first)",
 "site": "https://grafana.com",
@@ -17804,7 +17366,6 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
 "Fintech",
 "Banking"
 ],
@@ -17868,7 +17429,6 @@
 "industry": [
 "Healthcare",
 "AI",
-"Logistics",
 "Manufacturing"
 ],
 "hq": "",
@@ -17931,9 +17491,7 @@
 "type": "unknown",
 "type_label": "Type unclear",
 "type_reason": "not enough information",
-"industry": [
-"Healthcare"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -18068,12 +17626,7 @@
 "type": "product",
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
-"industry": [
-"SaaS",
-"E-commerce",
-"Healthcare",
-"Gaming"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -18136,12 +17689,7 @@
 "type": "product",
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
-"industry": [
-"SaaS",
-"Fintech",
-"Healthcare",
-"Insurance"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -18201,10 +17749,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"Fintech",
-"Cybersecurity",
-"Healthcare",
-"AI"
+"Cybersecurity"
 ],
 "hq": "",
 "site": "",
@@ -18278,8 +17823,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"Cybersecurity",
-"AI"
+"Cybersecurity"
 ],
 "hq": "",
 "site": "",
@@ -18340,9 +17884,6 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
-"Fintech",
-"Banking",
 "AI"
 ],
 "hq": "",
@@ -18476,10 +18017,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"Healthcare",
-"EdTech",
-"AI",
-"Developer tools"
+"AI"
 ],
 "hq": "",
 "site": "",
@@ -18548,9 +18086,7 @@
 "type_reason": "from the company list",
 "industry": [
 "DevOps",
-"SaaS",
-"AI",
-"Travel"
+"SaaS"
 ],
 "hq": "San Francisco, USA (all-remote)",
 "site": "https://about.gitlab.com",
@@ -18619,10 +18155,7 @@
 "type": "product",
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
-"industry": [
-"SaaS",
-"Travel"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -18681,10 +18214,8 @@
 "type_label": "BPO / support outsourcing",
 "type_reason": "ad mentions BPO / contact centre work",
 "industry": [
-"SaaS",
 "Fintech",
-"Banking",
-"AI"
+"Banking"
 ],
 "hq": "",
 "site": "",
@@ -18745,10 +18276,7 @@
 "type_label": "IT outsourcing / services",
 "type_reason": "ad mentions client projects / outsourcing",
 "industry": [
-"SaaS",
-"Healthcare",
-"AI",
-"Insurance"
+"Healthcare"
 ],
 "hq": "",
 "site": "",
@@ -18876,9 +18404,8 @@
 "type_reason": "ad describes the company's own product",
 "industry": [
 "Fintech",
-"Healthcare",
-"EdTech",
-"AI"
+"Developer tools",
+"Insurance"
 ],
 "hq": "",
 "site": "",
@@ -18948,10 +18475,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
-"Fintech",
-"E-commerce",
-"AI"
+"Logistics"
 ],
 "hq": "",
 "site": "",
@@ -19025,9 +18549,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Crypto",
-"Fintech",
-"EdTech",
-"AI"
+"Fintech"
 ],
 "hq": "Global (no single HQ)",
 "site": "https://www.binance.com",
@@ -19089,10 +18611,7 @@
 "type": "product",
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
-"industry": [
-"Healthcare",
-"Insurance"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -19158,9 +18677,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Marketing tech",
-"SaaS",
-"Healthcare",
-"AI"
+"SaaS"
 ],
 "hq": "Portland, USA (remote-first)",
 "site": "https://customer.io",
@@ -19222,8 +18739,6 @@
 "type_reason": "ad describes the company's own product",
 "industry": [
 "SaaS",
-"EdTech",
-"HR tech",
 "Consulting"
 ],
 "hq": "",
@@ -19283,11 +18798,7 @@
 "type": "enterprise",
 "type_label": "In-house (enterprise IT)",
 "type_reason": "in-house role at a non-software business",
-"industry": [
-"EdTech",
-"AI",
-"Insurance"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -19356,9 +18867,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Database",
-"Developer tools",
-"EdTech",
-"Insurance"
+"Developer tools"
 ],
 "hq": "Remote-first",
 "site": "https://supabase.com",
@@ -19432,9 +18941,7 @@
 "type": "unknown",
 "type_label": "Type unclear",
 "type_reason": "not enough information",
-"industry": [
-"AI"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -19506,8 +19013,6 @@
 "type_label": "Type unclear",
 "type_reason": "not enough information",
 "industry": [
-"SaaS",
-"Cybersecurity",
 "AI"
 ],
 "hq": "",
@@ -19574,10 +19079,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
-"Healthcare",
-"AI",
-"Travel"
+"SaaS"
 ],
 "hq": "",
 "site": "",
@@ -19649,9 +19151,7 @@
 "type_reason": "ad describes the company's own product",
 "industry": [
 "SaaS",
-"Fintech",
-"Banking",
-"AI"
+"Banking"
 ],
 "hq": "",
 "site": "",
@@ -19719,9 +19219,7 @@
 "type_reason": "ad describes the company's own product",
 "industry": [
 "Cybersecurity",
-"AI",
-"Logistics",
-"Manufacturing"
+"AI"
 ],
 "hq": "",
 "site": "",
@@ -19786,9 +19284,7 @@
 "type": "outsourcing",
 "type_label": "IT outsourcing / services",
 "type_reason": "ad mentions client projects / outsourcing",
-"industry": [
-"SaaS"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -19919,8 +19415,7 @@
 "type_reason": "in-house role at a non-software business",
 "industry": [
 "Healthcare",
-"AI",
-"Insurance"
+"AI"
 ],
 "hq": "",
 "site": "",
@@ -19979,12 +19474,7 @@
 "type": "product",
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
-"industry": [
-"SaaS",
-"AI",
-"HR tech",
-"Insurance"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -20049,10 +19539,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
-"Cybersecurity",
-"AI",
-"Insurance"
+"Cybersecurity"
 ],
 "hq": "",
 "site": "",
@@ -20184,7 +19671,6 @@
 "type_reason": "ad describes the company's own product",
 "industry": [
 "SaaS",
-"E-commerce",
 "Healthcare",
 "AI"
 ],
@@ -20249,10 +19735,9 @@
 "type_label": "IT outsourcing / services",
 "type_reason": "ad mentions client projects / outsourcing",
 "industry": [
-"Cybersecurity",
 "Healthcare",
-"AI",
-"Telecom"
+"Telecom",
+"Consulting"
 ],
 "hq": "",
 "site": "",
@@ -20380,8 +19865,6 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"AI",
-"Developer tools",
 "Consulting"
 ],
 "hq": "",
@@ -20451,8 +19934,7 @@
 "industry": [
 "Automation",
 "SaaS",
-"EdTech",
-"AI"
+"EdTech"
 ],
 "hq": "Berlin, Germany",
 "site": "https://n8n.io",
@@ -20584,9 +20066,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
-"Fintech",
-"AI"
+"Fintech"
 ],
 "hq": "",
 "site": "",
@@ -20658,8 +20138,7 @@
 "type_label": "In-house (enterprise IT)",
 "type_reason": "in-house role at a non-software business",
 "industry": [
-"Cybersecurity",
-"Insurance"
+"Cybersecurity"
 ],
 "hq": "",
 "site": "",
@@ -20784,10 +20263,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"Cybersecurity",
-"Healthcare",
-"Developer tools",
-"Travel"
+"Healthcare"
 ],
 "hq": "",
 "site": "",
@@ -20916,9 +20392,7 @@
 "type": "unknown",
 "type_label": "Type unclear",
 "type_reason": "not enough information",
-"industry": [
-"AI"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": ""
@@ -20986,10 +20460,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"E-commerce",
-"Cybersecurity",
-"AI",
-"Developer tools"
+"E-commerce"
 ],
 "hq": "",
 "site": "",
@@ -21056,9 +20527,7 @@
 "type_reason": "in-house role at a non-software business",
 "industry": [
 "Crypto",
-"Cybersecurity",
-"AI",
-"Manufacturing"
+"Cybersecurity"
 ],
 "hq": "",
 "site": "",
@@ -21190,7 +20659,6 @@
 "type_label": "In-house (enterprise IT)",
 "type_reason": "in-house role at a non-software business",
 "industry": [
-"Cybersecurity",
 "Insurance"
 ],
 "hq": "",
@@ -21440,9 +20908,7 @@
 "type": "enterprise",
 "type_label": "In-house (enterprise IT)",
 "type_reason": "in-house role at a non-software business",
-"industry": [
-"Manufacturing"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": "KCN Lộc Sơn, P. B'Lao, TP Bảo Lộc, Lâm Đồng; Ho Chi Minh, Vietnam"
@@ -21628,9 +21094,7 @@
 "type": "unknown",
 "type_label": "Type unclear",
 "type_reason": "not enough information",
-"industry": [
-"EdTech"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": "Biệt thự A15, khu Biệt thự APSC, số 36 đường Thảo Điền, Phường An Khánh, TP Hồ Chí Minh"
@@ -21820,9 +21284,7 @@
 "type_label": "In-house (enterprise IT)",
 "type_reason": "in-house role at a non-software business",
 "industry": [
-"Fintech",
-"Banking",
-"Insurance"
+"Banking"
 ],
 "hq": "",
 "site": "",
@@ -21941,8 +21403,7 @@
 "type_label": "Type unclear",
 "type_reason": "not enough information",
 "industry": [
-"E-commerce",
-"AI"
+"E-commerce"
 ],
 "hq": "",
 "site": "",
@@ -22008,9 +21469,7 @@
 "type": "enterprise",
 "type_label": "In-house (enterprise IT)",
 "type_reason": "in-house role at a non-software business",
-"industry": [
-"Telecom"
-],
+"industry": [],
 "hq": "",
 "site": "",
 "address": "Lầu 4 Tòa nhà Sailing Tower - Số 111A Pasteur"
@@ -22077,7 +21536,6 @@
 "industry": [
 "DevOps",
 "SaaS",
-"Fintech",
 "E-commerce"
 ],
 "hq": "San Francisco, USA (all-remote)",
@@ -22143,9 +21601,7 @@
 "type_reason": "from the company list",
 "industry": [
 "DevOps",
-"SaaS",
-"EdTech",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA (all-remote)",
 "site": "https://about.gitlab.com",
@@ -22204,8 +21660,7 @@
 "type_reason": "from the company list",
 "industry": [
 "DevOps",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA (all-remote)",
 "site": "https://about.gitlab.com",
@@ -22270,8 +21725,7 @@
 "type_reason": "from the company list",
 "industry": [
 "DevOps",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA (all-remote)",
 "site": "https://about.gitlab.com",
@@ -22335,9 +21789,7 @@
 "type_reason": "from the company list",
 "industry": [
 "DevOps",
-"SaaS",
-"Cybersecurity",
-"EdTech"
+"SaaS"
 ],
 "hq": "San Francisco, USA (all-remote)",
 "site": "https://about.gitlab.com",
@@ -22408,9 +21860,7 @@
 "type_reason": "from the company list",
 "industry": [
 "DevOps",
-"SaaS",
-"EdTech",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA (all-remote)",
 "site": "https://about.gitlab.com",
@@ -22471,9 +21921,7 @@
 "type_reason": "from the company list",
 "industry": [
 "DevOps",
-"SaaS",
-"Healthcare",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA (all-remote)",
 "site": "https://about.gitlab.com",
@@ -22531,9 +21979,7 @@
 "type_reason": "from the company list",
 "industry": [
 "DevOps",
-"SaaS",
-"Healthcare",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA (all-remote)",
 "site": "https://about.gitlab.com",
@@ -22595,8 +22041,7 @@
 "industry": [
 "DevOps",
 "SaaS",
-"EdTech",
-"AI"
+"EdTech"
 ],
 "hq": "San Francisco, USA (all-remote)",
 "site": "https://about.gitlab.com",
@@ -22664,8 +22109,7 @@
 "industry": [
 "DevOps",
 "SaaS",
-"AI",
-"Logistics"
+"AI"
 ],
 "hq": "San Francisco, USA (all-remote)",
 "site": "https://about.gitlab.com",
@@ -22732,9 +22176,7 @@
 "type_reason": "from the company list",
 "industry": [
 "DevOps",
-"SaaS",
-"AI",
-"Developer tools"
+"SaaS"
 ],
 "hq": "San Francisco, USA (all-remote)",
 "site": "https://about.gitlab.com",
@@ -22801,9 +22243,7 @@
 "type_reason": "from the company list",
 "industry": [
 "DevOps",
-"SaaS",
-"AI",
-"Developer tools"
+"SaaS"
 ],
 "hq": "San Francisco, USA (all-remote)",
 "site": "https://about.gitlab.com",
@@ -22862,9 +22302,7 @@
 "type_reason": "from the company list",
 "industry": [
 "DevOps",
-"SaaS",
-"AI",
-"Developer tools"
+"SaaS"
 ],
 "hq": "San Francisco, USA (all-remote)",
 "site": "https://about.gitlab.com",
@@ -22927,8 +22365,7 @@
 "type_reason": "from the company list",
 "industry": [
 "DevOps",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA (all-remote)",
 "site": "https://about.gitlab.com",
@@ -22990,7 +22427,6 @@
 "industry": [
 "DevOps",
 "SaaS",
-"EdTech",
 "AI"
 ],
 "hq": "San Francisco, USA (all-remote)",
@@ -23050,9 +22486,7 @@
 "type_reason": "from the company list",
 "industry": [
 "DevOps",
-"SaaS",
-"EdTech",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA (all-remote)",
 "site": "https://about.gitlab.com",
@@ -23185,7 +22619,6 @@
 "industry": [
 "DevOps",
 "SaaS",
-"AI",
 "Consulting"
 ],
 "hq": "San Francisco, USA (all-remote)",
@@ -23254,7 +22687,6 @@
 "industry": [
 "DevOps",
 "SaaS",
-"AI",
 "Consulting"
 ],
 "hq": "San Francisco, USA (all-remote)",
@@ -23317,7 +22749,6 @@
 "industry": [
 "DevOps",
 "SaaS",
-"AI",
 "Consulting"
 ],
 "hq": "San Francisco, USA (all-remote)",
@@ -23380,7 +22811,6 @@
 "industry": [
 "DevOps",
 "SaaS",
-"AI",
 "Consulting"
 ],
 "hq": "San Francisco, USA (all-remote)",
@@ -23439,9 +22869,7 @@
 "type_reason": "from the company list",
 "industry": [
 "DevOps",
-"SaaS",
-"Healthcare",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA (all-remote)",
 "site": "https://about.gitlab.com",
@@ -23499,9 +22927,7 @@
 "type_reason": "from the company list",
 "industry": [
 "DevOps",
-"SaaS",
-"Healthcare",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA (all-remote)",
 "site": "https://about.gitlab.com",
@@ -23565,9 +22991,7 @@
 "type_reason": "from the company list",
 "industry": [
 "DevOps",
-"SaaS",
-"AI",
-"Developer tools"
+"SaaS"
 ],
 "hq": "San Francisco, USA (all-remote)",
 "site": "https://about.gitlab.com",
@@ -23631,8 +23055,7 @@
 "type_reason": "from the company list",
 "industry": [
 "DevOps",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA (all-remote)",
 "site": "https://about.gitlab.com",
@@ -23701,9 +23124,7 @@
 "type_reason": "from the company list",
 "industry": [
 "DevOps",
-"SaaS",
-"AI",
-"Developer tools"
+"SaaS"
 ],
 "hq": "San Francisco, USA (all-remote)",
 "site": "https://about.gitlab.com",
@@ -23770,8 +23191,7 @@
 "industry": [
 "DevOps",
 "SaaS",
-"AI",
-"Logistics"
+"AI"
 ],
 "hq": "San Francisco, USA (all-remote)",
 "site": "https://about.gitlab.com",
@@ -23896,8 +23316,7 @@
 "type_reason": "from the company list",
 "industry": [
 "DevOps",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA (all-remote)",
 "site": "https://about.gitlab.com",
@@ -23966,8 +23385,8 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"EdTech",
-"AI"
+"AI",
+"Consulting"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.cloudflare.com",
@@ -24114,9 +23533,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Cybersecurity",
-"Cloud",
-"AI",
-"Travel"
+"Cloud"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.cloudflare.com",
@@ -24184,8 +23601,8 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"EdTech",
-"AI"
+"AI",
+"Consulting"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.cloudflare.com",
@@ -24253,8 +23670,8 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"EdTech",
-"AI"
+"AI",
+"Consulting"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.cloudflare.com",
@@ -24323,8 +23740,8 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"EdTech",
-"AI"
+"AI",
+"Consulting"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.cloudflare.com",
@@ -24476,8 +23893,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Cybersecurity",
-"Cloud",
-"AI"
+"Cloud"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.cloudflare.com",
@@ -24545,8 +23961,8 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"EdTech",
-"AI"
+"AI",
+"Consulting"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.cloudflare.com",
@@ -24614,8 +24030,8 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"EdTech",
-"AI"
+"AI",
+"Consulting"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.cloudflare.com",
@@ -24683,8 +24099,8 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"EdTech",
-"AI"
+"AI",
+"Consulting"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.cloudflare.com",
@@ -24752,8 +24168,8 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"EdTech",
-"AI"
+"AI",
+"Consulting"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.cloudflare.com",
@@ -24829,8 +24245,8 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"EdTech",
-"AI"
+"AI",
+"Consulting"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.cloudflare.com",
@@ -24894,8 +24310,8 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"SaaS",
-"AI"
+"AI",
+"Developer tools"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.cloudflare.com",
@@ -24959,8 +24375,8 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"SaaS",
-"AI"
+"AI",
+"Developer tools"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.cloudflare.com",
@@ -25028,8 +24444,8 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"EdTech",
-"AI"
+"AI",
+"Consulting"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.cloudflare.com",
@@ -25105,8 +24521,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Cybersecurity",
-"Cloud",
-"AI"
+"Cloud"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.cloudflare.com",
@@ -25174,8 +24589,8 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"EdTech",
-"AI"
+"AI",
+"Consulting"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.cloudflare.com",
@@ -25243,8 +24658,8 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"EdTech",
-"AI"
+"AI",
+"Consulting"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.cloudflare.com",
@@ -25446,9 +24861,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Observability",
-"SaaS",
-"Cybersecurity",
-"Healthcare"
+"SaaS"
 ],
 "hq": "New York, USA",
 "site": "https://www.datadoghq.com",
@@ -25511,9 +24924,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Observability",
-"SaaS",
-"Cybersecurity",
-"AI"
+"SaaS"
 ],
 "hq": "New York, USA",
 "site": "https://www.datadoghq.com",
@@ -25576,9 +24987,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Observability",
-"SaaS",
-"Cybersecurity",
-"Healthcare"
+"SaaS"
 ],
 "hq": "New York, USA",
 "site": "https://www.datadoghq.com",
@@ -25642,9 +25051,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Observability",
-"SaaS",
-"Cybersecurity",
-"Healthcare"
+"SaaS"
 ],
 "hq": "New York, USA",
 "site": "https://www.datadoghq.com",
@@ -25707,9 +25114,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Observability",
-"SaaS",
-"Cybersecurity",
-"Healthcare"
+"SaaS"
 ],
 "hq": "New York, USA",
 "site": "https://www.datadoghq.com",
@@ -25776,9 +25181,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Observability",
-"SaaS",
-"Cybersecurity",
-"Healthcare"
+"SaaS"
 ],
 "hq": "New York, USA",
 "site": "https://www.datadoghq.com",
@@ -25841,9 +25244,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Observability",
-"SaaS",
-"Cybersecurity",
-"AI"
+"SaaS"
 ],
 "hq": "New York, USA",
 "site": "https://www.datadoghq.com",
@@ -25906,9 +25307,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Observability",
-"SaaS",
-"Cybersecurity",
-"AI"
+"SaaS"
 ],
 "hq": "New York, USA",
 "site": "https://www.datadoghq.com",
@@ -25971,9 +25370,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Observability",
-"SaaS",
-"Cybersecurity",
-"Healthcare"
+"SaaS"
 ],
 "hq": "New York, USA",
 "site": "https://www.datadoghq.com",
@@ -26036,9 +25433,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Observability",
-"SaaS",
-"Cybersecurity",
-"Healthcare"
+"SaaS"
 ],
 "hq": "New York, USA",
 "site": "https://www.datadoghq.com",
@@ -26101,9 +25496,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Observability",
-"SaaS",
-"Cybersecurity",
-"AI"
+"SaaS"
 ],
 "hq": "New York, USA",
 "site": "https://www.datadoghq.com",
@@ -26166,9 +25559,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Communications API",
-"SaaS",
-"Healthcare",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.twilio.com",
@@ -26233,8 +25624,7 @@
 "industry": [
 "Communications API",
 "SaaS",
-"Fintech",
-"Banking"
+"Healthcare"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.twilio.com",
@@ -26306,9 +25696,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Communications API",
-"SaaS",
-"AI",
-"Telecom"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.twilio.com",
@@ -26375,8 +25763,7 @@
 "industry": [
 "Communications API",
 "SaaS",
-"Healthcare",
-"AI"
+"Telecom"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.twilio.com",
@@ -26438,8 +25825,8 @@
 "industry": [
 "Communications API",
 "SaaS",
-"Fintech",
-"Banking"
+"Healthcare",
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.twilio.com",
@@ -26508,8 +25895,7 @@
 "industry": [
 "Communications API",
 "SaaS",
-"Cybersecurity",
-"Healthcare"
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.twilio.com",
@@ -26572,9 +25958,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Communications API",
-"SaaS",
-"Healthcare",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.twilio.com",
@@ -26651,8 +26035,7 @@
 "industry": [
 "Communications API",
 "SaaS",
-"AI",
-"Travel"
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.twilio.com",
@@ -26708,8 +26091,7 @@
 "industry": [
 "Communications API",
 "SaaS",
-"Fintech",
-"Banking"
+"Healthcare"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.twilio.com",
@@ -26777,9 +26159,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Communications API",
-"SaaS",
-"Healthcare",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.twilio.com",
@@ -26839,9 +26219,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Communications API",
-"SaaS",
-"Fintech",
-"Banking"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.twilio.com",
@@ -26903,8 +26281,7 @@
 "industry": [
 "Communications API",
 "SaaS",
-"Fintech",
-"Banking"
+"Healthcare"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.twilio.com",
@@ -26990,8 +26367,7 @@
 "industry": [
 "Communications API",
 "SaaS",
-"Fintech",
-"Banking"
+"Healthcare"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.twilio.com",
@@ -27053,9 +26429,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Communications API",
-"SaaS",
-"Healthcare",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.twilio.com",
@@ -27123,8 +26497,7 @@
 "industry": [
 "Communications API",
 "SaaS",
-"Fintech",
-"Banking"
+"Healthcare"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.twilio.com",
@@ -27192,7 +26565,7 @@
 "Identity",
 "Cybersecurity",
 "SaaS",
-"Crypto"
+"Developer tools"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.okta.com",
@@ -27259,9 +26632,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Identity",
-"Cybersecurity",
-"SaaS",
-"Crypto"
+"Cybersecurity"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.okta.com",
@@ -27319,7 +26690,6 @@
 "industry": [
 "Productivity",
 "SaaS",
-"Healthcare",
 "AI"
 ],
 "hq": "San Francisco, USA",
@@ -27454,8 +26824,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Cloud storage",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA (remote-first)",
 "site": "https://www.dropbox.com",
@@ -27526,9 +26895,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Cloud storage",
-"SaaS",
-"AI",
-"Developer tools"
+"SaaS"
 ],
 "hq": "San Francisco, USA (remote-first)",
 "site": "https://www.dropbox.com",
@@ -27598,7 +26965,6 @@
 "industry": [
 "Cloud storage",
 "SaaS",
-"AI",
 "Developer tools"
 ],
 "hq": "San Francisco, USA (remote-first)",
@@ -27665,9 +27031,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Customer service",
-"AI",
-"E-commerce",
-"EdTech"
+"AI"
 ],
 "hq": "Dublin, Ireland / San Francisco, USA",
 "site": "https://fin.ai",
@@ -27737,9 +27101,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Customer service",
-"AI",
-"E-commerce",
-"EdTech"
+"AI"
 ],
 "hq": "Dublin, Ireland / San Francisco, USA",
 "site": "https://fin.ai",
@@ -27805,9 +27167,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Customer service",
-"AI",
-"E-commerce",
-"EdTech"
+"AI"
 ],
 "hq": "Dublin, Ireland / San Francisco, USA",
 "site": "https://fin.ai",
@@ -27873,9 +27233,9 @@
 "type_reason": "from the company list",
 "industry": [
 "Consumer app",
-"SaaS",
-"Healthcare",
-"EdTech"
+"Gaming",
+"Developer tools",
+"Insurance"
 ],
 "hq": "San Francisco, USA",
 "site": "https://discord.com",
@@ -28109,8 +27469,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Fintech",
-"Payments",
-"AI"
+"Payments"
 ],
 "hq": "San Francisco, USA / Dublin, Ireland",
 "site": "https://stripe.com",
@@ -28236,9 +27595,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Fintech",
-"Payments",
-"AI",
-"Logistics"
+"Payments"
 ],
 "hq": "San Francisco, USA / Dublin, Ireland",
 "site": "https://stripe.com",
@@ -28304,9 +27661,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Fintech",
-"Payments",
-"EdTech",
-"AI"
+"Payments"
 ],
 "hq": "San Francisco, USA / Dublin, Ireland",
 "site": "https://stripe.com",
@@ -28370,7 +27725,6 @@
 "industry": [
 "Data & AI",
 "Cloud",
-"SaaS",
 "AI"
 ],
 "hq": "San Francisco, USA",
@@ -28499,8 +27853,7 @@
 "industry": [
 "Data & AI",
 "Cloud",
-"AI",
-"Travel"
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.databricks.com",
@@ -28690,7 +28043,6 @@
 "industry": [
 "Data & AI",
 "Cloud",
-"SaaS",
 "AI"
 ],
 "hq": "San Francisco, USA",
@@ -28823,8 +28175,7 @@
 "industry": [
 "Data & AI",
 "Cloud",
-"SaaS",
-"Cybersecurity"
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.databricks.com",
@@ -28886,8 +28237,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Observability",
-"AI"
+"Observability"
 ],
 "hq": "New York, USA (remote-first)",
 "site": "https://grafana.com",
@@ -28952,9 +28302,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Observability",
-"AI",
-"Developer tools"
+"Observability"
 ],
 "hq": "New York, USA (remote-first)",
 "site": "https://grafana.com",
@@ -29017,9 +28365,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Observability",
-"AI",
-"Travel"
+"Observability"
 ],
 "hq": "New York, USA (remote-first)",
 "site": "https://grafana.com",
@@ -29090,9 +28436,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Observability",
-"AI",
-"Travel"
+"Observability"
 ],
 "hq": "New York, USA (remote-first)",
 "site": "https://grafana.com",
@@ -29155,10 +28499,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Observability",
-"SaaS",
-"AI",
-"Developer tools"
+"Observability"
 ],
 "hq": "New York, USA (remote-first)",
 "site": "https://grafana.com",
@@ -29221,10 +28562,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Observability",
-"SaaS",
-"AI",
-"Developer tools"
+"Observability"
 ],
 "hq": "New York, USA (remote-first)",
 "site": "https://grafana.com",
@@ -29287,10 +28625,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Observability",
-"SaaS",
-"AI",
-"Developer tools"
+"Observability"
 ],
 "hq": "New York, USA (remote-first)",
 "site": "https://grafana.com",
@@ -29353,10 +28688,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Observability",
-"SaaS",
-"AI",
-"Developer tools"
+"Observability"
 ],
 "hq": "New York, USA (remote-first)",
 "site": "https://grafana.com",
@@ -29419,10 +28751,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Observability",
-"SaaS",
-"AI",
-"Developer tools"
+"Observability"
 ],
 "hq": "New York, USA (remote-first)",
 "site": "https://grafana.com",
@@ -29485,10 +28814,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Observability",
-"SaaS",
-"AI",
-"Developer tools"
+"Observability"
 ],
 "hq": "New York, USA (remote-first)",
 "site": "https://grafana.com",
@@ -29554,8 +28880,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Observability",
-"AI"
+"Observability"
 ],
 "hq": "New York, USA (remote-first)",
 "site": "https://grafana.com",
@@ -29621,8 +28946,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Observability",
-"AI"
+"Observability"
 ],
 "hq": "New York, USA (remote-first)",
 "site": "https://grafana.com",
@@ -29688,8 +29012,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Observability",
-"AI"
+"Observability"
 ],
 "hq": "New York, USA (remote-first)",
 "site": "https://grafana.com",
@@ -29755,8 +29078,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Observability",
-"AI"
+"Observability"
 ],
 "hq": "New York, USA (remote-first)",
 "site": "https://grafana.com",
@@ -29814,8 +29136,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Observability",
-"AI"
+"Observability"
 ],
 "hq": "New York, USA (remote-first)",
 "site": "https://grafana.com",
@@ -29881,8 +29202,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Observability",
-"AI"
+"Observability"
 ],
 "hq": "New York, USA (remote-first)",
 "site": "https://grafana.com",
@@ -29947,8 +29267,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Observability",
-"AI"
+"Observability"
 ],
 "hq": "New York, USA (remote-first)",
 "site": "https://grafana.com",
@@ -30018,9 +29337,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Observability",
-"SaaS",
-"AI"
+"Observability"
 ],
 "hq": "New York, USA (remote-first)",
 "site": "https://grafana.com",
@@ -30090,9 +29407,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Observability",
-"SaaS",
-"AI"
+"Observability"
 ],
 "hq": "New York, USA (remote-first)",
 "site": "https://grafana.com",
@@ -30162,9 +29477,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Observability",
-"SaaS",
-"AI"
+"Observability"
 ],
 "hq": "New York, USA (remote-first)",
 "site": "https://grafana.com",
@@ -30234,9 +29547,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Observability",
-"SaaS",
-"AI"
+"Observability"
 ],
 "hq": "New York, USA (remote-first)",
 "site": "https://grafana.com",
@@ -30295,9 +29606,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Incident management",
-"SaaS",
-"AI",
-"Developer tools"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.pagerduty.com",
@@ -30358,8 +29667,7 @@
 "industry": [
 "Incident management",
 "SaaS",
-"E-commerce",
-"AI"
+"E-commerce"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.pagerduty.com",
@@ -30420,8 +29728,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Incident management",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.pagerduty.com",
@@ -30485,9 +29792,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Incident management",
-"SaaS",
-"AI",
-"Developer tools"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.pagerduty.com",
@@ -30552,7 +29857,6 @@
 "industry": [
 "Restaurant tech",
 "Fintech",
-"SaaS",
 "AI"
 ],
 "hq": "Boston, USA",
@@ -30620,9 +29924,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Restaurant tech",
-"Fintech",
-"SaaS",
-"Banking"
+"Fintech"
 ],
 "hq": "Boston, USA",
 "site": "https://pos.toasttab.com",
@@ -30683,9 +29985,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Restaurant tech",
-"Fintech",
-"SaaS",
-"Healthcare"
+"Fintech"
 ],
 "hq": "Boston, USA",
 "site": "https://pos.toasttab.com",
@@ -30748,9 +30048,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Restaurant tech",
-"Fintech",
-"Healthcare",
-"AI"
+"Fintech"
 ],
 "hq": "Boston, USA",
 "site": "https://pos.toasttab.com",
@@ -30812,8 +30110,8 @@
 "industry": [
 "IoT",
 "SaaS",
-"Travel",
-"Logistics"
+"Logistics",
+"Manufacturing"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -30875,8 +30173,8 @@
 "industry": [
 "IoT",
 "SaaS",
-"Travel",
-"Logistics"
+"Logistics",
+"Manufacturing"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -30938,9 +30236,7 @@
 "type_reason": "from the company list",
 "industry": [
 "IoT",
-"SaaS",
-"Travel",
-"Manufacturing"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -31002,9 +30298,7 @@
 "type_reason": "from the company list",
 "industry": [
 "IoT",
-"SaaS",
-"Travel",
-"Manufacturing"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -31066,9 +30360,7 @@
 "type_reason": "from the company list",
 "industry": [
 "IoT",
-"SaaS",
-"Travel",
-"Manufacturing"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -31130,9 +30422,7 @@
 "type_reason": "from the company list",
 "industry": [
 "IoT",
-"SaaS",
-"Travel",
-"Manufacturing"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -31194,9 +30484,7 @@
 "type_reason": "from the company list",
 "industry": [
 "IoT",
-"SaaS",
-"Travel",
-"Manufacturing"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -31254,8 +30542,7 @@
 "type_reason": "from the company list",
 "industry": [
 "IoT",
-"SaaS",
-"Manufacturing"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -31315,7 +30602,6 @@
 "industry": [
 "IoT",
 "SaaS",
-"EdTech",
 "Manufacturing"
 ],
 "hq": "San Francisco, USA",
@@ -31379,9 +30665,7 @@
 "type_reason": "from the company list",
 "industry": [
 "IoT",
-"SaaS",
-"Travel",
-"Manufacturing"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -31443,9 +30727,7 @@
 "type_reason": "from the company list",
 "industry": [
 "IoT",
-"SaaS",
-"Travel",
-"Manufacturing"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -31508,8 +30790,7 @@
 "industry": [
 "IoT",
 "SaaS",
-"AI",
-"Travel"
+"Logistics"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -31572,8 +30853,7 @@
 "industry": [
 "IoT",
 "SaaS",
-"AI",
-"Travel"
+"Logistics"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -31638,8 +30918,7 @@
 "industry": [
 "IoT",
 "SaaS",
-"EdTech",
-"AI"
+"Manufacturing"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -31709,8 +30988,8 @@
 "industry": [
 "IoT",
 "SaaS",
-"EdTech",
-"AI"
+"AI",
+"Manufacturing"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -31774,9 +31053,7 @@
 "type_reason": "from the company list",
 "industry": [
 "IoT",
-"SaaS",
-"Travel",
-"Manufacturing"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -31835,9 +31112,7 @@
 "type_reason": "from the company list",
 "industry": [
 "IoT",
-"SaaS",
-"AI",
-"Travel"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -31966,7 +31241,6 @@
 "industry": [
 "IoT",
 "SaaS",
-"Logistics",
 "Manufacturing"
 ],
 "hq": "San Francisco, USA",
@@ -32026,9 +31300,7 @@
 "type_reason": "from the company list",
 "industry": [
 "IoT",
-"SaaS",
-"Logistics",
-"Manufacturing"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -32088,7 +31360,6 @@
 "industry": [
 "IoT",
 "SaaS",
-"EdTech",
 "Manufacturing"
 ],
 "hq": "San Francisco, USA",
@@ -32157,9 +31428,7 @@
 "type_reason": "from the company list",
 "industry": [
 "IoT",
-"SaaS",
-"AI",
-"Manufacturing"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -32228,8 +31497,7 @@
 "industry": [
 "IoT",
 "SaaS",
-"AI",
-"Manufacturing"
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -32289,8 +31557,7 @@
 "industry": [
 "IoT",
 "SaaS",
-"EdTech",
-"Travel"
+"Manufacturing"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -32351,8 +31618,8 @@
 "industry": [
 "IoT",
 "SaaS",
-"AI",
-"Travel"
+"Logistics",
+"Manufacturing"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -32416,8 +31683,8 @@
 "industry": [
 "IoT",
 "SaaS",
-"Healthcare",
-"Travel"
+"Logistics",
+"Manufacturing"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -32478,8 +31745,8 @@
 "industry": [
 "IoT",
 "SaaS",
-"AI",
-"Travel"
+"Logistics",
+"Manufacturing"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -32546,8 +31813,7 @@
 "industry": [
 "IoT",
 "SaaS",
-"Cybersecurity",
-"AI"
+"Cybersecurity"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -32616,7 +31882,6 @@
 "industry": [
 "IoT",
 "SaaS",
-"EdTech",
 "AI"
 ],
 "hq": "San Francisco, USA",
@@ -32687,7 +31952,6 @@
 "industry": [
 "IoT",
 "SaaS",
-"EdTech",
 "Manufacturing"
 ],
 "hq": "San Francisco, USA",
@@ -32757,8 +32021,7 @@
 "industry": [
 "IoT",
 "SaaS",
-"EdTech",
-"AI"
+"Manufacturing"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -32823,8 +32086,7 @@
 "type_reason": "from the company list",
 "industry": [
 "IoT",
-"SaaS",
-"Manufacturing"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -32889,8 +32151,7 @@
 "type_reason": "from the company list",
 "industry": [
 "IoT",
-"SaaS",
-"Manufacturing"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -32949,8 +32210,7 @@
 "industry": [
 "IoT",
 "SaaS",
-"EdTech",
-"Manufacturing"
+"EdTech"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -33015,8 +32275,7 @@
 "type_reason": "from the company list",
 "industry": [
 "IoT",
-"SaaS",
-"Manufacturing"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -33078,9 +32337,7 @@
 "type_reason": "from the company list",
 "industry": [
 "IoT",
-"SaaS",
-"EdTech",
-"Travel"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -33141,7 +32398,6 @@
 "industry": [
 "IoT",
 "SaaS",
-"Travel",
 "Manufacturing"
 ],
 "hq": "San Francisco, USA",
@@ -33200,8 +32456,7 @@
 "type_reason": "from the company list",
 "industry": [
 "IoT",
-"SaaS",
-"Manufacturing"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -33261,8 +32516,7 @@
 "industry": [
 "IoT",
 "SaaS",
-"EdTech",
-"Travel"
+"Manufacturing"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -33328,8 +32582,7 @@
 "industry": [
 "IoT",
 "SaaS",
-"AI",
-"Travel"
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -33400,9 +32653,7 @@
 "type_reason": "from the company list",
 "industry": [
 "IoT",
-"SaaS",
-"EdTech",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.samsara.com",
@@ -33463,7 +32714,6 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"EdTech",
 "AI"
 ],
 "hq": "San Jose, USA",
@@ -33539,8 +32789,7 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"SaaS",
-"EdTech"
+"SaaS"
 ],
 "hq": "San Jose, USA",
 "site": "https://www.zscaler.com",
@@ -33602,9 +32851,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Cybersecurity",
-"Cloud",
-"EdTech",
-"AI"
+"Cloud"
 ],
 "hq": "San Jose, USA",
 "site": "https://www.zscaler.com",
@@ -33665,8 +32912,7 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"AI",
-"Consulting"
+"AI"
 ],
 "hq": "San Jose, USA",
 "site": "https://www.zscaler.com",
@@ -33729,9 +32975,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Cybersecurity",
-"Cloud",
-"SaaS",
-"EdTech"
+"Cloud"
 ],
 "hq": "San Jose, USA",
 "site": "https://www.zscaler.com",
@@ -33791,8 +33035,7 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"SaaS",
-"EdTech"
+"AI"
 ],
 "hq": "San Jose, USA",
 "site": "https://www.zscaler.com",
@@ -33853,8 +33096,8 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"Healthcare",
-"EdTech"
+"EdTech",
+"AI"
 ],
 "hq": "San Jose, USA",
 "site": "https://www.zscaler.com",
@@ -33914,9 +33157,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Cybersecurity",
-"Cloud",
-"Crypto",
-"EdTech"
+"Cloud"
 ],
 "hq": "San Jose, USA",
 "site": "https://www.zscaler.com",
@@ -33979,8 +33220,8 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"SaaS",
-"Healthcare"
+"EdTech",
+"AI"
 ],
 "hq": "San Jose, USA",
 "site": "https://www.zscaler.com",
@@ -34042,8 +33283,8 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"Healthcare",
-"EdTech"
+"EdTech",
+"AI"
 ],
 "hq": "San Jose, USA",
 "site": "https://www.zscaler.com",
@@ -34104,7 +33345,6 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"SaaS",
 "AI"
 ],
 "hq": "San Jose, USA",
@@ -34175,9 +33415,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Cybersecurity",
-"Cloud",
-"SaaS",
-"EdTech"
+"Cloud"
 ],
 "hq": "San Jose, USA",
 "site": "https://www.zscaler.com",
@@ -34235,8 +33473,7 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"EdTech",
-"AI"
+"EdTech"
 ],
 "hq": "San Jose, USA",
 "site": "https://www.zscaler.com",
@@ -34300,8 +33537,7 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"SaaS",
-"EdTech"
+"AI"
 ],
 "hq": "San Jose, USA",
 "site": "https://www.zscaler.com",
@@ -34364,8 +33600,7 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"SaaS",
-"Healthcare"
+"AI"
 ],
 "hq": "San Jose, USA",
 "site": "https://www.zscaler.com",
@@ -34551,8 +33786,8 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"SaaS",
-"EdTech"
+"EdTech",
+"AI"
 ],
 "hq": "San Jose, USA",
 "site": "https://www.zscaler.com",
@@ -34613,9 +33848,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Cybersecurity",
-"Cloud",
-"SaaS",
-"EdTech"
+"Cloud"
 ],
 "hq": "San Jose, USA",
 "site": "https://www.zscaler.com",
@@ -34685,8 +33918,7 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"AI",
-"Travel"
+"AI"
 ],
 "hq": "San Jose, USA",
 "site": "https://www.zscaler.com",
@@ -34755,7 +33987,6 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"EdTech",
 "AI"
 ],
 "hq": "San Jose, USA",
@@ -34821,9 +34052,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Cybersecurity",
-"Cloud",
-"AI",
-"Consulting"
+"Cloud"
 ],
 "hq": "San Jose, USA",
 "site": "https://www.zscaler.com",
@@ -34887,8 +34116,8 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"SaaS",
-"EdTech"
+"EdTech",
+"AI"
 ],
 "hq": "San Jose, USA",
 "site": "https://www.zscaler.com",
@@ -34951,8 +34180,8 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"Healthcare",
-"EdTech"
+"EdTech",
+"AI"
 ],
 "hq": "San Jose, USA",
 "site": "https://www.zscaler.com",
@@ -35010,7 +34239,6 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"Healthcare",
 "EdTech"
 ],
 "hq": "San Jose, USA",
@@ -35073,8 +34301,8 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"Healthcare",
-"EdTech"
+"EdTech",
+"AI"
 ],
 "hq": "San Jose, USA",
 "site": "https://www.zscaler.com",
@@ -35132,7 +34360,6 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"Healthcare",
 "EdTech"
 ],
 "hq": "San Jose, USA",
@@ -35198,7 +34425,6 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"EdTech",
 "AI"
 ],
 "hq": "San Jose, USA",
@@ -35263,8 +34489,8 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"SaaS",
-"EdTech"
+"EdTech",
+"AI"
 ],
 "hq": "San Jose, USA",
 "site": "https://www.zscaler.com",
@@ -35326,8 +34552,8 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"Healthcare",
-"EdTech"
+"EdTech",
+"AI"
 ],
 "hq": "San Jose, USA",
 "site": "https://www.zscaler.com",
@@ -35389,8 +34615,8 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"Healthcare",
-"EdTech"
+"EdTech",
+"AI"
 ],
 "hq": "San Jose, USA",
 "site": "https://www.zscaler.com",
@@ -35449,8 +34675,8 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"Healthcare",
-"EdTech"
+"EdTech",
+"AI"
 ],
 "hq": "San Jose, USA",
 "site": "https://www.zscaler.com",
@@ -35509,8 +34735,8 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"Healthcare",
-"EdTech"
+"EdTech",
+"AI"
 ],
 "hq": "San Jose, USA",
 "site": "https://www.zscaler.com",
@@ -35571,8 +34797,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Cybersecurity",
-"Cloud",
-"AI"
+"Cloud"
 ],
 "hq": "San Jose, USA",
 "site": "https://www.zscaler.com",
@@ -35632,7 +34857,6 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"Healthcare",
 "EdTech"
 ],
 "hq": "San Jose, USA",
@@ -35699,8 +34923,7 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"SaaS",
-"Healthcare"
+"AI"
 ],
 "hq": "San Jose, USA",
 "site": "https://www.zscaler.com",
@@ -35838,7 +35061,6 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"EdTech",
 "AI"
 ],
 "hq": "San Jose, USA",
@@ -35900,7 +35122,6 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"Healthcare",
 "EdTech"
 ],
 "hq": "San Jose, USA",
@@ -35969,8 +35190,7 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"Healthcare",
-"EdTech"
+"AI"
 ],
 "hq": "San Jose, USA",
 "site": "https://www.zscaler.com",
@@ -36032,7 +35252,6 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"EdTech",
 "AI"
 ],
 "hq": "San Jose, USA",
@@ -36102,8 +35321,8 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"SaaS",
-"EdTech"
+"EdTech",
+"AI"
 ],
 "hq": "San Jose, USA",
 "site": "https://www.zscaler.com",
@@ -36167,9 +35386,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Cybersecurity",
-"Cloud",
-"EdTech",
-"AI"
+"Cloud"
 ],
 "hq": "San Jose, USA",
 "site": "https://www.zscaler.com",
@@ -36240,8 +35457,7 @@
 "industry": [
 "Cybersecurity",
 "Cloud",
-"Healthcare",
-"EdTech"
+"AI"
 ],
 "hq": "San Jose, USA",
 "site": "https://www.zscaler.com",
@@ -36311,9 +35527,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Cybersecurity",
-"Cloud",
-"SaaS",
-"EdTech"
+"Cloud"
 ],
 "hq": "San Jose, USA",
 "site": "https://www.zscaler.com",
@@ -36374,9 +35588,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Work management",
-"SaaS",
-"AI",
-"Travel"
+"SaaS"
 ],
 "hq": "Bellevue, USA",
 "site": "https://www.smartsheet.com",
@@ -36434,9 +35646,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Work management",
-"SaaS",
-"EdTech",
-"AI"
+"SaaS"
 ],
 "hq": "Bellevue, USA",
 "site": "https://www.smartsheet.com",
@@ -36571,8 +35781,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Work management",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "Bellevue, USA",
 "site": "https://www.smartsheet.com",
@@ -36643,9 +35852,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Work management",
-"SaaS",
-"Healthcare",
-"EdTech"
+"SaaS"
 ],
 "hq": "Bellevue, USA",
 "site": "https://www.smartsheet.com",
@@ -36709,9 +35916,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Crypto",
-"Fintech",
-"EdTech",
-"AI"
+"Fintech"
 ],
 "hq": "Global (no single HQ)",
 "site": "https://www.binance.com",
@@ -36778,8 +35983,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"AI"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -36856,7 +36060,7 @@
 "Life sciences cloud",
 "SaaS",
 "Healthcare",
-"EdTech"
+"Developer tools"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -36930,7 +36134,7 @@
 "Life sciences cloud",
 "SaaS",
 "Healthcare",
-"Travel"
+"Consulting"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -36996,8 +36200,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"Travel"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -37071,8 +36274,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"AI"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -37146,8 +36348,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"AI"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -37204,8 +36405,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"Travel"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -37279,8 +36479,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"Travel"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -37361,8 +36560,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"Travel"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -37438,8 +36636,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"Travel"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -37505,8 +36702,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"AI"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -37572,8 +36768,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"Insurance"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -37638,8 +36833,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"Insurance"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -37699,8 +36893,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"Insurance"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -37763,8 +36956,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"Travel"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -37828,8 +37020,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"Travel"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -37901,8 +37092,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"Travel"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -37975,7 +37165,7 @@
 "Life sciences cloud",
 "SaaS",
 "Healthcare",
-"AI"
+"Consulting"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -38049,8 +37239,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"Insurance"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -38122,8 +37311,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"AI"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -38210,7 +37398,7 @@
 "Life sciences cloud",
 "SaaS",
 "Healthcare",
-"EdTech"
+"AI"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -38292,8 +37480,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"Developer tools"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -38438,7 +37625,7 @@
 "Life sciences cloud",
 "SaaS",
 "Healthcare",
-"AI"
+"Insurance"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -38521,8 +37708,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"Travel"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -38597,7 +37783,7 @@
 "Life sciences cloud",
 "SaaS",
 "Healthcare",
-"Travel"
+"Consulting"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -38671,8 +37857,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"Travel"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -38738,8 +37923,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"Travel"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -38814,8 +37998,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"AI"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -38873,8 +38056,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"Travel"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -38949,8 +38131,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"Travel"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -39016,8 +38197,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"AI"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -39086,8 +38266,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"AI"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -39171,8 +38350,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"Travel"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -39251,8 +38429,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"Travel"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -39332,7 +38509,7 @@
 "Life sciences cloud",
 "SaaS",
 "Healthcare",
-"EdTech"
+"AI"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -39400,8 +38577,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"AI"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -39466,8 +38642,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"AI"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -39543,8 +38718,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"AI"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -39783,8 +38957,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"Travel"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -39848,8 +39021,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"Insurance"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -39978,8 +39150,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"Insurance"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -40040,7 +39211,7 @@
 "Life sciences cloud",
 "SaaS",
 "Healthcare",
-"Insurance"
+"Consulting"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -40181,8 +39352,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"Insurance"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -40255,8 +39425,7 @@
 "industry": [
 "Life sciences cloud",
 "SaaS",
-"Healthcare",
-"Insurance"
+"Healthcare"
 ],
 "hq": "Pleasanton, USA",
 "site": "https://www.veeva.com",
@@ -40382,8 +39551,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Productivity",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.notion.com",
@@ -40444,9 +39612,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Productivity",
-"SaaS",
-"Healthcare",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.notion.com",
@@ -40505,8 +39671,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Productivity",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.notion.com",
@@ -40577,8 +39742,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Productivity",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.notion.com",
@@ -40643,9 +39807,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Productivity",
-"SaaS",
-"Healthcare",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.notion.com",
@@ -40703,8 +39865,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Productivity",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.notion.com",
@@ -40766,8 +39927,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Productivity",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.notion.com",
@@ -40825,8 +39985,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Productivity",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.notion.com",
@@ -40884,8 +40043,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Productivity",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.notion.com",
@@ -40950,8 +40108,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Productivity",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.notion.com",
@@ -41013,8 +40170,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Productivity",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.notion.com",
@@ -41073,8 +40229,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Productivity",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.notion.com",
@@ -41144,9 +40299,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Productivity",
-"SaaS",
-"Healthcare",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.notion.com",
@@ -41276,8 +40429,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Productivity",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.notion.com",
@@ -41333,8 +40485,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Productivity",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.notion.com",
@@ -41400,8 +40551,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Productivity",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.notion.com",
@@ -41461,8 +40611,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Productivity",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.notion.com",
@@ -41518,8 +40667,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Productivity",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.notion.com",
@@ -41582,8 +40730,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Productivity",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.notion.com",
@@ -41639,8 +40786,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Productivity",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.notion.com",
@@ -41705,8 +40851,7 @@
 "industry": [
 "Productivity",
 "SaaS",
-"Fintech",
-"Healthcare"
+"Fintech"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.notion.com",
@@ -41775,9 +40920,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Developer tools",
-"SaaS",
-"Fintech",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA (remote-first)",
 "site": "https://linear.app",
@@ -41843,9 +40986,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Developer tools",
-"SaaS",
-"Fintech",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA (remote-first)",
 "site": "https://linear.app",
@@ -41915,9 +41056,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Developer tools",
-"SaaS",
-"Fintech",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA (remote-first)",
 "site": "https://linear.app",
@@ -41976,9 +41115,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Developer tools",
-"SaaS",
-"Fintech",
-"AI"
+"SaaS"
 ],
 "hq": "San Francisco, USA (remote-first)",
 "site": "https://linear.app",
@@ -42036,9 +41173,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Developer tools",
-"SaaS",
-"AI",
-"Travel"
+"SaaS"
 ],
 "hq": "San Francisco, USA (remote-first)",
 "site": "https://linear.app",
@@ -42109,8 +41244,7 @@
 "industry": [
 "Fintech",
 "Banking",
-"AI",
-"Travel"
+"AI"
 ],
 "hq": "New York, USA",
 "site": "https://ramp.com",
@@ -42184,9 +41318,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Fintech",
-"SaaS",
-"Healthcare",
-"Travel"
+"Healthcare"
 ],
 "hq": "New York, USA",
 "site": "https://ramp.com",
@@ -42257,8 +41389,7 @@
 "industry": [
 "Fintech",
 "Banking",
-"AI",
-"Travel"
+"AI"
 ],
 "hq": "New York, USA",
 "site": "https://ramp.com",
@@ -42324,9 +41455,8 @@
 "type_reason": "from the company list",
 "industry": [
 "Fintech",
-"SaaS",
 "Healthcare",
-"Travel"
+"Insurance"
 ],
 "hq": "New York, USA",
 "site": "https://ramp.com",
@@ -42393,9 +41523,8 @@
 "type_reason": "from the company list",
 "industry": [
 "Fintech",
-"SaaS",
 "Healthcare",
-"Travel"
+"Insurance"
 ],
 "hq": "New York, USA",
 "site": "https://ramp.com",
@@ -42460,8 +41589,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Fintech",
-"AI"
+"Fintech"
 ],
 "hq": "New York, USA",
 "site": "https://ramp.com",
@@ -42531,9 +41659,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Fintech",
-"Banking",
-"AI",
-"Travel"
+"Banking"
 ],
 "hq": "New York, USA",
 "site": "https://ramp.com",
@@ -42600,7 +41726,7 @@
 "Fintech",
 "SaaS",
 "Healthcare",
-"Travel"
+"Insurance"
 ],
 "hq": "New York, USA",
 "site": "https://ramp.com",
@@ -42669,9 +41795,8 @@
 "type_reason": "from the company list",
 "industry": [
 "Fintech",
-"SaaS",
 "Healthcare",
-"Travel"
+"Insurance"
 ],
 "hq": "New York, USA",
 "site": "https://ramp.com",
@@ -42740,9 +41865,8 @@
 "type_reason": "from the company list",
 "industry": [
 "Fintech",
-"SaaS",
 "Healthcare",
-"Travel"
+"Insurance"
 ],
 "hq": "New York, USA",
 "site": "https://ramp.com",
@@ -42812,9 +41936,8 @@
 "type_reason": "from the company list",
 "industry": [
 "Fintech",
-"SaaS",
 "Healthcare",
-"Travel"
+"Insurance"
 ],
 "hq": "New York, USA",
 "site": "https://ramp.com",
@@ -42885,8 +42008,7 @@
 "industry": [
 "Fintech",
 "Banking",
-"AI",
-"Travel"
+"AI"
 ],
 "hq": "New York, USA",
 "site": "https://ramp.com",
@@ -42952,9 +42074,8 @@
 "type_reason": "from the company list",
 "industry": [
 "Fintech",
-"SaaS",
 "Healthcare",
-"AI"
+"Insurance"
 ],
 "hq": "New York, USA",
 "site": "https://ramp.com",
@@ -43022,9 +42143,8 @@
 "type_reason": "from the company list",
 "industry": [
 "Fintech",
-"SaaS",
 "Healthcare",
-"AI"
+"Insurance"
 ],
 "hq": "New York, USA",
 "site": "https://ramp.com",
@@ -43094,9 +42214,8 @@
 "type_reason": "from the company list",
 "industry": [
 "Fintech",
-"SaaS",
 "Healthcare",
-"Travel"
+"Insurance"
 ],
 "hq": "New York, USA",
 "site": "https://ramp.com",
@@ -43160,8 +42279,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Fintech",
-"AI"
+"Fintech"
 ],
 "hq": "New York, USA",
 "site": "https://ramp.com",
@@ -43227,8 +42345,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Fintech",
-"AI"
+"Fintech"
 ],
 "hq": "New York, USA",
 "site": "https://ramp.com",
@@ -43361,9 +42478,8 @@
 "type_reason": "from the company list",
 "industry": [
 "Fintech",
-"SaaS",
 "Healthcare",
-"AI"
+"Insurance"
 ],
 "hq": "New York, USA",
 "site": "https://ramp.com",
@@ -43432,9 +42548,8 @@
 "type_reason": "from the company list",
 "industry": [
 "Fintech",
-"SaaS",
 "Healthcare",
-"Travel"
+"Insurance"
 ],
 "hq": "New York, USA",
 "site": "https://ramp.com",
@@ -43502,9 +42617,8 @@
 "type_reason": "from the company list",
 "industry": [
 "Fintech",
-"SaaS",
 "Healthcare",
-"Travel"
+"Insurance"
 ],
 "hq": "New York, USA",
 "site": "https://ramp.com",
@@ -43571,9 +42685,8 @@
 "type_reason": "from the company list",
 "industry": [
 "Fintech",
-"SaaS",
 "Healthcare",
-"Travel"
+"Insurance"
 ],
 "hq": "New York, USA",
 "site": "https://ramp.com",
@@ -43642,9 +42755,8 @@
 "type_reason": "from the company list",
 "industry": [
 "Fintech",
-"SaaS",
 "Healthcare",
-"Travel"
+"Insurance"
 ],
 "hq": "New York, USA",
 "site": "https://ramp.com",
@@ -43713,9 +42825,8 @@
 "type_reason": "from the company list",
 "industry": [
 "Fintech",
-"SaaS",
 "Healthcare",
-"Travel"
+"Insurance"
 ],
 "hq": "New York, USA",
 "site": "https://ramp.com",
@@ -43782,9 +42893,8 @@
 "type_reason": "from the company list",
 "industry": [
 "Fintech",
-"SaaS",
 "Healthcare",
-"Travel"
+"Insurance"
 ],
 "hq": "New York, USA",
 "site": "https://ramp.com",
@@ -43845,9 +42955,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Database",
-"Developer tools",
-"EdTech",
-"Logistics"
+"Developer tools"
 ],
 "hq": "Remote-first",
 "site": "https://supabase.com",
@@ -43908,9 +43016,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Database",
-"Developer tools",
-"EdTech",
-"Logistics"
+"Developer tools"
 ],
 "hq": "Remote-first",
 "site": "https://supabase.com",
@@ -43971,9 +43077,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Database",
-"Developer tools",
-"EdTech",
-"Logistics"
+"Developer tools"
 ],
 "hq": "Remote-first",
 "site": "https://supabase.com",
@@ -44033,9 +43137,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Database",
-"Developer tools",
-"EdTech",
-"Logistics"
+"Developer tools"
 ],
 "hq": "Remote-first",
 "site": "https://supabase.com",
@@ -44095,9 +43197,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Database",
-"Developer tools",
-"EdTech",
-"Logistics"
+"Developer tools"
 ],
 "hq": "Remote-first",
 "site": "https://supabase.com",
@@ -44157,9 +43257,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Database",
-"Developer tools",
-"EdTech",
-"Logistics"
+"Developer tools"
 ],
 "hq": "Remote-first",
 "site": "https://supabase.com",
@@ -44219,9 +43317,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Database",
-"Developer tools",
-"EdTech",
-"Insurance"
+"Developer tools"
 ],
 "hq": "Remote-first",
 "site": "https://supabase.com",
@@ -44277,9 +43373,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Database",
-"Developer tools",
-"EdTech",
-"Insurance"
+"Developer tools"
 ],
 "hq": "Remote-first",
 "site": "https://supabase.com",
@@ -44342,9 +43436,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Database",
-"Developer tools",
-"EdTech",
-"Logistics"
+"Developer tools"
 ],
 "hq": "Remote-first",
 "site": "https://supabase.com",
@@ -44407,9 +43499,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Database",
-"Developer tools",
-"EdTech",
-"Logistics"
+"Developer tools"
 ],
 "hq": "Remote-first",
 "site": "https://supabase.com",
@@ -44472,9 +43562,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Database",
-"Developer tools",
-"EdTech",
-"Logistics"
+"Developer tools"
 ],
 "hq": "Remote-first",
 "site": "https://supabase.com",
@@ -44597,9 +43685,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Database",
-"Developer tools",
-"EdTech",
-"Insurance"
+"Developer tools"
 ],
 "hq": "Remote-first",
 "site": "https://supabase.com",
@@ -44658,8 +43744,7 @@
 "industry": [
 "Database",
 "Developer tools",
-"Fintech",
-"EdTech"
+"Fintech"
 ],
 "hq": "Remote-first",
 "site": "https://supabase.com",
@@ -44721,8 +43806,7 @@
 "industry": [
 "Database",
 "Developer tools",
-"SaaS",
-"EdTech"
+"SaaS"
 ],
 "hq": "Remote-first",
 "site": "https://supabase.com",
@@ -44784,9 +43868,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Database",
-"Developer tools",
-"EdTech",
-"Insurance"
+"Developer tools"
 ],
 "hq": "Remote-first",
 "site": "https://supabase.com",
@@ -44848,9 +43930,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Database",
-"Developer tools",
-"EdTech",
-"AI"
+"Developer tools"
 ],
 "hq": "Remote-first",
 "site": "https://supabase.com",
@@ -44916,9 +43996,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Database",
-"Developer tools",
-"EdTech",
-"AI"
+"Developer tools"
 ],
 "hq": "Remote-first",
 "site": "https://supabase.com",
@@ -44983,7 +44061,6 @@
 "industry": [
 "Product analytics",
 "SaaS",
-"AI",
 "Logistics"
 ],
 "hq": "Remote-first",
@@ -45054,9 +44131,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Cybersecurity",
-"SaaS",
-"AI",
-"Travel"
+"SaaS"
 ],
 "hq": "Toronto, Canada (remote-first)",
 "site": "https://1password.com",
@@ -45120,8 +44195,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Cybersecurity",
-"AI"
+"Cybersecurity"
 ],
 "hq": "Toronto, Canada (remote-first)",
 "site": "https://1password.com",
@@ -45184,7 +44258,6 @@
 "type_reason": "from the company list",
 "industry": [
 "Cybersecurity",
-"AI",
 "Developer tools"
 ],
 "hq": "Toronto, Canada (remote-first)",
@@ -45245,9 +44318,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Cybersecurity",
-"SaaS",
-"AI"
+"Cybersecurity"
 ],
 "hq": "Toronto, Canada (remote-first)",
 "site": "https://1password.com",
@@ -45307,9 +44378,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Cybersecurity",
-"SaaS",
-"EdTech",
-"AI"
+"SaaS"
 ],
 "hq": "Toronto, Canada (remote-first)",
 "site": "https://1password.com",
@@ -45374,9 +44443,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Cybersecurity",
-"SaaS",
-"AI",
-"Developer tools"
+"SaaS"
 ],
 "hq": "Toronto, Canada (remote-first)",
 "site": "https://1password.com",
@@ -45442,8 +44509,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Cybersecurity",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "Toronto, Canada (remote-first)",
 "site": "https://1password.com",
@@ -45503,9 +44569,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Cybersecurity",
-"SaaS",
-"EdTech",
-"AI"
+"SaaS"
 ],
 "hq": "Toronto, Canada (remote-first)",
 "site": "https://1password.com",
@@ -45567,8 +44631,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Cybersecurity",
-"AI"
+"Cybersecurity"
 ],
 "hq": "Toronto, Canada (remote-first)",
 "site": "https://1password.com",
@@ -45625,9 +44688,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Cybersecurity",
-"SaaS",
-"AI",
-"Travel"
+"SaaS"
 ],
 "hq": "Toronto, Canada (remote-first)",
 "site": "https://1password.com",
@@ -45685,8 +44746,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Cybersecurity",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "Toronto, Canada (remote-first)",
 "site": "https://1password.com",
@@ -45749,8 +44809,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Cybersecurity",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "Toronto, Canada (remote-first)",
 "site": "https://1password.com",
@@ -45818,8 +44877,8 @@
 "industry": [
 "EdTech",
 "SaaS",
-"Banking",
-"Healthcare"
+"Healthcare",
+"Insurance"
 ],
 "hq": "London, UK",
 "site": "https://www.multiverse.io",
@@ -45885,9 +44944,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Fintech",
-"Payments",
-"AI",
-"Logistics"
+"Payments"
 ],
 "hq": "Singapore / Melbourne",
 "site": "https://www.airwallex.com",
@@ -45950,9 +45007,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Fintech",
-"Payments",
-"Banking",
-"AI"
+"Payments"
 ],
 "hq": "Singapore / Melbourne",
 "site": "https://www.airwallex.com",
@@ -46010,9 +45065,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Fintech",
-"Payments",
-"Banking",
-"AI"
+"Payments"
 ],
 "hq": "Singapore / Melbourne",
 "site": "https://www.airwallex.com",
@@ -46086,8 +45139,7 @@
 "industry": [
 "Fintech",
 "Payments",
-"SaaS",
-"Banking"
+"Cybersecurity"
 ],
 "hq": "Singapore / Melbourne",
 "site": "https://www.airwallex.com",
@@ -46153,9 +45205,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Fintech",
-"Payments",
-"SaaS",
-"AI"
+"Payments"
 ],
 "hq": "Singapore / Melbourne",
 "site": "https://www.airwallex.com",
@@ -46217,9 +45267,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Fintech",
-"Payments",
-"SaaS",
-"Banking"
+"Payments"
 ],
 "hq": "Singapore / Melbourne",
 "site": "https://www.airwallex.com",
@@ -46278,9 +45326,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Fintech",
-"Payments",
-"AI",
-"Logistics"
+"Payments"
 ],
 "hq": "Singapore / Melbourne",
 "site": "https://www.airwallex.com",
@@ -46348,8 +45394,7 @@
 "industry": [
 "Fintech",
 "Payments",
-"SaaS",
-"Banking"
+"SaaS"
 ],
 "hq": "Singapore / Melbourne",
 "site": "https://www.airwallex.com",
@@ -46423,8 +45468,7 @@
 "industry": [
 "Fintech",
 "Payments",
-"SaaS",
-"Banking"
+"Cybersecurity"
 ],
 "hq": "Singapore / Melbourne",
 "site": "https://www.airwallex.com",
@@ -46486,9 +45530,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Fintech",
-"Payments",
-"SaaS",
-"AI"
+"Payments"
 ],
 "hq": "Singapore / Melbourne",
 "site": "https://www.airwallex.com",
@@ -46555,9 +45597,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Fintech",
-"Payments",
-"SaaS",
-"Banking"
+"Payments"
 ],
 "hq": "Singapore / Melbourne",
 "site": "https://www.airwallex.com",
@@ -46619,8 +45659,7 @@
 "industry": [
 "Fintech",
 "Payments",
-"SaaS",
-"Healthcare"
+"SaaS"
 ],
 "hq": "Singapore / Melbourne",
 "site": "https://www.airwallex.com",
@@ -46688,9 +45727,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Fintech",
-"Payments",
-"SaaS",
-"Banking"
+"Payments"
 ],
 "hq": "Singapore / Melbourne",
 "site": "https://www.airwallex.com",
@@ -46751,9 +45788,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Fintech",
-"Payments",
-"SaaS",
-"Banking"
+"Payments"
 ],
 "hq": "Singapore / Melbourne",
 "site": "https://www.airwallex.com",
@@ -46820,9 +45855,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Developer tools",
-"AI",
-"Healthcare",
-"Insurance"
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://replit.com",
@@ -46889,9 +45922,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Developer tools",
-"AI",
-"Healthcare",
-"Insurance"
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://replit.com",
@@ -47036,9 +46067,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Developer tools",
-"AI",
-"Healthcare",
-"Insurance"
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://replit.com",
@@ -47173,9 +46202,7 @@
 "type_reason": "from the company list",
 "industry": [
 "AI",
-"EdTech",
-"Travel",
-"Consulting"
+"EdTech"
 ],
 "hq": "San Francisco, USA",
 "site": "https://openai.com",
@@ -47302,8 +46329,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"AI",
-"SaaS"
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://openai.com",
@@ -47366,8 +46392,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"AI",
-"SaaS"
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://openai.com",
@@ -47431,8 +46456,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"AI",
-"SaaS"
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://openai.com",
@@ -47632,8 +46656,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"AI",
-"SaaS"
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://openai.com",
@@ -47845,8 +46868,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"AI",
-"Cybersecurity"
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://openai.com",
@@ -47914,8 +46936,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"AI",
-"SaaS"
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://openai.com",
@@ -47974,8 +46995,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"AI",
-"Developer tools"
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://openai.com",
@@ -48429,8 +47449,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"AI",
-"SaaS"
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://openai.com",
@@ -48493,8 +47512,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"AI",
-"SaaS"
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://openai.com",
@@ -48629,9 +47647,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"AI",
-"Developer tools",
-"Consulting"
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://openai.com",
@@ -48767,9 +47783,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"AI",
-"Travel",
-"Logistics"
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://openai.com",
@@ -48843,8 +47857,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"AI",
-"Developer tools"
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://openai.com",
@@ -48977,8 +47990,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"AI",
-"Fintech"
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://openai.com",
@@ -49112,8 +48124,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"AI",
-"Cybersecurity"
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://openai.com",
@@ -49369,9 +48380,7 @@
 "type_reason": "from the company list",
 "industry": [
 "AI",
-"EdTech",
-"Developer tools",
-"Consulting"
+"EdTech"
 ],
 "hq": "San Francisco, USA",
 "site": "https://openai.com",
@@ -49570,9 +48579,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"AI",
-"EdTech",
-"Consulting"
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://openai.com",
@@ -49637,8 +48644,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"AI",
-"Developer tools"
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://openai.com",
@@ -49700,7 +48706,6 @@
 "type_reason": "from the company list",
 "industry": [
 "AI",
-"SaaS",
 "Cybersecurity"
 ],
 "hq": "San Francisco, USA",
@@ -49822,8 +48827,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"AI",
-"Travel"
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://openai.com",
@@ -50016,8 +49020,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"AI",
-"SaaS"
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://openai.com",
@@ -50080,8 +49083,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"AI",
-"SaaS"
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://openai.com",
@@ -50142,8 +49144,7 @@
 "industry": [
 "Productivity",
 "SaaS",
-"AI",
-"Travel"
+"AI"
 ],
 "hq": "San Diego, USA",
 "site": "https://clickup.com",
@@ -50204,7 +49205,6 @@
 "industry": [
 "Productivity",
 "SaaS",
-"Fintech",
 "AI"
 ],
 "hq": "San Diego, USA",
@@ -50265,9 +49265,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Productivity",
-"SaaS",
-"AI",
-"Travel"
+"SaaS"
 ],
 "hq": "San Diego, USA",
 "site": "https://clickup.com",
@@ -50336,7 +49334,6 @@
 "industry": [
 "Productivity",
 "SaaS",
-"Fintech",
 "AI"
 ],
 "hq": "San Diego, USA",
@@ -50405,7 +49402,6 @@
 "industry": [
 "Productivity",
 "SaaS",
-"Fintech",
 "AI"
 ],
 "hq": "San Diego, USA",
@@ -50606,7 +49602,6 @@
 "industry": [
 "Productivity",
 "SaaS",
-"Fintech",
 "AI"
 ],
 "hq": "San Diego, USA",
@@ -50675,7 +49670,6 @@
 "industry": [
 "Productivity",
 "SaaS",
-"Fintech",
 "AI"
 ],
 "hq": "San Diego, USA",
@@ -50744,7 +49738,6 @@
 "industry": [
 "Productivity",
 "SaaS",
-"Fintech",
 "AI"
 ],
 "hq": "San Diego, USA",
@@ -50813,7 +49806,6 @@
 "industry": [
 "Productivity",
 "SaaS",
-"Fintech",
 "AI"
 ],
 "hq": "San Diego, USA",
@@ -50876,9 +49868,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Developer tools",
-"AI",
-"Logistics"
+"Developer tools"
 ],
 "hq": "Palo Alto, USA (remote-first)",
 "site": "https://www.docker.com",
@@ -50944,8 +49934,6 @@
 "type_reason": "from the company list",
 "industry": [
 "Developer tools",
-"Cybersecurity",
-"AI",
 "Logistics"
 ],
 "hq": "Palo Alto, USA (remote-first)",
@@ -51078,9 +50066,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Developer tools",
-"SaaS",
-"AI"
+"Developer tools"
 ],
 "hq": "Palo Alto, USA (remote-first)",
 "site": "https://www.docker.com",
@@ -51213,7 +50199,6 @@
 "type_reason": "from the company list",
 "industry": [
 "Developer tools",
-"SaaS",
 "AI",
 "Logistics"
 ],
@@ -51284,8 +50269,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Developer tools",
-"AI"
+"Developer tools"
 ],
 "hq": "Palo Alto, USA (remote-first)",
 "site": "https://www.docker.com",
@@ -51344,9 +50328,7 @@
 "type_label": "Product company",
 "type_reason": "from the company list",
 "industry": [
-"Developer tools",
-"SaaS",
-"AI"
+"Developer tools"
 ],
 "hq": "Palo Alto, USA (remote-first)",
 "site": "https://www.docker.com",
@@ -51415,8 +50397,7 @@
 "industry": [
 "Developer tools",
 "Observability",
-"EdTech",
-"AI"
+"EdTech"
 ],
 "hq": "San Francisco, USA",
 "site": "https://sentry.io",
@@ -51481,9 +50462,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Developer tools",
-"Observability",
-"SaaS",
-"AI"
+"Observability"
 ],
 "hq": "San Francisco, USA",
 "site": "https://sentry.io",
@@ -51556,8 +50535,7 @@
 "industry": [
 "Developer tools",
 "Observability",
-"SaaS",
-"EdTech"
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://sentry.io",
@@ -51630,8 +50608,7 @@
 "industry": [
 "Developer tools",
 "Observability",
-"SaaS",
-"EdTech"
+"AI"
 ],
 "hq": "San Francisco, USA",
 "site": "https://sentry.io",
@@ -51702,8 +50679,7 @@
 "industry": [
 "Automation",
 "SaaS",
-"AI",
-"Developer tools"
+"AI"
 ],
 "hq": "Berlin, Germany",
 "site": "https://n8n.io",
@@ -51782,8 +50758,7 @@
 "industry": [
 "Automation",
 "SaaS",
-"AI",
-"Developer tools"
+"AI"
 ],
 "hq": "Berlin, Germany",
 "site": "https://n8n.io",
@@ -51846,8 +50821,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Automation",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "Berlin, Germany",
 "site": "https://n8n.io",
@@ -51918,8 +50892,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Automation",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "Berlin, Germany",
 "site": "https://n8n.io",
@@ -51982,9 +50955,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Automation",
-"SaaS",
-"EdTech",
-"AI"
+"SaaS"
 ],
 "hq": "Berlin, Germany",
 "site": "https://n8n.io",
@@ -52045,8 +51016,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Automation",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "Berlin, Germany",
 "site": "https://n8n.io",
@@ -52107,8 +51077,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Automation",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "Berlin, Germany",
 "site": "https://n8n.io",
@@ -52169,8 +51138,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Automation",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "Berlin, Germany",
 "site": "https://n8n.io",
@@ -52249,8 +51217,7 @@
 "industry": [
 "Automation",
 "SaaS",
-"AI",
-"Developer tools"
+"AI"
 ],
 "hq": "Berlin, Germany",
 "site": "https://n8n.io",
@@ -52314,8 +51281,7 @@
 "industry": [
 "Automation",
 "SaaS",
-"EdTech",
-"AI"
+"EdTech"
 ],
 "hq": "Berlin, Germany",
 "site": "https://n8n.io",
@@ -52376,8 +51342,7 @@
 "industry": [
 "Automation",
 "SaaS",
-"EdTech",
-"AI"
+"EdTech"
 ],
 "hq": "Berlin, Germany",
 "site": "https://n8n.io",
@@ -52437,8 +51402,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Automation",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "Berlin, Germany",
 "site": "https://n8n.io",
@@ -52500,8 +51464,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Automation",
-"SaaS",
-"AI"
+"SaaS"
 ],
 "hq": "Berlin, Germany",
 "site": "https://n8n.io",
@@ -52561,9 +51524,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Automation",
-"SaaS",
-"AI",
-"Manufacturing"
+"SaaS"
 ],
 "hq": "Berlin, Germany",
 "site": "https://n8n.io",
@@ -52626,9 +51587,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Automation",
-"SaaS",
-"EdTech",
-"AI"
+"SaaS"
 ],
 "hq": "Berlin, Germany",
 "site": "https://n8n.io",
@@ -52699,8 +51658,7 @@
 "type_reason": "from the company list",
 "industry": [
 "CRM",
-"SaaS",
-"Healthcare"
+"SaaS"
 ],
 "hq": "London, UK",
 "site": "https://attio.com",
@@ -52762,9 +51720,7 @@
 "type_reason": "from the company list",
 "industry": [
 "CRM",
-"SaaS",
-"Healthcare",
-"AI"
+"SaaS"
 ],
 "hq": "London, UK",
 "site": "https://attio.com",
@@ -52825,9 +51781,7 @@
 "type_reason": "from the company list",
 "industry": [
 "Customer service",
-"SaaS",
-"EdTech",
-"Travel"
+"SaaS"
 ],
 "hq": "San Mateo, USA / Chennai, India",
 "site": "https://www.freshworks.com",
@@ -52889,16 +51843,521 @@
 "type_reason": "from the company list",
 "industry": [
 "Customer service",
-"SaaS",
-"Healthcare",
-"Insurance"
+"SaaS"
 ],
 "hq": "San Mateo, USA / Chennai, India",
 "site": "https://www.freshworks.com",
 "address": ""
 }
 }
+},
+"sảnxuấtfirstsolarviệtnam|itservicedeskspecialistshiftwork": {
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20",
+"status": "open",
+"job": {
+"title": "IT Service Desk - Specialist (Shift Work)",
+"company": "Công Ty TNHH Sản Xuất First Solar Việt Nam",
+"url": "https://www.vietnamworks.com/2138627-jv",
+"apply_links": [
+{
+"source": "VietnamWorks",
+"url": "https://www.vietnamworks.com/2138627-jv"
+}
+],
+"sources": [
+"VietnamWorks"
+],
+"location": "Hồ Chí Minh - Lot A1 and A2, Road D10, Dong Nam Industrial Park, Binh My, Cu Chi",
+"posted": "2026-12-04",
+"score": 37,
+"breakdown": {
+"skills": 3,
+"role": 19,
+"level": 8,
+"location": 7,
+"language": 0
+},
+"family": "Related role",
+"matched": [
+"CSAT",
+"English"
+],
+"missing": [],
+"salary": null,
+"location_info": {
+"mode": "onsite",
+"region_restricted": null,
+"apac_friendly": false,
+"home_city": true
+},
+"tags": [
+"Service Desk",
+"It Support",
+"Customer Service",
+"English",
+"It HelpDesk"
+],
+"company_info": {
+"type": "unknown",
+"type_label": "Type unclear",
+"type_reason": "not enough information",
+"industry": [],
+"hq": "",
+"site": "",
+"address": "Lot A1 and A2, Road D10, Dong Nam Industrial Park, Binh My, Cu Chi"
+}
 }
 },
-"updated": "2026-12-20T12:56+07:00"
+"uobassetmanagement|itspecialist": {
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20",
+"status": "open",
+"job": {
+"title": "IT Specialist",
+"company": "UOB Asset Management (Vietnam)",
+"url": "https://www.vietnamworks.com/2137154-jv",
+"apply_links": [
+{
+"source": "VietnamWorks",
+"url": "https://www.vietnamworks.com/2137154-jv"
+}
+],
+"sources": [
+"VietnamWorks"
+],
+"location": "Hồ Chí Minh - The Central Plaza, 17 Le Duan, Sai Gon Ward, Ho Chi Minh City, Vietnam.",
+"posted": "2026-12-01",
+"score": 84,
+"breakdown": {
+"skills": 50,
+"role": 19,
+"level": 8,
+"location": 7,
+"language": 0
+},
+"family": "Related role",
+"matched": [
+"SharePoint",
+"Microsoft 365",
+"Exchange",
+"Entra ID / Intune",
+"Azure",
+"Microsoft stack",
+"Windows"
+],
+"missing": [
+"Google Cloud"
+],
+"salary": null,
+"location_info": {
+"mode": "onsite",
+"region_restricted": null,
+"apac_friendly": false,
+"home_city": true
+},
+"tags": [
+"Google Cloud",
+"End User Support",
+"Windows Server",
+"IT Operations",
+"Azure"
+],
+"company_info": {
+"type": "unknown",
+"type_label": "Type unclear",
+"type_reason": "not enough information",
+"industry": [
+"SaaS"
+],
+"hq": "",
+"site": "",
+"address": "The Central Plaza, 17 Le Duan, Sai Gon Ward, Ho Chi Minh City, Vietnam."
+}
+}
+},
+"cyberlogitec|globalcustomersupportlogisticssystem": {
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20",
+"status": "open",
+"job": {
+"title": "Global Customer Support (Logistics System)",
+"company": "CyberLogitec Vietnam Co., Ltd.",
+"url": "https://www.vietnamworks.com/2134353-jv",
+"apply_links": [
+{
+"source": "VietnamWorks",
+"url": "https://www.vietnamworks.com/2134353-jv"
+}
+],
+"sources": [
+"VietnamWorks"
+],
+"location": "Hồ Chí Minh - SCETPA Building, 19A Cong Hoa Street, Bay Hien Ward, HCMC, Vietnam",
+"posted": "2026-11-23",
+"score": 39,
+"breakdown": {
+"skills": 7,
+"role": 19,
+"level": 6,
+"location": 7,
+"language": 0
+},
+"family": "Related role",
+"matched": [
+"Troubleshooting",
+"English"
+],
+"missing": [],
+"salary": {
+"min": 500,
+"max": 1000,
+"currency": "USD",
+"period": "month",
+"text": "$ 500-1,000 /tháng",
+"min_vnd": 13010134,
+"max_vnd": 26020268
+},
+"location_info": {
+"mode": "onsite",
+"region_restricted": null,
+"apac_friendly": false,
+"home_city": true
+},
+"tags": [
+"Technical Support",
+"Shipping",
+"Logistics",
+"Customer Service",
+"Customer Care"
+],
+"company_info": {
+"type": "enterprise",
+"type_label": "In-house (enterprise IT)",
+"type_reason": "in-house role at a non-software business",
+"industry": [],
+"hq": "",
+"site": "",
+"address": "SCETPA Building, 19A Cong Hoa Street, Bay Hien Ward, HCMC, Vietnam"
+}
+}
+},
+"leinternationalpaperpackaging|technicalspecialistprintingpackaging": {
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20",
+"status": "open",
+"job": {
+"title": "Technical Specialist – Printing & Packaging",
+"company": "L&E International Paper Packaging Viet Nam Co. LTD.",
+"url": "https://www.vietnamworks.com/2134306-jv",
+"apply_links": [
+{
+"source": "VietnamWorks",
+"url": "https://www.vietnamworks.com/2134306-jv"
+}
+],
+"sources": [
+"VietnamWorks"
+],
+"location": "Hồ Chí Minh - 2nd  Floor, River Garden Bldg., No 170, Nguyen Van Huong Street, An Khanh Ward, Ho Chi Minh City, Vietnam",
+"posted": "2026-11-23",
+"score": 36,
+"breakdown": {
+"skills": 2,
+"role": 19,
+"level": 8,
+"location": 7,
+"language": 0
+},
+"family": "Related role",
+"matched": [
+"Training/coaching"
+],
+"missing": [],
+"salary": null,
+"location_info": {
+"mode": "onsite",
+"region_restricted": null,
+"apac_friendly": false,
+"home_city": true
+},
+"tags": [
+"Color Management",
+"Digital Printing",
+"Technical Support",
+"Printing",
+"Packaging Material"
+],
+"company_info": {
+"type": "unknown",
+"type_label": "Type unclear",
+"type_reason": "not enough information",
+"industry": [],
+"hq": "",
+"site": "",
+"address": "2nd  Floor, River Garden Bldg., No 170, Nguyen Van Huong Street, An Khanh Ward, Ho Chi Minh City, Vietnam"
+}
+}
+},
+"zarubezhneftepbv|itsystemssupportspecialist": {
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20",
+"status": "open",
+"job": {
+"title": "It Systems & Support Specialist",
+"company": "Zarubezhneft EP Vietnam B.V.",
+"url": "https://www.vietnamworks.com/2133665-jv",
+"apply_links": [
+{
+"source": "VietnamWorks",
+"url": "https://www.vietnamworks.com/2133665-jv"
+}
+],
+"sources": [
+"VietnamWorks"
+],
+"location": "Hồ Chí Minh - Biệt thự A15, khu Biệt thự APSC, số 36 đường Thảo Điền, Phường An Khánh, TP Hồ Chí Minh",
+"posted": "2026-11-20",
+"score": 42,
+"breakdown": {
+"skills": 8,
+"role": 19,
+"level": 8,
+"location": 7,
+"language": 0
+},
+"family": "Related role",
+"matched": [
+"Entra ID / Intune",
+"Windows"
+],
+"missing": [],
+"salary": null,
+"location_info": {
+"mode": "onsite",
+"region_restricted": null,
+"apac_friendly": false,
+"home_city": true
+},
+"tags": [
+"Windows System Administration",
+"Hệ Thống Active Directory",
+"Network Administration",
+"Data Backup",
+"Communication"
+],
+"company_info": {
+"type": "enterprise",
+"type_label": "In-house (enterprise IT)",
+"type_reason": "in-house role at a non-software business",
+"industry": [],
+"hq": "",
+"site": "",
+"address": "Biệt thự A15, khu Biệt thự APSC, số 36 đường Thảo Điền, Phường An Khánh, TP Hồ Chí Minh"
+}
+}
+},
+"zyxelnetworks|technicalaccountmanagertam": {
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20",
+"status": "open",
+"job": {
+"title": "Technical Account Manager (TAM)",
+"company": "Zyxel Networks Corporation",
+"url": "https://www.vietnamworks.com/2141728-jv",
+"apply_links": [
+{
+"source": "VietnamWorks",
+"url": "https://www.vietnamworks.com/2141728-jv"
+}
+],
+"sources": [
+"VietnamWorks"
+],
+"location": "Hồ Chí Minh - Ho Chi Minh",
+"posted": "2026-12-13",
+"score": 34,
+"breakdown": {
+"skills": 2,
+"role": 19,
+"level": 6,
+"location": 7,
+"language": 0
+},
+"family": "Related role",
+"matched": [
+"Business analysis"
+],
+"missing": [],
+"salary": {
+"min": 1000,
+"max": 1500,
+"currency": "USD",
+"period": "month",
+"text": "$ 1,000-1,500 /tháng",
+"min_vnd": 26020268,
+"max_vnd": 39030402
+},
+"location_info": {
+"mode": "onsite",
+"region_restricted": null,
+"apac_friendly": false,
+"home_city": true
+},
+"tags": [
+"Triển Khai Hệ Thống Mạng Doanh Nghiệp",
+"An Ninh Mạng",
+"Thiết Kế Giải Pháp",
+"Quản Lý Dự Án",
+"Lãnh đạo"
+],
+"company_info": {
+"type": "enterprise",
+"type_label": "In-house (enterprise IT)",
+"type_reason": "in-house role at a non-software business",
+"industry": [],
+"hq": "",
+"site": "",
+"address": "Ho Chi Minh"
+}
+}
+},
+"mitsubishielectric|itsystemnetworkadminassistantmanagerenglishfluently": {
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20",
+"status": "open",
+"job": {
+"title": "IT System & Network Admin - Assistant Manager - English Fluently",
+"company": "Mitsubishi Electric Vietnam Co. Ltd.",
+"url": "https://www.vietnamworks.com/2139683-jv",
+"apply_links": [
+{
+"source": "VietnamWorks",
+"url": "https://www.vietnamworks.com/2139683-jv"
+}
+],
+"sources": [
+"VietnamWorks"
+],
+"location": "Hồ Chí Minh - 11Floor, Block-B, Viettel Tower, 285 Cach Mang Thang 8 Street, Hoa Hung Ward, HCMC",
+"posted": "2026-12-08",
+"score": 48,
+"breakdown": {
+"skills": 35,
+"role": 0,
+"level": 6,
+"location": 7,
+"language": 0
+},
+"family": "Skills match",
+"matched": [
+"Microsoft 365",
+"Entra ID / Intune",
+"Azure",
+"Troubleshooting",
+"Microsoft stack",
+"Windows",
+"English"
+],
+"missing": [
+"AWS",
+"Linux",
+"Networking"
+],
+"salary": null,
+"location_info": {
+"mode": "onsite",
+"region_restricted": null,
+"apac_friendly": false,
+"home_city": true
+},
+"tags": [
+"IT System Administration",
+"Network Monitoring",
+"Cloud Computing",
+"Hệ Thống Active Directory",
+"problem-solving"
+],
+"company_info": {
+"type": "unknown",
+"type_label": "Type unclear",
+"type_reason": "not enough information",
+"industry": [],
+"hq": "",
+"site": "",
+"address": "11Floor, Block-B, Viettel Tower, 285 Cach Mang Thang 8 Street, Hoa Hung Ward, HCMC"
+}
+}
+},
+"metacrew|seniordevopsengineer": {
+"first_seen": "2026-12-20",
+"last_seen": "2026-12-20",
+"status": "open",
+"job": {
+"title": "Senior DevOps Engineer",
+"company": "METACREW COMPANY LIMITED",
+"url": "https://www.vietnamworks.com/2144020-jv",
+"apply_links": [
+{
+"source": "VietnamWorks",
+"url": "https://www.vietnamworks.com/2144020-jv"
+}
+],
+"sources": [
+"VietnamWorks"
+],
+"location": "Hồ Chí Minh - 8th Floor, IOS Tan Cang Building, No. 673 Dien Bien Phu Street, Thanh My Tay Ward, Ho Chi Minh City, Vietnam",
+"posted": "2026-12-18",
+"score": 42,
+"breakdown": {
+"skills": 15,
+"role": 12,
+"level": 8,
+"location": 7,
+"language": 0
+},
+"family": "Possible fit",
+"matched": [
+"Azure",
+"Troubleshooting",
+"Business analysis",
+"Microsoft stack"
+],
+"missing": [
+"AWS",
+"Google Cloud",
+"Linux",
+"Kubernetes / Docker",
+"Networking",
+"Terraform / IaC"
+],
+"salary": null,
+"location_info": {
+"mode": "onsite",
+"region_restricted": null,
+"apac_friendly": false,
+"home_city": true
+},
+"tags": [
+"Microsoft Azure",
+"Kubernetes",
+"Terraform",
+"Ci/Cd Methodologies",
+"Troubleshooting"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [
+"Developer tools"
+],
+"hq": "",
+"site": "",
+"address": "8th Floor, IOS Tan Cang Building, No. 673 Dien Bien Phu Street, Thanh My Tay Ward, Ho Chi Minh City, Vietnam"
+}
+}
+}
+},
+"updated": "2026-12-20T13:01+07:00"
 }
