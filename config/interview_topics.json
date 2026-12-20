@@ -99,7 +99,7 @@
      "prep": ["Read and explain a short piece of code; spot a bug",
               "Write a small script that calls an API and parses JSON",
               "Basic data structures (lists, dictionaries) and error handling"]},
-    {"id": "ai_tools", "name": "AI and Copilot", "pattern": "copilot|\\bllm\\b|generative ai|\\bgenai\\b|openai|chatgpt|machine learning|\\bai\\b",
+    {"id": "ai_tools", "name": "AI and Copilot", "pattern": "copilot|\\bllms?\\b|generative ai|\\bgenai\\b|openai|chatgpt|machine learning|prompt engineering|\\bai agents?\\b|\\bai[- ]powered",
      "prep": ["Microsoft 365 Copilot: licensing, data access through permissions, oversharing risks in SharePoint",
               "How you use AI tools in support work, and how you check their answers",
               "Basic terms: prompt, context, hallucination, RAG"]}

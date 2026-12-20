@@ -43,6 +43,16 @@ all professions (about 5,000 postings), is scored against that CV. Click **← B
 - The CV is read **in your browser only**. Nothing is uploaded, unless you added a Gemini key and click **✨ Read with AI**, which sends the text to Google to read it more accurately.
 - The pool comes from the same sources as your dashboard, so it's strongest for office, tech, support, finance and remote roles. The blocked Vietnamese sites are still missing.
 
+### Interview prep (button "◎ Interview prep" on every job)
+
+- **Technical focus:** the technical topics this company's job posts ask for, most-mentioned first, each with a revision checklist you can tick off.
+  Topics and checklists live in `config/interview_topics.json`, so you can edit them.
+- **Revise first:** skills this job mentions that aren't on your CV.
+- **Interview process:** sentences quoted from the company's posts that describe the interview steps, when the posts include them.
+- **Company feedback and interview reports:** one-click links to Glassdoor, Indeed, Reddit, Blind and LinkedIn (plus ITviec and Vietnamese review
+  searches for Vietnamese companies). These sites block automated reading, so the dashboard links to them instead of copying their reviews.
+- **Practice questions:** with a free Gemini key (AI settings), get likely technical questions, scenarios and behavioural questions for that job.
+
 ### Cover letters (button "✉ Cover letter" on every job)
 - **With a free Gemini key** (button **⚙ AI settings**, then get a key at https://aistudio.google.com/apikey): Gemini writes a tailored
   250–350 word letter from the CV and the job ad, in **English or Vietnamese**. It's told to use only facts from the CV, but check every line before sending.

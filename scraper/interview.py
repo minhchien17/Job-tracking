@@ -14,12 +14,22 @@ from pathlib import Path
 CFG = Path(__file__).resolve().parent.parent / "config" / "interview_topics.json"
 
 PROCESS_RX = re.compile(
-    r"interview|hiring process|recruitment process|selection process|our process|next steps?|take[- ]home|assessment|"
-    r"technical (test|exercise|screen|task|challenge)|coding (test|challenge)|case study|presentation|\brounds?\b|"
-    r"background check|reference check|phỏng vấn|vòng|bài test|quy trình tuyển dụng",
+    r"take[- ]home|technical (test|exercise|screen(ing)? call|interview|assessment)|coding (test|challenge|exercise|interview)|"
+    r"(interview|round|stage)\b.{0,60}case study|case study.{0,60}\b(interview|round|stage)|panel interview|pair[- ]programming interview|online test|"
+    r"\b(two|three|four|five|2|3|4|5)[- ](rounds?|stages?|steps?|interviews?)\b|"
+    r"(first|second|third|final|initial|hr) (round|interview|stage)|screening call|recruiter (call|screen)|hiring manager (call|interview|conversation)|"
+    r"(interview|hiring|recruitment|selection) process (consists|includes|involves|is|will|has|typically)|"
+    r"as part of (the|our) (interview|hiring) process,? you|"
+    r"phỏng vấn (vòng|trực tiếp|online|kỹ thuật)|vòng \d|bài test|quy trình tuyển dụng",
     re.I,
 )
-NOT_PROCESS = re.compile(r"equal opportunity|accommodation|disabilit|e-?verify|privacy notice|we do not discriminate|veteran", re.I)
+NOT_PROCESS = re.compile(
+    r"equal opportunity|accommodation|disabilit|e-?verify|privacy|discriminat|veteran|scam|fraud|fake|never (request|ask)|"
+    r"compensation|salary|pay range|AEDT|artificial intelligence|\bAI tools|automated|bank|drug|fingerprint|background check|"
+    r"presentation skills|[$€£]\s?\d|S\$|assessed throughout|more details|fundrais|we closed|"
+    r"(you will|you'll|ability to|responsible for) (conduct|lead|run|facilitate|deliver)|contribut\w* to technical screening|designed to evaluate",
+    re.I,
+)
 
 
 class Topics:
@@ -43,7 +53,7 @@ class Topics:
         return out[:10]
 
 
-def process(description: str, limit: int = 4) -> list[str]:
+def process(description: str, limit: int = 6) -> list[str]:
     """Sentences about the interview / hiring process, as written in the post."""
     text = re.sub(r"\s+", " ", description or "")
     sentences = re.split(r"(?<=[.!?])\s+|\s+[•·▪]\s+|\s+-\s+(?=[A-Z])", text)
