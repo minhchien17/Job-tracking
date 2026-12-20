@@ -31,9 +31,17 @@ def job(**kw) -> dict:
 # ---------------------------------------------------------------- remote job boards
 
 def remotive(ctx):
-    data = fetch_json("https://remotive.com/api/remote-jobs")
+    # Remotive asks for no more than a few requests a day; 4 calls.
+    items, seen = [], set()
+    for qs in ("category=customer-support", "category=devops", "category=all-others", "search=sharepoint"):
+        data = fetch_json(f"https://remotive.com/api/remote-jobs?{qs}")
+        for j in data.get("jobs", []):
+            if j.get("id") not in seen:
+                seen.add(j.get("id"))
+                items.append(j)
+        time.sleep(1)
     out = []
-    for j in data.get("jobs", []):
+    for j in items:
         out.append(job(source="Remotive", source_id=str(j.get("id")), title=j.get("title"), company=j.get("company_name"),
                        url=j.get("url"), location=j.get("candidate_required_location") or "Remote", work_mode="remote",
                        restrictions_text=j.get("candidate_required_location") or "", posted=parse_date(j.get("publication_date")),
@@ -266,6 +274,8 @@ def workable(ctx):
         data = fetch_json(f"https://apply.workable.com/api/v1/widget/accounts/{name}?details=true")
         res = []
         company = data.get("name") or name.title()
+        if ctx["debug"]:
+            ctx["log"](f"  Workable {name}: keys {list(data)[:8]}, {len(data.get('jobs') or [])} jobs")
         for j in data.get("jobs") or []:
             loc = ", ".join(x for x in [j.get("city"), j.get("state"), j.get("country")] if x)
             locs = j.get("locations") or []

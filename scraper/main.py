@@ -173,6 +173,11 @@ def run():
     for st in statuses:
         st["kept"] = sum(1 for j in merged.values() if st["name"] in j["sources"])
     log(f"{len(merged)} unique jobs after merging duplicates")
+    if debug:
+        ms = sorted(merged.values(), key=lambda x: -x["score"])
+        for j in ms[:70] + ms[70::max(1, len(ms) // 60)]:
+            li = j["location_info"]
+            log(f"  {j['score']:3} {li['mode'][:6]:6} {str(li['region_restricted'] or ''):14} {j['title'][:60]:60} | {j['company'][:22]:22} | {j['location'][:30]} | {','.join(j['sources'])}")
 
     # ---------------------------------------------------------------- history
     ok_sources = {s["name"] for s in statuses if s["status"] in ("ok",)}

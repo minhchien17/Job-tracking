@@ -1,26 +1,93 @@
 {
   "_comment": "Company career boards checked every day. To add a company, add its board name to the right list (the part of the careers URL after the site name, e.g. boards.greenhouse.io/<name>, jobs.lever.co/<name>, jobs.ashbyhq.com/<name>, apply.workable.com/<name>, jobs.smartrecruiters.com/<name>, <name>.recruitee.com). Wrong names show as 'not found' in Source status.",
   "greenhouse": [
-    "gitlab", "cloudflare", "datadog", "elastic", "mongodb", "twilio", "okta", "airtable", "asana", "dropbox",
-    "figma", "intercom", "gusto", "discord", "stripe", "databricks", "confluent", "grafanalabs", "postman", "pagerduty",
-    "newrelic", "coursera", "duolingo", "toast", "samsara", "braze", "contentful", "grab", "remotecom", "canonical",
-    "hubspot", "zscaler", "netskope", "sprinklr", "agoda", "appier", "thoughtspot", "smartsheet", "zendesk", "github"
+    "gitlab",
+    "cloudflare",
+    "datadog",
+    "elastic",
+    "mongodb",
+    "twilio",
+    "okta",
+    "airtable",
+    "asana",
+    "dropbox",
+    "figma",
+    "intercom",
+    "gusto",
+    "discord",
+    "stripe",
+    "databricks",
+    "grafanalabs",
+    "pagerduty",
+    "newrelic",
+    "coursera",
+    "duolingo",
+    "toast",
+    "samsara",
+    "braze",
+    "contentful",
+    "remotecom",
+    "canonical",
+    "zscaler",
+    "netskope",
+    "agoda",
+    "appier",
+    "smartsheet"
   ],
   "lever": [
-    "canva", "spotify", "palantir", "wealthsimple", "binance", "safetyculture", "employmenthero", "go1", "atlassian", "netlify",
-    "kraken", "matchgroup", "veeva", "nium", "crypto", "shopback", "xendit", "hive", "aircall", "whatnot"
+    "spotify",
+    "palantir",
+    "wealthsimple",
+    "binance",
+    "matchgroup",
+    "veeva",
+    "nium",
+    "crypto",
+    "hive"
   ],
   "ashby": [
-    "deel", "notion", "linear", "ramp", "vercel", "supabase", "posthog", "zapier", "1password", "multiverse",
-    "airwallex", "replit", "openai", "anthropic", "cursor", "clickup", "docker", "sentry", "n8n", "attio"
+    "deel",
+    "notion",
+    "linear",
+    "ramp",
+    "vercel",
+    "supabase",
+    "posthog",
+    "zapier",
+    "1password",
+    "multiverse",
+    "airwallex",
+    "replit",
+    "openai",
+    "clickup",
+    "docker",
+    "sentry",
+    "n8n",
+    "attio"
   ],
   "workable": [
-    "proxify", "toggl", "kms-technology", "hotjar", "softwareone", "bitpanda", "vmo-holdings", "smartosc", "nashtech", "tma-solutions"
+    "toggl",
+    "kms-technology",
+    "hotjar",
+    "softwareone",
+    "bitpanda",
+    "smartosc",
+    "nashtech",
+    "tma-solutions"
   ],
   "smartrecruiters": [
-    "Visa", "BoschGroup", "Freshworks", "Wolt", "ServiceNow", "Experian", "Equinix", "NielsenIQ", "Ubisoft2", "Sitel"
+    "Visa",
+    "BoschGroup",
+    "Freshworks",
+    "Wolt",
+    "ServiceNow",
+    "Experian",
+    "Equinix",
+    "NielsenIQ",
+    "Ubisoft2",
+    "Sitel"
   ],
   "recruitee": [
-    "employmenthero", "bitvavo", "personio", "mollie", "tradingview"
+    "personio"
   ]
 }
