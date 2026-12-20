@@ -21,7 +21,7 @@ q = urllib.parse.quote
 def job(**kw) -> dict:
     base = {"source": "", "source_id": "", "title": "", "company": "", "url": "", "location": "", "work_mode": None,
             "restrictions_text": "", "location_restrictions": None, "tz_restrictions": None, "posted": None,
-            "description": "", "salary": None, "tags": [], "vn_site": False}
+            "description": "", "salary": None, "tags": [], "vn_site": False, "address": "", "board": None}
     base.update(kw)
     base["title"] = re.sub(r"\s+", " ", (base["title"] or "")).strip()
     base["company"] = re.sub(r"\s+", " ", (base["company"] or "")).strip()
@@ -183,12 +183,19 @@ def arbeitnow(ctx):
 
 # ---------------------------------------------------------------- company career boards (ATS)
 
+def _disp(ctx, name):
+    return ctx["companies"].get("display_names", {}).get(name) or name.replace("-", " ").title()
+
+
 def _each_company(ctx, kind, fn):
     """Run fn(name) for each company; collect per-company problems without failing the whole source."""
     out, problems = [], []
     for name in ctx["companies"].get(kind, []):
         try:
-            out.extend(fn(name))
+            got = fn(name)
+            for j in got:
+                j["board"] = name
+            out.extend(got)
         except FetchError as e:
             problems.append(f"{name}: {'not found' if e.status == 404 else str(e)}")
         except Exception as e:
@@ -204,7 +211,7 @@ def greenhouse(ctx):
         res = []
         for j in data.get("jobs") or []:
             loc = (j.get("location") or {}).get("name") or ""
-            company = j.get("company_name") or name.title()
+            company = j.get("company_name") or _disp(ctx, name)
             res.append(job(source="Greenhouse", source_id=f"gh-{name}-{j.get('id')}", title=j.get("title"), company=company,
                            url=j.get("absolute_url"), location=loc, restrictions_text=loc,
                            posted=parse_date(j.get("first_published") or j.get("updated_at")),
@@ -235,7 +242,7 @@ def lever(ctx):
                        "period": (sr.get("interval") or "").replace("per-", ""), "text": ""}
             desc = (j.get("descriptionPlain") or "") + "\n" + "\n".join(
                 html_to_text(x.get("content")) for x in (j.get("lists") or [])) + "\n" + (j.get("additionalPlain") or "")
-            res.append(job(source="Lever", source_id=f"lv-{name}-{j.get('id')}", title=j.get("text"), company=name.title(),
+            res.append(job(source="Lever", source_id=f"lv-{name}-{j.get('id')}", title=j.get("text"), company=_disp(ctx, name),
                            url=j.get("hostedUrl") or j.get("applyUrl"), location=loc, work_mode=mode, restrictions_text=loc,
                            posted=parse_date(j.get("createdAt")), description=desc, salary=sal or _salary_from_text(desc)))
         return res
@@ -261,7 +268,7 @@ def ashby(ctx):
                            "period": c.get("interval") or "year", "text": comp.get("compensationTierSummary") or ""}
                     break
             locs = ", ".join([loc] + [e for e in extra if e])
-            res.append(job(source="Ashby", source_id=f"ab-{name}-{j.get('id')}", title=j.get("title"), company=name.title(),
+            res.append(job(source="Ashby", source_id=f"ab-{name}-{j.get('id')}", title=j.get("title"), company=_disp(ctx, name),
                            url=j.get("jobUrl") or j.get("applyUrl"), location=locs, work_mode=mode, restrictions_text=locs,
                            posted=parse_date(j.get("publishedAt")), description=j.get("descriptionPlain") or html_to_text(j.get("descriptionHtml")),
                            salary=sal))
@@ -273,7 +280,7 @@ def workable(ctx):
     def one(name):
         data = fetch_json(f"https://apply.workable.com/api/v1/widget/accounts/{name}?details=true")
         res = []
-        company = data.get("name") or name.title()
+        company = data.get("name") or _disp(ctx, name)
         if ctx["debug"]:
             ctx["log"](f"  Workable {name}: keys {list(data)[:8]}, {len(data.get('jobs') or [])} jobs")
         for j in data.get("jobs") or []:
@@ -331,7 +338,7 @@ def recruitee(ctx):
             if s.get("min") or s.get("max"):
                 sal = {"min": s.get("min"), "max": s.get("max"), "currency": s.get("currency"), "period": s.get("period"), "text": ""}
             res.append(job(source="Recruitee", source_id=f"rc-{name}-{j.get('id')}", title=j.get("title"),
-                           company=j.get("company_name") or name.title(), url=j.get("careers_apply_url") or j.get("careers_url"),
+                           company=j.get("company_name") or _disp(ctx, name), url=j.get("careers_apply_url") or j.get("careers_url"),
                            location=loc, work_mode=mode, restrictions_text=loc, posted=parse_date(j.get("published_at") or j.get("created_at")),
                            description=html_to_text((j.get("description") or "") + (j.get("requirements") or "")), salary=sal))
         return res
@@ -362,6 +369,7 @@ def vietnamworks(ctx):
             locs = j.get("workingLocations") or []
             loc = "; ".join(filter(None, ((l.get("cityNameVI") or l.get("cityName") or "") + (" - " + l["address"] if l.get("address") else "")
                                           for l in locs if isinstance(l, dict))))
+            address = "; ".join(l.get("address") for l in locs if isinstance(l, dict) and l.get("address"))
             sal = None
             if j.get("isSalaryVisible", True) and (j.get("salaryMin") or j.get("salaryMax")):
                 sal = {"min": j.get("salaryMin") or None, "max": j.get("salaryMax") or None,
@@ -372,7 +380,7 @@ def vietnamworks(ctx):
             out.append(job(source="VietnamWorks", source_id=str(jid), title=j.get("jobTitle"), company=j.get("companyName"),
                            url=url, location=loc or "Vietnam", work_mode=mode, posted=parse_date(j.get("approvedOn") or j.get("createdOn")),
                            description=html_to_text((j.get("jobDescription") or "") + "\n" + (j.get("jobRequirement") or "")),
-                           salary=sal, tags=[s for s in skills if s], vn_site=True))
+                           salary=sal, tags=[s for s in skills if s], vn_site=True, address=address))
         time.sleep(1.5)
     return out
 

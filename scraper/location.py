@@ -97,10 +97,15 @@ def assess(job: dict, home_patterns: list[str]) -> dict | None:
     else:
         label = region_label(restr_text) or region_label(loc if loc.lower() != "remote" else "")
         if not label and not OK_REGION.search(restr_text + " " + loc):
+            cs = [SHORT.get(c, c) for c in countries_in(restr_text + " ; " + loc) if c.lower() != "vietnam"]
+            if cs:
+                label = (cs[0] if len(cs) == 1 else " / ".join(cs[:2]) + (" …" if len(cs) > 2 else "")) + " only"
+        if not label and not OK_REGION.search(restr_text + " " + loc):
             m = DESC_RESTRICT.search(desc)
             if m:
                 phrase = m.group(0)
                 label = region_label(phrase) or "Location restricted"
+    label = label or title_region(job.get("title") or "")
     if job.get("vn_site") or is_home_city(loc, home_patterns):
         label = None
         info["apac_friendly"] = True
@@ -118,3 +123,70 @@ def assess(job: dict, home_patterns: list[str]) -> dict | None:
     if not label and APAC_HINT.search(restr_text + " " + loc + " " + desc[:2500]):
         info["apac_friendly"] = True
     return info
+
+
+# ---------------------------------------------------------------- country detection for "Remote, <somewhere>" postings
+COUNTRIES = ["Afghanistan", "Argentina", "Australia", "Austria", "Bangladesh", "Belgium", "Brazil", "Bulgaria", "Cambodia", "Canada",
+             "Chile", "China", "Colombia", "Costa Rica", "Croatia", "Cyprus", "Czech Republic", "Czechia", "Denmark", "Egypt", "Estonia",
+             "Finland", "France", "Germany", "Ghana", "Greece", "Hong Kong", "Hungary", "India", "Indonesia", "Ireland", "Israel", "Italy",
+             "Japan", "Kenya", "Latvia", "Lithuania", "Luxembourg", "Malaysia", "Malta", "Mexico", "Morocco", "Netherlands", "New Zealand",
+             "Nigeria", "Norway", "Pakistan", "Peru", "Philippines", "Poland", "Portugal", "Romania", "Saudi Arabia", "Serbia", "Singapore",
+             "Slovakia", "Slovenia", "South Africa", "South Korea", "Korea", "Spain", "Sri Lanka", "Sweden", "Switzerland", "Taiwan",
+             "Thailand", "Turkey", "Türkiye", "Ukraine", "United Arab Emirates", "UAE", "United Kingdom", "United States", "Uruguay"]
+CITY_COUNTRY = {
+    "san francisco": "United States", "new york": "United States", "nyc": "United States", "seattle": "United States",
+    "austin": "United States", "boston": "United States", "chicago": "United States", "denver": "United States",
+    "atlanta": "United States", "dallas": "United States", "los angeles": "United States", "san jose": "United States",
+    "washington": "United States", "palo alto": "United States", "mountain view": "United States", "columbus": "United States",
+    "philadelphia": "United States", "miami": "United States", "portland": "United States", "san diego": "United States",
+    "toronto": "Canada", "vancouver": "Canada", "montreal": "Canada", "ontario": "Canada", "london": "United Kingdom",
+    "dublin": "Ireland", "berlin": "Germany", "munich": "Germany", "paris": "France", "amsterdam": "Netherlands",
+    "barcelona": "Spain", "madrid": "Spain", "lisbon": "Portugal", "warsaw": "Poland", "stockholm": "Sweden",
+    "tokyo": "Japan", "osaka": "Japan", "seoul": "South Korea", "sydney": "Australia", "melbourne": "Australia",
+    "bengaluru": "India", "bangalore": "India", "hyderabad": "India", "pune": "India", "chennai": "India", "mumbai": "India",
+    "manila": "Philippines", "taipei": "Taiwan", "kuala lumpur": "Malaysia", "jakarta": "Indonesia", "bangkok": "Thailand",
+    "tel aviv": "Israel", "são paulo": "Brazil", "sao paulo": "Brazil", "mexico city": "Mexico", "bogota": "Colombia",
+    "zurich": "Switzerland", "vienna": "Austria", "prague": "Czech Republic", "budapest": "Hungary", "cape town": "South Africa",
+    "auckland": "New Zealand", "dubai": "United Arab Emirates", "shanghai": "China", "beijing": "China", "shenzhen": "China",
+}
+US_STATES = ["Alabama", "Alaska", "Arizona", "Arkansas", "California", "Colorado", "Connecticut", "Delaware", "Florida", "Georgia",
+             "Hawaii", "Idaho", "Illinois", "Indiana", "Iowa", "Kansas", "Kentucky", "Louisiana", "Maine", "Maryland", "Massachusetts",
+             "Michigan", "Minnesota", "Mississippi", "Missouri", "Montana", "Nebraska", "Nevada", "New Hampshire", "New Jersey",
+             "New Mexico", "North Carolina", "North Dakota", "Ohio", "Oklahoma", "Oregon", "Pennsylvania", "Rhode Island",
+             "South Carolina", "South Dakota", "Tennessee", "Texas", "Utah", "Vermont", "Virginia", "Wisconsin", "Wyoming"]
+US_CODES = "AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC".split()
+_COUNTRY_RX = re.compile(r"\b(" + "|".join(re.escape(c) for c in sorted(COUNTRIES, key=len, reverse=True)) + r")\b", re.I)
+_CITY_RX = re.compile(r"\b(" + "|".join(re.escape(c) for c in sorted(CITY_COUNTRY, key=len, reverse=True)) + r")\b", re.I)
+_STATE_RX = re.compile(r"\b(" + "|".join(US_STATES) + r")\b|(?:Remote|Hybrid)\s*[-–,]\s*(?:" + "|".join(US_CODES) + r")\b")
+TITLE_REGION = [("Europe only", r"\b(EMEA|EU|DACH|Nordics|Europe|European)\b"), ("Americas only", r"\b(AMER|AMERICAS|NORAM|NA)\b"),
+                ("LATAM only", r"\bLATAM\b"), ("UK only", r"\bUK\b"), ("US only", r"\b(US|USA)\b"), ("Australia/NZ only", r"\bANZ\b")]
+_NORMALISE = {"korea": "South Korea", "czechia": "Czech Republic", "türkiye": "Turkey", "uae": "United Arab Emirates"}
+
+
+def countries_in(text: str) -> list[str]:
+    found = []
+    for m in _COUNTRY_RX.finditer(text or ""):
+        c = m.group(1)
+        c = _NORMALISE.get(c.lower(), next((x for x in COUNTRIES if x.lower() == c.lower()), c))
+        if c not in found:
+            found.append(c)
+    for m in _CITY_RX.finditer(text or ""):
+        c = CITY_COUNTRY[m.group(1).lower()]
+        if c not in found:
+            found.append(c)
+    if _STATE_RX.search(text or "") and "United States" not in found:
+        found.append("United States")
+    return found
+
+
+def title_region(title: str) -> str | None:
+    t = title or ""
+    if re.search(r"\bAPAC\b|Asia|Vietnam|Việt Nam|Global|Worldwide", t, re.I):
+        return None
+    for label, rx in TITLE_REGION:
+        if re.search(rx, t):
+            return label
+    cs = [c for c in countries_in(re.sub(r"^[^(\-–,]*", "", t)) if c != "Vietnam"]  # only the part after "-", "(" or ","
+    return (SHORT.get(cs[0], cs[0]) + " only") if cs else None
+
+SHORT = {"United States": "US", "United Kingdom": "UK", "United Arab Emirates": "UAE"}

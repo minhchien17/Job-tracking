@@ -15,6 +15,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 from . import ai_review, notify
+from .companies import CompanyInfo
 from .location import assess
 from .salary import best_monthly_vnd, load_rates, to_vnd_month
 from .scoring import Scorer, role_group
@@ -77,6 +78,7 @@ def run():
     hjobs = history.setdefault("jobs", {})
     today = today_vn()
     scorer = Scorer(profile)
+    cinfo = CompanyInfo(load("company_info.json", {}) or {})
     rates, rates_src = load_rates(log)
     log(f"Exchange rates: {rates_src}")
 
@@ -144,6 +146,7 @@ def run():
         j["salary"] = sal
         j["location_info"] = loc
         j["key"] = dedupe_key(j["company"], j["title"])
+        j["company_info"] = cinfo.profile(j, j.get("board"))
         kept.append(j)
     log(f"Kept {len(kept)} of {len(raw)} postings; dropped {dropped}")
 
@@ -187,7 +190,8 @@ def run():
             rec.pop("closed_on", None)
         rec.update({"last_seen": today, "status": "open"})
         rec["job"] = {k: j[k] for k in ("title", "company", "url", "apply_links", "sources", "location", "posted", "score",
-                                         "breakdown", "family", "matched", "missing", "salary", "location_info", "tags")}
+                                         "breakdown", "family", "matched", "missing", "salary", "location_info", "tags",
+                                         "company_info")}
         hjobs[key] = rec
     cutoff = (date.fromisoformat(today) - timedelta(days=KEEP_DAYS)).isoformat()
     for key in list(hjobs):
@@ -262,6 +266,13 @@ def run():
         if key in merged:
             descs[key] = merged[key]["description"][:8000]
     jobs_out.sort(key=lambda x: (x["status"] != "open", -x["score"]))
+    per_co = {}
+    for x in jobs_out:
+        if x["status"] == "open":
+            ck = dedupe_key(x["company"], "")
+            per_co[ck] = per_co.get(ck, 0) + 1
+    for x in jobs_out:
+        x["company_open_roles"] = per_co.get(dedupe_key(x["company"], ""), 0)
     repo = os.environ.get("GITHUB_REPOSITORY", "owner/repo")
     owner, name = repo.split("/", 1)
     dashboard = f"https://{owner.lower()}.github.io/{name}/"

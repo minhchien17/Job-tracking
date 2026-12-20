@@ -90,11 +90,18 @@ class Scorer:
         else:
             loc_pts = 7 if loc["home_city"] else 2
 
-        total = max(0, min(100, skill_pts + fam_pts + level_pts + loc_pts))
+        lang_pen = 0
+        lang = re.search(r"japanese|korean|mandarin|chinese|cantonese|german|french|spanish|portuguese|italian|dutch|thai|"
+                         r"indonesian|bahasa|turkish|arabic|hebrew|polish|russian|bilingual|tiếng nhật|tiếng hàn|tiếng trung", title, re.I)
+        if lang:
+            lang_pen = 15
+        total = max(0, min(100, skill_pts + fam_pts + level_pts + loc_pts - lang_pen))
         missing = [label for label, rx in self.gaps if rx.search(text)]
+        if lang and "Bilingual" not in missing and lang.group(0).lower() == "bilingual":
+            missing.insert(0, "Second language (bilingual role)")
         return {
             "score": total,
-            "breakdown": {"skills": skill_pts, "role": fam_pts, "level": level_pts, "location": loc_pts},
+            "breakdown": {"skills": skill_pts, "role": fam_pts, "level": level_pts, "location": loc_pts, "language": -lang_pen},
             "family": fam_label or "Skills match",
             "matched": matched[:12],
             "missing": missing[:8],

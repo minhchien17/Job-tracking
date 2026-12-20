@@ -1,10 +1,14 @@
 (() => {
   "use strict";
   const $ = (s) => document.querySelector(s);
+  const $$ = (s) => [...document.querySelectorAll(s)];
   const MARKS_KEY = "jobtracker.marks.v1";
-  const FILTER_KEY = "jobtracker.filters.v1";
-  let DATA = null, DESCS = null;
-  let marks = load(MARKS_KEY, {});
+  const NOTES_KEY = "jobtracker.notes.v1";
+  const DATES_KEY = "jobtracker.markdates.v1";
+  const FILTER_KEY = "jobtracker.filters.v2";
+  const PAGE = 40;
+  let DATA = null, DESCS = null, shown = PAGE, lastRows = [];
+  let marks = load(MARKS_KEY, {}), notes = load(NOTES_KEY, {}), markDates = load(DATES_KEY, {});
 
   function load(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }
   function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }
@@ -13,41 +17,56 @@
   function m(v) { return v == null ? "" : (v / 1e6).toLocaleString("en-US", { maximumFractionDigits: v >= 1e8 ? 0 : 1 }) + "M"; }
   function fmtDate(d) {
     if (!d) return "unknown";
-    const dt = new Date(d + "T00:00:00");
-    return dt.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+    return new Date(d + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
   }
-  function daysAgo(d) {
-    if (!d || !DATA) return "";
-    const n = Math.round((new Date(DATA.today) - new Date(d)) / 864e5);
-    return n <= 0 ? "today" : n === 1 ? "yesterday" : `${n} days ago`;
-  }
-  function toast(msg) { const t = $("#toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove("show"), 1800); }
+  function ageDays(d) { return d && DATA ? Math.round((new Date(DATA.today) - new Date(d)) / 864e5) : null; }
+  function daysAgo(d) { const n = ageDays(d); return n == null ? "" : n <= 0 ? "today" : n === 1 ? "yesterday" : `${n} days ago`; }
+  function toast(msg) { const t = $("#toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove("show"), 1900); }
+  const MODE_LABEL = { remote: "Remote", hybrid: "Hybrid", onsite: "On-site" };
+  const CTYPE = { product: "Product", enterprise: "In-house", outsourcing: "Outsourcing", bpo: "BPO", agency: "Agency", unknown: "Type unclear" };
+  const ci = (j) => j.company_info || { type: "unknown", type_label: "Type unclear", industry: [] };
 
   // ------------------------------------------------------------------ filters
+  const ALL_CTYPES = Object.keys(CTYPE);
   const DEFAULTS = { q: "", modes: ["remote", "hybrid", "onsite"], view: "active", sort: "score", layout: "cards", minScore: 40, minSalary: 25,
-    showNoSalary: true, source: "", newOnly: false, apacOnly: false, showRestricted: false, showClosed: false };
+    showNoSalary: true, source: "", posted: 0, ctypes: ALL_CTYPES, industry: "", newOnly: false, apacOnly: false, showRestricted: false,
+    showClosed: false };
   let F = Object.assign({}, DEFAULTS, load(FILTER_KEY, {}));
 
   function syncInputs() {
     $("#q").value = F.q;
-    document.querySelectorAll("input[name=mode]").forEach((el) => (el.checked = F.modes.includes(el.value)));
-    document.querySelectorAll("input[name=layout]").forEach((el) => (el.checked = el.value === F.layout));
+    $$("input[name=mode]").forEach((el) => (el.checked = F.modes.includes(el.value)));
+    $$("input[name=ctype]").forEach((el) => (el.checked = F.ctypes.includes(el.value)));
+    $$("input[name=layout]").forEach((el) => (el.checked = el.value === F.layout));
     $("#view").value = F.view; $("#sort").value = F.sort; $("#minScore").value = F.minScore; $("#minSalary").value = F.minSalary;
-    $("#showNoSalary").checked = F.showNoSalary; $("#source").value = F.source; $("#newOnly").checked = F.newOnly;
-    $("#apacOnly").checked = F.apacOnly; $("#showRestricted").checked = F.showRestricted; $("#showClosed").checked = F.showClosed;
+    $("#showNoSalary").checked = F.showNoSalary; $("#source").value = F.source; $("#posted").value = String(F.posted);
+    $("#industry").value = F.industry; $("#newOnly").checked = F.newOnly; $("#apacOnly").checked = F.apacOnly;
+    $("#showRestricted").checked = F.showRestricted; $("#showClosed").checked = F.showClosed;
     $("#scoreVal").textContent = F.minScore; $("#salVal").textContent = F.minSalary + "M";
   }
   function readInputs() {
     F.q = $("#q").value.trim();
-    F.modes = [...document.querySelectorAll("input[name=mode]:checked")].map((e) => e.value);
-    F.layout = (document.querySelector("input[name=layout]:checked") || {}).value || "cards";
+    F.modes = $$("input[name=mode]:checked").map((e) => e.value);
+    F.ctypes = $$("input[name=ctype]:checked").map((e) => e.value);
+    F.layout = ($("input[name=layout]:checked") || {}).value || "cards";
     F.view = $("#view").value; F.sort = $("#sort").value; F.minScore = +$("#minScore").value; F.minSalary = +$("#minSalary").value;
-    F.showNoSalary = $("#showNoSalary").checked; F.source = $("#source").value; F.newOnly = $("#newOnly").checked;
-    F.apacOnly = $("#apacOnly").checked; F.showRestricted = $("#showRestricted").checked; F.showClosed = $("#showClosed").checked;
+    F.showNoSalary = $("#showNoSalary").checked; F.source = $("#source").value; F.posted = +$("#posted").value; F.industry = $("#industry").value;
+    F.newOnly = $("#newOnly").checked; F.apacOnly = $("#apacOnly").checked; F.showRestricted = $("#showRestricted").checked;
+    F.showClosed = $("#showClosed").checked;
     $("#scoreVal").textContent = F.minScore; $("#salVal").textContent = F.minSalary + "M";
     save(FILTER_KEY, F);
+    shown = PAGE;
     render();
   }
+  function applyFilters(over, activeQuick) {
+    F = Object.assign({}, DEFAULTS, { layout: F.layout }, over);
+    save(FILTER_KEY, F); syncInputs(); shown = PAGE; render();
+    $$("#quick button").forEach((b) => b.classList.toggle("active", b.dataset.quick === activeQuick));
+  }
+  const QUICK = {
+    top: { minScore: 70 }, new: { newOnly: true }, remote: { modes: ["remote"] }, hcm: { modes: ["onsite", "hybrid"] },
+    salary: { showNoSalary: false }, saved: { view: "saved", minScore: 0 }, applied: { view: "applied", minScore: 0 }, all: { minScore: 0 },
+  };
 
   function topSalary(j) { return j.salary ? (j.salary.max_vnd || j.salary.min_vnd) : null; }
 
@@ -59,29 +78,34 @@
       if (["saved", "applied", "hidden"].includes(F.view) && mk !== F.view) return false;
       if (!F.showClosed && j.status === "closed" && !(mk === "saved" || mk === "applied")) return false;
       if (!F.modes.includes(j.location_info.mode)) return false;
+      if (!F.ctypes.includes(ci(j).type || "unknown")) return false;
+      if (F.industry && !(ci(j).industry || []).includes(F.industry)) return false;
       if (j.score < F.minScore) return false;
       const top = topSalary(j);
       if (top == null ? !F.showNoSalary : top < F.minSalary * 1e6) return false;
       if (F.source && !j.sources.includes(F.source)) return false;
+      if (F.posted) { const a = ageDays(j.posted || j.first_seen); if (a == null || a > F.posted) return false; }
       if (F.newOnly && !j.new_today) return false;
       if (F.apacOnly && !(j.location_info.apac_friendly || j.location_info.home_city)) return false;
-      if (!F.showRestricted && j.location_info.region_restricted) return false;
+      if (!F.showRestricted && j.location_info.region_restricted && F.view === "active") return false;
       if (q) {
-        const hay = [j.title, j.company, j.location, (j.matched || []).join(" "), (j.tags || []).join(" ")].join(" ").toLowerCase();
-        if (!hay.includes(q)) return false;
+        const c = ci(j);
+        const hay = [j.title, j.company, j.location, c.type_label, (c.industry || []).join(" "), c.hq, c.address,
+          (j.matched || []).join(" "), (j.tags || []).join(" "), notes[j.key] || ""].join(" ").toLowerCase();
+        if (!q.split(/\s+/).every((w) => hay.includes(w))) return false;
       }
       return true;
     }).sort((a, b) => {
       if (F.sort === "posted") return (b.posted || b.first_seen || "").localeCompare(a.posted || a.first_seen || "") || b.score - a.score;
       if (F.sort === "salary") return (topSalary(b) || 0) - (topSalary(a) || 0) || b.score - a.score;
       if (F.sort === "ai") return ((b.ai || {}).fit ?? -1) - ((a.ai || {}).fit ?? -1) || b.score - a.score;
+      if (F.sort === "company") return (a.company || "").localeCompare(b.company || "") || b.score - a.score;
       return (a.status === "closed") - (b.status === "closed") || b.score - a.score || (b.posted || "").localeCompare(a.posted || "");
     });
   }
 
   // ------------------------------------------------------------------ rendering
   function scoreClass(s) { return s >= 70 ? "hi" : s >= 50 ? "mid" : "lo"; }
-  const MODE_LABEL = { remote: "Remote", hybrid: "Hybrid", onsite: "On-site" };
 
   function salaryHtml(j) {
     const s = j.salary;
@@ -92,7 +116,7 @@
     if (s.currency && s.currency !== "VND") {
       const n = (v) => v == null ? "" : Number(v).toLocaleString("en-US", { maximumFractionDigits: 0 });
       const per = { hour: "hour", day: "day", week: "week", biweek: "2 weeks", month: "month", year: "year" }[s.period] || s.period;
-      orig = ` <span class="breakdown">(${esc(s.currency)} ${n(s.min)}${s.min && s.max ? "–" : ""}${n(s.max)} per ${esc(per)})</span>`;
+      orig = ` <span class="muted">(${esc(s.currency)} ${n(s.min)}${s.min && s.max ? "–" : ""}${n(s.max)} per ${esc(per)})</span>`;
     }
     return `<span class="tag posted">posted</span> <b>${vnd} VND/month</b>${orig}`;
   }
@@ -102,52 +126,73 @@
     if (j.new_today) out.push(`<span class="badge new">New today</span>`);
     if (j.status === "closed") out.push(`<span class="badge closed">Closed ${j.closed_on ? "· " + fmtDate(j.closed_on) : ""}</span>`);
     out.push(`<span class="badge ${L.mode}">${MODE_LABEL[L.mode]}</span>`);
-    if (L.home_city) out.push(`<span class="badge apac">Ho Chi Minh City</span>`);
+    if (L.home_city) out.push(`<span class="badge apac">📍 Ho Chi Minh City</span>`);
     else if (L.apac_friendly && !L.region_restricted) out.push(`<span class="badge apac">APAC-friendly</span>`);
-    if (L.region_restricted) out.push(`<span class="badge restricted">${esc(L.region_restricted)}</span>`);
+    if (L.region_restricted) out.push(`<span class="badge restricted" title="Applicants probably must live here">${esc(L.region_restricted)}</span>`);
+    const c = ci(j);
+    out.push(`<span class="badge ct ct-${esc(c.type)}" title="${esc(c.type_label)}: ${esc(c.type_reason || "")}">${esc(CTYPE[c.type] || "Type unclear")}</span>`);
     const mk = marks[j.key];
-    if (mk) out.push(`<span class="badge mark">${{ saved: "★ Saved", applied: "✓ Applied", hidden: "Not interested" }[mk]}</span>`);
+    if (mk) out.push(`<span class="badge mark">${{ saved: "★ Saved", applied: "✓ Applied", hidden: "Not interested" }[mk]}${markDates[j.key] ? " · " + fmtDate(markDates[j.key]) : ""}</span>`);
     return out.join("");
+  }
+
+  function companyHtml(j) {
+    const c = ci(j);
+    const rows = [];
+    rows.push(`<span><span class="k">Type</span> <b class="ct-text ct-${esc(c.type)}">${esc(c.type_label)}</b>${c.type_reason ? ` <span class="muted">(${esc(c.type_reason)})</span>` : ""}</span>`);
+    if (c.industry && c.industry.length) rows.push(`<span><span class="k">Industry</span> ${c.industry.map((x) => `<button class="chip ind" data-ind="${esc(x)}">${esc(x)}</button>`).join(" ")}</span>`);
+    if (c.hq) rows.push(`<span><span class="k">HQ</span> ${esc(c.hq)}</span>`);
+    const addr = c.address || (j.location_info.mode !== "remote" ? j.location : "");
+    if (addr) rows.push(`<span><span class="k">Work address</span> ${esc(addr)} <a href="https://www.google.com/maps/search/${encodeURIComponent(addr)}" target="_blank" rel="noopener">map ↗</a></span>`);
+    if (c.site) rows.push(`<span><a href="${safeUrl(c.site)}" target="_blank" rel="noopener">Company website ↗</a></span>`);
+    if (j.company_open_roles > 1) rows.push(`<span><button class="link-btn" data-company="${esc(j.company)}">${j.company_open_roles} matching roles at this company →</button></span>`);
+    return `<div class="company">${rows.join("")}</div>`;
   }
 
   function estimatesHtml(j) {
     const items = (j.estimates || []).map((e) => {
-      const link = e.url ? `<a href="${safeUrl(e.url)}" target="_blank" rel="noopener">${esc(e.source)}</a>` : esc(e.source);
+      const link = e.url ? `<a href="${safeUrl(e.url)}" target="_blank" rel="noopener">${esc(e.source)} ↗</a>` : `<b>${esc(e.source)}</b>`;
       if (e.type === "estimate") return `<li><span class="tag estimate">estimate</span> ${esc(e.text)} · ${link}</li>`;
-      return `<li><span class="tag estimate">estimate</span> ${link}: ${esc(e.text)}</li>`;
+      return `<li><span class="tag estimate">estimate</span> ${link} ${esc(e.text)}</li>`;
     });
-    return `<details class="est"><summary>Salary estimates (${items.length} sources)</summary><ul>${items.join("")}</ul></details>`;
+    const nums = (j.estimates || []).filter((e) => e.type === "estimate").length;
+    return `<details class="est"><summary>Salary estimates · ${nums} figure${nums === 1 ? "" : "s"} + ${items.length - nums} salary sites</summary><ul>${items.join("")}</ul></details>`;
   }
 
   function card(j) {
     const b = j.breakdown || {};
     const links = j.apply_links || [{ source: j.sources[0], url: j.url }];
-    const apply = links.map((l, i) => `<a class="btn ${i === 0 ? "primary" : ""}" href="${safeUrl(l.url)}" target="_blank" rel="noopener">${i === 0 ? "Apply" : "Also on " + esc(l.source)}</a>`).join("");
+    const apply = links.map((l, i) => `<a class="btn ${i === 0 ? "primary" : ""}" href="${safeUrl(l.url)}" target="_blank" rel="noopener">${i === 0 ? "Apply ↗" : "Also on " + esc(l.source)}</a>`).join("");
     const mk = marks[j.key];
-    const ai = j.ai ? `<div class="ai"><b>AI fit ${esc(j.ai.fit)}</b> · ${esc(j.ai.verdict)}${j.ai.gaps && !/^none/i.test(j.ai.gaps) ? ` <span class="breakdown">Gaps: ${esc(j.ai.gaps)}</span>` : ""}</div>` : "";
+    const ai = j.ai ? `<div class="ai"><span class="ai-score ${scoreClass(j.ai.fit)}">AI fit ${esc(j.ai.fit)}</span> ${esc(j.ai.verdict)}${j.ai.gaps && !/^none/i.test(j.ai.gaps) ? `<div class="muted">Gaps: ${esc(j.ai.gaps)}</div>` : ""}</div>` : "";
     const matched = (j.matched || []).map((x) => `<span class="chip">${esc(x)}</span>`).join("");
     const missing = (j.missing || []).map((x) => `<span class="chip miss">${esc(x)}</span>`).join("");
-    return `<article class="card ${j.status === "closed" ? "closed" : ""}" data-key="${esc(j.key)}">
-      <div class="score-wrap"><div class="score ${scoreClass(j.score)}" title="Match score">${j.score}</div><div class="score-cap">match</div></div>
-      <div>
+    const note = notes[j.key] || "";
+    const lang = b.language ? ` − language ${-b.language}` : "";
+    return `<article class="card s-${scoreClass(j.score)} ${j.status === "closed" ? "closed" : ""}" data-key="${esc(j.key)}">
+      <div class="score-wrap"><div class="score ${scoreClass(j.score)}" title="Match score: how well this job fits your CV">${j.score}</div><div class="score-cap">match</div></div>
+      <div class="head">
         <h2 class="title"><a href="${safeUrl(links[0].url)}" target="_blank" rel="noopener">${esc(j.title)}</a></h2>
-        <div class="co">${esc(j.company || "Company not shown")} · ${esc(j.location || "")}</div>
+        <div class="co"><button class="link-btn co-name" data-company="${esc(j.company)}" title="Show all jobs at this company">${esc(j.company || "Company not shown")}</button> · ${esc(j.location || "")}</div>
         <div class="badges">${badges(j)}</div>
       </div>
       <div class="body">
-        <div class="meta"><span>Posted: <b>${fmtDate(j.posted)}</b>${j.posted ? " (" + daysAgo(j.posted) + ")" : ""}</span>
-          <span>First seen: ${fmtDate(j.first_seen)}</span><span>Source: ${j.sources.map(esc).join(", ")}</span><span>${esc(j.family)}</span></div>
+        <div class="meta"><span>🗓 Posted <b>${fmtDate(j.posted)}</b>${j.posted ? " (" + daysAgo(j.posted) + ")" : ""}</span>
+          <span>First seen ${fmtDate(j.first_seen)}</span><span>Source: ${j.sources.map(esc).join(", ")}</span><span>${esc(j.family)}</span></div>
         <div class="salary">${salaryHtml(j)}</div>
-        ${matched ? `<div class="chips"><span class="lbl">Matches your CV:</span>${matched}</div>` : ""}
-        ${missing ? `<div class="chips"><span class="lbl">You may be missing:</span>${missing}</div>` : ""}
-        <div class="breakdown">Score: skills ${b.skills ?? "?"}/60 · role ${b.role ?? "?"}/25 · level ${b.level ?? "?"}/8 · location ${b.location ?? "?"}/7</div>
+        ${companyHtml(j)}
+        ${matched ? `<div class="chips"><span class="lbl">Matches your CV</span>${matched}</div>` : ""}
+        ${missing ? `<div class="chips"><span class="lbl">You may be missing</span>${missing}</div>` : ""}
+        <div class="breakdown">Score = skills ${b.skills ?? "?"}/60 + role ${b.role ?? "?"}/25 + level ${b.level ?? "?"}/8 + location ${b.location ?? "?"}/7${lang}</div>
         ${ai}
         ${estimatesHtml(j)}
+        <div class="note-wrap" ${note ? "" : "hidden"}><textarea class="note" placeholder="Your notes (saved in this browser)" rows="2">${esc(note)}</textarea></div>
         <div class="actions">${apply}
-          <button class="btn" data-act="copy">Copy job description</button>
+          <button class="btn" data-act="copy" title="Copy the full job description, e.g. to tailor your CV">⧉ Copy job description</button>
           <button class="btn ${mk === "saved" ? "on" : ""}" data-act="saved">${mk === "saved" ? "★ Saved" : "☆ Save"}</button>
           <button class="btn ${mk === "applied" ? "on" : ""}" data-act="applied">${mk === "applied" ? "✓ Applied" : "Mark applied"}</button>
           <button class="btn ${mk === "hidden" ? "on-red" : ""}" data-act="hidden">${mk === "hidden" ? "Undo not interested" : "Not interested"}</button>
+          <button class="btn ghost" data-act="note">✎ Note</button>
         </div>
       </div>
     </article>`;
@@ -156,49 +201,68 @@
   function table(rows) {
     const tr = rows.map((j) => {
       const s = j.salary; const top = topSalary(j);
-      const sal = s ? `${s.min_vnd && s.max_vnd ? m(s.min_vnd) + "–" + m(s.max_vnd) : m(top)} <span class="tag posted">posted</span>` : `<span class="nosal">Salary not listed</span>`;
+      const sal = s ? `${s.min_vnd && s.max_vnd ? m(s.min_vnd) + "–" + m(s.max_vnd) : m(top)} <span class="tag posted">posted</span>` : `<span class="nosal">Not listed</span>`;
       const url = (j.apply_links || [])[0]?.url || j.url;
-      const mk = marks[j.key];
-      return `<tr data-key="${esc(j.key)}"><td class="s" style="color:var(--${j.score >= 70 ? "green" : j.score >= 50 ? "amber" : "muted"})">${j.score}</td>
-        <td><a href="${safeUrl(url)}" target="_blank" rel="noopener">${esc(j.title)}</a>${j.new_today ? ' <span class="badge new">New today</span>' : ""}${j.status === "closed" ? ' <span class="badge closed">Closed</span>' : ""}${mk ? ` <span class="badge mark">${{ saved: "★", applied: "✓ Applied", hidden: "✕" }[mk]}</span>` : ""}</td>
-        <td>${esc(j.company)}</td><td>${MODE_LABEL[j.location_info.mode]}${j.location_info.region_restricted ? ' <span class="badge restricted">' + esc(j.location_info.region_restricted) + "</span>" : ""}</td>
+      const mk = marks[j.key]; const c = ci(j);
+      return `<tr data-key="${esc(j.key)}"><td class="s ${scoreClass(j.score)}">${j.score}</td>
+        <td><a href="${safeUrl(url)}" target="_blank" rel="noopener">${esc(j.title)}</a>${j.new_today ? ' <span class="badge new">New</span>' : ""}${j.status === "closed" ? ' <span class="badge closed">Closed</span>' : ""}${mk ? ` <span class="badge mark">${{ saved: "★", applied: "✓ Applied", hidden: "✕" }[mk]}</span>` : ""}</td>
+        <td>${esc(j.company)}<div class="muted">${esc(CTYPE[c.type] || "")}${c.industry && c.industry.length ? " · " + esc(c.industry.slice(0, 2).join(", ")) : ""}</div></td>
+        <td>${MODE_LABEL[j.location_info.mode]}${j.location_info.region_restricted ? '<div><span class="badge restricted">' + esc(j.location_info.region_restricted) + "</span></div>" : ""}</td>
         <td>${sal}</td><td>${fmtDate(j.posted)}</td><td>${j.ai ? esc(j.ai.fit) : ""}</td>
-        <td><a class="btn primary" href="${safeUrl(url)}" target="_blank" rel="noopener">Apply</a></td></tr>`;
+        <td><a class="btn primary small" href="${safeUrl(url)}" target="_blank" rel="noopener">Apply</a></td></tr>`;
     }).join("");
-    return `<div class="table-scroll jt"><table><thead><tr><th>Match</th><th>Job</th><th>Company</th><th>Mode</th><th>Salary (VND/month)</th><th>Posted</th><th>AI fit</th><th></th></tr></thead><tbody>${tr}</tbody></table></div>`;
+    return `<div class="table-scroll jt"><table><thead><tr><th>Match</th><th>Job</th><th>Company</th><th>Mode</th><th>Salary (VND/mo)</th><th>Posted</th><th>AI</th><th></th></tr></thead><tbody>${tr}</tbody></table></div>`;
   }
 
   function render() {
     const rows = visible();
-    $("#count").textContent = `Showing ${rows.length} of ${DATA.jobs.length} jobs`;
-    if (!rows.length) { $("#list").innerHTML = `<div class="empty">No jobs match these filters. Try lowering the match score or including "Salary not listed".</div>`; return; }
-    $("#list").innerHTML = F.layout === "table" ? table(rows) : rows.map(card).join("");
+    lastRows = rows;
+    $("#count").textContent = `Showing ${Math.min(shown, rows.length)} of ${rows.length} matching jobs (${DATA.jobs.length} tracked)`;
+    if (!rows.length) {
+      $("#list").innerHTML = `<div class="empty">No jobs match these filters.<br>Try lowering the match score, including "Salary not listed", or <button class="link-btn" id="emptyReset">reset all filters</button>.</div>`;
+    } else {
+      const page = rows.slice(0, shown);
+      $("#list").innerHTML = F.layout === "table" ? table(page) : page.map(card).join("");
+    }
+    $("#more").hidden = rows.length <= shown;
+    $("#more").textContent = `Show ${Math.min(PAGE, rows.length - shown)} more`;
+    refreshAppliedStat();
+  }
+
+  function refreshAppliedStat() {
+    const b = $('#stats [data-quick="applied"] b');
+    if (b) b.textContent = Object.values(marks).filter((v) => v === "applied").length;
   }
 
   function header() {
     const open = DATA.jobs.filter((j) => j.status === "open");
     const newT = open.filter((j) => j.new_today).length;
-    $("#updated").textContent = `Updated ${DATA.generated_at.replace("T", " ")} (Vietnam time) · 1 USD = ${DATA.vnd_per_usd.toLocaleString()} VND · rates: ${DATA.rates_source.split(",")[0]}`;
-    const stat = (n, l) => `<div class="stat"><b>${n}</b><span>${l}</span></div>`;
-    $("#stats").innerHTML = stat(open.length, "open jobs") + stat(newT, "new today") +
-      stat(open.filter((j) => j.score >= 70).length, "score 70+") + stat(open.filter((j) => j.location_info.mode === "remote" && !j.location_info.region_restricted).length, "remote, open to you");
+    $("#updated").textContent = `Updated ${DATA.generated_at.replace("T", " ").slice(0, 16)} Vietnam time · refreshes daily at 7:00 AM · 1 USD = ${DATA.vnd_per_usd.toLocaleString()} VND`;
+    const stat = (n, l, q) => `<button class="stat" data-quick="${q}" title="Show these jobs"><b>${n}</b><span>${l}</span></button>`;
+    $("#stats").innerHTML = stat(open.length, "open jobs", "all") + stat(newT, "new today", "new") +
+      stat(open.filter((j) => j.score >= 70).length, "score 70+", "top") +
+      stat(open.filter((j) => j.location_info.mode === "remote" && !j.location_info.region_restricted).length, "remote, open to you", "remote") +
+      stat(0, "applied", "applied");
 
     const S = DATA.sources;
     const bad = S.filter((s) => s.status !== "ok");
-    $("#sourceSummary").textContent = `${S.length - bad.length} of ${S.length} sources OK` + (bad.length ? ` · problems: ${bad.map((s) => s.name + " (" + s.status + ")").join(", ")}` : "");
-    if (bad.some((s) => s.status === "blocked")) $("#sourcesPanel").open = true;
+    $("#sourceSummary").textContent = `${S.length - bad.length} of ${S.length} sources OK` + (bad.length ? ` · not working: ${bad.map((s) => s.name + " (" + ({ blocked: "blocks bots", error: "error", empty: "no results" }[s.status] || s.status) + ")").join(", ")}` : "");
     const label = { ok: "OK", blocked: "Blocked", error: "Error", empty: "No results" };
     $("#sourcesTable").innerHTML = `<thead><tr><th>Source</th><th>Type</th><th>Access method</th><th>Status</th><th>Found</th><th>Kept</th><th>Details</th></tr></thead><tbody>` +
-      S.map((s) => `<tr><td>${esc(s.name)}</td><td>${esc(s.kind)}</td><td>${esc(s.access)}</td><td><span class="st ${s.status}">${label[s.status] || s.status}</span></td><td>${s.found}</td><td>${s.kept}</td><td>${esc(s.message)}</td></tr>`).join("") + `</tbody>`;
-    const d = DATA.dropped || {};
-    const ai = DATA.ai || {};
-    const aiNote = ai.status === "off" ? "AI review is off (add a GEMINI_API_KEY secret to turn it on)." : ai.status === "error" ? `AI review error: ${ai.message}` : `AI review: ${ai.reviewed || 0} new jobs reviewed today${ai.model ? " with " + ai.model : ""}.`;
-    $("#droppedNote").textContent = `${DATA.total_found} postings collected today. Left out: ${d.not_relevant || 0} not related to your experience, ${d.location || 0} on-site outside Ho Chi Minh City, ${d.low_salary || 0} paying under ${m(DATA.min_salary_vnd_month)} VND/month, ${d.low_score || 0} with a very low match score. ${aiNote}`;
+      S.map((s) => `<tr><td>${esc(s.name)}</td><td>${esc(s.kind)}</td><td>${esc(s.access)}</td><td><span class="st ${s.status}">${label[s.status] || s.status}</span></td><td>${s.found.toLocaleString()}</td><td>${s.kept}</td><td class="muted">${esc(s.message)}</td></tr>`).join("") + `</tbody>`;
+    const d = DATA.dropped || {}, ai = DATA.ai || {};
+    const aiNote = ai.status === "off" ? "AI review is off (add a GEMINI_API_KEY secret to turn it on)." : ai.status === "error" ? `AI review problem: ${ai.message}` : `AI review: ${ai.reviewed || 0} new jobs reviewed today${ai.model ? " with " + ai.model : ""}.`;
+    $("#droppedNote").textContent = `${DATA.total_found.toLocaleString()} postings collected today. Left out: ${(d.not_relevant || 0).toLocaleString()} not related to your experience, ${(d.location || 0).toLocaleString()} on-site outside Ho Chi Minh City, ${d.low_salary || 0} paying under ${m(DATA.min_salary_vnd_month)} VND/month, ${d.low_score || 0} with a very low match score. ${aiNote}`;
 
-    const sel = $("#source");
-    [...new Set(DATA.jobs.flatMap((j) => j.sources))].sort().forEach((s) => { const o = document.createElement("option"); o.value = s; o.textContent = s; sel.appendChild(o); });
+    [...new Set(DATA.jobs.flatMap((j) => j.sources))].sort()
+      .forEach((s) => $("#source").insertAdjacentHTML("beforeend", `<option value="${esc(s)}">${esc(s)}</option>`));
+    const inds = {};
+    DATA.jobs.forEach((j) => (ci(j).industry || []).forEach((x) => (inds[x] = (inds[x] || 0) + 1)));
+    Object.entries(inds).sort((a, b) => b[1] - a[1])
+      .forEach(([x, n]) => $("#industry").insertAdjacentHTML("beforeend", `<option value="${esc(x)}">${esc(x)} (${n})</option>`));
   }
 
+  // ------------------------------------------------------------------ actions
   async function copyDesc(key) {
     const j = DATA.jobs.find((x) => x.key === key);
     if (!DESCS) { try { DESCS = await (await fetch("data/descriptions.json", { cache: "no-cache" })).json(); } catch { DESCS = {}; } }
@@ -209,33 +273,95 @@
     toast("Job description copied");
   }
 
+  function setMark(key, act) {
+    if (marks[key] === act) { delete marks[key]; delete markDates[key]; }
+    else { marks[key] = act; markDates[key] = DATA.today; }
+    save(MARKS_KEY, marks); save(DATES_KEY, markDates);
+    toast(marks[key] ? { saved: "Saved", applied: "Marked as applied", hidden: "Hidden (see the Not interested view)" }[act] : "Mark removed");
+    const y = window.scrollY;
+    render();
+    window.scrollTo(0, y);
+  }
+
   function onClick(e) {
+    const comp = e.target.closest("[data-company]");
+    if (comp) { $("#q").value = comp.dataset.company; readInputs(); window.scrollTo({ top: $("#filters").offsetTop - 10, behavior: "smooth" }); return; }
+    const ind = e.target.closest("[data-ind]");
+    if (ind) { $("#industry").value = ind.dataset.ind; readInputs(); return; }
+    if (e.target.id === "emptyReset") { applyFilters({}, null); return; }
     const btn = e.target.closest("button[data-act]");
     if (!btn) return;
-    const key = btn.closest("[data-key]").dataset.key;
+    const host = btn.closest("[data-key]");
+    const key = host.dataset.key;
     const act = btn.dataset.act;
     if (act === "copy") return copyDesc(key);
-    marks[key] = marks[key] === act ? undefined : act;
-    if (!marks[key]) delete marks[key];
-    save(MARKS_KEY, marks);
-    toast(marks[key] ? { saved: "Saved", applied: "Marked as applied", hidden: "Hidden (see the Not interested view)" }[act] : "Mark removed");
-    render();
+    if (act === "note") { const w = host.querySelector(".note-wrap"); w.hidden = !w.hidden; if (!w.hidden) w.querySelector("textarea").focus(); return; }
+    setMark(key, act);
+  }
+
+  function onNoteInput(e) {
+    if (!e.target.classList.contains("note")) return;
+    const key = e.target.closest("[data-key]").dataset.key;
+    if (e.target.value.trim()) notes[key] = e.target.value; else delete notes[key];
+    save(NOTES_KEY, notes);
+  }
+
+  function csvCell(v) { const s = String(v ?? ""); return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; }
+  function exportCsv() {
+    const head = ["Match", "AI fit", "Title", "Company", "Company type", "Industry", "HQ", "Work address", "Mode", "Location", "Region restriction",
+      "Salary min VND/mo", "Salary max VND/mo", "Posted", "First seen", "Status", "My mark", "My note", "Apply link", "Sources"];
+    const lines = [head.join(",")].concat(lastRows.map((j) => { const c = ci(j); return [j.score, j.ai ? j.ai.fit : "", j.title, j.company, c.type_label,
+      (c.industry || []).join("; "), c.hq || "", c.address || "", MODE_LABEL[j.location_info.mode], j.location, j.location_info.region_restricted || "",
+      j.salary ? j.salary.min_vnd || "" : "", j.salary ? j.salary.max_vnd || "" : "", j.posted || "", j.first_seen, j.status, marks[j.key] || "",
+      notes[j.key] || "", (j.apply_links || [])[0]?.url || j.url, j.sources.join("; ")].map(csvCell).join(","); }));
+    download(`jobs-${DATA.today}.csv`, "\ufeff" + lines.join("\n"), "text/csv");
+    toast(`Exported ${lastRows.length} jobs`);
+  }
+  function download(name, text, type) {
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([text], { type }));
+    a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  }
+  function backup() { download(`job-tracker-marks-${DATA.today}.json`, JSON.stringify({ marks, notes, markDates }, null, 1), "application/json"); toast("Backup downloaded"); }
+  function restore(e) {
+    const f = e.target.files[0]; if (!f) return;
+    f.text().then((t) => {
+      const d = JSON.parse(t);
+      marks = Object.assign(marks, d.marks || {}); notes = Object.assign(notes, d.notes || {}); markDates = Object.assign(markDates, d.markDates || {});
+      save(MARKS_KEY, marks); save(NOTES_KEY, notes); save(DATES_KEY, markDates);
+      render(); toast("Marks restored");
+    }).catch(() => toast("That file is not a valid backup"));
+    e.target.value = "";
   }
 
   async function init() {
     try {
       DATA = await (await fetch("data/jobs.json", { cache: "no-cache" })).json();
     } catch (e) {
-      $("#updated").textContent = "Could not load data/jobs.json. The first daily run may not have finished yet.";
+      $("#updated").textContent = "Could not load the job data. The first daily run may not have finished yet.";
       return;
     }
     header();
+    if (!Array.isArray(F.ctypes) || !F.ctypes.length) F.ctypes = ALL_CTYPES;
     syncInputs();
     render();
-    document.querySelector(".filters").addEventListener("input", readInputs);
-    document.querySelector(".filters").addEventListener("change", readInputs);
-    $("#reset").addEventListener("click", () => { F = Object.assign({}, DEFAULTS); save(FILTER_KEY, F); syncInputs(); render(); });
+    if (DATA.sources.some((s) => s.status === "error")) $("#sourcesPanel").open = true;
+    $("#filters").addEventListener("input", (e) => { if (e.target.id === "q") { clearTimeout(readInputs._t); readInputs._t = setTimeout(readInputs, 150); } else readInputs(); });
+    $("#filters").addEventListener("change", (e) => { if (e.target.id !== "q") readInputs(); });
+    $("#reset").addEventListener("click", () => applyFilters({}, null));
     $("#list").addEventListener("click", onClick);
+    $("#list").addEventListener("input", onNoteInput);
+    $("#more").addEventListener("click", () => { shown += PAGE; render(); });
+    $("#quick").addEventListener("click", (e) => { const b = e.target.closest("[data-quick]"); if (b) applyFilters(QUICK[b.dataset.quick], b.dataset.quick); });
+    $("#stats").addEventListener("click", (e) => { const b = e.target.closest("[data-quick]"); if (b) applyFilters(QUICK[b.dataset.quick], b.dataset.quick); });
+    $("#exportCsv").addEventListener("click", exportCsv);
+    $("#backup").addEventListener("click", backup);
+    $("#restore").addEventListener("change", restore);
+    $("#filtersToggle").addEventListener("click", () => { const open = $("#filters").classList.toggle("open"); $("#filtersToggle").setAttribute("aria-expanded", open); });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "/" && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); $("#q").focus(); }
+      if (e.key === "Escape" && document.activeElement === $("#q")) { $("#q").value = ""; readInputs(); $("#q").blur(); }
+    });
   }
   init();
 })();

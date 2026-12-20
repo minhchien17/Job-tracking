@@ -5,14 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Job Tracker · Chien</title>
   <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0d1117">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f6feb'/%3E%3Cpath d='M9 17l5 5 9-11' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
   <div class="wrap top-inner">
-    <div>
-      <h1>Job Tracker</h1>
-      <p class="sub" id="updated">Loading…</p>
+    <div class="brand">
+      <div class="logo" aria-hidden="true">✓</div>
+      <div>
+        <h1>Job Tracker</h1>
+        <p class="sub" id="updated">Loading…</p>
+      </div>
     </div>
     <div class="stats" id="stats"></div>
   </div>
@@ -25,9 +30,19 @@
     <p class="hint" id="droppedNote"></p>
   </details>
 
-  <section class="filters" aria-label="Filters">
+  <nav class="quick" id="quick" aria-label="Quick views">
+    <button type="button" data-quick="top">⭐ Top matches (70+)</button>
+    <button type="button" data-quick="new">🆕 New today</button>
+    <button type="button" data-quick="remote">🌏 Remote, open to me</button>
+    <button type="button" data-quick="hcm">📍 Ho Chi Minh City</button>
+    <button type="button" data-quick="salary">💰 Salary listed</button>
+    <button type="button" data-quick="saved">★ My saved jobs</button>
+  </nav>
+
+  <button type="button" class="btn filters-toggle" id="filtersToggle" aria-expanded="false">Filters</button>
+  <section class="filters" id="filters" aria-label="Filters">
     <div class="frow">
-      <input type="search" id="q" placeholder="Search title, company, skill…" aria-label="Search">
+      <input type="search" id="q" placeholder="Search title, company, skill, industry…  (press / )" aria-label="Search">
       <div class="seg" role="group" aria-label="Work mode">
         <label><input type="checkbox" name="mode" value="remote" checked> Remote</label>
         <label><input type="checkbox" name="mode" value="hybrid" checked> Hybrid</label>
@@ -45,6 +60,7 @@
         <option value="posted">Sort: newest posted</option>
         <option value="salary">Sort: highest salary</option>
         <option value="ai">Sort: AI fit</option>
+        <option value="company">Sort: company A–Z</option>
       </select>
       <div class="seg" role="group" aria-label="Layout">
         <label><input type="radio" name="layout" value="cards" checked> Cards</label>
@@ -52,27 +68,60 @@
       </div>
     </div>
     <div class="frow">
-      <label class="range">Match score ≥ <b id="scoreVal">40</b>
+      <label class="range">Match ≥ <b id="scoreVal">40</b>
         <input type="range" id="minScore" min="0" max="100" step="5" value="40"></label>
-      <label class="range">Salary ≥ <b id="salVal">25M</b> VND/month
+      <label class="range">Salary ≥ <b id="salVal">25M</b> VND/mo
         <input type="range" id="minSalary" min="25" max="150" step="5" value="25"></label>
       <label class="chk"><input type="checkbox" id="showNoSalary" checked> Include "Salary not listed"</label>
+      <select id="posted" aria-label="Posted within">
+        <option value="0">Posted: any time</option>
+        <option value="1">Posted: last 24 hours</option>
+        <option value="3">Posted: last 3 days</option>
+        <option value="7">Posted: last 7 days</option>
+        <option value="14">Posted: last 14 days</option>
+        <option value="30">Posted: last 30 days</option>
+      </select>
       <select id="source" aria-label="Source"><option value="">All sources</option></select>
     </div>
     <div class="frow">
+      <span class="flabel">Company type:</span>
+      <div class="seg wrap-seg" role="group" aria-label="Company type" id="ctypes">
+        <label><input type="checkbox" name="ctype" value="product" checked> Product</label>
+        <label><input type="checkbox" name="ctype" value="enterprise" checked> In-house</label>
+        <label><input type="checkbox" name="ctype" value="outsourcing" checked> Outsourcing</label>
+        <label><input type="checkbox" name="ctype" value="bpo" checked> BPO</label>
+        <label><input type="checkbox" name="ctype" value="agency" checked> Agency</label>
+        <label><input type="checkbox" name="ctype" value="unknown" checked> Unclear</label>
+      </div>
+      <select id="industry" aria-label="Industry"><option value="">All industries</option></select>
+    </div>
+    <div class="frow">
       <label class="chk"><input type="checkbox" id="newOnly"> New today only</label>
-      <label class="chk"><input type="checkbox" id="apacOnly"> APAC-friendly only</label>
+      <label class="chk"><input type="checkbox" id="apacOnly"> APAC-friendly / HCMC only</label>
       <label class="chk"><input type="checkbox" id="showRestricted"> Show region-restricted jobs (e.g. US only)</label>
       <label class="chk"><input type="checkbox" id="showClosed"> Show closed jobs</label>
       <button type="button" class="link-btn" id="reset">Reset filters</button>
     </div>
   </section>
 
-  <p class="count" id="count"></p>
+  <div class="toolbar">
+    <p class="count" id="count"></p>
+    <div class="tools">
+      <button type="button" class="btn small" id="exportCsv" title="Download the jobs currently shown as a spreadsheet file">⬇ Export CSV</button>
+      <button type="button" class="btn small" id="backup" title="Download your Saved / Applied marks and notes">Back up my marks</button>
+      <label class="btn small" title="Restore marks from a backup file">Restore<input type="file" id="restore" accept="application/json" hidden></label>
+    </div>
+  </div>
   <div id="list" class="list"></div>
-  <p class="foot">Salary rule: jobs whose posted pay (top of range) is under the minimum are hidden. Numbers marked
-    <span class="tag posted">posted</span> come from the job ad; numbers marked <span class="tag estimate">estimate</span> come from reports or other postings.
-    Your Saved / Applied / Not interested marks are stored only in this browser.</p>
+  <div class="more-wrap"><button type="button" class="btn" id="more" hidden>Show more</button></div>
+
+  <footer class="foot">
+    <p>Salary rule: jobs whose posted pay (top of range) is under the minimum are hidden. Numbers marked
+      <span class="tag posted">posted</span> come from the job ad; numbers marked <span class="tag estimate">estimate</span> come from salary reports,
+      other postings or salary sites. Company type is <b>auto-detected</b> from a company list and the job text, so check before you rely on it.
+      Your Saved / Applied / Not interested marks and notes are stored only in this browser (use "Back up my marks" to keep a copy).</p>
+    <p>Keyboard: <kbd>/</kbd> search · <kbd>Esc</kbd> clear search</p>
+  </footer>
 </main>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
