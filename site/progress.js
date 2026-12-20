@@ -7,36 +7,6 @@
   const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
   let plan = load(PLAN_KEY, {});
 
-  // Free courses and certifications for skills that come up as gaps (checked December 2026).
-  // MS-102 and MS-900 were retired in 2026, so they're not suggested.
-  const LEARN = {
-    "Microsoft certification": { why: "Many Microsoft-stack roles list a certification.", items: [
-      ["Microsoft Learn: browse certifications and free training", "https://learn.microsoft.com/en-us/credentials/browse/"],
-      ["Good fits for you: PL-900 (Power Platform), SC-300 (identity), MD-102 (endpoint), AZ-900 then AZ-104 (Azure)", "https://learn.microsoft.com/en-us/credentials/browse/"],
-      ["Microsoft Applied Skills (free, hands-on credentials)", "https://learn.microsoft.com/en-us/credentials/applied-skills/"]] },
-    "ITIL certification": { why: "Service desk and support lead roles often ask for ITIL 4 Foundation.", items: [
-      ["ITIL 4 Foundation (PeopleCert)", "https://www.peoplecert.org/"]] },
-    "ServiceNow": { why: "The most common ITSM tool in enterprise job posts.", items: [
-      ["ServiceNow University (free courses, CSA path)", "https://learning.servicenow.com/"], ["Free developer instance to practise", "https://developer.servicenow.com/"]] },
-    "Jira": { why: "Ticketing and escalation to engineering often runs in Jira.", items: [["Atlassian University (free courses)", "https://university.atlassian.com/"]] },
-    "Zendesk": { why: "Very common in SaaS customer support teams.", items: [["Zendesk Training (free)", "https://training.zendesk.com/"]] },
-    "Salesforce": { why: "Used by many SaaS support and customer success teams.", items: [["Trailhead (free, Admin trail)", "https://trailhead.salesforce.com/"]] },
-    "AWS": { why: "Cloud basics come up in SaaS support and cloud roles.", items: [
-      ["AWS Skill Builder (free courses)", "https://skillbuilder.aws/"], ["AWS Certified Cloud Practitioner", "https://aws.amazon.com/certification/certified-cloud-practitioner/"]] },
-    "Google Cloud": { why: "Shows up in cloud and data support roles.", items: [["Google Cloud Skills Boost", "https://www.cloudskillsboost.google/"], ["Google Cloud certifications", "https://cloud.google.com/learn/certification"]] },
-    "Google Workspace": { why: "Many IT support roles manage Workspace alongside Microsoft 365.", items: [["Google Workspace Admin Help (admin basics)", "https://support.google.com/a"], ["Google Cloud certifications (Workspace Administrator)", "https://cloud.google.com/learn/certification"]] },
-    "Linux": { why: "Common for SaaS, cloud and infrastructure support.", items: [["Introduction to Linux (LFS101, free)", "https://training.linuxfoundation.org/training/introduction-to-linux/"]] },
-    "macOS / Jamf": { why: "Mac fleet support is common at tech companies.", items: [["Apple IT training", "https://it-training.apple.com/"], ["Jamf training", "https://www.jamf.com/training/"]] },
-    "Okta": { why: "Identity provider used by many SaaS companies.", items: [["Okta Learning", "https://www.okta.com/training/"]] },
-    "Kubernetes / Docker": { why: "Needed for platform and DevOps-leaning support.", items: [["Docker: Get started", "https://docs.docker.com/get-started/"], ["Kubernetes tutorials", "https://kubernetes.io/docs/tutorials/"]] },
-    "Networking": { why: "DNS, TCP/IP and VPN questions come up in most technical interviews.", items: [["Cisco Networking Academy (free intro courses)", "https://www.netacad.com/"], ["Professor Messer: CompTIA Network+ (free videos)", "https://www.professormesser.com/"]] },
-    "Python": { why: "Scripting beyond PowerShell for automation and data.", items: [["The official Python tutorial", "https://docs.python.org/3/tutorial/"], ["Automate the Boring Stuff with Python (free online)", "https://automatetheboringstuff.com/"]] },
-    "JavaScript": { why: "Helps with SPFx, browser debugging and APIs.", items: [["MDN Learn web development", "https://developer.mozilla.org/en-US/docs/Learn"]] },
-    "Java": { why: "Asked in some enterprise application support roles.", items: [["dev.java Learn", "https://dev.java/learn/"]] },
-    "Security (SIEM/SOC)": { why: "Security basics are expected more and more in admin roles.", items: [["Microsoft Learn: SC-900 Security fundamentals", "https://learn.microsoft.com/en-us/credentials/browse/"]] },
-    "Terraform / IaC": { why: "Infrastructure as code for cloud roles.", items: [["HashiCorp Terraform tutorials", "https://developer.hashicorp.com/terraform/tutorials"]] },
-  };
-
   function weekStart(d) { const x = new Date(d); const day = (x.getDay() + 6) % 7; x.setHours(0, 0, 0, 0); x.setDate(x.getDate() - day); return x; }
 
   function weekly() {
@@ -79,24 +49,57 @@
       </div>`;
   }
 
-  function gaps() {
-    const D = window.JT.data() || {};
+  const HPW_KEY = "jobtracker.learnHours.v1";
+  function pathModules() {
+    const D = window.JT.data() || {}, L = window.LEARNING || { ai: [], skills: {} };
     const top = (D.jobs || []).filter((j) => j.status === "open" && j.score >= 60);
-    const cnt = {};
     const NOT_SKILLS = /night|on-call|shift|second language/i;
+    const cnt = {};
     top.forEach((j) => (j.missing || []).filter((m) => !NOT_SKILLS.test(m)).forEach((m) => (cnt[m] = (cnt[m] || 0) + 1)));
-    const list = Object.entries(cnt).sort((a, b) => b[1] - a[1]).slice(0, 10);
-    if (!list.length) return `<p class="muted">No common gaps in your top matches right now.</p>`;
-    const max = list[0][1];
-    return `<p class="muted small">Skills that your top ${top.length} matches (score 60+) ask for but your root CV doesn't mention, most common first. Tick a step when you've done it; it's saved on this device.</p>` +
-      list.map(([skill, n], i) => {
-        const L = LEARN[skill] || { why: "Comes up in your top matches.", items: [[`Search free courses for ${skill}`, "https://www.google.com/search?q=" + encodeURIComponent(skill + " free course")]] };
-        const done = plan[skill] || {};
-        return `<details class="topic gap" ${i < 2 ? "open" : ""}><summary><span class="t-name">${i + 1}. ${esc(skill)}</span>
-          <span class="t-bar"><i style="width:${Math.max(8, Math.round((n / max) * 100))}%"></i></span><span class="t-meta">in ${n} of ${top.length} top jobs</span></summary>
-          <div class="gap-body"><p class="muted small">${esc(L.why)}</p><ul class="prep-list">${L.items.map(([t, u], k) =>
-            `<li><label><input type="checkbox" data-plan="${esc(skill)}" data-i="${k}" ${done[k] ? "checked" : ""}> <a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} ↗</a></label></li>`).join("")}</ul></div></details>`;
-      }).join("");
+    const gaps = Object.entries(cnt).filter(([k]) => L.skills[k]).sort((a, b) => b[1] - a[1]).slice(0, 6)
+      .map(([k, n]) => Object.assign({ id: "skill-" + k, name: k, track: "skill", count: n, of: top.length }, L.skills[k]));
+    const ai = L.ai.map((m) => Object.assign({ track: "ai" }, m));
+    // quick AI wins first, then the Copilot certification (builds on SharePoint/M365), then gap skills with the other AI modules in between
+    const order = [ai[0], ai[1], ai[2], gaps[0], gaps[1], ai[3], gaps[2], gaps[3], ai[4], gaps[4], gaps[5]].filter(Boolean);
+    return { order, top: top.length };
+  }
+  function modItems(m) { return m.steps.length + 1; } // steps + project
+  function modDone(m) { const d = plan[m.id] || {}; return Object.keys(d).length; }
+
+  function gaps() {
+    const { order, top } = pathModules();
+    if (!order.length) return `<p class="muted">Learning modules couldn't load.</p>`;
+    const hpw = Math.max(1, +(localStorage.getItem(HPW_KEY) || 6));
+    let week = 1, used = 0, totalH = 0, doneH = 0;
+    const cards = order.map((m, idx) => {
+      const startW = week + Math.floor(used / hpw);
+      used += m.hours; totalH += m.hours;
+      const endW = week + Math.floor((used - 0.01) / hpw);
+      const d = plan[m.id] || {}, done = modDone(m), all = modItems(m);
+      doneH += (m.hours * done) / all;
+      const finished = done >= all;
+      return `<details class="topic lp lp-${m.track} ${finished ? "finished" : ""}" ${!finished && idx < 2 ? "open" : ""}>
+        <summary><span class="lp-week">Week ${startW}${endW > startW ? "–" + endW : ""}</span>
+          <span class="t-name">${esc(m.name)} ${m.track === "ai" ? '<span class="lp-tag">AI</span>' : ""}</span>
+          <span class="t-meta">~${m.hours} h${m.count ? ` · in ${m.count} of ${m.of} top jobs` : ""} · ${done}/${all} done</span></summary>
+        <div class="gap-body"><p class="muted small">${esc(m.why)}</p>
+          <ul class="prep-list">${m.steps.map((st, i) => `<li><label><input type="checkbox" data-plan="${esc(m.id)}" data-i="${i}" ${d[i] ? "checked" : ""}> ${esc(st)}</label></li>`).join("")}
+            <li class="lp-project"><label><input type="checkbox" data-plan="${esc(m.id)}" data-i="p" ${d.p ? "checked" : ""}> <b>Project:</b> ${esc(m.project)}</label></li></ul>
+          <div class="lp-res">${m.resources.map(([t, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} ↗</a>`).join("")}</div></div></details>`;
+    });
+    const weeks = Math.ceil(totalH / hpw), pct = Math.round((100 * doneH) / totalH);
+    const finish = new Date(Date.now() + weeks * 7 * 864e5).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+    return `<div class="lp-head">
+        <div><b>${order.length} modules · about ${totalH} hours</b><div class="muted small">Your top skill gaps (from ${top} jobs scoring 60+) plus an AI usage track, in priority order. At
+          <input type="number" id="lpHours" min="1" max="40" value="${hpw}"> hours a week that's about ${weeks} weeks (around ${finish}).</div></div>
+        <div class="lp-prog"><span class="t-bar"><i style="width:${pct}%"></i></span><span class="muted small">${pct}% done</span>
+          <button type="button" class="btn small ghost" id="lpDownload">Download plan</button></div>
+      </div>${cards.join("")}`;
+  }
+  function planText() {
+    const { order } = pathModules();
+    return "My learning path\n\n" + order.map((m, i) => `${i + 1}. ${m.name} (~${m.hours} h)\n   Why: ${m.why}\n` + m.steps.map((s) => `   [ ] ${s}`).join("\n") +
+      `\n   [ ] Project: ${m.project}\n` + m.resources.map(([t, u]) => `   - ${t}: ${u}`).join("\n")).join("\n\n");
   }
 
   function render() {
@@ -113,11 +116,17 @@
     $("#openProgress").addEventListener("click", () => ($("#progressPanel").hidden ? open() : ($("#progressPanel").hidden = true)));
     ["openCv", "openSettings", "openApps", "openRoot"].forEach((id) => { const b = document.getElementById(id); if (b) b.addEventListener("click", () => ($("#progressPanel").hidden = true)); });
     $("#progressPanel").addEventListener("click", (e) => { if (e.target.closest("[data-close]")) $("#progressPanel").hidden = true; });
+    $("#progressPanel").addEventListener("click", (e) => { if (e.target.id === "lpDownload") window.JT.download("learning-path.txt", planText(), "text/plain"); });
     $("#progressPanel").addEventListener("change", (e) => {
+      if (e.target.id === "lpHours") { localStorage.setItem(HPW_KEY, Math.max(1, +e.target.value || 6)); render(); return; }
       const cb = e.target.closest("input[data-plan]"); if (!cb) return;
       const k = cb.dataset.plan; plan[k] = plan[k] || {};
       if (cb.checked) plan[k][cb.dataset.i] = true; else delete plan[k][cb.dataset.i];
       try { localStorage.setItem(PLAN_KEY, JSON.stringify(plan)); } catch {}
+      const y = window.scrollY, openIds = [...document.querySelectorAll("#pgGaps details[open]")].map((x) => x.querySelector("input[data-plan]").dataset.plan);
+      render();
+      document.querySelectorAll("#pgGaps details").forEach((x) => { const i = x.querySelector("input[data-plan]"); if (i && openIds.includes(i.dataset.plan)) x.open = true; });
+      window.scrollTo(0, y);
     });
   }
   window.PROGRESS = { initUi, open, render };
