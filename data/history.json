@@ -10418,11 +10418,11 @@
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8301490?gh_jid=8301490"
+"url": "https://jobs.dropbox.com/listing/8301489?gh_jid=8301489"
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8301489?gh_jid=8301489"
+"url": "https://jobs.dropbox.com/listing/8301490?gh_jid=8301490"
 }
 ],
 "sources": [
@@ -37728,25 +37728,25 @@
 "job": {
 "title": "Presales Architect",
 "company": "Twilio",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8485441",
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8405801",
 "apply_links": [
 {
 "source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8485441"
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8405801"
 },
 {
 "source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8405801"
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8485441"
 }
 ],
 "sources": [
 "Greenhouse"
 ],
-"location": "Remote - Brazil",
+"location": "Remote - Singapore",
 "posted": "2026-11-24",
 "score": 41,
 "breakdown": {
-"skills": 23,
+"skills": 22,
 "role": 12,
 "level": 6,
 "location": 0,
@@ -37754,27 +37754,22 @@
 },
 "family": "Possible fit",
 "matched": [
-"Azure",
+"Troubleshooting",
 "APIs",
-"Knowledge base",
-"Training/coaching",
-"Business analysis",
-"Microsoft stack",
-"Customer-facing",
-"English"
+"Enterprise clients",
+"SaaS",
+"Workflow automation",
+"Business analysis"
 ],
 "missing": [
-"AWS",
-"Google Cloud",
 "Python",
 "JavaScript",
-"Java",
-"Spanish"
+"Java"
 ],
 "salary": null,
 "location_info": {
 "mode": "remote",
-"region_restricted": "LATAM only",
+"region_restricted": "Singapore only",
 "apac_friendly": false,
 "home_city": false
 },
@@ -37785,7 +37780,8 @@
 "type_reason": "from the company list",
 "industry": [
 "Communications API",
-"SaaS"
+"SaaS",
+"Healthcare"
 ],
 "hq": "San Francisco, USA",
 "site": "https://www.twilio.com",
@@ -37794,43 +37790,31 @@
 "topics": [
 [
 "customer",
-29
-],
-[
-"programming",
-6
-],
-[
-"cloud_aws_gcp",
-4
+12
 ],
 [
 "web_debug",
+4
+],
+[
+"programming",
+4
+],
+[
+"security",
 3
-],
-[
-"identity",
-2
-],
-[
-"cloud_azure",
-2
 ],
 [
 "m365_admin",
 1
 ],
 [
-"security",
-1
-],
-[
-"ai_tools",
+"identity",
 1
 ]
 ],
 "process": [],
-"desc_len": 8969,
+"desc_len": 6271,
 "text_flags": []
 },
 "posted_seen": [
@@ -39145,11 +39129,11 @@
 "job": {
 "title": "FDE & AI Platform Engineering Manager, Corp IT",
 "company": "Dropbox",
-"url": "https://jobs.dropbox.com/listing/8328489?gh_jid=8328489",
+"url": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492",
 "apply_links": [
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8328489?gh_jid=8328489"
+"url": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492"
 },
 {
 "source": "Greenhouse",
@@ -39157,13 +39141,13 @@
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492"
+"url": "https://jobs.dropbox.com/listing/8328489?gh_jid=8328489"
 }
 ],
 "sources": [
 "Greenhouse"
 ],
-"location": "Remote - Mexico",
+"location": "Remote - Canada: Select locations",
 "posted": "2026-12-11",
 "score": 38,
 "breakdown": {
@@ -39191,7 +39175,7 @@
 "salary": null,
 "location_info": {
 "mode": "remote",
-"region_restricted": "LATAM only",
+"region_restricted": "Canada only",
 "apac_friendly": false,
 "home_city": false
 },
@@ -39236,7 +39220,7 @@
 ]
 ],
 "process": [],
-"desc_len": 4097,
+"desc_len": 4152,
 "text_flags": []
 },
 "posted_seen": [
@@ -69752,7 +69736,7 @@
 "saviynt|seniorcustomersuccessmanagerdach": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Customer Success Manager - DACH",
 "company": "Saviynt",
@@ -69835,7 +69819,8 @@
 "process": [],
 "desc_len": 5727,
 "text_flags": []
-}
+},
+"closed_on": "2026-12-20"
 },
 "rackspace|azurecloudengineeri": {
 "first_seen": "2026-12-20",
@@ -70271,7 +70256,7 @@
 "gitlab|engineeringmanagersscssupplychain": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Engineering Manager, SSCS: Supply Chain",
 "company": "gitlab",
@@ -70370,7 +70355,8 @@
 "process": [],
 "desc_len": 10427,
 "text_flags": []
-}
+},
+"closed_on": "2026-12-20"
 },
 "cloudbeds|advancedsupportspecialistintegrations": {
 "first_seen": "2026-12-20",
@@ -70999,5 +70985,5 @@
 }
 }
 },
-"updated": "2026-12-20T19:37+07:00"
+"updated": "2026-12-20T19:55+07:00"
 }
