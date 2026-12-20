@@ -260,15 +260,6 @@ def run():
         if others:
             out.append({"type": "estimate", "source": "Same company, other posted jobs", "url": "",
                         "text": f"{jd['company']} posts {fmt_m(min(others))}–{fmt_m(max(others))} VND/month on {len(others)} other job(s)"})
-        cq = urllib.parse.quote(jd["company"])
-        out.append({"type": "link", "source": "Glassdoor", "url": f"https://www.glassdoor.com/Search/results.htm?keyword={cq}",
-                    "text": "Company salaries and reviews"})
-        out.append({"type": "link", "source": "Levels.fyi", "url": f"https://www.levels.fyi/companies/{slug(jd['company'])}/salaries",
-                    "text": "Company pay data (tech companies)"})
-        if vn:
-            out.append({"type": "link", "source": "ITviec", "url": f"https://itviec.com/companies?query={cq}", "text": "Company page and reviews"})
-        for r in salary_cfg.get("report_links", []):
-            out.append({"type": "link", "source": r["source"], "url": r["url"], "text": "Vietnam IT salary report"})
         return out
 
     # ---------------------------------------------------------------- publish
@@ -320,7 +311,7 @@ def run():
                 cp["process"].append(sent)
     for cp in companies_prep.values():
         cp["topics"] = sorted(cp["topics"].items(), key=lambda kv: -kv[1])[:8]
-        cp["links"] = interview.company_links(cp["name"], cp.pop("vn"))
+        cp.pop("vn")  # review links are built in the browser
         cp["roles"] = cp["roles"][:12]
     repo = os.environ.get("GITHUB_REPOSITORY", "owner/repo")
     owner, name = repo.split("/", 1)
@@ -332,7 +323,7 @@ def run():
         "vnd_per_usd": round(rates.get("USD", 0)), "min_salary_vnd_month": profile["min_salary_vnd_month"],
         "candidate": {"name": profile.get("name", ""), "summary": profile.get("summary_for_ai", ""),
                       "highlights": profile.get("letter_highlights", [])},
-        "root_cv": root_cv, "repo": repo,
+        "root_cv": root_cv, "repo": repo, "salary_reports": salary_cfg.get("report_links", []),
         "companies": companies_prep, "prep_topics": topics_cfg.info(),
         "sources": statuses, "dropped": dropped, "ai": ai_status, "total_found": len(raw), "jobs": jobs_out,
     }

@@ -31,6 +31,8 @@
       { source: "Glassdoor reviews", url: `https://www.glassdoor.com/Search/results.htm?keyword=${q(name)}`, text: "Employee reviews and ratings" },
       { source: "Indeed", url: `https://www.indeed.com/companies/search?q=${q(name)}`, text: "Employee reviews and interview tips" },
       { source: "Reddit", url: "https://www.reddit.com/search/?q=" + q(`"${name}" interview`), text: "Candid interview stories" },
+      { source: "Blind", url: "https://www.teamblind.com/search/" + encodeURIComponent(name), text: "Anonymous employee posts (mostly tech companies)" },
+      { source: "LinkedIn", url: "https://www.linkedin.com/search/results/companies/?keywords=" + q(name), text: "Company page, size and people who work there" },
     ];
     if (vn) l.splice(1, 0, { source: "ITviec reviews", url: `https://itviec.com/companies?query=${q(name)}`, text: "Vietnamese IT employee reviews" },
       { source: "Review công ty", url: g(`"${name}" review phỏng vấn`), text: "Vietnamese interview experiences" });
@@ -148,7 +150,7 @@
       const desc = job.desc || (await window.JT.description(job.key)) || "";
       topics = topicsFromText([job.title, (job.tags || []).join(" "), desc].join(" "));
     }
-    if (!links) links = linksFor(job.company, /viet|hồ chí minh|ho chi minh|hcm/i.test(job.location || ""));
+    if (!links) links = linksFor(job.company, (job.sources || []).some((x) => ["ITviec", "TopDev", "VietnamWorks", "TopCV"].includes(x)) || (job.location_info || {}).home_city || /viet|hồ chí minh|ho chi minh|hcm/i.test(job.location || ""));
     const max = Math.max(1, ...topics.map((t) => t[1]));
     const missing = job.missing || [];
     host.querySelector(".body").insertAdjacentHTML("beforeend", `<div class="prep">

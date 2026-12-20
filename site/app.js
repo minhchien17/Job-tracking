@@ -162,13 +162,23 @@
     return `<div class="company">${rows.join("")}</div>`;
   }
 
+  // salary sites: built here instead of being repeated in the data for every job
+  function allEstimates(j) {
+    const q = encodeURIComponent(j.company || ""), slug = (j.company || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+    const vn = (j.sources || []).some((s) => ["ITviec", "TopDev", "VietnamWorks", "TopCV"].includes(s)) || (j.location_info || {}).home_city;
+    const links = [{ type: "link", source: "Glassdoor", url: `https://www.glassdoor.com/Search/results.htm?keyword=${q}`, text: "Company salaries and reviews" },
+      { type: "link", source: "Levels.fyi", url: `https://www.levels.fyi/companies/${slug}/salaries`, text: "Company pay data (tech companies)" }];
+    if (vn) links.push({ type: "link", source: "ITviec", url: `https://itviec.com/companies?query=${q}`, text: "Company page and reviews" });
+    ((DATA && DATA.salary_reports) || []).forEach((r) => links.push({ type: "link", source: r.source, url: r.url, text: "Vietnam IT salary report" }));
+    return (j.estimates || []).concat(links);
+  }
   function estimatesHtml(j) {
-    const items = (j.estimates || []).map((e) => {
+    const items = allEstimates(j).map((e) => {
       const link = e.url ? `<a href="${safeUrl(e.url)}" target="_blank" rel="noopener">${esc(e.source)} ↗</a>` : `<b>${esc(e.source)}</b>`;
       if (e.type === "estimate") return `<li><span class="tag estimate">estimate</span> ${esc(e.text)} · ${link}</li>`;
       return `<li><span class="tag estimate">estimate</span> ${link} ${esc(e.text)}</li>`;
     });
-    const nums = (j.estimates || []).filter((e) => e.type === "estimate").length;
+    const nums = allEstimates(j).filter((e) => e.type === "estimate").length;
     return `<details class="est"><summary>Salary estimates · ${nums} figure${nums === 1 ? "" : "s"} + ${items.length - nums} salary sites</summary><ul>${items.join("")}</ul></details>`;
   }
 
@@ -212,7 +222,7 @@
       (j.flags || []).length ? ["Red flags", `<span class="flag-list">${j.flags.map((f) => `<span class="flag-item ${esc(f.level)}"><b>⚑ ${esc(f.label)}</b> ${esc(f.detail)}</span>`).join("")}</span>`] : null,
       c.site ? ["Website", `<a href="${safeUrl(c.site)}" target="_blank" rel="noopener">${esc(c.site.replace(/^https?:\/\/(www\.)?/, ""))} ↗</a>`] : null,
     ].filter(Boolean).map(([k, v]) => `<div><span class="k">${k}</span><span class="v">${v}</span></div>`).join("");
-    const est = (j.estimates || []).map((e) => {
+    const est = allEstimates(j).map((e) => {
       const link = e.url ? `<a href="${safeUrl(e.url)}" target="_blank" rel="noopener">${esc(e.source)} ↗</a>` : `<b>${esc(e.source)}</b>`;
       return `<li><span class="tag estimate">estimate</span> ${e.type === "estimate" ? `${esc(e.text)} · ${link}` : `${link} <span class="muted">${esc(e.text)}</span>`}</li>`;
     }).join("");
@@ -449,6 +459,8 @@
       DATA = await (await fetch("data/jobs.json", { cache: "no-cache" })).json();
     } catch (e) {
       $("#updated").textContent = "Could not load the job data. The first daily run may not have finished yet.";
+      $("#list").innerHTML = `<div class="empty">Could not load the job data. Check your connection, or wait for the first daily run to finish.</div>`;
+      $("#list").removeAttribute("aria-busy");
       return;
     }
     header();
@@ -457,6 +469,7 @@
     if (window.APPS) { window.APPS.migrate(marks, markDates, DATA.jobs); window.APPS.initUi(); window.APPS.loadReplies(); }
     if (!Array.isArray(F.ctypes) || !F.ctypes.length) F.ctypes = ALL_CTYPES;
     syncInputs();
+    $("#list").removeAttribute("aria-busy");
     render();
     if (DATA.sources.some((s) => s.status === "error")) $("#sourcesPanel").open = true;
     $("#filters").addEventListener("input", readInputs);

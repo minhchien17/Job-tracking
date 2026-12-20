@@ -57,6 +57,13 @@ jobs:
           git diff --cached --quiet || git commit -m "Daily job data $(TZ=Asia/Ho_Chi_Minh date +%F)"
           git pull --rebase origin main && git push
 
+      - name: Stamp the app version (installed apps update themselves)
+        run: |
+          BUILD="$(date -u +%Y%m%d%H%M)-${GITHUB_RUN_ID}"
+          sed -i "s/__BUILD__/${BUILD}/" site/sw.js
+          sed -i -E "s/\.js\?v=[0-9]+/.js?v=${BUILD}/g; s/style\.css\"/style.css?v=${BUILD}\"/" site/index.html
+          echo "App version ${BUILD}"
+
       - uses: actions/configure-pages@v6
 
       - uses: actions/upload-pages-artifact@v5

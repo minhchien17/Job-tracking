@@ -2,11 +2,30 @@
 
 Your personal job dashboard. Every morning at **7:00 AM Vietnam time** it collects jobs from about 15 job sites and
 career pages, keeps the ones that fit your CV and were **posted within the last month**, scores each from 0 to 100,
-publishes a dark-theme dashboard and emails you any new job scoring above 85.
+publishes a dashboard (dark, light or auto theme) and emails you any new job scoring above 85.
 
 **Your dashboard:** https://minhchien17.github.io/Job-tracking/
 
 Everything runs for free on GitHub. You don't need a server, and you don't need to install anything on your computer.
+
+### Use it as an app (optional, installs in one click)
+
+The dashboard is also an installable app. It opens in its own window, starts fast, works offline with the last
+data it saw, and **updates itself** after every daily run. There is nothing to download or set up.
+
+| Device | How to install |
+|---|---|
+| Windows or Mac, Chrome or Edge | Open the dashboard and click **⬇ Install app** at the top right (or the install icon in the address bar). |
+| Android, Chrome | Tap **Install** at the top, or open the ⋮ menu and choose **Install app** / **Add to Home screen**. |
+| iPhone or iPad, Safari | Tap **Install** for the steps: **Share** button → **Add to Home Screen**. |
+
+Long-press (phone) or right-click (desktop) the app icon for shortcuts to **My applications**, **Progress** and **Top matches**.
+To remove it, uninstall it like any other app; your marks and notes stay in the browser.
+
+How updates work: each daily run stamps a new version into the app. When you open it, it loads instantly from
+the copy on your device, checks for a new version in the background and switches to it on its own. If you are in
+the middle of something it shows **"A new version is ready · Refresh"** instead. On a phone, **More → Check for updates**
+forces a check.
 
 ---
 
@@ -97,6 +116,19 @@ all professions (about 5,000 postings), is scored against that CV. Click **← B
 ---
 
 ## 2. Setup (already done for you)
+
+### Make your own copy in 5 minutes (for a friend, or to start again)
+
+1. Sign in to GitHub and open this repository. Click **Fork** (keep it **Public**; GitHub Pages is free only for public repositories).
+2. In the copy, open **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**.
+3. Open **Actions**, click **I understand my workflows, go ahead and enable them**, then choose **Daily job refresh → Run workflow**.
+4. After about 5 minutes the dashboard is at `https://<your-user-name>.github.io/<repository-name>/`. Open it and click **Install app** if you want it as an app.
+5. Click **Root CV → Replace root CV** to use your own CV for the daily research (it needs a GitHub token; the panel explains how).
+
+Nothing else is needed: no server, no build tools, no paid service. The email alert, Gmail reply tracking and
+AI features are optional and are turned on in sections 4–6.
+
+### This copy
 
 These steps were completed while building the app. They're listed here in case you ever need to redo them.
 

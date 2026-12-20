@@ -242,3 +242,23 @@ class FlagsTest(unittest.TestCase):
         clean = flags.job_flags({"posted": "2026-12-18", "salary": {"min_vnd": 1}, "desc_len": 3000, "topics": [["a", 1], ["b", 1]], "matched": ["a", "b", "c"]},
                                 {"first_seen": "2026-12-18", "posted_seen": ["2026-12-18"], "status": "open"}, "2026-12-20")
         self.assertEqual(clean, [])
+
+
+class AppShellTest(unittest.TestCase):
+    """The installable app files stay consistent with each other."""
+
+    def test_manifest_and_service_worker(self):
+        import json as _json
+        import pathlib
+        import re as _re
+        site = pathlib.Path(__file__).resolve().parent.parent / "site"
+        man = _json.loads((site / "manifest.webmanifest").read_text(encoding="utf-8"))
+        self.assertEqual(man["display"], "standalone")
+        for icon in man["icons"]:
+            self.assertTrue((site / icon["src"]).exists(), icon["src"])
+        sw = (site / "sw.js").read_text(encoding="utf-8")
+        self.assertIn('"__BUILD__"', sw)  # stamped by the workflow
+        html = (site / "index.html").read_text(encoding="utf-8")
+        self.assertIn('rel="manifest"', html)
+        for name in _re.findall(r'<script defer src="([a-z]+\.js)\?v=\d+"', html):
+            self.assertIn(f'"{name}"', sw, f"{name} missing from the offline cache list")
