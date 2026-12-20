@@ -111,3 +111,41 @@ class DedupeTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CompanyTests(unittest.TestCase):
+    from scraper.companies import CompanyInfo
+    info = CompanyInfo(json.loads((Path(__file__).parent.parent / "config" / "company_info.json").read_text()))
+
+    def test_known(self):
+        p = self.info.profile({"company": "GitLab", "description": ""})
+        self.assertEqual(p["type"], "product")
+        self.assertTrue(p["hq"])
+
+    def test_bpo_name(self):
+        self.assertEqual(self.info.profile({"company": "Concentrix Vietnam", "description": ""})["type"], "bpo")
+
+    def test_agency_text(self):
+        p = self.info.profile({"company": "ABC", "description": "We are recruiting on behalf of our client, a leading bank"})
+        self.assertEqual(p["type"], "agency")
+
+    def test_address(self):
+        p = self.info.profile({"company": "X", "description": "Địa chỉ: 22 Nguyễn Huệ, Quận 1, TP.HCM\nMore"})
+        self.assertIn("Nguyễn Huệ", p["address"])
+
+
+class RegionTests(unittest.TestCase):
+    def test_city_to_country(self):
+        a = assess(J(work_mode="remote", location="San Francisco, California", restrictions_text="San Francisco, California"), HOME)
+        self.assertEqual(a["region_restricted"], "US only")
+
+    def test_title_region(self):
+        a = assess(J(title="Sales Engineer (EMEA)", work_mode="remote", restrictions_text="Anywhere in the World"), HOME)
+        self.assertEqual(a["region_restricted"], "Europe only")
+
+    def test_language_penalty(self):
+        s = Scorer(PROFILE)
+        loc = {"mode": "remote", "region_restricted": None, "apac_friendly": True, "home_city": False}
+        a = s.score(J(title="Technical Support Engineer", description="SharePoint Microsoft 365"), loc)
+        b = s.score(J(title="Technical Support Engineer (Japanese speaking)", description="SharePoint Microsoft 365"), loc)
+        self.assertEqual(a["score"] - b["score"], 15)

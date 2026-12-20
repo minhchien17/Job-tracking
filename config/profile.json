@@ -208,7 +208,13 @@
     "telesales",
     "tư vấn bán hàng",
     "nhân viên kinh doanh",
-    "chăm sóc khách hàng qua điện thoại"
+    "chăm sóc khách hàng qua điện thoại",
+    "audit",
+    "auditor",
+    "kiểm toán",
+    "kế toán",
+    "accounting",
+    "tax "
   ],
   "exclude_unless_title_has": [
     "support",

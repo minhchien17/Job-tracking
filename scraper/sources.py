@@ -175,7 +175,7 @@ def arbeitnow(ctx):
             remote = bool(j.get("remote"))
             out.append(job(source="Arbeitnow", source_id=j.get("slug"), title=j.get("title"), company=j.get("company_name"),
                            url=j.get("url"), location=j.get("location") or "", work_mode="remote" if remote else None,
-                           restrictions_text=j.get("location") or "", posted=parse_date(j.get("created_at")),
+                           restrictions_text=(j.get("location") or "") + " (Europe)",  # Arbeitnow lists European jobs posted=parse_date(j.get("created_at")),
                            description=html_to_text(j.get("description")), tags=j.get("tags") or []))
         time.sleep(1)
     return out

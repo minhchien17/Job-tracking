@@ -80,7 +80,7 @@ def assess(job: dict, home_patterns: list[str]) -> dict | None:
             info["home_city"] = True
             return info
         # Vietnam-wide postings without a city, from Vietnamese sites: keep unless clearly another city
-        if job.get("vn_site") and not HANOI_ETC.search(loc):
+        if job.get("vn_site") and re.fullmatch(r"\s*(vietnam|việt nam|viet nam|toàn quốc|nationwide)?\s*", loc, re.I):
             info["home_city"] = True
             return info
         return None
