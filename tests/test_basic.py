@@ -198,3 +198,30 @@ class InterviewPrepTest(unittest.TestCase):
         self.assertIn("three rounds", proc[0])
         links = interview.company_links("Acme", vn=True)
         self.assertTrue(any("itviec" in l["url"] for l in links))
+
+
+class RootCvTest(unittest.TestCase):
+    def test_baseline_and_derived(self):
+        import json
+        from scraper import cv_profile
+        base = json.load(open("config/profile.json", encoding="utf-8"))
+        text, meta = cv_profile.read_root_cv()
+        p, info = cv_profile.build_profile(base, text, meta, log=lambda *a: None)
+        self.assertEqual(info["mode"], "baseline")  # the committed CV is the one profile.json was written for
+        self.assertIs(p, base)
+        other = "Jane Doe\nSenior Accountant | 2019 – 2024\n- Managed month-end close and IFRS reporting in SAP for 3 entities.\n" \
+                "- Reduced closing time by 30% with Excel automation.\nSkills: Excel, SAP, IFRS, financial reporting, English"
+        p2, info2 = cv_profile.build_profile(base, other, {}, log=lambda *a: None)
+        self.assertEqual(info2["mode"], "derived")
+        self.assertIn("Senior Accountant", info2["titles"])
+        self.assertFalse(any("accountant" in x for x in p2["exclude_title_patterns"]))
+        self.assertTrue(p2["letter_highlights"][0].startswith("I "))
+        self.assertLess(p2["skills"]["sharepoint"], base["skills"]["sharepoint"])
+
+    def test_redact(self):
+        from scraper.cv_profile import redact
+        out = redact("Call +84 907534521, me@x.com, linkedin.com/in/abc. Worked 2017 - 2022.")
+        self.assertNotIn("907534521", out)
+        self.assertNotIn("me@x.com", out)
+        self.assertNotIn("linkedin.com", out)
+        self.assertIn("2017 - 2022", out)

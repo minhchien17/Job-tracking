@@ -300,5 +300,7 @@
     "Night / on-call shifts": "on-call|on call|night shift|24/7|24x7|ca đêm",
     "Security (SIEM/SOC)": "\\bsiem\\b|\\bsoc\\b|incident response",
     "Terraform / IaC": "terraform|ansible|infrastructure as code"
-  }
+  },
+  "cv_fingerprint": "0f601d85211146e8",
+  "_comment_cv": "cv_fingerprint marks the root CV (cv/root-cv.txt) this file was written for. While it matches, this file is used as it is. When you replace the root CV, the daily run adapts skills, job titles, summary and letter highlights to the new CV automatically."
 }

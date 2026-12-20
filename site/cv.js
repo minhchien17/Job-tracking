@@ -397,14 +397,16 @@ ${(desc || "").slice(0, 5000)}`;
     const remoteOk = document.getElementById("cvRemote").checked;
     const jobs = scorePool(pool.jobs, { skills, titles, city, remoteOk, today: pool.today });
     const other = { name, text, titles, skills: skills.map((s) => ({ label: s.label })), city, remoteOk };
-    try { localStorage.setItem(CV_STORE, JSON.stringify({ name, text, titles, extraSkills, city, remoteOk })); } catch {}
     JT.useOther(jobs, other);
     status.textContent = `Found ${jobs.length} matching jobs out of ${pool.jobs.length.toLocaleString()} recent postings.`;
     document.getElementById("cvPanel").hidden = true;
   }
 
   // Restore a previously matched CV after a page reload
+  // "Match another CV" is temporary: nothing is kept after the page is closed or reloaded, and the root CV is never changed.
   async function restore() {
+    try { localStorage.removeItem(CV_STORE); } catch {}
+    return;
     let saved = null;
     try { saved = JSON.parse(localStorage.getItem(CV_STORE)); } catch {}
     if (!saved || !saved.text) return;
@@ -415,5 +417,5 @@ ${(desc || "").slice(0, 5000)}`;
     document.getElementById("cvRun").click();
   }
 
-  window.CV = { initUi, openLetter, restore, openSettings, gemini, hasKey: () => !!getKey(), candidate };
+  window.CV = { initUi, openLetter, restore, openSettings, gemini, hasKey: () => !!getKey(), candidate, readFile, guessTitles, guessName, guessYears, SKILLS };
 })();

@@ -36,10 +36,26 @@ now and then, and **Restore** on a new computer.
 Press <kbd>/</kbd> to jump to search. **Export CSV** downloads the jobs on screen as a spreadsheet.
 
 
-### Match another CV (button "📄 Match another CV")
+### Root CV (button "Root CV")
+
+The **root CV** is the CV the whole product is based on: the daily research, match scores, AI review, cover letters and interview prep.
+It's stored in the repository as `cv/root-cv.txt`, with `cv/root-cv.json` saying which file it came from and when.
+
+- **View:** click **Root CV** to see the file name, when it was saved, the fingerprint of the version today's jobs were scored with, the job titles and skills
+  read from it, and the full text (**View full CV text** or **Download .txt**).
+- **Replace:** click **Replace root CV**, choose the new file (PDF, Word or text) and check the text. Phone numbers, emails and profile links are removed
+  automatically because the repository is public. The first time, create a GitHub token that can only change this repository
+  (the steps are on screen: fine-grained token → only `Job-tracking` → Contents: Read and write) and paste it. Click **Save as root CV and refresh**.
+  A refresh starts right away, and in 5 to 10 minutes all jobs are re-scored against the new CV.
+- When you replace it, the matching profile adapts by itself: skills in `config/profile.json` that the new CV mentions keep their weight, the others count less,
+  new skills from the CV are added, its job titles become "core" matches and its achievements become the cover-letter highlights.
+  While the root CV is still the original one, the hand-tuned `config/profile.json` is used as it is.
+
+### Match another CV (button "📄 Match another CV", temporary)
 Upload anyone's CV (PDF, Word .docx or text) or paste it. The dashboard fills in their name, target job titles, skills and city.
 Edit those boxes if needed, then click **Find matching jobs**. Every job posted in the last 30 days, from all sources and
 all professions (about 5,000 postings), is scored against that CV. Click **← Back to my jobs** to return to your own list.
+- It is **temporary**: nothing is saved, it disappears when you reload or close the page, and it never changes your root CV or the daily research.
 - The CV is read **in your browser only**. Nothing is uploaded, unless you added a Gemini key and click **✨ Read with AI**, which sends the text to Google to read it more accurately.
 - The pool comes from the same sources as your dashboard, so it's strongest for office, tech, support, finance and remote roles. The blocked Vietnamese sites are still missing.
 

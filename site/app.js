@@ -340,7 +340,7 @@
     OTHER = other;
     DATA.jobs = jobs;
     $("#cvBanner").hidden = false;
-    $("#cvBannerText").innerHTML = `Showing jobs matched to <b>${esc(other.name)}</b>'s CV (${jobs.length} jobs from the last 30 days). Cover letters now use this CV.`;
+    $("#cvBannerText").innerHTML = `<b>Temporary view:</b> jobs matched to <b>${esc(other.name)}</b>'s CV (${jobs.length} jobs from the last 30 days). Cover letters use this CV until you go back. Your root CV and the daily research are not changed.`;
     fillOptions();
     applyFilters({ minScore: 40 }, null);
   }
@@ -446,6 +446,7 @@
       return;
     }
     header();
+    if (window.ROOTCV) window.ROOTCV.initUi();
     if (window.APPS) { window.APPS.migrate(marks, markDates, DATA.jobs); window.APPS.initUi(); window.APPS.loadReplies(); }
     if (!Array.isArray(F.ctypes) || !F.ctypes.length) F.ctypes = ALL_CTYPES;
     syncInputs();
