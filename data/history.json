@@ -1636,7 +1636,7 @@
 "browserstack|seniorsdecustomerengineeringautomationtestingseleniumpresalespostsales": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-20",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales |",
 "company": "BrowserStack",
@@ -1735,7 +1735,8 @@
 ]
 ],
 "process": []
-}
+},
+"closed_on": "2026-12-20"
 },
 "browserstack|leadengineercustomerengineeringautomationtestingseleniumpresalespostsales": {
 "first_seen": "2026-12-20",
@@ -67455,5 +67456,5 @@
 "closed_on": "2026-12-20"
 }
 },
-"updated": "2026-12-20T16:58+07:00"
+"updated": "2026-12-20T17:11+07:00"
 }
