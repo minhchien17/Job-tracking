@@ -6,11 +6,12 @@
   const NOTES_KEY = "jobtracker.notes.v1";
   const DATES_KEY = "jobtracker.markdates.v1";
   const FILTER_KEY = "jobtracker.filters.v3";
-  const PAGE = 40;
-  let DATA = null, DESCS = null, shown = PAGE, lastRows = [];
+  const SIZE_KEY = "jobtracker.pageSize.v1", SIZES = [20, 40, 80];
+  let DATA = null, DESCS = null, page = 1, lastRows = [], pageSize = 20;
   let marks = load(MARKS_KEY, {}), notes = load(NOTES_KEY, {}), markDates = load(DATES_KEY, {});
 
   function load(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }
+  pageSize = SIZES.includes(+load(SIZE_KEY, 20)) ? +load(SIZE_KEY, 20) : 20;
   function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }
   function esc(s) { return String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
   function safeUrl(u) { return /^https?:\/\//i.test(u || "") ? esc(u) : "#"; }
@@ -59,12 +60,12 @@
     F.showClosed = $("#showClosed").checked; F.hideFlagged = $("#hideFlagged").checked;
     $("#scoreVal").textContent = F.minScore; $("#salVal").textContent = F.minSalary + "M";
     save(FILTER_KEY, F);
-    shown = PAGE;
+    page = 1;
     render();
   }
   function applyFilters(over, activeQuick) {
     F = Object.assign({}, DEFAULTS, { layout: F.layout }, over);
-    save(FILTER_KEY, F); syncInputs(); shown = PAGE; render();
+    save(FILTER_KEY, F); syncInputs(); page = 1; render();
     $$("#quick button").forEach((b) => b.classList.toggle("active", b.dataset.quick === activeQuick));
   }
   const QUICK = {
@@ -285,18 +286,50 @@
     return `<div class="table-scroll jt"><table><thead><tr><th><button class="link-btn th-sort" data-sortscore="1" title="Sort by match score">Match ${F.sort === "score_asc" ? "▲" : F.sort === "score" ? "▼" : "↕"}</button></th><th>Job</th><th>Company</th><th>Mode</th><th>Salary (VND/mo)</th><th>Posted</th><th>AI</th><th></th></tr></thead><tbody>${tr}</tbody></table></div>`;
   }
 
+  // Numbered pages: Prev 1 … 4 5 [6] 7 8 … 12 Next. Pages two away from the current one hide on phones.
+  function pager(total, pages) {
+    const el = $("#pager");
+    el.hidden = total <= SIZES[0];
+    if (el.hidden) return;
+    const btn = (n, label, extra = "") => `<button type="button" data-page="${n}" ${extra}>${label}</button>`;
+    const parts = [btn(page - 1, "‹ Prev", `aria-label="Previous page"${page === 1 ? " disabled" : ""}`)];
+    const near = new Set([1, pages]);
+    for (let i = page - 2; i <= page + 2; i++) if (i >= 1 && i <= pages) near.add(i);
+    let prev = 0;
+    [...near].sort((a, b) => a - b).forEach((n) => {
+      const far = Math.abs(n - page) === 2 && n !== 1 && n !== pages;
+      if (n - prev > 1) parts.push(`<span class="gap${far ? " far" : ""}" aria-hidden="true">…</span>`);
+      parts.push(btn(n, n, `class="pg-num${far ? " far" : ""}" aria-label="Page ${n}"${n === page ? ' aria-current="page"' : ""}`));
+      prev = n;
+    });
+    parts.push(btn(page + 1, "Next ›", `aria-label="Next page"${page === pages ? " disabled" : ""}`));
+    parts.push(`<div class="pg-info">Page ${page} of ${pages}<label>Jobs per page <select id="pageSize">${SIZES.map((n) => `<option${n === pageSize ? " selected" : ""}>${n}</option>`).join("")}</select></label></div>`);
+    el.innerHTML = parts.join("");
+  }
+  function goPage(n, focusSel) {
+    page = n; render();
+    // The pager is redrawn, so put keyboard focus back on the matching control instead of losing it.
+    const f = [].concat(focusSel || []).map((sel) => $(sel)).find(Boolean); if (f) f.focus({ preventScroll: true });
+    const top = $("#count").getBoundingClientRect().top + window.scrollY - 80;
+    window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+  }
+
   function render() {
     const rows = visible();
     lastRows = rows;
-    $("#count").textContent = `Showing ${Math.min(shown, rows.length)} of ${rows.length} matching jobs (${DATA.jobs.length} tracked)`;
+    const pages = Math.max(1, Math.ceil(rows.length / pageSize));
+    page = Math.min(Math.max(1, page), pages);           // stays valid after a job is hidden or a mark changes
+    const from = (page - 1) * pageSize;
+    $("#count").textContent = rows.length
+      ? `Showing ${from + 1}–${Math.min(from + pageSize, rows.length)} of ${rows.length} matching jobs (${DATA.jobs.length} tracked)`
+      : `No matching jobs (${DATA.jobs.length} tracked)`;
     if (!rows.length) {
       $("#list").innerHTML = `<div class="empty">No jobs match these filters.<br>Try lowering the match score, including "Salary not listed", or <button class="link-btn" id="emptyReset">reset all filters</button>.</div>`;
     } else {
-      const page = rows.slice(0, shown);
-      $("#list").innerHTML = F.layout === "table" ? table(page) : page.map(card).join("");
+      const slice = rows.slice(from, from + pageSize);
+      $("#list").innerHTML = F.layout === "table" ? table(slice) : slice.map(card).join("");
     }
-    $("#more").hidden = rows.length <= shown;
-    $("#more").textContent = `Show ${Math.min(PAGE, rows.length - shown)} more`;
+    pager(rows.length, pages);
     refreshAppliedStat();
   }
 
@@ -308,7 +341,10 @@
   function header() {
     const open = DATA.jobs.filter((j) => j.status === "open");
     const newT = open.filter((j) => j.new_today).length;
-    $("#updated").textContent = `Updated ${DATA.generated_at.replace("T", " ").slice(0, 16)} (Vietnam) · refreshes daily 7:00 AM · 1 USD = ${DATA.vnd_per_usd.toLocaleString()} VND`;
+    const g = new Date(DATA.generated_at.slice(0, 16) + ":00");
+    const when = isNaN(g) ? DATA.generated_at.slice(0, 16).replace("T", " ") : `${g.getDate()} ${g.toLocaleString("en-GB", { month: "short" })}, ${DATA.generated_at.slice(11, 16)}`;
+    $("#updated").innerHTML = `Updated ${esc(when)}<span class="sub-extra"> · refreshes daily 7 AM</span>`;
+    $("#updated").title = `Updated ${DATA.generated_at.replace("T", " ").slice(0, 16)} (Vietnam time) · refreshes daily at 7:00 AM · 1 USD = ${DATA.vnd_per_usd.toLocaleString()} VND`;
     const stat = (n, l, q, col) => `<button class="stat" data-quick="${q}" style="--c:${col}" title="Show these jobs"><b>${n}</b><span>${l}</span></button>`;
     $("#stats").innerHTML = stat(open.length, "Open jobs", "all", "var(--accent)") + stat(newT, "New today", "new", "var(--sky)") +
       stat(open.filter((j) => j.score >= 70).length, "Match 70+", "top", "var(--green)") +
@@ -483,7 +519,18 @@
     $("#reset").addEventListener("click", () => applyFilters({}, null));
     $("#list").addEventListener("click", onClick);
     $("#list").addEventListener("input", onNoteInput);
-    $("#more").addEventListener("click", () => { shown += PAGE; render(); });
+    $("#pager").addEventListener("click", (e) => {
+      const b = e.target.closest("[data-page]"); if (!b || b.disabled) return;
+      const label = b.getAttribute("aria-label");
+      const keep = label === "Next page" || label === "Previous page" ? `#pager [aria-label="${label}"]:not(:disabled)` : "";
+      goPage(+b.dataset.page, [keep, '#pager [aria-current="page"]'].filter(Boolean));
+    });
+    $("#pager").addEventListener("change", (e) => {
+      if (e.target.id !== "pageSize") return;
+      const first = (page - 1) * pageSize;                  // keep the first visible job on screen
+      pageSize = +e.target.value; save(SIZE_KEY, pageSize);
+      goPage(Math.floor(first / pageSize) + 1, "#pageSize");
+    });
     $("#quick").addEventListener("click", (e) => { const b = e.target.closest("[data-quick]"); if (b) applyFilters(QUICK[b.dataset.quick], b.dataset.quick); });
     $("#stats").addEventListener("click", (e) => {
       const b = e.target.closest("[data-quick]"); if (!b) return;
