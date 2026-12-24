@@ -54,7 +54,7 @@
   async function readFile(file) {
     const name = file.name.toLowerCase();
     if (name.endsWith(".pdf")) {
-      const pdfjs = await import("./vendor/pdf.min.mjs");
+      const pdfjs = await import("../vendor/pdf.min.mjs");
       pdfjs.GlobalWorkerOptions.workerSrc = "vendor/pdf.worker.min.mjs";
       const doc = await pdfjs.getDocument({ data: new Uint8Array(await file.arrayBuffer()) }).promise;
       let text = "";
@@ -248,15 +248,16 @@
 Rules: 250-350 words. Use ONLY facts from the candidate profile (never invent employers, numbers, degrees or skills). Pick the 2-3 most relevant achievements for this job and connect them to the job's needs.
 Mention the company by name and one plausible reason to want to work there based only on the job ad and company info. No generic filler. Start with today's date and a greeting to the hiring team; end with the candidate's name and the line "[Phone] · [Email] · [LinkedIn]". Plain text only, no markdown.
 
-CANDIDATE NAME: ${cand.name || "[Your name]"}
-${cand.text}
+CANDIDATE NAME: [Your name] (write it exactly like this)
+${cand.name ? cand.text.split(cand.name).join("[Your name]") : cand.text}
 
 JOB: ${job.title}
 COMPANY: ${job.company} (${ci.type_label || ""}${ci.industry && ci.industry.length ? ", " + ci.industry.join(", ") : ""}${ci.hq ? ", HQ " + ci.hq : ""})
 LOCATION: ${job.location} (${job.location_info.mode})
 JOB AD:
 ${(desc || "").slice(0, 5000)}`;
-    return (await gemini(prompt, { maxTokens: 1400 })).trim();
+    const text = (await gemini(prompt, { maxTokens: 1400 })).trim();
+    return cand.name ? text.split("[Your name]").join(cand.name) : text;      // your name is filled in here, not sent to Google
   }
 
   async function openLetter(job, host) {
@@ -357,15 +358,21 @@ ${(desc || "").slice(0, 5000)}`;
         status.textContent = `Read ${text.length.toLocaleString()} characters from ${f.name}. Check the boxes below, then click Find matching jobs.`;
       } catch (e) { status.textContent = "Could not read that file: " + e.message; }
     });
-    paste.addEventListener("change", () => { if (paste.value.trim().length > 50 && !document.getElementById("cvTitles").value) fillGuesses(paste.value); });
+    paste.addEventListener("change", () => {
+      const t = paste.value; if (t.trim().length <= 50) return;
+      const nameBox = document.getElementById("cvName"), someoneElse = filledName && guessName(t) !== filledName;
+      if (someoneElse) document.getElementById("cvCity").value = "";
+      if (someoneElse || !document.getElementById("cvTitles").value || !nameBox.value) fillGuesses(t);
+    });
     document.getElementById("cvAi").addEventListener("click", () => aiRead(paste.value, status));
     document.getElementById("cvRun").addEventListener("click", () => run(status));
     document.getElementById("cvBack").addEventListener("click", () => { JT.useMine(); try { localStorage.removeItem(CV_STORE); } catch {} });
     document.getElementById("cvAi").hidden = false;
   }
 
+  let filledName = "";                                       // whose CV the boxes were filled from
   function fillGuesses(text) {
-    document.getElementById("cvName").value = guessName(text);
+    document.getElementById("cvName").value = filledName = guessName(text);
     document.getElementById("cvTitles").value = guessTitles(text).join(", ");
     const sk = profileFromText(text).sort((a, b) => b.w - a.w).map((s) => s.label);
     document.getElementById("cvSkills").value = sk.slice(0, 25).join(", ");

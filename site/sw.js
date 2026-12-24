@@ -5,8 +5,8 @@ const SHELL = `jt-shell-${VERSION}`;
 const DATA = "jt-data";
 const STATIC = "jt-static-v1";
 const SHELL_FILES = [
-  "./", "index.html", "style.css", "theme.js", "store.js", "pwa.js", "cv.js", "app.js", "apps.js", "contacts.js", "addjob.js", "prep.js", "rootcv.js",
-  "learning.js", "progress.js", "tailor.js", "manifest.webmanifest",
+  "./", "index.html", "css/style.css", "js/theme.js", "js/store.js", "js/pwa.js", "js/cv.js", "js/app.js", "js/apps.js", "js/contacts.js", "js/addjob.js", "js/prep.js", "js/rootcv.js",
+  "js/learning.js", "js/progress.js", "js/tailor.js", "manifest.webmanifest",
   "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png",
 ];
 
@@ -49,11 +49,21 @@ async function cacheFirst(req, cacheName) {
   return res;
 }
 
-async function staleWhileRevalidate(req) {
+/* Scripts and styles carry a version (app.js?v=…). An exact match is always right, so it's served at once. A new version comes
+   from the network, and only when that fails (offline) is another version used: a new page must never run old scripts. */
+async function versioned(req) {
   const cache = await caches.open(SHELL);
-  const hit = await cache.match(req, { ignoreSearch: true });
-  const net = fetch(req).then((res) => { if (res && res.ok) cache.put(req, res.clone()); return res; }).catch(() => hit);
-  return hit || net;
+  const hit = await cache.match(req);
+  if (hit) return hit;
+  try {
+    const res = await fetch(req);
+    if (res && res.ok) { cache.put(req, res.clone()); return res; }
+    return (await cache.match(req, { ignoreSearch: true })) || res;
+  } catch (err) {
+    const other = await cache.match(req, { ignoreSearch: true });
+    if (other) return other;
+    throw err;
+  }
 }
 
 self.addEventListener("fetch", (e) => {
@@ -70,5 +80,5 @@ self.addEventListener("fetch", (e) => {
   if (req.mode === "navigate") { e.respondWith(networkFirst(new Request("./", { cache: "no-cache" }), SHELL, e.preloadResponse).catch(() => caches.match("./"))); return; }
   if (path.startsWith("data/")) { e.respondWith(networkFirst(req, DATA)); return; }       // fresh jobs every day, last copy offline
   if (path.startsWith("vendor/") || path.startsWith("icons/")) { e.respondWith(cacheFirst(req, STATIC)); return; }
-  e.respondWith(staleWhileRevalidate(req));
+  e.respondWith(versioned(req));
 });

@@ -35,8 +35,8 @@ forces a check.
 |---|---|
 | **Match score** (circle) | 0–100. Up to 60 points for CV skills found in the ad (SharePoint, M365, Power Automate, PowerShell, SQL, HAR/log analysis, SLA, escalation…), 25 for the kind of role, 8 for seniority and 7 for location. Roles that require a language you don't list (for example Japanese) lose 15 points, and so do titles that need a background you don't have. The reason is shown under *Company, score breakdown and salary estimates*. |
 | **New** | The job appeared since your last visit (or today, on your first visit). |
-| **✓ Open to Vietnam** (green) | The ad names Vietnam, or a region that includes it. |
-| **Check: Vietnam not mentioned** (amber) | Remote and open "anywhere", but the ad doesn't say whether Vietnam is included. Ask before you spend time on it. |
+| **✓ Open to Vietnam** (green) | The ad names Vietnam, or the job is in Vietnam. |
+| **Vietnam not confirmed** / **Open to Asia, check Vietnam** (amber) | Remote and open to many countries, but the ad doesn't say whether Vietnam is included. Ask before you spend time on it. |
 | **Remote / Hybrid / On-site** | On-site and hybrid jobs are only kept if they're in Ho Chi Minh City. |
 | **Red tag, e.g. "US only"** | A remote job that probably requires you to live in that country. These are hidden, and the line above the list says how many. Click **Show** there to see them. |
 | **Company type** | Product company · In-house (enterprise IT) · IT outsourcing · BPO / support outsourcing · Recruitment agency. It's detected automatically from a company list and the job text. Hover over the tag to see why. |
@@ -106,7 +106,7 @@ all professions (about 5,000 postings), is scored against that CV. Click **← B
   connection notes (under LinkedIn's 300-character limit) and a referral request.
 - **My applications → follow-ups:** applications with no reply after 7 days (and again after 14) are flagged. **✉ Follow-up** drafts a polite email
   that you copy or open in Gmail and send yourself. Nothing is ever sent automatically. Click **I sent it** to pause the reminder for a week.
-- **My applications → People who can help:** keep the recruiters and referrals you know at each company, with the date you last wrote. They also show in that company's interview prep.
+- **My applications → People who can help:** keep the recruiters and referrals you know at each company, with a status (contacted, replied, referred). They also show in that company's interview prep.
 - **Progress:** applications per week, reply rate, which job sites bring replies, which kinds of jobs reply (region, work mode, company type, role type), and a **skill-gap learning plan**:
   the skills your best matches ask for most that aren't on your CV, with free courses and certifications you can tick off.
 - **⚑ Red flags** on jobs: reposted or refreshed postings, companies that repost often, vague posts with no salary, recruiters for an unnamed client,
@@ -278,7 +278,7 @@ in Ho Chi Minh City. TopCV alerts are read into the dashboard (section 6). For I
 - The repository is public, so anyone with the link can see the job list and `config/profile.json`
   (your skills summary, **without** your name, phone, email or CV file).
 - API keys and passwords you add as **secrets** are encrypted by GitHub and never shown publicly.
-- Your marks, applications, notes, contacts and the name on your letters never leave your browser.
+- Your marks, applications, notes, contacts and the name on your letters never leave your browser. (With a Gemini key, the letter text is written by Google, but your name is filled in on your device.)
 - Gmail reply tracking reads only subject, sender and date. The message text is read only for job-alert emails from VietnamWorks and TopCV. The reply results are encrypted with your `TRACKER_KEY` passphrase
   before they're published, so visitors to the public site can't read them.
 

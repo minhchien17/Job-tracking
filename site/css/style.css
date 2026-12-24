@@ -120,7 +120,7 @@ th { color: var(--muted); font-weight: 600; font-size: 11.5px; text-transform: u
 /* ---------- results header ---------- */
 .searchbar { display: flex; align-items: center; gap: 10px; background: var(--surface); border: 1px solid var(--line2); border-radius: var(--radius); padding: 6px 6px 6px 14px; color: var(--muted); transition: border-color .15s, box-shadow .15s; }
 .searchbar:focus-within { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-bg); }
-.searchbar input { flex: 1; border: 0; background: transparent; padding: 8px 0; font-size: 15px; box-shadow: none !important; }
+.searchbar input { flex: 1; min-width: 0; width: 0; border: 0; background: transparent; padding: 8px 0; font-size: 15px; box-shadow: none !important; }
 .searchbar .kbd-hint { margin-right: 4px; }
 .quick { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 6px; }
 .quick button { background: transparent; border: 1px solid var(--line2); color: var(--text2); border-radius: 99px; padding: 5px 11px; font: 500 12.5px var(--font); cursor: pointer; transition: all .15s; }
@@ -549,6 +549,7 @@ html[data-theme-pref="light"] .theme-ico .sun, html[data-theme-pref="dark"] .the
 .pager .pg-info { width: 100%; text-align: center; color: var(--muted); font-size: 12.5px; margin-top: 4px; display: flex; justify-content: center; align-items: center; gap: 10px; flex-wrap: wrap; }
 .pager select { background: var(--surface2); color: var(--text); border: 1px solid var(--line2); border-radius: 6px; padding: 3px 6px; font: 500 12.5px var(--font); }
 @media (max-width: 640px) { .pager .pg-num.far { display: none; } .pager .gap.far { display: none; } }
+@media (min-width: 641px) { .pager .gap.phone { display: none; } }
 @media (max-width: 900px) { .sub-extra { display: none; } }
 
 /* ---------- notices, filter chips, Vietnam labels ---------- */
@@ -579,6 +580,8 @@ tr.flash td { background: var(--accent-bg); }
 .contact-list li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 6px 12px; padding: 8px 10px; background: var(--bg2); border: 1px solid var(--line); border-radius: var(--radius-sm); font-size: 13px; }
 .contact-list a { color: var(--accent2); font-weight: 600; }
 .ct-actions { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; } .ct-actions .st-select { margin: 0; }
+.app-acts { white-space: nowrap; } @media (max-width: 1024px) { .app-acts { white-space: normal; } .app-acts .btn { padding: 5px 7px; } }
+#count:focus { outline: none; } #count:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
 .my-name { margin: 12px 0; } .my-name .lbl-block { max-width: 340px; margin-bottom: 4px; }
 .small { font-size: 12.5px; }
 @media (max-width: 640px) {
@@ -596,6 +599,8 @@ tr.flash td { background: var(--accent-bg); }
   .more-act { display: inline-flex; margin-left: auto; }
   .actions { gap: 4px; } .actions .btn { min-height: 40px; padding: 8px 11px; white-space: nowrap; } .actions .btn.small { padding: 5px 7px; }
   .apps-form { grid-template-columns: 1fr; }
+  .link-btn { padding: 8px 5px; margin: -8px -5px; } .letter-head .btn, .apps-panel .btn.small, .cv-head .btn { min-height: 36px; } .hidden-note .link-btn { display: inline-block; }
+  .tabbar button { min-width: 0; overflow: hidden; } .brand { min-width: 0; }
   .toast { bottom: calc(76px + env(safe-area-inset-bottom)); width: max-content; }
   .apps-table td:last-child { position: static; white-space: normal; }
   input[type=text], input[type=search], input[type=url], input[type=password], input[type=datetime-local], textarea, select { font-size: 16px !important; }

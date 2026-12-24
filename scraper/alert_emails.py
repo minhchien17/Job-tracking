@@ -24,7 +24,7 @@ LINKS = {
 }
 DAYS = 3
 APPLY = re.compile(r"^(ứng tuyển|apply|xem)", re.I)
-SALARY = re.compile(r"\d.*(triệu|tr\b|₫|vnd|usd|\$)|thương lượng|tho[ảả] ?thuận|thỏa thuận|negotiable|competitive", re.I)
+SALARY = re.compile(r"\d.*(triệu|tr\b|₫|vnd|usd|\$)|thương lượng|tho[ảả] ?thuận|thỏa thuận|negotiable|competitive|cạnh tranh|hấp dẫn|đăng nhập|sign in|login", re.I)
 BLOCKS = {"p", "div", "td", "tr", "table", "li", "br", "h1", "h2", "h3", "h4"}
 
 

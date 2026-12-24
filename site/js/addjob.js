@@ -39,10 +39,11 @@
     const same = url && Object.values(S.read(S.K.saved)).find((r) => r.url === url && S.read(S.K.marks)[r.key] === "saved");
     if (same && !applied) { $("#ajErr").textContent = `You already saved this link as "${same.title}".`; return; }
     const key = same ? same.key : window.JT.saveManual({ title: v("ajTitle"), company: v("ajCompany"), location: v("ajLocation"), mode: $("#ajMode").value, url, salary: v("ajSalary"), source: siteName(url) });
+    if (!S.read(S.K.saved)[key]) return;                                       // storage is full: keep what you typed on screen
     if (v("ajNote")) S.mutate(S.K.notes, (o) => { o[key] = v("ajNote"); });
     window.JT.reload();
     $("#addJobPanel").hidden = true;
-    if (applied) { window.APPS.add(window.JT.job(key)); window.JT.refresh(key); window.APPS.open(key); window.JT.toast("Saved and added to My applications"); }
+    if (applied) { if (window.JT.otherCv()) window.JT.useMine(); window.APPS.add(window.JT.job(key)); window.JT.refresh(key); window.APPS.open(key); window.JT.toast("Saved and added to My applications"); }
     else { window.JT.showSaved(); window.JT.toast("Job saved"); $(".results").scrollIntoView({ behavior: "smooth" }); }
   }
   // The bookmark sends only the page's address and title, and only to this app.
@@ -52,7 +53,7 @@
   function fromAddress() {
     const q = new URLSearchParams(location.search);
     if (!q.has("add") && !q.has("text")) return;
-    const text = q.get("text") || "", inText = (text.match(/https?:\/\/\S+/) || [])[0] || "";
+    const text = q.get("text") || "", inText = ((text.match(/https?:\/\/\S+/) || [])[0] || "").replace(/[).,;:!?\]>"']+$/, "");
     const url = cleanUrl(q.get("add") || inText);
     const g = guess(q.get("title") || text.replace(inText, ""), url);
     history.replaceState(null, "", location.pathname);

@@ -25,17 +25,28 @@ REGIONS = [
 VIETNAM = re.compile(r"vietnam|việt nam|viet nam|\bvn\b", re.I)
 APAC_NAMED = re.compile(r"\bapac\b|\bapj\b|\basean\b|\basia\b|asia[- ]pacific|southeast asia|gmt ?\+ ?7|utc ?\+ ?7", re.I)
 ANYWHERE = re.compile(r"worldwide|world ?wide|anywhere|global|all countries|any location|international", re.I)
-# "candidates based in Vietnam", "you must live in Singapore or Vietnam"
-DESC_VIETNAM = re.compile(r"\b(based|located|reside|residing|live|living|candidates|applicants|hiring|hire|remote(ly)?)\b (in|from|across)\b[^.\n]{0,80}\b(vietnam|viet nam)\b", re.I)
+# "candidates based in Vietnam", "you must live in Singapore or Vietnam". An office or customers in Vietnam don't count.
+DESC_VIETNAM = re.compile(
+    r"\b(?:(?:candidates|applicants|talent)\b[^.\n]{0,40}\b(?:in|from|across)"
+    r"|(?:must|should|need to|have to|required to) (?:currently )?(?:be )?(?:currently )?(?:based|located|live|living|reside|residing) in"
+    r"|(?:hiring|hire|recruiting|recruit|open to|work remotely)(?: \w+)? (?:in|from|across|within))\b[^.\n]{0,80}\b(?:vietnam|viet nam)\b", re.I)
+_VN = r"(?:vietnam|viet nam|việt nam)"
+NOT_VIETNAM = re.compile(
+    rf"\b(?:except(?: for)?|excluding|excludes?|other than|outside(?: of)?|not in|not including)\b[^.;\n]{{0,40}}\b{_VN}\b"
+    rf"|\b(?:cannot|can't|can not|unable to|do not|don't|does not|doesn't|not (?:currently |able to )?)\s*(?:currently )?(?:hire|hiring|recruit|open|accept|consider|support|employ|available)\b[^.;\n]{{0,60}}\b{_VN}\b", re.I)
 DESC_RESTRICT = re.compile(
     r"(?:must|need to|required to|should) (?:be )?(?:currently )?(?:be )?(?:located|based|reside|residing|live|living) (?:in|within) (?:the )?(?P<place>[A-Z][A-Za-z .]+)"
     r"|(?:must|need to|required to) be (?:a |an )?(?:US|U\.S\.|United States) (?:citizen|person|resident)s?"
     r"|(authorized|authorised|eligible|legally able) to work in (the )?(US|U\.S\.|United States|UK|Canada|EU|Europe|Australia)"
     r"|(US|U\.S\.|UK|EU|Canadian|American)[- ]based (candidates|applicants) only"
+    r"|(?-i:\b(?:US|USA|U\.S\.|UK|EU|Canada|Europe))[- ]only (?:role|position|job|opportunity|remote)"
+    r"|(?-i:\b(?:US|USA|U\.S\.|UK|EU|Canadian|Canada)) (?:residents|citizens|candidates|applicants) only"
+    r"|only (?:hire|hiring|accept|accepting|consider|considering|open|available|employ)\b[^.\n]{0,40}?\b(?:in|from|to|within) (?:the )?(?-i:US|USA|U\.S\.|UK|EU|United States|United Kingdom|Canada|Europe)\b"
+    r"|right to work in (?:the )?(?-i:US|USA|U\.S\.|UK|EU|United States|United Kingdom|Canada|Europe|Australia)\b"
     r"|open to (candidates|applicants) in (the )?(US|U\.S\.|United States|UK|Canada|Europe|EU|LATAM)( only)?", re.I)
 
 HANOI_ETC = re.compile(r"hà nội|ha noi|hanoi|đà nẵng|da nang|danang|hải phòng|hai phong|cần thơ|can tho|bình dương|binh duong|"
-                       r"đồng nai|dong nai|bắc ninh|bac ninh|nha trang|huế|hue\b", re.I)
+                       r"đồng nai|dong nai|bắc ninh|bac ninh|nha trang|\bhuế|\bhue\b", re.I)
 
 
 def is_home_city(text: str, patterns: list[str]) -> bool:
@@ -78,8 +89,8 @@ def region_label(text: str) -> str | None:
 def text_restriction(desc: str, open_anywhere: bool) -> str | None:
     """A rule in the ad text such as "must be based in the US". Ads tagged "Anywhere" need a named place to be overruled."""
     for m in list(DESC_RESTRICT.finditer(desc))[:6]:
-        start = max(desc.rfind(".", 0, m.start()), desc.rfind("\n", 0, m.start())) + 1
-        end = min([x for x in (desc.find("\n", m.end()), desc.find(". ", m.end())) if x != -1] or [len(desc)])
+        start = max(desc.rfind(c, 0, m.start()) for c in ".;\n") + 1
+        end = min([x for x in (desc.find("\n", m.end()), desc.find(". ", m.end()), desc.find(";", m.end())) if x != -1] or [len(desc)])
         sentence = desc[start:end]
         if OK_REGION.search(sentence):
             continue
@@ -91,19 +102,21 @@ def text_restriction(desc: str, open_anywhere: bool) -> str | None:
         if label:
             return label
         place = m.group("place") or ""
-        if not open_anywhere and place[:1].isupper():
+        if not open_anywhere and place[:1].isupper() and not re.match(r"(?:Our|Your|This|These|That|A|An|One)\b", place):
             return "Location restricted"
     return None
 
 
 def vietnam_status(info: dict, *, vn_site: bool = False, location: str = "", restrictions: str = "", title: str = "", desc: str = "",
-                   countries: list[str] | None = None) -> tuple[str, str]:
+                   countries: list[str] | None = None, remote_home: bool = False) -> tuple[str, str]:
     """Can someone living in Vietnam take this job? ("yes" | "check" | "no", reason to show on the card)"""
     where = f"{location} {restrictions}"
     if info.get("home_city"):
         return "yes", "The job is in Ho Chi Minh City."
     if info.get("region_restricted"):
         return "no", f"The ad limits applicants: {info['region_restricted']}."
+    if remote_home or HANOI_ETC.search(location):
+        return "yes", "The job is in Vietnam."
     if vn_site:
         return "yes", "Posted on a Vietnamese job site."
     if any(VIETNAM.search(c) for c in countries or []) or VIETNAM.search(where) or VIETNAM.search(title):
@@ -129,7 +142,7 @@ def assess(job: dict, home_patterns: list[str]) -> dict | None:
 
     def done():
         info["vietnam"], info["vn_reason"] = vietnam_status(info, vn_site=vn_site, location=loc, restrictions=restr_text, title=title, desc=desc,
-                                                            countries=job.get("location_restrictions"))
+                                                            countries=job.get("location_restrictions"), remote_home=is_home_city(loc, home_patterns))
         return info
 
     if mode in ("onsite", "hybrid"):
@@ -163,6 +176,8 @@ def assess(job: dict, home_patterns: list[str]) -> dict | None:
     if vn_site or is_home_city(loc, home_patterns):
         label = None
         info["apac_friendly"] = True
+    elif NOT_VIETNAM.search(f"{restr_text} ; {loc} ; {title}") or NOT_VIETNAM.search(desc):
+        label = "Not open to Vietnam"
     info["region_restricted"] = label
 
     tz = job.get("tz_restrictions")

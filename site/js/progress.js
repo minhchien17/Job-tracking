@@ -119,7 +119,7 @@
     $("#progressPanel").addEventListener("click", (e) => { if (e.target.closest("[data-close]")) $("#progressPanel").hidden = true; });
     $("#progressPanel").addEventListener("click", (e) => { if (e.target.id === "lpDownload") window.JT.download("learning-path.txt", planText(), "text/plain"); });
     $("#progressPanel").addEventListener("change", (e) => {
-      if (e.target.id === "lpHours") { localStorage.setItem(HPW_KEY, Math.max(1, +e.target.value || 6)); render(); return; }
+      if (e.target.id === "lpHours") { S.save(HPW_KEY, Math.max(1, +e.target.value || 6)); render(); return; }
       const cb = e.target.closest("input[data-plan]"); if (!cb) return;
       const k = cb.dataset.plan; plan = S.mutate(PLAN_KEY, (o) => { o[k] = o[k] || {}; if (cb.checked) o[k][cb.dataset.i] = true; else delete o[k][cb.dataset.i]; });
       const y = window.scrollY, openIds = [...document.querySelectorAll("#pgGaps details[open]")].map((x) => x.querySelector("input[data-plan]").dataset.plan);

@@ -184,7 +184,7 @@
       return `<label class="lbl-block ${big || k === "titles" || k === "headline" ? "wide" : ""}">${LABELS[k]}${hint}${big ? `<textarea id="rf_${k}" rows="${k === "skills" ? 2 : 3}"></textarea>` : `<input type="${k === "years" ? "number" : "text"}" id="rf_${k}">`}</label>`;
     }).join("");
     $("#myName").value = S.myName();
-    $("#myName").addEventListener("change", (e) => { S.setMyName(e.target.value); window.JT.toast(e.target.value.trim() ? "Name saved on this device" : "Name removed"); });
+    $("#myName").addEventListener("change", (e) => { if (S.setMyName(e.target.value)) window.JT.toast(e.target.value.trim() ? "Name saved on this device" : "Name removed"); });
     $("#openRoot").addEventListener("click", () => ($("#rootPanel").hidden ? open() : ($("#rootPanel").hidden = true)));
     ["openCv", "openSettings", "openApps"].forEach((id) => { const b = document.getElementById(id); if (b) b.addEventListener("click", () => ($("#rootPanel").hidden = true)); });
     $("#rootPanel").addEventListener("click", (e) => { if (e.target.closest("[data-close]")) $("#rootPanel").hidden = true; });

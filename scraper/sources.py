@@ -305,9 +305,15 @@ def smartrecruiters(ctx):
     profile_terms = ctx["title_prefilter"]
 
     def one(name):
-        data = fetch_json(f"https://api.smartrecruiters.com/v1/companies/{name}/postings?limit=100")
+        rows, total = [], 1
+        while len(rows) < min(total, 1000):       # every page: a job missing from the list is later marked as closed
+            data = fetch_json(f"https://api.smartrecruiters.com/v1/companies/{name}/postings?limit=100&offset={len(rows)}")
+            page = data.get("content") or []
+            rows, total = rows + page, int(data.get("totalFound") or 0)
+            if not page:
+                break
         res = []
-        for j in data.get("content") or []:
+        for j in rows:
             title = j.get("name") or ""
             if not profile_terms(title):
                 continue  # descriptions need one request per job, so only fetch likely matches

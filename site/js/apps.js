@@ -67,9 +67,10 @@
     change((o) => old.forEach((key) => {
       if (o[key]) return;
       const j = (jobs || []).find((x) => x.key === key) || { key, title: key.split("|")[1] || key, company: key.split("|")[0] || "" };
-      const at = new Date((dates[key] || new Date().toISOString().slice(0, 10)) + "T09:00:00+07:00").toISOString();
+      const known = !!dates[key], at = new Date((dates[key] || new Date().toISOString().slice(0, 10)) + "T09:00:00+07:00").toISOString();
       o[key] = { key, title: j.title, company: j.company, location: j.location || "", mode: (j.location_info || {}).mode || "", region: regionOf(j),
         url: ((j.apply_links || [])[0] || {}).url || j.url || "", appliedAt: at, status: "", note: "", source: (j.sources || [])[0] || "" };
+      if (!known) o[key].dateUnknown = true;
     }));
     if (old.every((k) => S.read(APPS_KEY)[k])) S.mutate(S.K.marks, (o) => old.forEach((k) => { delete o[k]; }));
   }
@@ -239,7 +240,7 @@
             <td><span class="st-pill s-${a.effective}">${STATUS[a.effective].label}</span>${followUpLevel(a) ? `<span class="fu-pill">${followUpLevel(a) === 2 ? "14+ days: follow up again" : "7+ days: follow up"}</span>` : ""}<select class="st-select" data-field="status" aria-label="Status">${opts}</select></td>
             <td>${last ? `<div class="mail-subj" title="${esc(last.subject)}">${esc(last.subject)}</div><div class="muted small">${esc(fmtWhen(last.date))} · ${esc(last.from_name || last.from_domain)}${a.found.length > 1 ? ` · ${a.found.length} emails` : ""}</div>`
               : `<span class="muted small">${replies ? "No reply yet" : encBox && encBox.v === 1 ? "Unlock Gmail replies to see" : "Gmail tracking off"}</span>`}</td>
-            <td class="nowrap">${followUpLevel(a) || draftOpen === a.key ? `<button type="button" class="btn small" data-app-act="draft" title="Draft a follow-up email">✉ Follow-up</button>` : ""}${confirmDelete === a.key ? `<span class="confirm" role="alertdialog" aria-label="Delete this application?">Delete? <button type="button" class="btn small on-red" data-app-act="remove-yes">Delete</button><button type="button" class="btn small" data-app-act="remove-no">Keep</button></span>`
+            <td class="app-acts">${followUpLevel(a) || draftOpen === a.key ? `<button type="button" class="btn small" data-app-act="draft" title="Draft a follow-up email">✉ Follow-up</button>` : ""}${confirmDelete === a.key ? `<span class="confirm" role="alertdialog" aria-label="Delete this application?">Delete? <button type="button" class="btn small on-red" data-app-act="remove-yes">Delete</button><button type="button" class="btn small" data-app-act="remove-no">Keep</button></span>`
               : `<button type="button" class="btn ghost small" data-app-act="note" title="Add a note" aria-label="Note for ${esc(a.title)}">Note</button><button type="button" class="btn ghost small" data-app-act="edit" aria-label="Edit ${esc(a.title)}">✎ Edit</button><button type="button" class="btn ghost small" data-app-act="remove" title="Delete" aria-label="Delete ${esc(a.title)}">✕</button>`}</td>
           </tr>${draftOpen === a.key ? (() => { const d = drafts[a.key] || draftFor(a); return `<tr class="note-row" data-app="${esc(a.key)}"><td colspan="6"><div class="fu-draft">
               <div class="muted small">Draft only: nothing is sent. Copy it into your email, or open it in Gmail and send it yourself. Reply to the company's last email if you have one.</div>

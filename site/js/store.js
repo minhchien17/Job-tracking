@@ -9,18 +9,18 @@
   };
   const STATUSES = ["applied", "received", "reply", "assessment", "interview", "rejected", "offer", "withdrawn"];
   const BAD_KEYS = ["__proto__", "constructor", "prototype"];
+  const NOTE_MAX = 200000;                                 // only stops a broken file, no real note is this long
   const isObj = (v) => !!v && typeof v === "object" && !Array.isArray(v);
   const str = (v, max = 500) => (typeof v === "string" || typeof v === "number" ? String(v).slice(0, max) : "");
   const isoOr = (v, d) => { const t = typeof v === "string" ? new Date(v) : null; return t && !isNaN(t) ? t.toISOString() : d; };
   const link = (v) => (/^https?:\/\//i.test(str(v, 2000)) ? str(v, 2000) : "");
 
   // ------------------------------------------------------------------ read and write
-  let warned = false;
-  function load(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }
+    function load(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }
   function save(k, v) {
     try { localStorage.setItem(k, JSON.stringify(v)); return true; }
     catch {
-      if (!warned && window.JT && window.JT.toast) { warned = true; window.JT.toast("This browser can't save changes: its storage is full or blocked. Download a backup now.", { ms: 9000 }); }
+      if (window.JT && window.JT.toast) window.JT.toast("Not saved: this browser's storage is full or blocked. Download a backup now.", { ms: 9000, hold: true });
       return false;
     }
   }
@@ -28,8 +28,7 @@
   function mutate(k, fn) {
     const cur = clean[k] ? clean[k](load(k, {})) : (isObj(load(k, {})) ? load(k, {}) : {});
     const next = fn(cur) || cur;
-    save(k, next);
-    return next;
+    return save(k, next) ? next : read(k);                   // when it can't be saved, the page keeps showing what really is stored
   }
   const read = (k) => (clean[k] ? clean[k](load(k, {})) : load(k, {}));
   /** cb runs when another tab changes one of the keys. */
@@ -46,7 +45,7 @@
     const out = {
       key, title: title || "Untitled job", company, location: str(r.location, 300), mode: ["remote", "hybrid", "onsite"].includes(r.mode) ? r.mode : "",
       region: r.region === "vn" ? "vn" : "intl", url: link(r.url), appliedAt: at || isoOr(r.updatedAt, "2000-01-01T00:00:00.000Z"),
-      status: STATUSES.includes(r.status) ? r.status : "", note: str(r.note, 5000), family: str(r.family, 100), ctype: str(r.ctype, 100), source: str(r.source, 100),
+      status: STATUSES.includes(r.status) ? r.status : "", note: str(r.note, NOTE_MAX), family: str(r.family, 100), ctype: str(r.ctype, 100), source: str(r.source, 100),
     };
     if (!at || r.dateUnknown) out.dateUnknown = true;
     if (isoOr(r.followedUp, "")) out.followedUp = isoOr(r.followedUp, "");
@@ -71,7 +70,7 @@
   const ticks = (o) => mapOf(o, (v) => (isObj(v) ? mapOf(v, (x) => (x ? true : null)) : null));
   const clean = {
     [K.marks]: (o) => mapOf(o, (v) => (["saved", "hidden", "applied"].includes(v) ? v : null)),
-    [K.notes]: (o) => mapOf(o, (v) => str(v, 5000)),
+    [K.notes]: (o) => mapOf(o, (v) => str(v, NOTE_MAX)),
     [K.dates]: (o) => mapOf(o, (v) => (/^\d{4}-\d{2}-\d{2}$/.test(v) && !isNaN(new Date(v)) ? v : null)),
     [K.apps]: (o) => mapOf(o, cleanApp), [K.saved]: (o) => mapOf(o, cleanSaved), [K.contacts]: (o) => mapOf(o, cleanContact),
     [K.prep]: ticks, [K.plan]: ticks,

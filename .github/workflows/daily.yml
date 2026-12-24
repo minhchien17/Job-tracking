@@ -54,6 +54,8 @@ jobs:
       pages: read
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: main   # a queued run must start from the history the run before it saved, or it can't save its own
 
       - uses: actions/setup-python@v7
         with:

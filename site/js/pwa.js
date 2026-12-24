@@ -89,26 +89,35 @@
   /* ---------- mobile tab bar ---------- */
   const PANELS = { apps: ["appsPanel", "openApps"], progress: ["progressPanel", "openProgress"], root: ["rootPanel", "openRoot"], cv: ["cvPanel", "openCv"], settings: ["settingsPanel", "openSettings"], addjob: ["addJobPanel", "openAddJob"] };
   function closeAll(except) { Object.keys(PANELS).forEach((k) => { if (k !== except) { const p = document.getElementById(PANELS[k][0]); if (p) p.hidden = true; } }); }
-  function closeSheet() { const s = $("#moreSheet"); if (!s.classList.contains("open")) return false; s.classList.remove("open"); const b = $('.tabbar [data-tab="more"]'); if (b && s.contains(document.activeElement)) b.focus(); return true; }
+  function closeSheet() { const s = $("#moreSheet"); if (!s.classList.contains("open")) return false; s.classList.remove("open"); const b = $('.tabbar [data-tab="more"]'); if (b && s.contains(document.activeElement)) b.focus(); trackHistory(); return true; }
   const openPanel = () => Object.keys(PANELS).find((k) => { const p = document.getElementById(PANELS[k][0]); return p && !p.hidden; });
   /* Back closes an open panel before it leaves the app; Escape does the same on a keyboard. */
-  function trackHistory() {
-    const open = !!openPanel(), marked = !!(history.state && history.state.jtPanel);
+  let trackT = 0, ownBack = false;
+  const sheetOpen = () => $("#moreSheet").classList.contains("open");
+  function trackHistory() { clearTimeout(trackT); trackT = setTimeout(syncHistory, 0); }     // once, after every change of this click is done
+  function syncHistory() {
+    if (ownBack) return;
+    const open = !!openPanel() || sheetOpen(), marked = !!(history.state && history.state.jtPanel);
     if (open && !marked) history.pushState({ jtPanel: true }, "");
-    else if (!open && marked) history.back();
+    else if (!open && marked) { ownBack = true; history.back(); }
   }
-  window.addEventListener("popstate", () => { if (!(history.state && history.state.jtPanel)) { closeSheet(); if (openPanel()) closeAll(); } });
+  window.addEventListener("popstate", () => {
+    if (ownBack) { ownBack = false; trackHistory(); return; }        // our own clean-up, not the Back button
+    if (history.state && history.state.jtPanel) { if (!openPanel() && !sheetOpen()) trackHistory(); return; }
+    if (closeSheet()) trackHistory(); else if (openPanel()) closeAll();
+  });
   document.addEventListener("keydown", (e) => {
     if (e.key !== "Escape" || e.defaultPrevented || closeSheet()) return;
     const pop = $("#moreToolsPop");
-    if (pop && !pop.hidden) { pop.hidden = true; $("#moreTools").focus(); return; }
-    if (document.activeElement && /input|textarea|select/i.test(document.activeElement.tagName)) return;   // don't lose what's being typed
+    if (pop && !pop.hidden) { pop.hidden = true; $("#moreTools").setAttribute("aria-expanded", "false"); $("#moreTools").focus(); return; }
+    const el = document.activeElement;
+    if (el && /input|textarea|select/i.test(el.tagName)) { if (!el.closest("#list")) el.blur(); return; }   // first Escape leaves the box, the next one closes
     const k = openPanel(); if (k) { closeAll(); const b = document.getElementById(PANELS[k][1]); if (b) b.focus(); }
   });
   function openTab(t) {
     closeSheet();
     if (t === "jobs") { closeAll(); window.scrollTo({ top: 0, behavior: "smooth" }); syncTabs(); return; }
-    if (t === "more") { $("#moreSheet").classList.add("open"); const f = $("#moreSheet button"); if (f) f.focus(); return; }
+    if (t === "more") { $("#moreSheet").classList.add("open"); trackHistory(); const f = $("#moreSheet button"); if (f) f.focus(); return; }
     const [pid, bid] = PANELS[t];
     closeAll(t);
     const p = document.getElementById(pid);

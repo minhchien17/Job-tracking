@@ -260,7 +260,7 @@ class AppShellTest(unittest.TestCase):
         self.assertIn('"__BUILD__"', sw)  # stamped by the workflow
         html = (site / "index.html").read_text(encoding="utf-8")
         self.assertIn('rel="manifest"', html)
-        for name in _re.findall(r'<script(?: defer)? src="([a-z]+\.js)(?:\?v=\d+)?"', html):
+        for name in _re.findall(r'<script(?: defer)? src="([a-z/]+\.js)(?:\?v=\d+)?"', html):
             self.assertIn(f'"{name}"', sw, f"{name} missing from the offline cache list")
 
 
@@ -286,6 +286,24 @@ class VietnamStatusTests(unittest.TestCase):
         self.assertEqual(self.status("Worldwide", description="You must be authorized to work in the United States."), "no")
 
 
+    def test_vietnam_excluded_or_only_an_office(self):
+        for text in ("We cannot hire in Vietnam.", "This role is not open to candidates in Vietnam.", "We are hiring in every country except Vietnam."):
+            self.assertEqual(self.status("Worldwide", description=text), "no", text)
+        self.assertEqual(self.status("Asia Pacific excluding Vietnam"), "no")
+        self.assertEqual(self.status("Worldwide", description="We are based in Singapore with teams in Vietnam."), "check")
+        self.assertEqual(self.status("Worldwide", description="Open to candidates based in Thailand or Vietnam."), "yes")
+
+    def test_remote_in_a_vietnamese_city(self):
+        for place in ("Ho Chi Minh City", "Remote - Hanoi", "Da Nang"):
+            self.assertEqual(self.status(place), "yes", place)
+
+    def test_us_only_wordings(self):
+        for text in ("This is a US-only role.", "US residents only.", "We only hire in the US and Canada.", "You need the right to work in the UK.",
+                     "Applicants must reside in the US; we are a global company."):
+            self.assertEqual(self.status("Worldwide", description=text), "no", text)
+        self.assertEqual(self.status("Remote", description="You should live in Our values. Come and join us, we only hire people who want to help us."), "check")
+
+
 class ScorePenaltyTests(unittest.TestCase):
     def test_floor_keeps_the_job_listed(self):
         from scraper.scoring import total_points
@@ -298,6 +316,8 @@ class ScorePenaltyTests(unittest.TestCase):
         self.assertEqual(language_needed("Fluent Japanese is required."), "Japanese")
         self.assertIsNone(language_needed("Fluent Japanese is a plus."))
         self.assertIsNone(language_needed("Fluent English is required."))
+        self.assertIsNone(language_needed("You are proficient in polish UI work."))
+        self.assertIsNone(language_needed("Fluent in English with a German work ethic."))
 
 
 class MergeAndHistoryTests(unittest.TestCase):

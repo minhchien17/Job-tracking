@@ -22,7 +22,10 @@
   function daysAgo(d) { const n = ageDays(d); return n == null ? "" : n <= 0 ? "today" : n === 1 ? "yesterday" : `${n} days ago`; }
   /** toast("Hidden", { label: "Undo", action: fn }) shows a button and stays longer. */
   function toast(msg, o = {}) {
-    const t = $("#toast"); t.textContent = msg;
+    const t = $("#toast");
+    if (t._hold > Date.now() && !o.hold) return;            // a "not saved" warning isn't replaced by "Saved"
+    t._hold = o.hold ? Date.now() + 4000 : 0;
+    t.textContent = msg;
     if (o.action) {
       const b = document.createElement("button"); b.type = "button"; b.textContent = o.label || "Undo";
       b.addEventListener("click", () => { t.classList.remove("show"); o.action(); }); t.append(b);
@@ -109,7 +112,6 @@
 
   // Jobs you saved that are no longer in the daily list, or that you added by hand from a link
   function extraJobs() {
-    if (OTHER) return [];
     const have = new Set(DATA.jobs.map((j) => j.key));
     return Object.values(savedJobs).filter((r) => marks[r.key] && !have.has(r.key)).map((r) => ({
       key: r.key, title: r.title, company: r.company, location: r.location, url: r.url, apply_links: [{ source: r.source || "link", url: r.url }], sources: [r.source || "Added by you"],
@@ -117,15 +119,15 @@
       location_info: { mode: r.mode || "", vietnam: "" },
     }));
   }
-  const jobsAll = () => DATA.jobs.concat(extraJobs());
-  const findJob = (key) => jobsAll().find((x) => x.key === key);
+  const jobsAll = () => (OTHER ? DATA.jobs : DATA.jobs.concat(extraJobs()));
+  const findJob = (key) => DATA.jobs.find((x) => x.key === key) || extraJobs().find((x) => x.key === key);
 
   function matches(j, f) {
     const mk = marks[j.key], done = applied(j.key), L = j.location_info || {};
     if (f.view === "active" && mk === "hidden") return false;
     if (["saved", "hidden"].includes(f.view) && mk !== f.view) return false;
     if (f.view === "applied" && !done) return false;
-    if (j.extra && f.view !== "saved" && f.view !== "applied" && f.view !== "all") return false;
+    if (j.extra && f.view === "active") return false;
     if (!f.showClosed && j.status === "closed" && !(["saved", "applied"].includes(f.view) && (mk === "saved" || done))) return false;
     if (L.mode && !f.modes.includes(L.mode)) return false;
     if (!f.ctypes.includes(ci(j).type || "unknown")) return false;
@@ -350,10 +352,12 @@
     const parts = [btn(page - 1, "‹ Prev", `aria-label="Previous page"${page === 1 ? " disabled" : ""}`)];
     const near = new Set([1, pages]);
     for (let i = page - 2; i <= page + 2; i++) if (i >= 1 && i <= pages) near.add(i);
-    let prev = 0;
+    let prev = 0, prevNear = 0;
     [...near].sort((a, b) => a - b).forEach((n) => {
       const far = Math.abs(n - page) === 2 && n !== 1 && n !== pages;
-      if (n - prev > 1) parts.push(`<span class="gap${far ? " far" : ""}" aria-hidden="true">…</span>`);
+      const wide = n - prev > 1, phone = !far && n - prevNear > 1;
+      if (wide || phone) parts.push(`<span class="gap${phone ? "" : " far"}${wide ? "" : " phone"}" aria-hidden="true">…</span>`);
+      if (!far) prevNear = n;
       parts.push(btn(n, n, `class="pg-num${far ? " far" : ""}" aria-label="Page ${n}"${n === page ? ' aria-current="page"' : ""}`));
       prev = n;
     });
@@ -406,8 +410,13 @@
     const main = rows.length ? `Showing ${from + 1}–${Math.min(from + pageSize, rows.length)} of ${rows.length} jobs` : "No matching jobs";
     $("#count").innerHTML = main + (bits.length ? `<span class="hidden-note"> · Hidden: ${bits.join(", ")}</span>` : "");
   }
+  // Open tools (letter, tailored CV, prep) hold text you may have edited, so they're moved aside while the list is redrawn and put back after
+  const TOOLS = ".letter, .tailor, .prep", tools = new Map();
+  function stash(el) { const k = el.dataset.key, list = [...el.querySelectorAll(TOOLS)]; if (list.length) { tools.set(k, list); list.forEach((x) => x.remove()); } }
+  function unstash() { $$("#list .card").forEach((el) => { const list = tools.get(el.dataset.key); if (list) { el.querySelector(".body").append(...list); tools.delete(el.dataset.key); } }); }
   function render() {
     if (!DATA) return;
+    $$("#list .card").forEach(stash);
     const rows = visible();
     lastRows = rows;
     const pages = Math.max(1, Math.ceil(rows.length / pageSize));
@@ -422,22 +431,23 @@
     } else {
       const slice = rows.slice(from, from + pageSize);
       $("#list").innerHTML = F.layout === "table" ? table(slice) : slice.map(card).join("");
+      unstash();
     }
     pager(rows.length, pages);
     $$("#quick button").forEach((b) => { const on = sameFilters(F, quickFilters(b.dataset.quick)); b.classList.toggle("active", on); b.setAttribute("aria-pressed", on); });
   }
 
   // Something you typed (letter, tailored CV, prep, note) is open inside the list: update only the cards around it.
-  const busyCard = () => $$("#list .letter, #list .tailor, #list .prep").length > 0 || !!(document.activeElement && document.activeElement.closest && document.activeElement.closest("#list textarea"));
+  const busyCard = () => $$("#list .letter, #list .tailor, #list .prep").some((x) => !x.hidden) || !!(document.activeElement && document.activeElement.closest && document.activeElement.closest("#list textarea"));
+  const focusCount = () => $("#count").focus({ preventScroll: true });       // so the keyboard doesn't fall back to the top of the page
   function refreshCard(key) {
     const y = window.scrollY, el = key && $(`#list [data-key="${CSS.escape(key)}"]`), j = findJob(key);
     if (!busyCard()) { const act = document.activeElement && document.activeElement.dataset ? document.activeElement.dataset.act : ""; render(); window.scrollTo(0, y);
-      const again = act && $(`#list [data-key="${CSS.escape(key || "")}"] [data-act="${act}"]`); if (again) again.focus({ preventScroll: true }); return; }
+      const again = act && $(`#list [data-key="${CSS.escape(key || "")}"] [data-act="${act}"]`); if (again) again.focus({ preventScroll: true }); else if (act) focusCount(); return; }
     if (el && el.matches(".card")) {
       if (j && matches(j, F)) { el.querySelector(".badges").innerHTML = badges(j); el.querySelector(".mark-btns").innerHTML = markButtons(j); }
-      else if (!el.querySelector(".letter, .tailor, .prep")) el.remove();
-      else if (j) { el.querySelector(".badges").innerHTML = badges(j); el.querySelector(".mark-btns").innerHTML = markButtons(j); }
-    }
+      else { stash(el); el.remove(); }
+    } else if (key && !el && j && matches(j, F)) { render(); window.scrollTo(0, y); return; }      // Undo brings a hidden job back
     lastRows = visible(); countLine(lastRows, (page - 1) * pageSize); stats();
   }
 
@@ -641,7 +651,7 @@
     const f = e.target.files[0]; if (!f) return;
     try {
       const r = S.restore(await f.text());
-      if (window.APPS) window.APPS.migrate(DATA.jobs);
+      if (window.APPS && !DATA.failed) window.APPS.migrate(DATA.jobs);
       reloadStore(); notices();
       const n = Object.values(r.count).reduce((a, b) => a + b, 0), c = r.count;
       const parts = [[c.applications, "application"], [c.marks, "mark"], [c.notes, "note"], [c.contacts, "contact"]].filter(([x]) => x).map(([x, w]) => `${x} ${w}${x === 1 ? "" : "s"}`);
@@ -663,7 +673,7 @@
     try {
       const r = await fetch("data/jobs.json", { cache: "no-cache" });
       if (!r.ok) throw new Error(r.status);
-      DATA = await r.json();
+      DATA = Object.assign({ sources: [], today: new Date().toISOString().slice(0, 10), generated_at: "", vnd_per_usd: 0, total_found: 0, dropped: {} }, await r.json());
       if (!Array.isArray(DATA.jobs)) throw new Error("no jobs");
     } catch {
       // The rest of the app (applications, notes, CV tools, backup) still works without the job list.
@@ -673,7 +683,7 @@
     header();
     if (window.ROOTCV) window.ROOTCV.initUi();
     if (window.PROGRESS) window.PROGRESS.initUi();
-    if (window.APPS) { window.APPS.migrate(DATA.jobs); marks = S.read(K.marks); window.APPS.initUi(); window.APPS.loadReplies(); }
+    if (window.APPS) { if (!DATA.failed) window.APPS.migrate(DATA.jobs); marks = S.read(K.marks); window.APPS.initUi(); window.APPS.loadReplies(); }
     if (window.CONTACTS) window.CONTACTS.initUi();
     keepSnapshots();
     syncInputs();
@@ -683,12 +693,12 @@
     $("#filters").addEventListener("input", readInputs);
     $("#activeFilters").addEventListener("click", (e) => {
       const b = e.target.closest("[data-clear]"); if (!b) return;
-      if (b.dataset.clear === "all") { applyFilters({}); return; }
+      if (b.dataset.clear === "all") { applyFilters({}); focusCount(); return; }
       const o = {}; b.dataset.clear.split(",").forEach((k) => (o[k] = DEFAULTS[k]));
       if (F.view === "saved" && o.view) o.minScore = DEFAULTS.minScore;
-      applyFilters(Object.assign({}, F, o));
+      applyFilters(Object.assign({}, F, o)); focusCount();
     });
-    $("#count").addEventListener("click", (e) => { const b = e.target.closest("[data-show]"); if (b) applyFilters(Object.assign({}, F, b.dataset.show === "low" ? { minScore: 0 } : { showRestricted: true })); });
+    $("#count").addEventListener("click", (e) => { const b = e.target.closest("[data-show]"); if (b) { applyFilters(Object.assign({}, F, b.dataset.show === "low" ? { minScore: 0 } : { showRestricted: true })); focusCount(); } });
     $("#notices").addEventListener("click", (e) => {
       const b = e.target.closest("[data-notice]"); if (!b) return;
       if (b.dataset.notice === "reload") location.reload();
@@ -700,7 +710,7 @@
     $("#sort").addEventListener("change", readInputs);
     $$("input[name=layout]").forEach((el) => el.addEventListener("change", readInputs));
     $("#moreTools").addEventListener("click", (e) => { e.stopPropagation(); const p = $("#moreToolsPop"); p.hidden = !p.hidden; $("#moreTools").setAttribute("aria-expanded", !p.hidden); });
-    document.addEventListener("click", (e) => { if (!e.target.closest(".menu")) $("#moreToolsPop").hidden = true; });
+    document.addEventListener("click", (e) => { if (!e.target.closest(".menu")) { $("#moreToolsPop").hidden = true; $("#moreTools").setAttribute("aria-expanded", "false"); } });
     $("#searchForm").addEventListener("submit", (e) => { e.preventDefault(); clearTimeout(readInputs._t); readInputs(); $("#list").scrollIntoView({ behavior: "smooth", block: "start" }); });
     $("#filters").addEventListener("change", readInputs);
     $("#reset").addEventListener("click", () => applyFilters({}));

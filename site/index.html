@@ -14,12 +14,12 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-  <script src="theme.js"></script>
+  <script src="js/theme.js?v=5"></script>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f8cff'/%3E%3Cpath d='M9 17l5 5 9-11' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" id="fontCss">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 <header class="topbar">
@@ -315,7 +315,7 @@
       </nav>
 
       <div class="toolbar">
-        <p class="count" id="count" aria-live="polite"></p>
+        <p class="count" id="count" tabindex="-1" aria-live="polite"></p>
         <div class="tools">
           <button type="button" class="btn small filters-toggle" id="filtersToggle" aria-expanded="false">☰ Filters</button>
           <select id="sort" aria-label="Sort" class="small-select">
@@ -380,17 +380,17 @@
 <button type="button" class="to-top" id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M6 14l6-6 6 6" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script defer src="store.js?v=4"></script>
-<script defer src="pwa.js?v=4"></script>
-<script defer src="cv.js?v=4"></script>
-<script defer src="app.js?v=4"></script>
-<script defer src="apps.js?v=4"></script>
-<script defer src="contacts.js?v=4"></script>
-<script defer src="addjob.js?v=4"></script>
-<script defer src="prep.js?v=4"></script>
-<script defer src="rootcv.js?v=4"></script>
-<script defer src="learning.js?v=4"></script>
-<script defer src="progress.js?v=4"></script>
-<script defer src="tailor.js?v=4"></script>
+<script defer src="js/store.js?v=5"></script>
+<script defer src="js/pwa.js?v=5"></script>
+<script defer src="js/cv.js?v=5"></script>
+<script defer src="js/app.js?v=5"></script>
+<script defer src="js/apps.js?v=5"></script>
+<script defer src="js/contacts.js?v=5"></script>
+<script defer src="js/addjob.js?v=5"></script>
+<script defer src="js/prep.js?v=5"></script>
+<script defer src="js/rootcv.js?v=5"></script>
+<script defer src="js/learning.js?v=5"></script>
+<script defer src="js/progress.js?v=5"></script>
+<script defer src="js/tailor.js?v=5"></script>
 </body>
 </html>
