@@ -160,7 +160,7 @@ class GmailRepliesTest(unittest.TestCase):
         self.assertEqual(classify("Your offer from Acme"), "offer")
         self.assertEqual(classify("Update on your application: unfortunately"), "rejected")
         self.assertTrue(is_recruiting("Your application to Acme", "Acme", "no-reply@greenhouse-mail.io"))
-        self.assertTrue(is_recruiting("Hello Chien", "Acme Talent Team", "talent@acme.com"))
+        self.assertTrue(is_recruiting("Hello there", "Acme Talent Team", "talent@acme.com"))
         self.assertFalse(is_recruiting("30 new jobs for you", "LinkedIn", "jobalerts-noreply@linkedin.com"))
         self.assertFalse(is_recruiting("Your order has shipped", "Shop", "orders@shop.com"))
 
@@ -222,8 +222,8 @@ class RootCvTest(unittest.TestCase):
 
     def test_redact(self):
         from scraper.cv_profile import redact
-        out = redact("Call +84 907534521, me@x.com, linkedin.com/in/abc. Worked 2017 - 2022.")
-        self.assertNotIn("907534521", out)
+        out = redact("Call +84 900000000, me@x.com, linkedin.com/in/abc. Worked 2017 - 2022.")
+        self.assertNotIn("900000000", out)
         self.assertNotIn("me@x.com", out)
         self.assertNotIn("linkedin.com", out)
         self.assertIn("2017 - 2022", out)
@@ -260,5 +260,109 @@ class AppShellTest(unittest.TestCase):
         self.assertIn('"__BUILD__"', sw)  # stamped by the workflow
         html = (site / "index.html").read_text(encoding="utf-8")
         self.assertIn('rel="manifest"', html)
-        for name in _re.findall(r'<script defer src="([a-z]+\.js)\?v=\d+"', html):
+        for name in _re.findall(r'<script(?: defer)? src="([a-z]+\.js)(?:\?v=\d+)?"', html):
             self.assertIn(f'"{name}"', sw, f"{name} missing from the offline cache list")
+
+
+class VietnamStatusTests(unittest.TestCase):
+    """Can someone living in Ho Chi Minh City apply? yes / check / no."""
+
+    def status(self, location="Remote", title="Technical Support Engineer", description="", **kw):
+        base = {"title": title, "location": location, "restrictions_text": location, "work_mode": "remote", "description": description}
+        return assess({**base, **kw}, HOME)["vietnam"]
+
+    def test_yes(self):
+        self.assertEqual(self.status("Vietnam"), "yes")
+        self.assertEqual(self.status("Malaysia, Philippines, Vietnam"), "yes")
+        self.assertEqual(self.status("Hồ Chí Minh", work_mode="onsite"), "yes")
+
+    def test_check(self):
+        self.assertEqual(self.status("Worldwide"), "check")
+        self.assertEqual(self.status("Anywhere in the World"), "check")
+
+    def test_no(self):
+        for place in ("USA", "Remote, AMER", "Europe", "India", "Philippines"):
+            self.assertEqual(self.status(place), "no", place)
+        self.assertEqual(self.status("Worldwide", description="You must be authorized to work in the United States."), "no")
+
+
+class ScorePenaltyTests(unittest.TestCase):
+    def test_floor_keeps_the_job_listed(self):
+        from scraper.scoring import total_points
+        b = {"skills": 20, "role": 10, "level": 4, "location": 3, "language": -15}
+        self.assertEqual(total_points(b, 30), 30)
+        self.assertEqual(total_points({**b, "skills": 5}, 30), 7)
+
+    def test_language_only_when_required(self):
+        from scraper.scoring import language_needed
+        self.assertEqual(language_needed("Fluent Japanese is required."), "Japanese")
+        self.assertIsNone(language_needed("Fluent Japanese is a plus."))
+        self.assertIsNone(language_needed("Fluent English is required."))
+
+
+class MergeAndHistoryTests(unittest.TestCase):
+    @staticmethod
+    def posting(source, vietnam, salary=None):
+        return {"location_info": {"vietnam": vietnam, "apac_friendly": False}, "apply_links": [{"url": f"https://{source}.example/1", "source": source}],
+                "url": "", "sources": [source], "salary": salary, "description": "x" * 10, "company_info": {"type": "product"}, "family": "core",
+                "matched": [], "missing": [], "tags": [], "posted": "2026-12-01", "score": 50,
+                "breakdown": {"skills": 30, "role": 10, "level": 4, "location": 7 if vietnam == "yes" else 0}}
+
+    def test_vietnam_posting_wins_and_foreign_pay_is_not_borrowed(self):
+        from scraper.main import merge_pair
+        us, vn = self.posting("us", "no", {"min": 1}), self.posting("vn", "yes")
+        for pair in ((us, vn), (vn, us)):
+            out = merge_pair(*pair, 30)
+            self.assertEqual(out["location_info"]["vietnam"], "yes")
+            self.assertEqual(out["url"], "https://vn.example/1")
+            self.assertIsNone(out["salary"])
+            self.assertEqual(sorted(out["sources"]), ["us", "vn"])
+
+    def test_closes_only_when_really_gone(self):
+        from scraper.main import FULL_LISTS, not_seen, FULL_MISSES, FEED_MISSES
+        full = sorted(FULL_LISTS)[0]
+        rec = {"status": "open", "job": {"sources": [full]}}
+        not_seen(rec, "2026-12-01", set(), {})
+        self.assertEqual(rec["status"], "open")
+        self.assertNotIn("missed", rec)  # the source failed that day
+        for d in range(FULL_MISSES):
+            self.assertEqual(rec["status"], "open")
+            not_seen(rec, f"2026-12-{d + 1:02}", {full}, {})
+        self.assertEqual(rec["status"], "closed")
+        feed = {"status": "open", "job": {"sources": ["Jobicy"]}}
+        for _ in range(3):
+            not_seen(feed, "2026-12-01", {"Jobicy"}, {})
+        self.assertEqual((feed["missed"], feed["status"]), (1, "open"))  # several runs on one day count once
+        for d in range(1, FEED_MISSES):
+            not_seen(feed, f"2026-12-{d + 1:02}", {"Jobicy"}, {})
+        self.assertEqual(feed["status"], "closed")
+
+
+class AlertEmailTests(unittest.TestCase):
+    def test_vietnamworks(self):
+        from scraper.alert_emails import parse_alert
+        html = """<p><a href="https://www.vietnamworks.com/it-helpdesk-1234567-jv?utm_source=x&token=abc">IT Helpdesk</a></p>
+        <p>Example Co</p><p>15tr-20tr ₫/tháng | Hồ Chí Minh</p><p>Cập nhật: 20/12/2026</p>"""
+        j, = parse_alert("VietnamWorks", html)
+        self.assertEqual((j["title"], j["company"], j["url"]), ("IT Helpdesk", "Example Co", "https://www.vietnamworks.com/it-helpdesk-1234567-jv"))
+        self.assertEqual((j["location"], j["salary"]["max"]), ("Hồ Chí Minh", 20_000_000))
+
+    def test_topcv_tracked_link(self):
+        from scraper.alert_emails import parse_alert
+        link = "https://abc.awstrack.me/L0/https:%2F%2Fwww.topcv.vn%2Fviec-lam%2Fit-support%2F98765.html%3Fta_source=mail/1/xyz"
+        html = f'<a href="{link}">IT Support</a><div>Công ty Mẫu</div><div>Thoả thuận</div><div>Hồ Chí Minh (mới)</div><a href="{link}">Ứng tuyển</a>'
+        j, = parse_alert("TopCV", html)
+        self.assertEqual((j["title"], j["url"], j["location"], j["salary"]), ("IT Support", "https://www.topcv.vn/viec-lam/it-support/98765.html", "Hồ Chí Minh", None))
+
+    def test_other_links_are_ignored(self):
+        from scraper.alert_emails import parse_alert
+        self.assertEqual(parse_alert("TopCV", '<a href="https://evil.example/viec-lam/a/1.html">Job</a><p>Co</p>'), [])
+
+
+class PrivacyTests(unittest.TestCase):
+    def test_no_personal_fields_in_public_settings(self):
+        root = Path(__file__).resolve().parent.parent
+        for f in ("cv/root-profile.json", "config/profile.json"):
+            d = json.loads((root / f).read_text(encoding="utf-8"))
+            for k in ("name", "file_name", "phone", "email", "candidate_name"):
+                self.assertNotIn(k, d, f"{k} in {f}")

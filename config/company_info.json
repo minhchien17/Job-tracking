@@ -102,7 +102,6 @@
     "concentrix": {"type": "bpo", "industry": ["Customer experience outsourcing"], "hq": "Newark, USA", "site": "https://www.concentrix.com"},
     "teleperformance": {"type": "bpo", "industry": ["Customer experience outsourcing"], "hq": "Paris, France", "site": "https://www.tp.com"},
     "taskus": {"type": "bpo", "industry": ["Customer experience outsourcing"], "hq": "New Braunfels, USA", "site": "https://www.taskus.com"},
-    "itechwx": {"type": "bpo", "industry": ["Microsoft support outsourcing"], "hq": "Ho Chi Minh City, Vietnam", "site": ""},
     "fpt software": {"type": "outsourcing", "industry": ["Software services"], "hq": "Hanoi, Vietnam", "site": "https://fptsoftware.com"},
     "harvey nash": {"type": "outsourcing", "industry": ["IT services", "Recruitment"], "hq": "London, UK", "site": "https://www.harveynash.vn"}
   }
