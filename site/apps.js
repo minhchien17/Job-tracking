@@ -2,7 +2,7 @@
 (() => {
   "use strict";
   const $ = (s) => document.querySelector(s);
-  const APPS_KEY = "jobtracker.apps.v1";
+  const S = window.STORE, APPS_KEY = S.K.apps;
   const PASS_KEY = "jobtracker.trackerKey.v1";
   const UI_KEY = "jobtracker.appsUi.v1";
   const STATUS = {
@@ -10,13 +10,15 @@
     assessment: { label: "Assessment / test", rank: 3 }, interview: { label: "Interview", rank: 4 }, rejected: { label: "Not selected", rank: 5 },
     offer: { label: "Offer", rank: 6 }, withdrawn: { label: "Withdrawn", rank: 7 },
   };
-  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const REPLIED = ["reply", "assessment", "interview", "rejected", "offer"];   // an automatic "we got your application" isn't a reply
+  const { esc, fold, load, save } = S;
   const safeUrl = (u) => (/^https?:\/\//i.test(u || "") ? esc(u) : "");
-  const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
-  const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+  const toast = (m, o) => window.JT && window.JT.toast(m, o);
 
-  let apps = load(APPS_KEY, {});
+  let apps = S.read(APPS_KEY);
   let ui = Object.assign({ region: "", status: "", q: "" }, load(UI_KEY, {}));
+  let noteOpen = null, draftOpen = null, confirmDelete = null, editing = null, renderLater = false;
+  const drafts = {};                                         // follow-up text you've edited but not sent yet
   let replies = null, repliesInfo = null, encBox = null, unlockError = "";
 
   // ------------------------------------------------------------------ Vietnam / outside Vietnam
@@ -34,32 +36,42 @@
   const REGION_LABEL = { vn: "In Vietnam", intl: "Outside Vietnam" };
 
   // ------------------------------------------------------------------ store
-  function persist() { save(APPS_KEY, apps); }
+  function change(fn) { apps = S.mutate(APPS_KEY, fn); }
+  function patch(key, p) { change((o) => { if (o[key]) Object.assign(o[key], p, { updatedAt: new Date().toISOString() }); }); }
   function add(j) {
     if (apps[j.key]) return;
-    apps[j.key] = {
+    const now = new Date().toISOString();
+    change((o) => { o[j.key] = {
       key: j.key, title: j.title, company: j.company, location: j.location || "", mode: (j.location_info || {}).mode || "",
-      region: regionOf(j), url: ((j.apply_links || [])[0] || {}).url || j.url || "", appliedAt: new Date().toISOString(), status: "", note: "",
-      family: j.family || "", ctype: (j.company_info || {}).type_label || "",
-    };
-    persist(); render();
+      region: regionOf(j), url: ((j.apply_links || [])[0] || {}).url || j.url || "", appliedAt: now, updatedAt: now, status: "", note: "",
+      family: j.family || "", ctype: (j.company_info || {}).type_label || "", source: (j.sources || [])[0] || "",
+    }; });
+    render();
   }
-  function remove(key) { if (apps[key]) { delete apps[key]; persist(); render(); } }
+  function remove(key) { if (apps[key]) { change((o) => { delete o[key]; }); render(); } }
+  function removeWithUndo(key) {
+    const old = apps[key]; if (!old) return;
+    confirmDelete = null; remove(key);
+    if (window.JT) window.JT.refresh(key);
+    toast("Application deleted", { label: "Undo", action: () => { change((o) => { o[key] = old; }); render(); if (window.JT) window.JT.refresh(key); } });
+  }
   function count() { return Object.keys(apps).length; }
   function has(key) { return !!apps[key]; }
   function appliedAt(key) { return apps[key] ? apps[key].appliedAt : null; }
 
-  // Older versions only stored "applied" marks with a date: bring them over once.
-  function migrate(marks, markDates, jobs) {
-    let changed = false;
-    Object.entries(marks || {}).forEach(([key, v]) => {
-      if (v !== "applied" || apps[key]) return;
-      const j = jobs.find((x) => x.key === key) || { key, title: key.split("|")[1] || key, company: key.split("|")[0] || "" };
-      apps[key] = { key, title: j.title, company: j.company, location: j.location || "", mode: (j.location_info || {}).mode || "", region: regionOf(j),
-        url: ((j.apply_links || [])[0] || {}).url || j.url || "", appliedAt: (markDates[key] || new Date().toISOString().slice(0, 10)) + "T09:00:00+07:00", status: "", note: "" };
-      changed = true;
-    });
-    if (changed) persist();
+  // Older versions stored "applied" as a mark on the job. Move those into applications once and drop the mark,
+  // so nothing you do to a mark can touch an application.
+  function migrate(jobs) {
+    const marks = S.read(S.K.marks), dates = S.read(S.K.dates), old = Object.keys(marks).filter((k) => marks[k] === "applied");
+    if (!old.length) return;
+    change((o) => old.forEach((key) => {
+      if (o[key]) return;
+      const j = (jobs || []).find((x) => x.key === key) || { key, title: key.split("|")[1] || key, company: key.split("|")[0] || "" };
+      const at = new Date((dates[key] || new Date().toISOString().slice(0, 10)) + "T09:00:00+07:00").toISOString();
+      o[key] = { key, title: j.title, company: j.company, location: j.location || "", mode: (j.location_info || {}).mode || "", region: regionOf(j),
+        url: ((j.apply_links || [])[0] || {}).url || j.url || "", appliedAt: at, status: "", note: "", source: (j.sources || [])[0] || "" };
+    }));
+    if (old.every((k) => S.read(APPS_KEY)[k])) S.mutate(S.K.marks, (o) => old.forEach((k) => { delete o[k]; }));
   }
 
   // ------------------------------------------------------------------ Gmail replies (encrypted file)
@@ -72,8 +84,8 @@
     return JSON.parse(new TextDecoder().decode(plain));
   }
   async function loadReplies() {
-    try { encBox = await (await fetch("data/replies.enc.json", { cache: "no-cache" })).json(); } catch { encBox = null; }
-    const pass = localStorage.getItem(PASS_KEY);
+    try { const r = await fetch("data/replies.enc.json", { cache: "no-cache" }); encBox = r.ok ? await r.json() : null; } catch { encBox = null; }
+    let pass = ""; try { pass = localStorage.getItem(PASS_KEY); } catch {}
     if (encBox && encBox.v === 1 && pass) await unlock(pass, true);
     render();
   }
@@ -82,34 +94,35 @@
       const d = await decrypt(encBox, pass);
       replies = d.replies || []; repliesInfo = d; unlockError = "";
       localStorage.setItem(PASS_KEY, pass);
-      if (!silent && window.JT) window.JT.toast(`Gmail replies unlocked: ${replies.length} recruiting emails`);
+      if (!silent) toast(`Gmail replies unlocked: ${replies.length} recruiting emails`);
     } catch {
       replies = null; unlockError = "That passphrase doesn't match the TRACKER_KEY secret.";
       if (silent) localStorage.removeItem(PASS_KEY);
     }
-    render();
+    render(!silent);
   }
 
   const STOP = new Set(["inc", "llc", "ltd", "limited", "co", "corp", "corporation", "company", "group", "the", "jsc", "plc", "gmbh", "sa", "ag", "bv", "pte",
-    "technologies", "technology", "tech", "solutions", "software", "services", "global", "international", "holdings", "vietnam", "viet", "nam",
-    "cong", "ty", "tnhh", "phan", "mtv", "chi", "nhanh", "labs", "systems", "digital", "asia", "pacific", "and"]);
-  const fold = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d");
-  function companyTokens(name) {
-    const words = fold(name).replace(/\(.*?\)/g, " ").split(/[^a-z0-9]+/).filter((w) => w && !STOP.has(w));
-    return { compact: words.join(""), first: words.find((w) => w.length >= 4) || (words.join("").length >= 4 ? words.join("") : "") };
+    "technologies", "technology", "solutions", "services", "holdings", "vietnam", "viet", "nam",
+    "cong", "ty", "tnhh", "phan", "mtv", "chi", "nhanh", "and"]);
+  const wordsOf = (t) => fold(t).split(/[^a-z0-9]+/).filter(Boolean);
+  const companyWords = (name) => { const all = wordsOf(String(name || "").replace(/\(.*?\)/g, " ")), w = all.filter((x) => !STOP.has(x)); return w.length ? w : all; };
+  /** Does this email come from, or name, exactly this company? A shared first word ("First ...", "Global ...") is not enough. */
+  function emailMatches(r, company) {
+    const w = companyWords(company), phrase = w.join(" "), flat = w.join("");
+    if (flat.length < 2) return false;
+    const has = (text) => ` ${companyWords(text).join(" ")} `.includes(` ${phrase} `);
+    if (flat.length >= 3 && String(r.from_domain || "").toLowerCase().split(".").slice(0, -1).some((l) => l.replace(/[^a-z0-9]/g, "") === flat)) return true;
+    if (has(r.from_name)) return true;
+    if (w.length > 1) return has(r.subject);
+    // One-word names can be ordinary words ("Remote", "Relay"), so the subject must use it as a name: "at Remote", "Remote: ..."
+    const subj = ` ${fold(r.subject).replace(/\s+/g, " ")} `, n = w[0];
+    return new RegExp(`(?:\\b(?:at|with|to|from|by|join|tai|vao|cua)|[|:–-]) ${n}(?= *(?:$|[.,!?|:;)–-]|\\b(?:for|inc|vietnam|viet|team|careers?)\\b))`).test(subj) || new RegExp(`^ ${n}(?: (?:careers?|recruit\\w*|team|talent))? ?[|:–-]`).test(subj);
   }
   function matchReplies(app) {
     if (!replies) return [];
-    const { compact, first } = companyTokens(app.company);
-    if (!compact || compact.length < 3) return [];
     const since = new Date(app.appliedAt).getTime() - 2 * 864e5;
-    return replies.filter((r) => {
-      if (new Date(r.date).getTime() < since) return false;
-      const subj = fold(r.subject), from = fold(r.from_name), dom = fold(r.from_domain);
-      const flat = (subj + " " + from).replace(/[^a-z0-9]+/g, "");
-      if (flat.includes(compact) || dom.replace(/[^a-z0-9]/g, "").includes(compact)) return true;
-      return first && first.length >= 4 && new RegExp(`\\b${first}\\b`).test(subj + " " + from + " " + dom.split(".")[0]);
-    });
+    return replies.filter((r) => new Date(r.date).getTime() >= since && emailMatches(r, app.company));
   }
   function autoStatus(found) {
     let best = "applied";
@@ -120,6 +133,7 @@
   // ------------------------------------------------------------------ follow-ups (drafts only, nothing is sent)
   function statusOf(a) { return a.status || autoStatus(matchReplies(a)); }
   function followUpLevel(a) {
+    if (a.dateUnknown) return 0;
     const st = statusOf(a);
     if (!["applied", "received"].includes(st)) return 0;
     const found = matchReplies(a);
@@ -130,7 +144,7 @@
   }
   function followUps() { return Object.values(apps).filter((a) => followUpLevel(a) > 0); }
   function draftFor(a) {
-    const name = ((window.JT.data() || {}).candidate || {}).name || "";
+    const name = S.myName() || "[Your name]";
     const lvl = followUpLevel(a) || 1;
     const days = Math.floor((Date.now() - new Date(a.appliedAt).getTime()) / 864e5);
     const vi = a.region === "vn" && /[ăâđêôơưáàảãạéèẻẽẹíìỉĩịóòỏõọúùủũụýỳỷỹỵ]/i.test(a.title + a.company);
@@ -141,7 +155,7 @@
     return {
       subject: lvl === 2 ? `Checking in again: ${a.title} application` : `Following up on my application: ${a.title}`,
       body: `Dear ${a.company} Hiring Team,\n\n` + (lvl === 2
-        ? `I'm writing once more about my application for the ${a.title} role, submitted ${days} days ago. I remain very interested and would be glad to share anything that helps your review, such as examples of my SharePoint and Microsoft 365 work.\n\n` +
+        ? `I'm writing once more about my application for the ${a.title} role, submitted ${days} days ago. I remain very interested and would be glad to share anything that helps your review, such as examples of similar work.\n\n` +
           `If the position has been filled or the timeline has changed, I'd appreciate a short note so I can plan accordingly.\n\n`
         : `I applied for the ${a.title} role ${days} days ago and wanted to follow up. I'm still very interested in the position and in what your team is building.\n\n` +
           `Could you share where the process stands, or whether there's anything else I can provide? I'm happy to make time for a call whenever it suits you.\n\n`) +
@@ -158,12 +172,12 @@
     return n <= 0 ? "today" : n === 1 ? "yesterday" : `${n} days ago`;
   }
   function rows() {
-    const q = fold(ui.q);
+    const q = fold(ui.q).trim();
     return Object.values(apps).map((a) => {
       const found = matchReplies(a);
       return Object.assign({}, a, { found, effective: a.status || autoStatus(found) });
     }).filter((a) => (!ui.region || a.region === ui.region) && (!ui.status || a.effective === ui.status) &&
-      (!q || fold([a.title, a.company, a.location, a.note].join(" ")).includes(q)))
+      (!q || q.split(/\s+/).every((w) => fold([a.title, a.company, a.location, a.note].join(" ")).includes(w))))
       .sort((x, y) => y.appliedAt.localeCompare(x.appliedAt));
   }
 
@@ -183,25 +197,32 @@
       <button type="button" class="link-btn" id="gmForget">Lock again</button></div>`;
   }
 
-  function render() {
+  function render(force) {
     const panel = $("#appsPanel");
     if (!panel) return;
+    const el = document.activeElement;
+    if (el && el.closest && el.closest("#appsList, #gmailBar") && /input|textarea/i.test(el.tagName) && !force) { renderLater = true; return; }   // never redraw under someone who is typing
+    renderLater = false;
     const b = $('#stats [data-quick="applied"] b'); if (b) b.textContent = count();
-    const navCount = $("#appsCount"); if (navCount) navCount.textContent = count() || "";
+    const navCount = $("#appsCount"); if (navCount && navCount.textContent !== String(count() || "")) navCount.textContent = count() || "";
     if (panel.hidden) return;
     const all = Object.values(apps).map((a) => Object.assign({}, a, { effective: a.status || autoStatus(matchReplies(a)) }));
     const by = (f) => all.filter(f).length;
     $("#appsSummary").innerHTML = [
       ["Total", all.length, ""], ["In Vietnam", by((a) => a.region === "vn"), ""], ["Outside Vietnam", by((a) => a.region === "intl"), ""],
-      ["Replies", by((a) => a.effective !== "applied" && a.effective !== "withdrawn"), "var(--sky)"],
-      ["Interviews", by((a) => a.effective === "interview" || a.effective === "assessment"), "var(--green)"], ["Offers", by((a) => a.effective === "offer"), "var(--amber)"], ["Follow-ups due", followUps().length, "#fb923c"],
+      ["Replies", by((a) => REPLIED.includes(a.effective)), "var(--sky)"],
+      ["Interviews", by((a) => a.effective === "interview" || a.effective === "assessment"), "var(--green)"], ["Offers", by((a) => a.effective === "offer"), "var(--amber)"], ["Follow-ups due", followUps().length, "var(--orange)"],
     ].map(([l, n, c]) => `<div class="as-item" ${c ? `style="--c:${c}"` : ""}><b>${n}</b><span>${l}</span></div>`).join("");
     $("#gmailBar").innerHTML = gmailBar();
+    const bs = S.backupState();
+    $("#backupLine").innerHTML = `${bs.last ? `Last backup: ${bs.days ? bs.days + (bs.days === 1 ? " day ago" : " days ago") : "today"}.` : "No backup yet."} This list is kept only in this browser.
+      <button type="button" class="link-btn" data-bk="save">Back up</button> · <button type="button" class="link-btn" data-bk="restore">Restore from a file</button>`;
 
     const list = rows();
     if (!all.length) {
       $("#appsList").innerHTML = `<div class="empty-apps"><b>No applications yet.</b><br>Press <b>Applied</b> on any job card and it shows up here with the date and time,
-        or use <b>+ Add application</b> for jobs you applied to elsewhere.</div>`;
+        or use <b>+ Add application</b> for jobs you applied to elsewhere.<br>
+        Applications on another phone or computer? Back up there, then <button type="button" class="link-btn" data-bk="restore">restore the file here</button>.</div>`;
     } else if (!list.length) {
       $("#appsList").innerHTML = `<div class="empty-apps">No applications match these filters.</div>`;
     } else {
@@ -212,19 +233,20 @@
             Object.entries(STATUS).map(([k, v]) => `<option value="${k}" ${a.status === k ? "selected" : ""}>${v.label}</option>`).join("");
           const url = safeUrl(a.url);
           return `<tr data-app="${esc(a.key)}">
-            <td class="nowrap"><b>${esc(fmtWhen(a.appliedAt))}</b><div class="muted small">${ago(a.appliedAt)}</div></td>
+            <td class="nowrap">${a.dateUnknown ? `<b>Date unknown</b><div class="muted small">Press ✎ Edit to set it</div>` : `<b>${esc(fmtWhen(a.appliedAt))}</b><div class="muted small">${ago(a.appliedAt)}</div>`}</td>
             <td>${url ? `<a href="${url}" target="_blank" rel="noopener">${esc(a.title)}</a>` : esc(a.title)}<div class="muted small">${esc(a.company)}</div></td>
             <td><span class="badge ${a.region === "vn" ? "apac" : "remote"}">${REGION_LABEL[a.region]}</span><div class="muted small">${esc([({ remote: "Remote", hybrid: "Hybrid", onsite: "On-site" })[a.mode], a.location].filter(Boolean).join(" · ").slice(0, 70))}</div></td>
             <td><span class="st-pill s-${a.effective}">${STATUS[a.effective].label}</span>${followUpLevel(a) ? `<span class="fu-pill">${followUpLevel(a) === 2 ? "14+ days: follow up again" : "7+ days: follow up"}</span>` : ""}<select class="st-select" data-field="status" aria-label="Status">${opts}</select></td>
             <td>${last ? `<div class="mail-subj" title="${esc(last.subject)}">${esc(last.subject)}</div><div class="muted small">${esc(fmtWhen(last.date))} · ${esc(last.from_name || last.from_domain)}${a.found.length > 1 ? ` · ${a.found.length} emails` : ""}</div>`
               : `<span class="muted small">${replies ? "No reply yet" : encBox && encBox.v === 1 ? "Unlock Gmail replies to see" : "Gmail tracking off"}</span>`}</td>
-            <td class="nowrap">${followUpLevel(a) || ui.draftOpen === a.key ? `<button type="button" class="btn small" data-app-act="draft" title="Draft a follow-up email">✉ Follow-up</button>` : ""}<button type="button" class="btn ghost small" data-app-act="note" title="Note">✎</button><button type="button" class="btn ghost small" data-app-act="remove" title="Remove">✕</button></td>
-          </tr>${ui.draftOpen === a.key ? (() => { const d = draftFor(a); return `<tr class="note-row" data-app="${esc(a.key)}"><td colspan="6"><div class="fu-draft">
+            <td class="nowrap">${followUpLevel(a) || draftOpen === a.key ? `<button type="button" class="btn small" data-app-act="draft" title="Draft a follow-up email">✉ Follow-up</button>` : ""}${confirmDelete === a.key ? `<span class="confirm" role="alertdialog" aria-label="Delete this application?">Delete? <button type="button" class="btn small on-red" data-app-act="remove-yes">Delete</button><button type="button" class="btn small" data-app-act="remove-no">Keep</button></span>`
+              : `<button type="button" class="btn ghost small" data-app-act="note" title="Add a note" aria-label="Note for ${esc(a.title)}">Note</button><button type="button" class="btn ghost small" data-app-act="edit" aria-label="Edit ${esc(a.title)}">✎ Edit</button><button type="button" class="btn ghost small" data-app-act="remove" title="Delete" aria-label="Delete ${esc(a.title)}">✕</button>`}</td>
+          </tr>${draftOpen === a.key ? (() => { const d = drafts[a.key] || draftFor(a); return `<tr class="note-row" data-app="${esc(a.key)}"><td colspan="6"><div class="fu-draft">
               <div class="muted small">Draft only: nothing is sent. Copy it into your email, or open it in Gmail and send it yourself. Reply to the company's last email if you have one.</div>
               <input class="fu-subj" value="${esc(d.subject)}"><textarea class="fu-body" rows="9">${esc(d.body)}</textarea>
               <div class="frow"><button type="button" class="btn small" data-app-act="fu-copy">Copy</button>
               <button type="button" class="btn small" data-app-act="fu-gmail">Open in Gmail (as a draft)</button>
-              <button type="button" class="btn ghost small" data-app-act="fu-done">I sent it</button></div></div></td></tr>`; })() : ""}${a.note || ui.noteOpen === a.key ? `<tr class="note-row" data-app="${esc(a.key)}"><td colspan="6"><textarea class="app-note" rows="2" placeholder="Contact person, salary discussed, next step…">${esc(a.note)}</textarea></td></tr>` : ""}`;
+              <button type="button" class="btn ghost small" data-app-act="fu-done">I sent it</button></div></div></td></tr>`; })() : ""}${a.note || noteOpen === a.key ? `<tr class="note-row" data-app="${esc(a.key)}"><td colspan="6"><textarea class="app-note" rows="2" placeholder="Contact person, salary discussed, next step…">${esc(a.note)}</textarea></td></tr>` : ""}`;
         }).join("") + `</tbody></table></div>`;
     }
     // recruiting emails that didn't match any application
@@ -240,19 +262,51 @@
   }
 
   function exportCsv() {
-    const cell = (v) => { const s = String(v ?? ""); return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
-    const head = ["Applied at (Vietnam time)", "Job title", "Company", "Region", "Mode", "Location", "Status", "Latest email subject", "Latest email date", "Link", "Note"];
-    const lines = [head.join(",")].concat(rows().map((a) => [fmtWhen(a.appliedAt), a.title, a.company, REGION_LABEL[a.region], a.mode, a.location,
-      STATUS[a.effective].label, a.found[0] ? a.found[0].subject : "", a.found[0] ? fmtWhen(a.found[0].date) : "", a.url, a.note].map(cell).join(",")));
+    const head = ["Applied at (Vietnam time)", "Job title", "Company", "Region", "Mode", "Location", "Found on", "Status", "Latest email subject", "Latest email date", "Link", "Note"];
+    const lines = [head.join(",")].concat(rows().map((a) => [a.dateUnknown ? "" : fmtWhen(a.appliedAt), a.title, a.company, REGION_LABEL[a.region], a.mode, a.location, a.source,
+      STATUS[a.effective].label, a.found[0] ? a.found[0].subject : "", a.found[0] ? fmtWhen(a.found[0].date) : "", a.url, a.note].map(S.csvCell).join(",")));
     window.JT.download(`applications-${new Date().toISOString().slice(0, 10)}.csv`, "\ufeff" + lines.join("\n"), "text/csv");
   }
 
-  function open() {
+  function open(key) {
     const p = $("#appsPanel");
     p.hidden = false;
-    ["cvPanel", "settingsPanel"].forEach((id) => { const x = document.getElementById(id); if (x) x.hidden = true; });
-    render();
-    p.scrollIntoView({ behavior: "smooth", block: "start" });
+    ["cvPanel", "settingsPanel", "rootPanel", "progressPanel", "addJobPanel"].forEach((id) => { const x = document.getElementById(id); if (x) x.hidden = true; });
+    if (key && apps[key]) { ui.region = ui.status = ui.q = ""; $("#appsStatus").value = ""; $("#appsQ").value = ""; }
+    render(true);
+    const row = key && $(`#appsList [data-app="${CSS.escape(key)}"]`);
+    if (row) { row.classList.add("flash"); setTimeout(() => row.classList.remove("flash"), 2500); }
+    (row || p).scrollIntoView({ behavior: "smooth", block: row ? "center" : "start" });
+  }
+  function reload() { apps = S.read(APPS_KEY); render(); }
+
+  // ------------------------------------------------------------------ add or edit by hand
+  const localIso = (d) => { const x = new Date(d); x.setMinutes(x.getMinutes() - x.getTimezoneOffset()); return x.toISOString().slice(0, 16); };
+  function openForm(key, preset) {
+    const f = $("#appsForm"), a = key ? apps[key] : Object.assign({ appliedAt: new Date().toISOString(), region: "vn", mode: "onsite" }, preset);
+    editing = key || null; f.hidden = false;
+    [["afTitle", a.title], ["afCompany", a.company], ["afUrl", a.url], ["afLocation", a.location], ["afRegion", a.region], ["afMode", a.mode || "onsite"]].forEach(([id, v]) => ($("#" + id).value = v || ""));
+    $("#afWhen").max = localIso(Date.now()); $("#afWhen").value = a.dateUnknown ? "" : localIso(a.appliedAt);
+    $("#afHead").textContent = key ? "Edit application" : "Add application"; $("#afErr").textContent = "";
+    f.scrollIntoView({ behavior: "smooth", block: "nearest" }); $("#afTitle").focus({ preventScroll: true });
+  }
+  function closeForm() { const f = $("#appsForm"); f.reset(); f.hidden = true; editing = null; }
+  function submitForm() {
+    const v = (id) => $("#" + id).value.trim(), title = v("afTitle"), company = v("afCompany"), err = (t) => { $("#afErr").textContent = t; };
+    if (!title || !company) return err("Add a job title and a company.");
+    if (v("afUrl") && !S.link(v("afUrl"))) return err("The link must start with http:// or https://");
+    const when = v("afWhen") ? new Date(v("afWhen")) : new Date();
+    if (isNaN(when)) return err("That date isn't valid.");
+    if (when > Date.now() + 3e5) return err("The applied date is in the future.");
+    const rec = { title, company, location: v("afLocation"), mode: v("afMode"), region: v("afRegion"), url: v("afUrl"), appliedAt: when.toISOString(), updatedAt: new Date().toISOString() };
+    const key = editing || "m:" + Date.now();
+    change((o) => {
+      if (editing && o[key]) { Object.assign(o[key], rec); delete o[key].dateUnknown; }
+      else { let host = ""; try { host = new URL(rec.url).hostname.replace(/^www\./, ""); } catch {} o[key] = Object.assign({ key, status: "", note: "", manual: true, source: host }, rec); }
+    });
+    toast(editing ? "Application updated" : "Application added");
+    closeForm(); render(true);
+    if (window.JT) window.JT.refresh(key);
   }
 
   function initUi() {
@@ -263,55 +317,50 @@
       const rb = e.target.closest("#appsRegion button");
       if (rb) { ui.region = rb.dataset.region; save(UI_KEY, ui); render(); return; }
       if (e.target.id === "gmForget") { localStorage.removeItem(PASS_KEY); replies = null; render(); return; }
-      if (e.target.id === "appsAdd") { const f = $("#appsForm"); f.hidden = !f.hidden; if (!f.hidden) { setNow(); $("#afTitle").focus(); } return; }
+      const bk = e.target.closest("[data-bk]");
+      if (bk) { if (bk.dataset.bk === "save") window.JT.backup(); else window.JT.chooseRestore(); return; }
+      if (e.target.id === "afCancel") { closeForm(); return; }
+      if (e.target.id === "appsAdd") { if ($("#appsForm").hidden || editing) openForm(); else closeForm(); return; }
       if (e.target.id === "appsCsv") { exportCsv(); return; }
       const act = e.target.closest("[data-app-act]");
       if (act) {
         const key = act.closest("[data-app]").dataset.app;
-        if (act.dataset.appAct === "remove") {
-          remove(key);
-          if (window.JT && window.JT.unmarkApplied) window.JT.unmarkApplied(key);
-          window.JT && window.JT.toast("Removed from applications");
-        } else if (act.dataset.appAct === "draft") { ui.draftOpen = ui.draftOpen === key ? null : key; render(); }
+        const what = act.dataset.appAct;
+        if (what === "remove") { confirmDelete = key; render(true); const y = $(`#appsList [data-app="${CSS.escape(key)}"] [data-app-act="remove-no"]`); if (y) y.focus(); }
+        else if (what === "remove-no") { confirmDelete = null; render(true); }
+        else if (what === "remove-yes") removeWithUndo(key);
+        else if (what === "edit") openForm(key);
+        else if (what === "draft") { draftOpen = draftOpen === key ? null : key; render(true); }
         else if (act.dataset.appAct.startsWith("fu-")) {
           const row = act.closest("tr"), subj = row.querySelector(".fu-subj").value, body = row.querySelector(".fu-body").value;
-          if (act.dataset.appAct === "fu-copy") { navigator.clipboard.writeText(`Subject: ${subj}\n\n${body}`).then(() => window.JT.toast("Follow-up copied")); }
+          if (act.dataset.appAct === "fu-copy") { S.copy(`Subject: ${subj}\n\n${body}`).then((ok) => toast(ok ? "Follow-up copied" : "Your browser blocked copying")); }
           if (act.dataset.appAct === "fu-gmail") window.open(`https://mail.google.com/mail/?view=cm&fs=1&su=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`, "_blank", "noopener");
-          if (act.dataset.appAct === "fu-done") { apps[key].followedUp = new Date().toISOString(); apps[key].note = ((apps[key].note || "") + `\nFollowed up ${new Date().toLocaleDateString("en-GB")}`).trim(); ui.draftOpen = null; persist(); render(); window.JT.toast("Noted. Reminder paused for 7 days"); }
+if (act.dataset.appAct === "fu-done") {
+            patch(key, { followedUp: new Date().toISOString(), note: ((apps[key].note || "") + `\nFollowed up ${new Date().toLocaleDateString("en-GB")}`).trim() });
+            draftOpen = null; delete drafts[key]; render(true); toast("Noted. Reminder paused for 7 days");
+          }
         }
-        else { ui.noteOpen = ui.noteOpen === key ? null : key; render(); }
+        else { noteOpen = noteOpen === key ? null : key; render(true); const t = noteOpen && $(`#appsList .note-row[data-app="${CSS.escape(key)}"] .app-note`); if (t) t.focus(); }
       }
     });
     $("#appsPanel").addEventListener("change", (e) => {
-      if (e.target.dataset.field === "status") { const k = e.target.closest("[data-app]").dataset.app; apps[k].status = e.target.value; persist(); render(); }
+      if (e.target.dataset.field === "status") { const k = e.target.closest("[data-app]").dataset.app; patch(k, { status: e.target.value }); render(); }
       if (e.target.id === "appsStatus") { ui.status = e.target.value; save(UI_KEY, ui); render(); }
     });
     $("#appsPanel").addEventListener("input", (e) => {
       if (e.target.id === "appsQ") { ui.q = e.target.value; clearTimeout(initUi._t); initUi._t = setTimeout(render, 200); }
-      if (e.target.classList.contains("app-note")) { const k = e.target.closest("[data-app]").dataset.app; apps[k].note = e.target.value; persist(); }
+      if (e.target.classList.contains("app-note")) { const k = e.target.closest("[data-app]").dataset.app; patch(k, { note: e.target.value }); noteOpen = noteOpen || k; }
+      if (e.target.closest(".fu-draft")) { const row = e.target.closest("[data-app]"); drafts[row.dataset.app] = { subject: row.querySelector(".fu-subj").value, body: row.querySelector(".fu-body").value }; }
     });
+    $("#appsPanel").addEventListener("focusout", () => setTimeout(() => { if (renderLater) render(); }, 0));
     $("#appsPanel").addEventListener("submit", (e) => {
       e.preventDefault();
       if (e.target.id === "gmUnlock") { const v = $("#gmPass").value; if (v) unlock(v, false); return; }
-      if (e.target.id === "appsForm") {
-        const title = $("#afTitle").value.trim(), company = $("#afCompany").value.trim();
-        if (!title || !company) return;
-        const when = $("#afWhen").value ? new Date($("#afWhen").value) : new Date();
-        const key = "m:" + Date.now();
-        apps[key] = { key, title, company, location: $("#afLocation").value.trim(), mode: $("#afMode").value, region: $("#afRegion").value,
-          url: $("#afUrl").value.trim(), appliedAt: when.toISOString(), status: "", note: "", manual: true };
-        persist(); e.target.reset(); e.target.hidden = true; render();
-        window.JT && window.JT.toast("Application added");
-      }
+      if (e.target.id === "appsForm") submitForm();
     });
     $("#appsStatus").innerHTML = `<option value="">All statuses</option>` + Object.entries(STATUS).map(([k, v]) => `<option value="${k}">${v.label}</option>`).join("");
+    if (ui.status && !STATUS[ui.status]) ui.status = "";
     $("#appsStatus").value = ui.status; $("#appsQ").value = ui.q;
   }
-  function setNow() {
-    const d = new Date(); d.setMinutes(d.getMinutes() - d.getTimezoneOffset());
-    $("#afWhen").value = d.toISOString().slice(0, 16);
-  }
-
-  window.APPS = { add, remove, has, count, appliedAt, regionOf, migrate, render, open, initUi, loadReplies, all: () => apps, statusOf, followUps,
-    replace(obj) { apps = Object.assign(apps, obj || {}); persist(); render(); } };
+  window.APPS = { add, remove, has, count, appliedAt, regionOf, migrate, render, open, openForm, initUi, loadReplies, reload, all: () => apps, statusOf, followUps, emailMatches, isReply: (st) => REPLIED.includes(st) };
 })();

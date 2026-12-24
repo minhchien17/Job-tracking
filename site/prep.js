@@ -2,10 +2,10 @@
 (() => {
   "use strict";
   const PROGRESS_KEY = "jobtracker.prep.v1";
+  const S = window.STORE;
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const safeUrl = (u) => (/^https?:\/\//i.test(u || "") ? esc(u) : "#");
-  const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
-  let progress = load(PROGRESS_KEY, {});
+  let progress = S.read(PROGRESS_KEY);
 
   function company(job) {
     const D = window.JT.data();
@@ -52,7 +52,7 @@
 
   // ------------------------------------------------------------------ referrals
   function referralHtml(job) {
-    const q = encodeURIComponent, D = window.JT.data() || {}, rc = D.root_cv || {}, me = (D.candidate || {}).name || rc.name || "";
+    const q = encodeURIComponent, D = window.JT.data() || {}, rc = D.root_cv || {}, me = S.myName() || "[Your name]";
     const core = (job.title || "").replace(/\(.*?\)|[-–|,].*$/g, "").replace(/\b(senior|sr\.?|junior|jr\.?|lead|principal|staff|ii|iii|i)\b/gi, "").trim().split(/\s+/).slice(0, 3).join(" ");
     const li = (kw) => "https://www.linkedin.com/search/results/people/?keywords=" + q(kw);
     const links = [
@@ -60,16 +60,24 @@
       [`Recruiters at ${job.company}`, li(`${job.company} recruiter talent acquisition`), "They can tell you where your application stands"],
       [`${job.company} people in Vietnam`, li(`${job.company} Vietnam`), "Easier to connect with someone from home"],
     ];
-    const myRole = (rc.titles || [])[1] || (rc.titles || [])[0] || "technical support engineer";
+    const myRole = (rc.titles || [])[1] || (rc.titles || [])[0] || "[your job title]";
     const ms = (job.matched || []).filter((m, i, arr) => !arr.some((o, k) => k < i && (m.includes(o) || o.includes(m))));
-    const skills = ms.slice(0, 2).join(" and ") || "Microsoft 365";
-    const n1 = `Hi {name}, I'm a ${myRole.toLowerCase()} in Ho Chi Minh City working on ${skills}. I'm applying for the ${job.title} role at ${job.company} and would value a quick word about the team. Thank you!`;
-    const n2 = `Hi {name}, I've applied for the ${job.title} role at ${job.company}. I have ${rc.years || 4}+ years supporting enterprise clients on ${skills}. Happy to share more if helpful. Thank you for your time!`;
-    const n3 = `Hi {name}, thanks for connecting! I'm very interested in the ${job.title} role at ${job.company}${job.url ? " (" + ((job.apply_links || [])[0] || {}).url + ")" : ""}. ` +
-      `My background: ${rc.summary ? rc.summary.split(". ")[0] : "enterprise technical support on SharePoint and Microsoft 365"}. ` +
+    const skills = ms.slice(0, 2).join(" and ") || (rc.skills || []).slice(0, 2).join(" and ") || "[your main skills]";
+    // LinkedIn cuts connection notes at 300 characters, so long titles fall back to shorter wording
+    const fit = (...versions) => versions.find((v) => v.length <= 300) || versions[versions.length - 1].slice(0, 297) + "…";
+    const city = rc.city ? ` in ${rc.city}` : "", role = job.title.length > 70 ? core || "open" : job.title, yrs = rc.years ? `I have ${rc.years}+ years of experience with ${skills}. ` : `I work with ${skills}. `;
+    const n1 = fit(`Hi {name}, I'm a ${myRole.toLowerCase()}${city} working on ${skills}. I'm applying for the ${job.title} role at ${job.company} and would value a quick word about the team. Thank you!`,
+      `Hi {name}, I'm applying for the ${role} role at ${job.company} and would value a quick word about the team. I'm a ${myRole.toLowerCase()}${city}. Thank you!`,
+      `Hi {name}, I'm applying for a role at ${job.company} and would value a quick word about the team. Thank you!`);
+    const n2 = fit(`Hi {name}, I've applied for the ${job.title} role at ${job.company}. ${yrs}Happy to share more if helpful. Thank you for your time!`,
+      `Hi {name}, I've applied for the ${role} role at ${job.company}. ${yrs}Thank you for your time!`,
+      `Hi {name}, I've applied for a role at ${job.company} and would be glad to share more about my experience. Thank you for your time!`);
+    const n3 = `Hi {name}, thanks for connecting! I'm very interested in the ${job.title} role at ${job.company}${((job.apply_links || [])[0] || {}).url ? " (" + job.apply_links[0].url + ")" : ""}. ` +
+      `My background: ${rc.summary ? rc.summary.split(/\.\s/)[0] : "[one sentence about your experience]"}. ` +
       `If you think I'd be a good fit, would you be open to referring me, or pointing me to the right person? I can send my CV and a short summary to make it easy. Thanks a lot,\n${me}`;
     const msg = (title, text, limit) => `<div class="ref-msg"><div class="ref-head"><b>${esc(title)}</b>${limit ? `<span class="muted small">${text.length}/${limit} characters (LinkedIn note limit)</span>` : ""}<button type="button" class="link-btn" data-copy-msg>Copy</button></div><textarea rows="${limit ? 3 : 6}">${esc(text)}</textarea></div>`;
     return `<ul class="link-list">${links.map(([t, u, d]) => `<li><a href="${safeUrl(u)}" target="_blank" rel="noopener">${esc(t)} ↗</a> <span class="muted small">${esc(d)}</span></li>`).join("")}</ul>
+      ${window.CONTACTS ? window.CONTACTS.html(job.company) : ""}
       <details class="ref-box"><summary>Connection messages (replace {name})</summary>
         ${msg("Note to a future teammate", n1, 300)}${msg("Note to a recruiter", n2, 300)}${msg("Referral ask, after they accept", n3, 0)}</details>`;
   }
@@ -128,11 +136,14 @@
     }
     el.querySelector("[data-mock-close]").addEventListener("click", () => { el.hidden = true; });
     el.querySelector("[data-mock-send]").addEventListener("click", async () => {
+      if (state.busy || state.i >= state.qs.length) return;                    // still scoring the last answer
       const answer = ta.value.trim(); if (!answer) { ta.focus(); return; }
+      const sendBtn = el.querySelector("[data-mock-send]"); state.busy = true; sendBtn.disabled = true;
       const q = state.qs[state.i];
       say("you", esc(answer).replace(/\n/g, "<br>"));
       ta.value = "";
       const score = await grade(q, answer);
+      state.busy = false; sendBtn.disabled = false;
       state.results.push({ topic: q.topic, score });
       state.i++;
       if (state.i < state.qs.length) ask(); else finish();
@@ -186,14 +197,14 @@
       const cb = e.target.closest("input[data-topic]"); if (!cb) return;
       const id = cb.dataset.topic; progress[id] = progress[id] || {};
       if (cb.checked) progress[id][cb.dataset.i] = true; else delete progress[id][cb.dataset.i];
-      try { localStorage.setItem(PROGRESS_KEY, JSON.stringify(progress)); } catch {}
+      progress = S.mutate(PROGRESS_KEY, (o) => { o[id] = o[id] || {}; if (cb.checked) o[id][cb.dataset.i] = true; else delete o[id][cb.dataset.i]; });
       const t = T[id], meta = cb.closest("details").querySelector(".t-meta");
-      meta.textContent = meta.textContent.replace(/\d+\/\d+ revised/, `${t.prep.filter((_, i) => progress[id][i]).length}/${t.prep.length} revised`);
+      meta.textContent = meta.textContent.replace(/\d+\/\d+ revised/, `${t.prep.filter((_, i) => (progress[id] || {})[i]).length}/${t.prep.length} revised`);
     });
     box.addEventListener("click", async (e) => {
       if (e.target.closest("[data-open-settings]")) { e.preventDefault(); window.CV.openSettings(); return; }
       const cp = e.target.closest("[data-copy-msg]");
-      if (cp) { const t = cp.closest(".ref-msg").querySelector("textarea").value; navigator.clipboard.writeText(t).then(() => window.JT.toast("Message copied")); return; }
+      if (cp) { const t = cp.closest(".ref-msg").querySelector("textarea").value; S.copy(t).then((ok) => window.JT.toast(ok ? "Message copied" : "Your browser blocked copying")); return; }
       if (e.target.closest("[data-mock]")) { startMock(box.querySelector(".mock"), job, topics, T); return; }
       if (!e.target.closest("[data-prep-ai]")) return;
       const out = box.querySelector(".prep-out");

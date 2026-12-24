@@ -5,7 +5,7 @@ const SHELL = `jt-shell-${VERSION}`;
 const DATA = "jt-data";
 const STATIC = "jt-static-v1";
 const SHELL_FILES = [
-  "./", "index.html", "style.css", "pwa.js", "cv.js", "app.js", "apps.js", "prep.js", "rootcv.js",
+  "./", "index.html", "style.css", "theme.js", "store.js", "pwa.js", "cv.js", "app.js", "apps.js", "contacts.js", "addjob.js", "prep.js", "rootcv.js",
   "learning.js", "progress.js", "tailor.js", "manifest.webmanifest",
   "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png",
 ];
@@ -19,6 +19,9 @@ self.addEventListener("activate", (e) => {
     for (const k of await caches.keys()) if (k.startsWith("jt-shell-") && k !== SHELL) await caches.delete(k);
     if (self.registration.navigationPreload) await self.registration.navigationPreload.enable().catch(() => {});
     await self.clients.claim();
+    // Keep a first copy of the job list, so the app opens offline even if it was only visited once.
+    const data = await caches.open(DATA);
+    if (!(await data.match("data/jobs.json"))) await data.add("data/jobs.json").catch(() => {});
   })());
 });
 
@@ -28,8 +31,8 @@ async function networkFirst(req, cacheName, preload) {
   const cache = await caches.open(cacheName);
   try {
     const res = (preload && await preload) || await fetch(req);
-    if (res && res.ok) cache.put(req, res.clone());
-    return res;
+    if (res && res.ok) { cache.put(req, res.clone()); return res; }
+    return (await cache.match(req, { ignoreSearch: true })) || res;      // server trouble: yesterday's copy beats an error page
   } catch (err) {
     const hit = await cache.match(req, { ignoreSearch: true });
     if (hit) return hit;

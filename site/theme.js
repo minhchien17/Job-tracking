@@ -1,0 +1,2 @@
+/* Runs before the page is drawn, so the right theme shows from the first moment. */
+(function(){try{var p=localStorage.getItem("jobtracker.theme")||"auto";var t=p==="auto"?(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"):p;var d=document.documentElement;d.dataset.theme=t;d.dataset.themePref=p;document.getElementById("themeColor").content=t==="light"?"#ffffff":"#0a0d13";}catch(e){}})();

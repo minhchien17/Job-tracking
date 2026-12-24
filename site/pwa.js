@@ -87,12 +87,28 @@
   }
 
   /* ---------- mobile tab bar ---------- */
-  const PANELS = { apps: ["appsPanel", "openApps"], progress: ["progressPanel", "openProgress"], root: ["rootPanel", "openRoot"], cv: ["cvPanel", "openCv"], settings: ["settingsPanel", "openSettings"] };
+  const PANELS = { apps: ["appsPanel", "openApps"], progress: ["progressPanel", "openProgress"], root: ["rootPanel", "openRoot"], cv: ["cvPanel", "openCv"], settings: ["settingsPanel", "openSettings"], addjob: ["addJobPanel", "openAddJob"] };
   function closeAll(except) { Object.keys(PANELS).forEach((k) => { if (k !== except) { const p = document.getElementById(PANELS[k][0]); if (p) p.hidden = true; } }); }
+  function closeSheet() { const s = $("#moreSheet"); if (!s.classList.contains("open")) return false; s.classList.remove("open"); const b = $('.tabbar [data-tab="more"]'); if (b && s.contains(document.activeElement)) b.focus(); return true; }
+  const openPanel = () => Object.keys(PANELS).find((k) => { const p = document.getElementById(PANELS[k][0]); return p && !p.hidden; });
+  /* Back closes an open panel before it leaves the app; Escape does the same on a keyboard. */
+  function trackHistory() {
+    const open = !!openPanel(), marked = !!(history.state && history.state.jtPanel);
+    if (open && !marked) history.pushState({ jtPanel: true }, "");
+    else if (!open && marked) history.back();
+  }
+  window.addEventListener("popstate", () => { if (!(history.state && history.state.jtPanel)) { closeSheet(); if (openPanel()) closeAll(); } });
+  document.addEventListener("keydown", (e) => {
+    if (e.key !== "Escape" || e.defaultPrevented || closeSheet()) return;
+    const pop = $("#moreToolsPop");
+    if (pop && !pop.hidden) { pop.hidden = true; $("#moreTools").focus(); return; }
+    if (document.activeElement && /input|textarea|select/i.test(document.activeElement.tagName)) return;   // don't lose what's being typed
+    const k = openPanel(); if (k) { closeAll(); const b = document.getElementById(PANELS[k][1]); if (b) b.focus(); }
+  });
   function openTab(t) {
-    $("#moreSheet").classList.remove("open");
+    closeSheet();
     if (t === "jobs") { closeAll(); window.scrollTo({ top: 0, behavior: "smooth" }); syncTabs(); return; }
-    if (t === "more") { $("#moreSheet").classList.add("open"); return; }
+    if (t === "more") { $("#moreSheet").classList.add("open"); const f = $("#moreSheet button"); if (f) f.focus(); return; }
     const [pid, bid] = PANELS[t];
     closeAll(t);
     const p = document.getElementById(pid);
@@ -102,27 +118,35 @@
   function syncTabs() {
     let on = "jobs";
     ["apps", "progress", "root"].forEach((k) => { const p = document.getElementById(PANELS[k][0]); if (p && !p.hidden) on = k; });
-    ["cv", "settings"].forEach((k) => { const p = document.getElementById(PANELS[k][0]); if (p && !p.hidden) on = "more"; });
-    $$(".tabbar [data-tab]").forEach((b) => b.classList.toggle("on", b.dataset.tab === on));
+    ["cv", "settings", "addjob"].forEach((k) => { const p = document.getElementById(PANELS[k][0]); if (p && !p.hidden) on = "more"; });
+    $$(".tabbar [data-tab]").forEach((b) => { b.classList.toggle("on", b.dataset.tab === on); if (b.dataset.tab === on) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current"); });
+    trackHistory();
   }
 
   /* ---------- start ---------- */
   function start() {
     applyTheme(pref());
+    const font = document.getElementById("fontCss"); if (font) font.media = "all";      // the font never delays the page
     $$(".theme-btn").forEach((b) => b.addEventListener("click", cycleTheme));
     $$(".install-btn").forEach((b) => b.addEventListener("click", install));
     $$(".tabbar [data-tab]").forEach((b) => b.addEventListener("click", () => openTab(b.dataset.tab)));
     $("#moreSheet").addEventListener("click", (e) => {
       const b = e.target.closest("[data-more]");
-      if (!b) { if (e.target === $("#moreSheet")) $("#moreSheet").classList.remove("open"); return; }
+      if (!b) { if (e.target === $("#moreSheet")) closeSheet(); return; }
       const a = b.dataset.more;
       if (a === "theme") { cycleTheme(); return; }
-      $("#moreSheet").classList.remove("open");
-      if (a === "install") install();
+      closeSheet();
+      if (a === "backup") window.JT.backup();
+      else if (a === "restore") window.JT.chooseRestore();
+      else if (a === "install") install();
       else if (a === "refresh") checkUpdates();
       else openTab(a);
     });
-    const obs = new MutationObserver(syncTabs);
+    const obs = new MutationObserver((recs) => {             // one panel at a time, however it was opened
+      const shown = recs.map((x) => x.target).filter((p) => !p.hidden).pop();
+      if (shown) closeAll(Object.keys(PANELS).find((k) => PANELS[k][0] === shown.id));
+      syncTabs();
+    });
     Object.values(PANELS).forEach(([pid]) => { const p = document.getElementById(pid); if (p) obs.observe(p, { attributes: true, attributeFilter: ["hidden"] }); });
     const ac = $("#appsCount"), tc = $("#tbAppsCount");
     if (ac && tc) new MutationObserver(() => (tc.textContent = ac.textContent)).observe(ac, { childList: true, characterData: true, subtree: true });

@@ -5,14 +5,15 @@
   const $ = (s) => document.querySelector(s);
   const TOKEN_KEY = "jobtracker.ghToken.v1";
   const PATH = "cv/root-profile.json";
-  const META = ["file_name", "saved_at", "saved_by"];
-  const FIELDS = ["name", "headline", "city", "years", "seniority", "titles", "skills", "skill_terms", "languages", "education", "summary", "highlights"];
-  const LABELS = { name: "Name", headline: "Headline", city: "City", years: "Years of experience", seniority: "Seniority", titles: "Job titles",
+  const META = ["saved_at", "saved_by"];               // the name and the file name stay on this device
+  const FIELDS = ["headline", "city", "years", "seniority", "titles", "skills", "skill_terms", "languages", "education", "summary", "highlights"];
+  const LABELS = { headline: "Headline", city: "City", years: "Years of experience", seniority: "Seniority", titles: "Job titles",
     skills: "Skills (from the skill list)", skill_terms: "Skill terms (as written in the CV)", languages: "Languages", education: "Education level",
     summary: "Professional summary", highlights: "Achievements for cover letters" };
   const LISTS = ["titles", "skills", "skill_terms", "languages"];
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  let pendingFp = null, draft = null;
+  const S = window.STORE;
+  let pendingFp = null;
 
   // same rules as scraper/cv_profile.py
   function redact(t) {
@@ -55,18 +56,18 @@
   function render() {
     const D = window.JT.data(); if (!D) return;
     const i = D.root_cv || {};
-    const btn = $("#openRoot"); if (btn) btn.title = `Daily research uses: ${i.file_name || "root CV"}`;
+    const btn = $("#openRoot"); if (btn) btn.title = `Daily research uses: ${i.headline || "your CV profile"}`;
     if ($("#rootPanel").hidden) return;
     const mode = { baseline: "Using the hand-tuned matching settings written for this CV.", derived: "Matching settings adapted automatically from this profile.",
-      missing: "No root CV profile found; using the settings file only." }[i.mode] || "";
+      missing: "No CV profile found; using the settings file only." }[i.mode] || "";
     $("#rootInfo").innerHTML = `
       <div class="root-card">
-        <div class="root-file"><span class="file-ico">CV</span><div><b>${esc(i.file_name || "Root CV")}</b>
+        <div class="root-file"><span class="file-ico">CV</span><div><b>${esc((i.titles || [])[0] || "My CV")}</b>
           <div class="muted small">Saved ${esc(when(i.saved_at))}${i.saved_by ? " · " + esc(i.saved_by) : ""} · fingerprint <code>${esc(i.fingerprint || "")}</code></div>
-          <div class="muted small">Used by today's research (data built ${esc(D.generated_at.replace("T", " ").slice(0, 16))}, Vietnam time). ${esc(mode)}</div></div></div>
-        ${pendingFp ? `<div class="root-pending">A newer root CV is saved (fingerprint <code>${esc(pendingFp)}</code>). The jobs switch to it when the refresh finishes, usually within 5 to 10 minutes.
+          <div class="muted small">Used by today's research (data built ${esc((D.generated_at || "").replace("T", " ").slice(0, 16))}, Vietnam time). ${esc(mode)}</div></div></div>
+        ${pendingFp ? `<div class="root-pending">A newer CV profile is saved (fingerprint <code>${esc(pendingFp)}</code>). The jobs switch to it when the refresh finishes, usually within 5 to 10 minutes.
           <a href="https://github.com/${esc(repo())}/actions" target="_blank" rel="noopener">See the refresh ↗</a></div>` : ""}
-        <p class="stored-note">Everything below is <b>all</b> that's stored from the CV. The CV file and its full text are never saved, and contact details are always removed.</p>
+        <p class="stored-note">Everything below is <b>all</b> that's stored from the CV. The CV file and its full text are never saved, and your name and contact details are always left out.</p>
         <div class="kv root-kv">${FIELDS.map((k) => fieldRow(k, i[k])).join("")}</div>
         ${i.mode === "derived" ? `<p class="muted small">Adapted: ${i.kept_skills} matching skills kept at full weight${i.added_skills && i.added_skills.length ? `; added: ${esc(i.added_skills.join(", "))}` : ""}${i.reduced_skills && i.reduced_skills.length ? `; counted less (not in the profile): ${esc(i.reduced_skills.join(", "))}` : ""}.</p>` : ""}
       </div>`;
@@ -100,9 +101,7 @@
     const highlights = sents.sort((a, b) => /\d/.test(b) - /\d/.test(a)).slice(0, 3).map((h) => "I " + h[0].toLowerCase() + h.slice(1).replace(/\.$/, "") + ".");
     const lines = text.split("\n").map((l) => l.trim()).filter(Boolean);
     const headline = (lines.slice(1, 4).find((l) => /\||·/.test(l) && !/removed\]/.test(l) && l.length < 140) || "").trim();
-    const nm = C.guessName(text);
-    const name = nm === nm.toUpperCase() ? nm.toLowerCase().replace(/(^|\s)\S/g, (c) => c.toUpperCase()) : nm;
-    return { name, headline, city, years, seniority, titles, skills, skill_terms, languages, education, summary, highlights };
+    return { headline, city, years, seniority, titles, skills, skill_terms, languages, education, summary, highlights };
   }
   function fillForm(f) {
     FIELDS.forEach((k) => {
@@ -126,8 +125,9 @@
     const file = e.target.files[0]; if (!file) return;
     const st = $("#rcStatus"); st.textContent = "Reading the CV on this device…";
     try {
-      const f = extract(await window.CV.readFile(file));
-      draft = { file_name: file.name };
+      const raw = await window.CV.readFile(file), f = extract(raw);
+      if (raw.trim().length < 200 || (!f.titles.length && f.skills.length < 3)) { st.textContent = "That file doesn't look like a CV: no job titles or skills were found. If it's a scanned PDF, export a text version first."; return; }
+      if (!S.myName()) { const nm = window.CV.guessName(raw); if (nm !== "this candidate") { S.setMyName(nm === nm.toUpperCase() ? nm.toLowerCase().replace(/(^|\s)\S/g, (c) => c.toUpperCase()) : nm); $("#myName").value = S.myName(); } }
       fillForm(f);
       $("#rcForm").hidden = false;
       st.textContent = "Check and edit the fields below. Only these fields are saved; the file itself stays on your device.";
@@ -154,12 +154,12 @@
     if (!localStorage.getItem(TOKEN_KEY)) { st.textContent = "Add a GitHub token first (step 3)."; return; }
     $("#rcSave").disabled = true; st.textContent = "Saving to GitHub…";
     try {
-      const out = Object.assign({ file_name: (draft && draft.file_name) || "Edited by hand", saved_at: new Date().toISOString(), saved_by: "dashboard" }, f);
+      const out = Object.assign({ saved_at: new Date().toISOString(), saved_by: "dashboard" }, f);
       const ref = await gh("/git/ref/heads/main");
       const base = await gh(`/git/commits/${ref.object.sha}`);
       const tree = await gh("/git/trees", { method: "POST", body: JSON.stringify({ base_tree: base.tree.sha,
         tree: [{ path: PATH, mode: "100644", type: "blob", content: JSON.stringify(out, null, 2) + "\n" }] }) });
-      const commit = await gh("/git/commits", { method: "POST", body: JSON.stringify({ message: `Replace root CV profile (${out.file_name})`, tree: tree.sha, parents: [ref.object.sha] }) });
+      const commit = await gh("/git/commits", { method: "POST", body: JSON.stringify({ message: "Replace CV profile", tree: tree.sha, parents: [ref.object.sha] }) });
       await gh("/git/refs/heads/main", { method: "PATCH", body: JSON.stringify({ sha: commit.sha }) });
       pendingFp = await fingerprint(f);
       st.innerHTML = `Saved. A refresh has started and the jobs will be re-scored against this profile in about 5 to 10 minutes.
@@ -183,20 +183,22 @@
       const hint = k === "highlights" ? " (one per line)" : LISTS.includes(k) ? " (comma separated)" : "";
       return `<label class="lbl-block ${big || k === "titles" || k === "headline" ? "wide" : ""}">${LABELS[k]}${hint}${big ? `<textarea id="rf_${k}" rows="${k === "skills" ? 2 : 3}"></textarea>` : `<input type="${k === "years" ? "number" : "text"}" id="rf_${k}">`}</label>`;
     }).join("");
+    $("#myName").value = S.myName();
+    $("#myName").addEventListener("change", (e) => { S.setMyName(e.target.value); window.JT.toast(e.target.value.trim() ? "Name saved on this device" : "Name removed"); });
     $("#openRoot").addEventListener("click", () => ($("#rootPanel").hidden ? open() : ($("#rootPanel").hidden = true)));
     ["openCv", "openSettings", "openApps"].forEach((id) => { const b = document.getElementById(id); if (b) b.addEventListener("click", () => ($("#rootPanel").hidden = true)); });
     $("#rootPanel").addEventListener("click", (e) => { if (e.target.closest("[data-close]")) $("#rootPanel").hidden = true; });
     $("#rootDownload").addEventListener("click", () => {
       const i = (window.JT.data() || {}).root_cv || {}, out = {};
       META.concat(FIELDS).forEach((k) => { if (i[k] !== undefined) out[k] = i[k]; });
-      window.JT.download("root-cv-profile.json", JSON.stringify(out, null, 2), "application/json");
+      window.JT.download("cv-profile.json", JSON.stringify(out, null, 2), "application/json");
     });
     $("#rootReplaceBtn").addEventListener("click", () => {
       const b = $("#rootReplace"); b.hidden = !b.hidden;
       $("#rcTokenState").textContent = localStorage.getItem(TOKEN_KEY) ? "A token is saved on this device. Leave the box empty to use it." : "";
       $("#rcEditLink").href = `https://github.com/${repo()}/edit/main/${PATH}`;
     });
-    $("#rcEditCurrent").addEventListener("click", () => { const i = (window.JT.data() || {}).root_cv || {}; fillForm(i); draft = { file_name: i.file_name }; $("#rcForm").hidden = false; });
+    $("#rcEditCurrent").addEventListener("click", () => { const i = (window.JT.data() || {}).root_cv || {}; fillForm(i); $("#rcForm").hidden = false; });
     $("#rcFile").addEventListener("change", onFile);
     $("#rcSave").addEventListener("click", save);
     $("#rcForget").addEventListener("click", () => { localStorage.removeItem(TOKEN_KEY); $("#rcTokenState").textContent = "Token removed from this device."; });

@@ -64,10 +64,13 @@
     return [...words].filter((w) => w.length > 2);
   }
   const hits = (s, kws) => kws.reduce((n, k) => n + (s.toLowerCase().includes(k) ? 1 : 0), 0);
+  const factsOf = (cv) => [cv.header.join("\n")].concat(cv.sections.map((x) => [].concat(x.paras || [], x.lines || [], ...(x.roles || []).map((q) => q.lines.concat(q.bullets))).join("\n"))).join("\n");
   function tailorRules(cv, job, desc) {
     const kws = keywordsFor(job, desc);
-    const rc = (window.JT.data() || {}).root_cv || {};
-    const top = (job.matched || []).slice(0, 4);
+    // Facts come from the CV you uploaded and nowhere else: a skill, a title or a number that isn't in it is never added.
+    const text = factsOf(cv), low = text.toLowerCase(), vi = /KINH NGHIỆM|KỸ NĂNG|HỌC VẤN/.test(cv.sections.map((x) => x.head).join(" ").toUpperCase());
+    const named = window.CV.SKILLS.filter((s) => s.rx.test(text) && !/^(English|Vietnamese)$/.test(s.label) && s.rx.test(desc + " " + job.title));
+    const top = named.map((s) => (low.includes(s.label.toLowerCase()) ? s.label : (text.match(s.rx) || [""])[0])).filter(Boolean).slice(0, 4);
     const out = JSON.parse(JSON.stringify(cv));
     out.sections.forEach((sec) => {
       if (sec.kind === "experience") sec.roles.forEach((r) => {
@@ -75,13 +78,11 @@
       });
       if (sec.kind === "skills") {
         sec.lines = sec.lines.map((l, i) => ({ l, i, h: hits(l, kws) })).sort((a, z) => z.h - a.h || a.i - z.i).map((x) => x.l);
-        if (top.length) sec.lines.unshift(`Key skills for this role: ${top.join(", ")}`);
+        // Only in a real skills section, and only skills your CV itself names
+        if (top.length && !/LANGUAGE|NGÔN NGỮ/i.test(sec.head)) sec.lines.unshift(`${vi ? "Kỹ năng chính cho vị trí này" : "Key skills for this role"}: ${top.join(", ")}`);
       }
       if (sec.kind === "text" && /SUMMARY|PROFILE|ABOUT|OBJECTIVE|MỤC TIÊU/i.test(sec.head)) {
-        const lead = `${rc.titles && rc.titles[1] ? rc.titles[1] : "Technical support professional"} with ${rc.years || 4}+ years of experience` +
-          (top.length ? `, bringing hands-on ${top.slice(0, 3).join(", ")} expertise` : "") + ` to the ${job.title} role at ${job.company}.`;
-        const rest = sec.paras.map((p, i) => ({ p, i, h: hits(p, kws) })).sort((a, z) => z.h - a.h || a.i - z.i).map((x) => x.p);
-        sec.paras = [lead, ...rest.filter((p, i) => !(i === 0 && /\byears?\b/i.test(p)) && !/\d+\+? years of experience/i.test(p))];
+        sec.paras = sec.paras.map((p, i) => ({ p, i, h: hits(p, kws) })).sort((a, z) => (a.i === 0 ? -1 : z.i === 0 ? 1 : 0) || z.h - a.h || a.i - z.i).map((x) => x.p);
       }
     });
     out.kws = kws;
@@ -91,10 +92,11 @@
   async function tailorAi(cv, job, desc) {
     const prompt = `Rewrite this CV for the job below. Rules: do NOT invent employers, dates, numbers, tools or achievements; keep every metric;
 reorder and rephrase bullets so the most relevant come first and use the job's wording only where it is true; keep it to the same length or shorter;
-English; plain text in JSON only.
+plain text in JSON only.
 JOB: ${job.title} at ${job.company}
 JOB DESCRIPTION (excerpt): ${desc.slice(0, 5000)}
 CV (parsed JSON): ${JSON.stringify(cv).slice(0, 9000)}
+Use the same language as the CV.
 Return JSON with exactly the same shape as the CV JSON (header, sections with head/kind and paras, lines or roles{lines,bullets}).`;
     const txt = await window.CV.gemini(prompt, { json: true, maxTokens: 3500 });
     const d = JSON.parse(txt);
@@ -154,7 +156,10 @@ Return JSON with exactly the same shape as the CV JSON (header, sections with he
     const paper = box.querySelector(".tl-paper"), note = box.querySelector(".tl-note");
     const desc = job.desc || (await window.JT.description(job.key)) || "";
     const showSetup = () => { box.querySelector(".tl-setup").hidden = false; box.querySelector(".tl-tools").hidden = true; paper.hidden = true; };
+    let edited = false;
+    paper.addEventListener("input", () => { edited = true; });
     const run = async (mode) => {
+      if (edited) { const old = paper.innerHTML; edited = false; window.JT.toast("Your edits were replaced", { label: "Undo", action: () => { paper.innerHTML = old; edited = true; } }); }
       const saved = load(); if (!saved) return showSetup();
       const cv = parse(saved.text);
       box.querySelector(".tl-src").textContent = `From ${saved.file} (on this device)`;
@@ -166,7 +171,7 @@ Return JSON with exactly the same shape as the CV JSON (header, sections with he
         catch (err) { note.textContent = "AI rewrite failed (" + err.message + "). Showing the quick version."; paper.innerHTML = toHtml(tailorRules(cv, job, desc)); }
       } else {
         paper.innerHTML = toHtml(tailorRules(cv, job, desc));
-        note.textContent = "Quick version: summary aimed at this job, most relevant bullets and skills first, job-ad words in bold. Click the page to edit.";
+        note.textContent = "Quick version: same facts as your CV, with the most relevant lines first and job-ad words in bold. Click the page to edit.";
       }
     };
     box.querySelector(".tl-file").addEventListener("change", async (e) => {
@@ -174,6 +179,7 @@ Return JSON with exactly the same shape as the CV JSON (header, sections with he
       const st = box.querySelector(".tl-status"); st.textContent = "Reading…";
       try {
         const text = await window.CV.readFile(f);
+        if (text.trim().length < 200) throw new Error("there isn't enough text in it to be a CV");
         localStorage.setItem(CV_KEY, JSON.stringify({ file: f.name, text, saved: new Date().toISOString() }));
         st.textContent = ""; run("rules");
       } catch (err) { st.textContent = "Couldn't read it: " + err.message; }
@@ -183,10 +189,10 @@ Return JSON with exactly the same shape as the CV JSON (header, sections with he
       const t = b.dataset.t;
       if (t === "rules" || t === "ai") return run(t);
       if (t === "change") return showSetup();
-      const name = ((window.JT.data() || {}).candidate || {}).name || "CV";
-      const fname = `CV - ${name} - ${job.company}`.replace(/[\\/:*?"<>|]+/g, " ").slice(0, 90);
+      const name = window.STORE.myName();
+      const fname = `CV${name ? " - " + name : ""} - ${job.company}`.replace(/[\\/:*?"<>|]+/g, " ").slice(0, 90);
       if (t === "word") window.JT.download(fname + ".doc", `<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word"><head><meta charset="utf-8"><title>${esc(fname)}</title><style>${WORD_CSS}</style></head><body>${paper.innerHTML}</body></html>`, "application/msword");
-      if (t === "copy") navigator.clipboard.writeText(paper.innerText).then(() => window.JT.toast("Tailored CV copied"));
+      if (t === "copy") window.STORE.copy(paper.innerText).then((ok) => window.JT.toast(ok ? "Tailored CV copied" : "Your browser blocked copying"));
     });
     run("rules");
   }
