@@ -2,7 +2,9 @@ name: Daily job refresh
 
 on:
   schedule:
-    - cron: "0 0 * * *"   # 00:00 UTC = 07:00 Vietnam time (GitHub may start it a few minutes late)
+    # GitHub often starts scheduled runs late, so the first one is early enough to be ready by 07:00 Vietnam time.
+    - cron: "17 19 * * *"   # 02:17 Vietnam time
+    - cron: "17 22 * * *"   # 05:17 Vietnam time, a backup: it does nothing if today's data is already published
   push:                    # a new root CV or changed settings start a refresh right away
     branches: [main]
     paths: ["cv/**", "config/**"]
@@ -13,19 +15,43 @@ on:
         required: false
         default: "0"
 
-permissions:
-  contents: write
-  pages: write
-  id-token: write
+permissions: {}
 
 concurrency:
   group: daily-refresh
   cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: read
+    outputs:
+      run: ${{ steps.today.outputs.run }}
+    steps:
+      - name: Has today's data been published already?
+        id: today
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          RUN=yes
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
+            SINCE="$(TZ=Asia/Ho_Chi_Minh date +%F)T00:00:00%2B07:00"
+            DONE="$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/daily.yml/runs?status=success&branch=$GITHUB_REF_NAME&created=%3E%3D$SINCE&per_page=1" --jq .total_count || echo 0)"
+            case "$DONE" in 0|"") ;; *[!0-9]*) ;; *) RUN=no ;; esac
+          fi
+          echo "Refresh now: $RUN"
+          echo "run=$RUN" >> "$GITHUB_OUTPUT"
+
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 40
+    needs: check
+    if: needs.check.outputs.run == 'yes'
+    permissions:
+      contents: write
+      pages: read
     steps:
       - uses: actions/checkout@v7
 
@@ -55,7 +81,12 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/history.json
           git diff --cached --quiet || git commit -m "Daily job data $(TZ=Asia/Ho_Chi_Minh date +%F)"
-          git pull --rebase origin main && git push
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase origin main && git push && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((attempt * 5))
+          done
+          echo "Could not save the job history after 5 tries"; exit 1
 
       - name: Stamp the app version (installed apps update themselves)
         run: |
@@ -73,6 +104,10 @@ jobs:
   deploy:
     needs: refresh
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
