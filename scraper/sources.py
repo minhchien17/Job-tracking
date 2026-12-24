@@ -306,7 +306,7 @@ def smartrecruiters(ctx):
 
     def one(name):
         rows, total = [], 1
-        while len(rows) < min(total, 1000):       # every page: a job missing from the list is later marked as closed
+        while len(rows) < min(total, 5000):       # every page: a job missing from the list is later marked as closed
             data = fetch_json(f"https://api.smartrecruiters.com/v1/companies/{name}/postings?limit=100&offset={len(rows)}")
             page = data.get("content") or []
             rows, total = rows + page, int(data.get("totalFound") or 0)

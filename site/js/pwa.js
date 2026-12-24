@@ -134,6 +134,7 @@
 
   /* ---------- start ---------- */
   function start() {
+    trackHistory();                                                  // a reload with a panel open leaves its history entry behind
     applyTheme(pref());
     const font = document.getElementById("fontCss"); if (font) font.media = "all";      // the font never delays the page
     $$(".theme-btn").forEach((b) => b.addEventListener("click", cycleTheme));

@@ -24,7 +24,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CV_PROFILE = ROOT / "cv" / "root-profile.json"
 META_FIELDS = ("saved_at", "saved_by")
 PUBLIC_FIELDS = ("headline", "city", "years", "seniority", "titles", "skills", "skill_terms", "languages", "education", "summary", "highlights")
-CV_JS = ROOT / "site" / "cv.js"
+CV_JS = ROOT / "site" / "js" / "cv.js"
 
 def redact(text: str) -> str:
     """Remove contact details (same rules as the dashboard)."""
@@ -35,7 +35,7 @@ def redact(text: str) -> str:
 
 
 def load_catalogue() -> list[tuple[str, str]]:
-    """The skill list used by the dashboard (site/cv.js), so both sides read CVs the same way."""
+    """The skill list used by the dashboard (site/js/cv.js), so both sides read CVs the same way."""
     try:
         js = CV_JS.read_text(encoding="utf-8")
     except OSError:

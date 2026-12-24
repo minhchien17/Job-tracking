@@ -21,7 +21,7 @@ def language_needed(desc: str) -> str | None:
     """A language the ad insists on, other than English and Vietnamese. "Japanese is a plus" doesn't count."""
     for m in LANG_NEEDED.finditer(desc or ""):
         # "fluent in English with a German team" and "proficient in polish work" aren't language demands
-        if m.group("a") and (re.search(r"\bwith\b", m.group(0), re.I) or m.group("a") == "polish"):
+        if m.group("a") and (re.search(r"\bwith (?:an? |our |the )", m.group(0), re.I) or m.group("a") == "polish"):
             continue
         start = max(desc.rfind(".", 0, m.start()), desc.rfind("\n", 0, m.start())) + 1
         ends = [x for x in (desc.find("\n", m.end()), desc.find(".", m.end())) if x != -1]

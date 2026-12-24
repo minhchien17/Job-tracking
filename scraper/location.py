@@ -31,9 +31,15 @@ DESC_VIETNAM = re.compile(
     r"|(?:must|should|need to|have to|required to) (?:currently )?(?:be )?(?:currently )?(?:based|located|live|living|reside|residing) in"
     r"|(?:hiring|hire|recruiting|recruit|open to|work remotely)(?: \w+)? (?:in|from|across|within))\b[^.\n]{0,80}\b(?:vietnam|viet nam)\b", re.I)
 _VN = r"(?:vietnam|viet nam|việt nam)"
+# In the location field "Asia Pacific excluding Vietnam" is always a rule. In the ad text it has to be about hiring:
+# "no applications from outside Vietnam" or "customers everywhere except Vietnam" must not hide a job you can take.
+PLACE_NOT_VIETNAM = re.compile(rf"\b(?:except(?: for)?|excluding|other than|outside(?: of)?|not in|not including)\b[^.;\n]{{0,40}}\b{_VN}\b", re.I)
 NOT_VIETNAM = re.compile(
-    rf"\b(?:except(?: for)?|excluding|excludes?|other than|outside(?: of)?|not in|not including)\b[^.;\n]{{0,40}}\b{_VN}\b"
-    rf"|\b(?:cannot|can't|can not|unable to|do not|don't|does not|doesn't|not (?:currently |able to )?)\s*(?:currently )?(?:hire|hiring|recruit|open|accept|consider|support|employ|available)\b[^.;\n]{{0,60}}\b{_VN}\b", re.I)
+    rf"\b(?:hir(?:e|ing)|recruit\w*|open|remote(?:ly)?|work|candidates|applicants|anywhere|worldwide|globally)\b[^.;:\n]{{0,40}}"
+    rf"\b(?:except(?: for)?|excluding|other than|not including)\b[^.;:\n]{{0,40}}\b{_VN}\b(?! (?:public )?holidays?)"
+    rf"|\b(?:cannot|can't|can not|unable to|do not|don't|does not|doesn't|not (?:currently |able to )?)\s*(?:currently )?"
+    rf"(?:hire|hiring|recruit|open to|accept|consider|employ|available (?:to|in|for))\b(?:(?!\b(?:outside|not in|agency|agencies|location|visa)\b)[^.;:\n]){{0,60}}\b{_VN}\b", re.I)
+MUST_VIETNAM = re.compile(rf"\b(?:must|need to|have to|required to|only)\b[^.;\n]{{0,40}}\b(?:in|from)\b[^.;\n]{{0,30}}\b{_VN}\b", re.I)
 DESC_RESTRICT = re.compile(
     r"(?:must|need to|required to|should) (?:be )?(?:currently )?(?:be )?(?:located|based|reside|residing|live|living) (?:in|within) (?:the )?(?P<place>[A-Z][A-Za-z .]+)"
     r"|(?:must|need to|required to) be (?:a |an )?(?:US|U\.S\.|United States) (?:citizen|person|resident)s?"
@@ -41,12 +47,14 @@ DESC_RESTRICT = re.compile(
     r"|(US|U\.S\.|UK|EU|Canadian|American)[- ]based (candidates|applicants) only"
     r"|(?-i:\b(?:US|USA|U\.S\.|UK|EU|Canada|Europe))[- ]only (?:role|position|job|opportunity|remote)"
     r"|(?-i:\b(?:US|USA|U\.S\.|UK|EU|Canadian|Canada)) (?:residents|citizens|candidates|applicants) only"
-    r"|only (?:hire|hiring|accept|accepting|consider|considering|open|available|employ)\b[^.\n]{0,40}?\b(?:in|from|to|within) (?:the )?(?-i:US|USA|U\.S\.|UK|EU|United States|United Kingdom|Canada|Europe)\b"
+    r"|only (?:able to )?(?:hire|hiring|recruit|employ|(?:accept|accepting|consider|considering)(?: \w+)? (?:candidates|applicants|applications|people|residents)|(?:open|available) to)\b[^.\n]{0,40}?\b(?:in|from|to|within) (?:the )?(?-i:US|USA|U\.S\.|UK|EU|United States|United Kingdom|Canada|Europe)\b"
     r"|right to work in (?:the )?(?-i:US|USA|U\.S\.|UK|EU|United States|United Kingdom|Canada|Europe|Australia)\b"
     r"|open to (candidates|applicants) in (the )?(US|U\.S\.|United States|UK|Canada|Europe|EU|LATAM)( only)?", re.I)
 
 HANOI_ETC = re.compile(r"hà nội|ha noi|hanoi|đà nẵng|da nang|danang|hải phòng|hai phong|cần thơ|can tho|bình dương|binh duong|"
                        r"đồng nai|dong nai|bắc ninh|bac ninh|nha trang|\bhuế|\bhue\b", re.I)
+
+VN_CITY = re.compile(HANOI_ETC.pattern + r"|ho chi minh|hồ chí minh|\bhcmc?\b|saigon|sài gòn", re.I)
 
 
 def is_home_city(text: str, patterns: list[str]) -> bool:
@@ -92,16 +100,19 @@ def text_restriction(desc: str, open_anywhere: bool) -> str | None:
         start = max(desc.rfind(c, 0, m.start()) for c in ".;\n") + 1
         end = min([x for x in (desc.find("\n", m.end()), desc.find(". ", m.end()), desc.find(";", m.end())) if x != -1] or [len(desc)])
         sentence = desc[start:end]
+        if re.search(r"\b(?:not|don't|doesn't)\s*$", desc[start:m.start()], re.I):      # "we do not only hire in the US"
+            continue
         if OK_REGION.search(sentence):
             continue
-        phrase = m.group(0)
+        phrase, place = m.group(0), m.group("place") or ""
+        if re.search(r"time ?zone", place, re.I) or VN_CITY.search(place):
+            continue
         label = region_label(phrase)
         if not label:
             cs = countries_in(phrase)
             label = (SHORT.get(cs[0], cs[0]) + " only") if cs else None
         if label:
             return label
-        place = m.group("place") or ""
         if not open_anywhere and place[:1].isupper() and not re.match(r"(?:Our|Your|This|These|That|A|An|One)\b", place):
             return "Location restricted"
     return None
@@ -176,7 +187,7 @@ def assess(job: dict, home_patterns: list[str]) -> dict | None:
     if vn_site or is_home_city(loc, home_patterns):
         label = None
         info["apac_friendly"] = True
-    elif NOT_VIETNAM.search(f"{restr_text} ; {loc} ; {title}") or NOT_VIETNAM.search(desc):
+    elif PLACE_NOT_VIETNAM.search(f"{restr_text} ; {loc} ; {title}") or (NOT_VIETNAM.search(desc) and not MUST_VIETNAM.search(desc)):
         label = "Not open to Vietnam"
     info["region_restricted"] = label
 

@@ -521,6 +521,9 @@
   }
   function useOther(jobs, other) {
     if (!MINE) MINE = DATA.jobs;
+    // letters and prep made with one person's CV must never show up for the next person
+    $$('#list [data-key^="p:"]').forEach((el) => el.querySelectorAll(TOOLS).forEach((x) => x.remove()));
+    [...tools.keys()].forEach((k) => { if (k.startsWith("p:")) tools.delete(k); });
     OTHER = other;
     DATA.jobs = jobs;
     $("#cvBanner").hidden = false;

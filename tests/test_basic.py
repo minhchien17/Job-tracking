@@ -229,6 +229,12 @@ class RootCvTest(unittest.TestCase):
         self.assertIn("2017 - 2022", out)
 
 
+class CatalogueTest(unittest.TestCase):
+    def test_skill_list_is_found(self):
+        from scraper.cv_profile import load_catalogue
+        self.assertGreater(len(load_catalogue()), 50)
+
+
 class FlagsTest(unittest.TestCase):
     def test_flags(self):
         from scraper import flags
@@ -292,6 +298,16 @@ class VietnamStatusTests(unittest.TestCase):
         self.assertEqual(self.status("Asia Pacific excluding Vietnam"), "no")
         self.assertEqual(self.status("Worldwide", description="We are based in Singapore with teams in Vietnam."), "check")
         self.assertEqual(self.status("Worldwide", description="Open to candidates based in Thailand or Vietnam."), "yes")
+
+    def test_vietnam_only_jobs_are_not_hidden(self):
+        for text in ("Candidates must be based in Vietnam. We do not accept applications from outside Vietnam.", "We cannot hire outside of Vietnam at this time.",
+                     "If you are not in Vietnam, please do not apply. Candidates must live in Vietnam.", "We have offices in 12 countries outside Vietnam.",
+                     "Our customers are everywhere except Vietnam and Laos.", "Working hours are 9 to 5, excluding Vietnam public holidays.",
+                     "We do not support visa applications for candidates in Vietnam.", "We do not accept agency CVs for our roles in Vietnam.",
+                     "Our product is only available in the US right now.", "We only accept payments in the US.", "We do not only hire in the US.",
+                     "You must be located in a time zone that overlaps with CET.", "You must be based in Ho Chi Minh City."):
+            self.assertEqual(self.status("Vietnam", description=text), "yes", text)
+            self.assertNotEqual(self.status("Remote", description=text), "no", text)
 
     def test_remote_in_a_vietnamese_city(self):
         for place in ("Ho Chi Minh City", "Remote - Hanoi", "Da Nang"):

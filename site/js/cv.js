@@ -242,6 +242,10 @@
       `Sincerely,\n${name}\n[Phone] · [Email] · [LinkedIn]`;
   }
 
+  function withoutName(cand) {
+    const parts = (cand.name || "").trim().split(/\s+/).filter(Boolean).map((x) => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+    return parts.length ? cand.text.replace(new RegExp(`(?<!\\p{L})${parts.join("\\s+")}(?!\\p{L})`, "giu"), "[Your name]") : cand.text;
+  }
   async function aiLetter(job, cand, lang, desc) {
     const ci = job.company_info || {};
     const prompt = `Write a professional, warm and specific cover letter${lang === "vi" ? " in Vietnamese" : " in English"} for the candidate below, applying to the job below.
@@ -249,7 +253,7 @@ Rules: 250-350 words. Use ONLY facts from the candidate profile (never invent em
 Mention the company by name and one plausible reason to want to work there based only on the job ad and company info. No generic filler. Start with today's date and a greeting to the hiring team; end with the candidate's name and the line "[Phone] · [Email] · [LinkedIn]". Plain text only, no markdown.
 
 CANDIDATE NAME: [Your name] (write it exactly like this)
-${cand.name ? cand.text.split(cand.name).join("[Your name]") : cand.text}
+${withoutName(cand)}
 
 JOB: ${job.title}
 COMPANY: ${job.company} (${ci.type_label || ""}${ci.industry && ci.industry.length ? ", " + ci.industry.join(", ") : ""}${ci.hq ? ", HQ " + ci.hq : ""})
@@ -257,7 +261,7 @@ LOCATION: ${job.location} (${job.location_info.mode})
 JOB AD:
 ${(desc || "").slice(0, 5000)}`;
     const text = (await gemini(prompt, { maxTokens: 1400 })).trim();
-    return cand.name ? text.split("[Your name]").join(cand.name) : text;      // your name is filled in here, not sent to Google
+    return cand.name ? text.replace(/\[(Your name|Họ và tên|Tên của bạn)\]/gi, () => cand.name) : text;      // your name is filled in here, not sent to Google
   }
 
   async function openLetter(job, host) {
