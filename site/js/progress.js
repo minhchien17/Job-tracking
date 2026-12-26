@@ -4,17 +4,17 @@
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const PLAN_KEY = "jobtracker.learnplan.v1";
-  const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
-  let plan = load(PLAN_KEY, {});
+  const S = window.STORE;
+  let plan = S.read(PLAN_KEY);
 
   function weekStart(d) { const x = new Date(d); const day = (x.getDay() + 6) % 7; x.setHours(0, 0, 0, 0); x.setDate(x.getDate() - day); return x; }
 
   function weekly() {
-    const apps = Object.values(window.APPS ? window.APPS.all() : {});
+    const every = Object.values(window.APPS ? window.APPS.all() : {}), apps = every.filter((a) => !a.dateUnknown);
     const jobs = (window.JT.data() || {}).jobs || [];
     const byKey = Object.fromEntries(jobs.map((j) => [j.key, j]));
     const status = (a) => window.APPS.statusOf ? window.APPS.statusOf(a) : (a.status || "applied");
-    const replied = (a) => !["applied", "withdrawn"].includes(status(a));
+    const replied = (a) => window.APPS.isReply(status(a));
     const now = new Date(), w0 = weekStart(now), w1 = new Date(w0 - 7 * 864e5);
     const thisW = apps.filter((a) => new Date(a.appliedAt) >= w0), lastW = apps.filter((a) => new Date(a.appliedAt) >= w1 && new Date(a.appliedAt) < w0);
     const rate = (arr) => (arr.length ? Math.round((100 * arr.filter(replied).length) / arr.length) : 0);
@@ -27,6 +27,7 @@
       add("Work mode", ({ remote: "Remote", hybrid: "Hybrid", onsite: "On-site" })[a.mode], a);
       add("Company type", (j.company_info || {}).type_label || a.ctype, a);
       add("Role type", j.family || a.family, a);
+      add("Where you found it", (j.sources || [])[0] || a.source || (a.manual ? "Added by hand" : ""), a);
     });
     const weeks = [];
     for (let i = 7; i >= 0; i--) { const s = new Date(w0 - i * 7 * 864e5), e = new Date(+s + 7 * 864e5); weeks.push([s, apps.filter((a) => new Date(a.appliedAt) >= s && new Date(a.appliedAt) < e).length]); }
@@ -36,8 +37,8 @@
     return `<div class="apps-summary">
         ${tile(thisW.length, "Applied this week", `${diff >= 0 ? "+" : ""}${diff} vs last week`)}
         ${tile(lastW.length, "Last week", "")}
-        ${tile(apps.length, "Applied in total", "")}
-        ${tile(rate(apps) + "%", "Reply rate", `${apps.filter(replied).length} of ${apps.length} replied`)}
+        ${tile(every.length, "Applied in total", apps.length < every.length ? `${every.length - apps.length} without a date` : "")}
+        ${tile(apps.length ? rate(apps) + "%" : "–", "Reply rate", `${apps.filter(replied).length} of ${apps.length} replied`)}
         ${tile(apps.filter((a) => ["interview", "assessment"].includes(status(a))).length, "Interviews / tests", "")}
         ${tile(window.APPS && window.APPS.followUps ? window.APPS.followUps().length : 0, "Need a follow-up", "")}
       </div>
@@ -91,7 +92,7 @@
     const finish = new Date(Date.now() + weeks * 7 * 864e5).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
     return `<div class="lp-head">
         <div><b>${order.length} modules · about ${totalH} hours</b><div class="muted small">Your top skill gaps (from ${top} jobs scoring 60+) plus an AI usage track, in priority order. At
-          <input type="number" id="lpHours" min="1" max="40" value="${hpw}"> hours a week that's about ${weeks} weeks (around ${finish}).</div></div>
+          <input type="number" id="lpHours" aria-label="Hours you can study each week" min="1" max="40" value="${hpw}"> hours a week that's about ${weeks} weeks (around ${finish}).</div></div>
         <div class="lp-prog"><span class="t-bar"><i style="width:${pct}%"></i></span><span class="muted small">${pct}% done</span>
           <button type="button" class="btn small ghost" id="lpDownload">Download plan</button></div>
       </div>${cards.join("")}`;
@@ -118,16 +119,14 @@
     $("#progressPanel").addEventListener("click", (e) => { if (e.target.closest("[data-close]")) $("#progressPanel").hidden = true; });
     $("#progressPanel").addEventListener("click", (e) => { if (e.target.id === "lpDownload") window.JT.download("learning-path.txt", planText(), "text/plain"); });
     $("#progressPanel").addEventListener("change", (e) => {
-      if (e.target.id === "lpHours") { localStorage.setItem(HPW_KEY, Math.max(1, +e.target.value || 6)); render(); return; }
+      if (e.target.id === "lpHours") { S.save(HPW_KEY, Math.max(1, +e.target.value || 6)); render(); return; }
       const cb = e.target.closest("input[data-plan]"); if (!cb) return;
-      const k = cb.dataset.plan; plan[k] = plan[k] || {};
-      if (cb.checked) plan[k][cb.dataset.i] = true; else delete plan[k][cb.dataset.i];
-      try { localStorage.setItem(PLAN_KEY, JSON.stringify(plan)); } catch {}
+      const k = cb.dataset.plan; plan = S.mutate(PLAN_KEY, (o) => { o[k] = o[k] || {}; if (cb.checked) o[k][cb.dataset.i] = true; else delete o[k][cb.dataset.i]; });
       const y = window.scrollY, openIds = [...document.querySelectorAll("#pgGaps details[open]")].map((x) => x.querySelector("input[data-plan]").dataset.plan);
       render();
       document.querySelectorAll("#pgGaps details").forEach((x) => { const i = x.querySelector("input[data-plan]"); if (i && openIds.includes(i.dataset.plan)) x.open = true; });
       window.scrollTo(0, y);
     });
   }
-  window.PROGRESS = { initUi, open, render };
+  window.PROGRESS = { initUi, open, render, reload: () => { plan = S.read(PLAN_KEY); render(); } };
 })();

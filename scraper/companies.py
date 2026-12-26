@@ -14,7 +14,7 @@ TYPE_LABEL = {
 
 BPO_NAMES = r"concentrix|teleperformance|\btp\b|taskus|foundever|sitel|ttec|alorica|telus (international|digital)|majorel|conduent|startek|" \
             r"\bibex\b|transcosmos|sutherland|\bwns\b|genpact|hinduja|\bvxi\b|unity communications|infinit-o|boldr|helpware|peak support|" \
-            r"supportninja|support ninja|magellan solutions|openloop|itechwx|\bvads\b|\bkms bpo|nexus fusion|go global"
+            r"supportninja|support ninja|magellan solutions|openloop|\bvads\b|\bkms bpo|nexus fusion|go global"
 OUTSOURCING_NAMES = r"fpt software|\bfpt\b|nashtech|\bkms\b|tma solutions|\btma\b|harvey nash|cmc global|rikkeisoft|sun asterisk|sun\*|savvycom|" \
                     r"luxoft|globallogic|\bepam\b|endava|axon active|orient software|saigon technology|enclave|ntt data|accenture|deloitte|" \
                     r"capgemini|\bdxc\b|wipro|\btcs\b|tata consultancy|infosys|\bhcl\b|cognizant|unisys|fujitsu|\bnec\b|zuhlke|netcompany|" \

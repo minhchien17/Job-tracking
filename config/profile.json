@@ -1,9 +1,8 @@
 {
   "_comment": "Your matching profile. Edit the numbers or add skills; the next daily run uses them. Weights are points per skill found in a job post.",
-  "name": "Trieu Minh Chien",
   "summary_for_ai": "Senior Technical Support Engineer in Ho Chi Minh City, Vietnam, 4+ years. Frontline technical consultant for Microsoft Premier enterprise clients worldwide on SharePoint Online, SharePoint On-Premises and Microsoft 365 (Exchange Online, Teams, M365 Apps, tenant admin). Builds and troubleshoots Power Automate cloud flows. Deep troubleshooting with HAR traces, ULS logs, PowerShell and SQL (SQL Server, PostgreSQL) on content databases. 4.9/5 CSAT, 98% SLA, ~40 complex cases/month; Subject-Matter Expert who trained and coached a 10-20 person Tier 1 team, built a troubleshooting protocol that cut handling time 20%, standardized knowledge base. Escalates defects to engineering with repro steps. Earlier: IT Governance Specialist at a bank coordinating enterprise software projects and vendors. Skills: client consulting, SLA management, escalation, client training, business analysis, requirements, process improvement, ITSM (Microsoft Dynamics), API and log analysis. Languages: Vietnamese native, English professional. BSc Information Technology.",
   "letter_highlights": [
-    "In my current role as Senior Technical Support Engineer at iTechwx, I am the primary technical consultant for Microsoft Premier enterprise clients worldwide on SharePoint Online, SharePoint On-Premises and Microsoft 365, resolving around 40 complex cases a month with a 98% SLA rate and 4.9/5 CSAT.",
+    "As a Senior Technical Support Engineer, I am the primary technical consultant for Microsoft Premier enterprise clients worldwide on SharePoint Online, SharePoint On-Premises and Microsoft 365, resolving around 40 complex cases a month with a 98% SLA rate and 4.9/5 CSAT.",
     "I troubleshoot problems end to end with HAR traces, ULS logs, PowerShell and SQL, and I build Power Automate flows that turn SharePoint events into automated approvals, notifications and metadata updates.",
     "As a Subject-Matter Expert, I coached a 10–20 person Tier 1 team and designed a troubleshooting protocol and knowledge base that cut average handling time by 20%."
   ],
@@ -40,7 +39,7 @@
     "\\bsql\\b|sql server|postgresql|postgres|mssql|t-sql": 6,
     "\\bhar\\b|har file|har trace|browser dev ?tools|network trace|fiddler": 5,
     "log analysis|logs|uls|event viewer|splunk|kibana": 4,
-    "troubleshoot": 5,
+    "troubleshoot|xử lý sự cố|khắc phục sự cố": 5,
     "root cause": 3,
     "\\bapi\\b|rest api|\\bapis\\b|postman": 4,
     "itsm|servicenow|zendesk|freshdesk|jira service|dynamics 365|ticketing": 4,
@@ -50,14 +49,14 @@
     "enterprise|b2b": 3,
     "\\bsaas\\b": 3,
     "knowledge base|documentation": 2,
-    "training|coaching|mentor": 2,
+    "training|coaching|mentor|đào tạo": 2,
     "workflow|automation": 3,
-    "requirements|business analysis|stakeholder": 2,
+    "requirements|business analysis|stakeholder|phân tích nghiệp vụ": 2,
     "microsoft": 4,
-    "windows|windows server|\\biis\\b": 2,
-    "customer-facing|client-facing|customer facing|client facing": 3,
+    "windows|windows server|\\biis\\b|máy chủ": 2,
+    "customer-facing|client-facing|customer facing|client facing|hỗ trợ khách hàng|làm việc với khách hàng": 3,
     "vietnamese": 4,
-    "english": 1
+    "english|tiếng anh": 1
   },
   "skill_points_for_full_marks": 55,
   "role_families": {
@@ -135,7 +134,21 @@
         "product specialist",
         "solutions specialist",
         "crm consultant",
-        "dynamics 365"
+        "dynamics 365",
+        "hỗ trợ kỹ thuật",
+        "nhân viên it",
+        "chuyên viên it",
+        "kỹ thuật viên it",
+        "kỹ sư it",
+        "it (staff|officer|executive|supervisor|support)",
+        "quản trị hệ thống",
+        "quản trị mạng",
+        "kỹ sư hệ thống",
+        "system engineer",
+        "systems engineer",
+        "vận hành hệ thống",
+        "triển khai (phần mềm|hệ thống|giải pháp|erp|crm|ứng dụng)",
+        "tư vấn triển khai"
       ]
     },
     "stretch": {
@@ -161,7 +174,8 @@
         "sales engineer",
         "presales",
         "pre-sales",
-        "devops"
+        "devops",
+        "phân tích nghiệp vụ"
       ]
     }
   },
@@ -301,6 +315,63 @@
     "Security (SIEM/SOC)": "\\bsiem\\b|\\bsoc\\b|incident response",
     "Terraform / IaC": "terraform|ansible|infrastructure as code"
   },
-  "cv_fingerprint": "8fa5970ccde66c2d",
-  "_comment_cv": "cv_fingerprint marks the root CV research profile (cv/root-profile.json) this file was written for. While it matches, this file is used as it is. When you replace the root CV, the daily run adapts skills, job titles, summary and letter highlights to it automatically."
+  "cv_fingerprint": "245738eaf7cb09b4",
+  "_comment_cv": "cv_fingerprint marks the root CV research profile (cv/root-profile.json) this file was written for. While it matches, this file is used as it is. When you replace the root CV, the daily run adapts skills, job titles, summary and letter highlights to it automatically.",
+  "letter_highlights_vi": [
+    "Tôi là đầu mối tư vấn kỹ thuật chính cho các khách hàng doanh nghiệp Microsoft Premier trên toàn thế giới về SharePoint Online, SharePoint On-Premises và Microsoft 365, xử lý khoảng 40 ca phức tạp mỗi tháng với tỷ lệ đạt SLA 98% và điểm hài lòng khách hàng 4,9/5.",
+    "Tôi xử lý sự cố từ đầu đến cuối bằng HAR trace, ULS log, PowerShell và SQL, đồng thời xây dựng các luồng Power Automate để tự động hóa phê duyệt, thông báo và cập nhật dữ liệu trên SharePoint.",
+    "Với vai trò chuyên gia (Subject-Matter Expert), tôi đã huấn luyện đội Tier 1 gồm 10–20 người, xây dựng quy trình xử lý sự cố và kho kiến thức giúp giảm 20% thời gian xử lý trung bình."
+  ],
+  "languages": [
+    "Vietnamese",
+    "English"
+  ],
+  "needs_skills_patterns": [
+    "hỗ trợ kỹ thuật",
+    "triển khai",
+    "kỹ sư hệ thống",
+    "system(s)? engineer"
+  ],
+  "title_penalties": [
+    {
+      "pattern": "\\bintern(ship)?\\b|thực tập|apprentice|working student|werkstudent",
+      "points": 40,
+      "reason": "it's an internship"
+    },
+    {
+      "pattern": "\\bdirector\\b|\\bvp\\b|vice president|\\bhead of\\b|\\bchief\\b|giám đốc",
+      "points": 15,
+      "reason": "it's a senior leadership role"
+    },
+    {
+      "pattern": "\\bsales\\b|pre-?sales|account executive|business development|bán hàng|kinh doanh",
+      "unless": "after[- ]sales",
+      "points": 15,
+      "reason": "it's a sales role"
+    },
+    {
+      "pattern": "\\bmanager\\b|trưởng phòng",
+      "unless": "(account|success|project|program|product|incident|problem|change|case|delivery|relationship|engagement|implementation|onboarding) manager",
+      "points": 12,
+      "reason": "it's a people-management role"
+    },
+    {
+      "pattern": "\\bdeveloper\\b|\\bprogrammer\\b|\\barchitect\\b|software engineer|lập trình",
+      "unless": "developer (support|success)|support engineer|sharepoint|power (apps|platform|automate)|microsoft 365",
+      "points": 12,
+      "reason": "it's a software development or architecture role"
+    },
+    {
+      "pattern": "site reliability|\\bsre\\b|devops|platform engineer",
+      "unless": "sharepoint|microsoft|m365",
+      "points": 12,
+      "reason": "it's an infrastructure engineering role"
+    },
+    {
+      "pattern": "\\bsap\\b|dynamics 365|\\bd365\\b|\\boracle\\b|netsuite|atlassian|salesforce|\\bodoo\\b|workday",
+      "points": 10,
+      "reason": "it's for a product that isn't on your CV"
+    }
+  ],
+  "_comment_penalties": "title_penalties move jobs with these titles down the list. They never hide a job. 'unless' skips the penalty."
 }

@@ -46,7 +46,7 @@ def job_flags(job: dict, rec: dict, today: str, company_reposts: int = 0) -> lis
                       "detail": f"This company reposted {company_reposts} of its jobs in the last 30 days."})
     desc_len = job.get("desc_len")
     few_specifics = len(job.get("topics") or []) < 2 and len(job.get("matched") or []) < 3
-    if not job.get("salary") and ((desc_len is not None and desc_len < 700) or few_specifics):
+    if not job.get("salary") and not job.get("via_email") and ((desc_len is not None and desc_len < 700) or few_specifics):
         flags.append({"code": "vague", "level": "warn", "label": "Vague post, no salary",
                       "detail": "No salary and very few concrete duties or requirements. Ask for the job description and pay range before spending time on it."})
     sig = job.get("text_flags") or []

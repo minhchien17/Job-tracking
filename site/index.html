@@ -2,8 +2,9 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://api.github.com https://raw.githubusercontent.com https://generativelanguage.googleapis.com https://fonts.googleapis.com https://fonts.gstatic.com; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Job Tracker · Chien</title>
+  <title>Job Tracker</title>
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#0a0d13" id="themeColor">
   <meta name="description" content="Daily job matches, applications, interview prep and learning path.">
@@ -13,12 +14,12 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-  <script>(function(){try{var p=localStorage.getItem("jobtracker.theme")||"auto";var t=p==="auto"?(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"):p;var d=document.documentElement;d.dataset.theme=t;d.dataset.themePref=p;document.getElementById("themeColor").content=t==="light"?"#ffffff":"#0a0d13";}catch(e){}})();</script>
+  <script src="js/theme.js?v=5"></script>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f8cff'/%3E%3Cpath d='M9 17l5 5 9-11' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" id="fontCss">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 <header class="topbar">
@@ -26,7 +27,7 @@
     <div class="brand">
       <div class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
       <div>
-        <div class="brand-name">Job Tracker</div>
+        <h1 class="brand-name">Job Tracker</h1>
         <div class="sub" id="updated">Loading…</div>
       </div>
     </div>
@@ -34,8 +35,9 @@
     <nav class="top-actions">
       <button type="button" class="btn install install-btn" hidden title="Install as an app on this device"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="lbl">Install app</span></button>
       <button type="button" class="btn ghost" id="openApps" title="My applications" aria-label="My applications"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M4 7h16v12H4z M9 7V5h6v2 M4 12h16" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linejoin="round"/></svg><span class="lbl">My applications</span><span class="nav-count" id="appsCount"></span></button>
+      <button type="button" class="btn ghost" id="openAddJob" title="Save a job you found on another website" aria-label="Save a job"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span class="lbl">Save a job</span></button>
       <button type="button" class="btn ghost" id="openProgress" title="Progress" aria-label="Progress"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg><span class="lbl">Progress</span></button>
-      <button type="button" class="btn ghost" id="openRoot" title="Root CV" aria-label="Root CV"><svg viewBox="0 0 24 24" width="16" height="16"><circle cx="12" cy="8" r="3.5" stroke="currentColor" stroke-width="1.8" fill="none"/><path d="M5 20c1-4 4-6 7-6s6 2 7 6" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg><span class="lbl">Root CV</span></button>
+      <button type="button" class="btn ghost" id="openRoot" title="My CV" aria-label="My CV"><svg viewBox="0 0 24 24" width="16" height="16"><circle cx="12" cy="8" r="3.5" stroke="currentColor" stroke-width="1.8" fill="none"/><path d="M5 20c1-4 4-6 7-6s6 2 7 6" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg><span class="lbl">My CV</span></button>
       <button type="button" class="btn feature" id="openCv" title="Match another CV" aria-label="Match another CV"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M7 3h7l5 5v13H7z M14 3v5h5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linejoin="round"/></svg><span class="lbl">Match another CV</span></button>
       <button type="button" class="btn ghost" id="openSettings" title="AI settings" aria-label="AI settings"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z M19 15l.8 2.2 2.2.8-2.2.8L19 21l-.8-2.2-2.2-.8 2.2-.8z" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linejoin="round"/></svg><span class="lbl">AI settings</span></button>
       <button type="button" class="btn ghost icon-btn theme-btn" title="Theme: auto, light or dark" aria-label="Change theme"><svg class="theme-ico" viewBox="0 0 24 24" width="18" height="18"><g class="sun"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8" fill="none"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></g><path class="moon" d="M20 14.5A8 8 0 019.5 4 8 8 0 1020 14.5z" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linejoin="round"/><g class="auto"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.8" fill="none"/><path d="M12 4a8 8 0 010 16z" fill="currentColor"/></g></svg></button>
@@ -44,11 +46,12 @@
 </header>
 
 <div class="wrap">
+  <div id="notices"></div>
   <section class="stats" id="stats" aria-label="Summary"></section>
 
   <section class="panel tool-panel" id="cvPanel" hidden aria-label="Match another CV">
     <div class="tp-head"><h2>Match another CV</h2><button type="button" class="link-btn" data-close="cvPanel">Close ✕</button></div>
-    <p class="temp-note"><b>Temporary.</b> This is for a quick look only. It isn't saved and never replaces your <b>Root CV</b>, which the daily research uses.</p>
+    <p class="temp-note"><b>Temporary.</b> This is for a quick look only. It isn't saved and never replaces <b>My CV</b>, which the daily research uses.</p>
     <p class="muted">Upload anyone's CV (PDF, Word .docx or text). Every job posted in the last 30 days, across all professions and sources, is scored against it.
       The file is read <b>on this device only</b>. It's sent to Google Gemini only if you added your own key and click "Read with AI".</p>
     <div class="cv-grid">
@@ -85,21 +88,24 @@
     </div>
   </section>
 
-  <section class="panel tool-panel" id="rootPanel" hidden aria-label="Root CV">
-    <div class="tp-head"><h2>Root CV</h2><button type="button" class="link-btn" data-close="rootPanel">Close ✕</button></div>
-    <p class="muted">The daily research, match scores, AI review, cover letters and interview prep are all based on this research profile, read from your CV.
+  <section class="panel tool-panel" id="rootPanel" hidden aria-label="My CV">
+    <div class="tp-head"><h2>My CV</h2><button type="button" class="link-btn" data-close="rootPanel">Close ✕</button></div>
+    <p class="muted">The daily research, match scores, AI review, cover letters and interview prep are all based on this profile, read from your CV.
       <b>Match another CV</b> is a temporary view and never changes it.</p>
+    <div class="my-name"><label class="lbl-block">Your name, for letters and file names
+        <input type="text" id="myName" autocomplete="name" maxlength="80" placeholder="e.g. Nguyen Van A"></label>
+      <span class="muted small">Kept only on this device. The website and its public files don't contain it.</span></div>
     <div id="rootInfo"></div>
     <div class="frow root-actions">
-      <button type="button" class="btn primary" id="rootReplaceBtn">Replace root CV</button>
+      <button type="button" class="btn primary" id="rootReplaceBtn">Replace my CV</button>
       <button type="button" class="btn ghost" id="rootDownload">Download profile (.json)</button>
     </div>
     <div class="root-replace" id="rootReplace" hidden>
-      <h3>Replace the root CV</h3>
+      <h3>Replace my CV</h3>
       <ol class="steps">
         <li>Choose your new CV (PDF, Word .docx or .txt). It's read <b>on this device</b>; the file and its full text are not uploaded anywhere.
           <div class="frow"><input type="file" id="rcFile" accept=".pdf,.docx,.txt,.md"> <button type="button" class="link-btn" id="rcEditCurrent">…or edit the current profile</button></div></li>
-        <li>Check the research fields read from it and fix anything. Only these fields are saved, and contact details are removed.
+        <li>Check the research fields read from it and fix anything. Only these fields are saved, and your name and contact details are removed.
           <div class="rc-form" id="rcForm" hidden><div class="rc-fields" id="rcFields"></div></div></li>
         <li>Saving needs a GitHub token that can update only this repository (one time per device):
           open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → New fine-grained token ↗</a>,
@@ -109,7 +115,7 @@
             <button type="button" class="link-btn" id="rcForget">Forget saved token</button></div>
           <div class="muted small" id="rcTokenState"></div></li>
       </ol>
-      <div class="frow"><button type="button" class="btn primary" id="rcSave">Save as root CV and refresh</button>
+      <div class="frow"><button type="button" class="btn primary" id="rcSave">Save and refresh the jobs</button>
         <span class="muted small">No token? Edit <code>cv/root-profile.json</code> <a id="rcEditLink" href="#" target="_blank" rel="noopener">on GitHub ↗</a> instead.</span></div>
       <p class="muted small" id="rcStatus"></p>
     </div>
@@ -129,6 +135,7 @@
       (never the message text) and matches replies to the companies you applied to. The status updates by itself, and you can always set it by hand.</p>
     <div class="apps-summary" id="appsSummary"></div>
     <div id="gmailBar"></div>
+    <p class="muted small" id="backupLine"></p>
     <div class="apps-tools">
       <div class="seg" id="appsRegion" role="group" aria-label="Region">
         <button type="button" data-region="">All</button><button type="button" data-region="vn">In Vietnam</button><button type="button" data-region="intl">Outside Vietnam</button>
@@ -138,7 +145,8 @@
       <button type="button" class="btn" id="appsAdd">+ Add application</button>
       <button type="button" class="btn ghost" id="appsCsv">Export CSV</button>
     </div>
-    <form class="apps-form" id="appsForm" hidden>
+    <form class="apps-form" id="appsForm" hidden novalidate>
+      <h3 class="wide" id="afHead">Add application</h3>
       <label class="lbl-block">Job title<input type="text" id="afTitle" required placeholder="e.g. SharePoint Engineer"></label>
       <label class="lbl-block">Company<input type="text" id="afCompany" required placeholder="e.g. Contoso"></label>
       <label class="lbl-block">Link (optional)<input type="url" id="afUrl" placeholder="https://"></label>
@@ -146,10 +154,45 @@
       <label class="lbl-block">Region<select id="afRegion"><option value="vn">In Vietnam</option><option value="intl">Outside Vietnam</option></select></label>
       <label class="lbl-block">Work mode<select id="afMode"><option value="onsite">On-site</option><option value="hybrid">Hybrid</option><option value="remote">Remote</option></select></label>
       <label class="lbl-block">Applied on<input type="datetime-local" id="afWhen"></label>
-      <div class="frow"><button type="submit" class="btn primary">Save application</button></div>
+      <div class="frow"><button type="submit" class="btn primary">Save application</button><button type="button" class="btn ghost" id="afCancel">Cancel</button></div>
+      <p class="form-err wide" id="afErr" role="alert"></p>
     </form>
     <div id="appsList"></div>
     <details class="unmatched" id="unmatched" hidden></details>
+    <details class="people" id="contactsBox"><summary>People who can help<span id="contactsCount"></span></summary>
+      <p class="muted small">Recruiters, future teammates and anyone who could refer you. Kept only on this device.</p>
+      <div id="contactsList"></div>
+      <button type="button" class="btn small" id="contactAdd">+ Add a person</button>
+      <form class="apps-form" id="contactForm" hidden novalidate>
+        <label class="lbl-block">Name<input type="text" id="ctName"></label>
+        <label class="lbl-block">Company<input type="text" id="ctCompany" list="companyNames"></label>
+        <label class="lbl-block">Role<input type="text" id="ctRole" placeholder="e.g. Recruiter"></label>
+        <label class="lbl-block">Profile link (optional)<input type="url" id="ctUrl" placeholder="https://"></label>
+        <label class="lbl-block wide">Note<input type="text" id="ctNote" placeholder="How you know them, what you agreed"></label>
+        <div class="frow"><button type="submit" class="btn primary">Save person</button><button type="button" class="btn ghost" id="ctCancel">Cancel</button></div>
+        <p class="form-err wide" id="ctErr" role="alert"></p>
+        <datalist id="companyNames"></datalist>
+      </form></details>
+  </section>
+
+  <section class="panel tool-panel" id="addJobPanel" hidden aria-label="Save a job">
+    <div class="tp-head"><h2>Save a job</h2><button type="button" class="link-btn" data-close="addJobPanel">Close ✕</button></div>
+    <p class="muted">Found a job on TopCV, ITviec, LinkedIn or anywhere else? Keep it here with your other saved jobs.</p>
+    <form class="apps-form" id="addJobForm" novalidate>
+      <label class="lbl-block wide">Link<input type="url" id="ajUrl" placeholder="https://"></label>
+      <label class="lbl-block">Job title<input type="text" id="ajTitle"></label>
+      <label class="lbl-block">Company<input type="text" id="ajCompany"></label>
+      <label class="lbl-block">Location<input type="text" id="ajLocation" placeholder="e.g. Ho Chi Minh City"></label>
+      <label class="lbl-block">Work mode<select id="ajMode"><option value="">Not sure</option><option value="onsite">On-site</option><option value="hybrid">Hybrid</option><option value="remote">Remote</option></select></label>
+      <label class="lbl-block">Salary (optional)<input type="text" id="ajSalary" placeholder="e.g. 25–30M"></label>
+      <label class="lbl-block wide">Note (optional)<input type="text" id="ajNote"></label>
+      <div class="frow wide"><button type="submit" class="btn primary">Save job</button><button type="button" class="btn" id="ajApplied">Save and mark as applied</button></div>
+      <p class="form-err wide" id="ajErr" role="alert"></p>
+    </form>
+    <details class="unmatched"><summary>Save jobs faster next time</summary>
+      <p class="small">On a computer, drag this button to your bookmarks bar: <a class="btn small" id="bookmarklet" href="#">Save to Job Tracker</a><br>
+        Then press it on any job page and this form opens with the link and title filled in.</p>
+      <p class="small">On Android, install this app, then use Share → Jobs in your browser or a job app.</p></details>
   </section>
 
   <div class="cv-banner" id="cvBanner" hidden>
@@ -182,6 +225,7 @@
       <div class="fgroup">
         <div class="flabel">Match score <b id="scoreVal">40</b>+</div>
         <input type="range" id="minScore" min="0" max="100" step="5" value="40" aria-label="Minimum match score">
+        <p class="hint" style="margin:0">At 40, Ho Chi Minh City jobs show even with a lower score.</p>
       </div>
 
       <div class="fgroup">
@@ -219,7 +263,7 @@
           <label class="chk"><input type="checkbox" name="ctype" value="outsourcing" checked> <i class="dot ct-outsourcing"></i>IT outsourcing</label>
           <label class="chk"><input type="checkbox" name="ctype" value="bpo" checked> <i class="dot ct-bpo"></i>BPO</label>
           <label class="chk"><input type="checkbox" name="ctype" value="agency" checked> <i class="dot ct-agency"></i>Agency</label>
-          <label class="chk"><input type="checkbox" name="ctype" value="unknown" checked> <i class="dot ct-unknown"></i>Type unclear</label>
+          <label class="chk"><input type="checkbox" name="ctype" value="unknown" checked> <i class="dot ct-unknown"></i>Type unknown</label>
         </div>
         <select id="industry" aria-label="Industry"><option value="">All industries</option></select>
       </div>
@@ -237,9 +281,9 @@
 
       <div class="fgroup">
         <div class="flabel">More</div>
-        <label class="chk"><input type="checkbox" id="newOnly"> New today only</label>
-        <label class="chk"><input type="checkbox" id="apacOnly"> APAC-friendly / HCMC only</label>
-        <label class="chk"><input type="checkbox" id="showRestricted"> Show region-restricted (e.g. US only)</label>
+        <label class="chk"><input type="checkbox" id="newOnly"> New jobs only</label>
+        <label class="chk"><input type="checkbox" id="vnOnly"> Vietnam confirmed only</label>
+        <label class="chk"><input type="checkbox" id="showRestricted"> Show jobs not open to Vietnam (e.g. US only)</label>
         <label class="chk"><input type="checkbox" id="showClosed"> Show closed jobs</label>
         <label class="chk"><input type="checkbox" id="hideFlagged"> Hide jobs with red flags</label>
       </div>
@@ -262,15 +306,16 @@
       <nav class="quick" id="quick" aria-label="Quick views">
         <button type="button" data-quick="top">Top matches 70+</button>
         <button type="button" data-quick="new">New today</button>
-        <button type="button" data-quick="remote">Remote, open to me</button>
+        <button type="button" data-quick="remote">Remote</button>
         <button type="button" data-quick="hcm">Ho Chi Minh City</button>
+        <button type="button" data-quick="vnyes">Vietnam confirmed</button>
         <button type="button" data-quick="salary">Salary listed</button>
         <button type="button" data-quick="direct">Company hiring pages</button>
         <button type="button" data-quick="saved">Saved</button>
       </nav>
 
       <div class="toolbar">
-        <p class="count" id="count"></p>
+        <p class="count" id="count" tabindex="-1" aria-live="polite"></p>
         <div class="tools">
           <button type="button" class="btn small filters-toggle" id="filtersToggle" aria-expanded="false">☰ Filters</button>
           <select id="sort" aria-label="Sort" class="small-select">
@@ -289,21 +334,24 @@
             <button type="button" class="btn small" id="moreTools" aria-haspopup="true" aria-expanded="false" title="More">⋯</button>
             <div class="menu-pop" id="moreToolsPop" hidden>
               <button type="button" id="exportCsv">Export CSV</button>
-              <button type="button" id="backup">Back up my marks</button>
-              <label>Restore marks<input type="file" id="restore" accept="application/json" hidden></label>
+              <button type="button" id="backup">Back up my data</button>
+              <button type="button" id="restoreBtn">Restore from a backup</button>
+              <input type="file" id="restore" accept="application/json,.json" hidden>
             </div>
           </div>
         </div>
       </div>
+
+      <div class="active-filters" id="activeFilters" aria-label="Active filters" hidden></div>
 
       <div id="list" class="list" aria-busy="true"><div class="skel" aria-hidden="true"><i class="av"></i><div><i class="ln w60"></i><i class="ln w40"></i><i class="ln w80"></i></div><i class="sc"></i></div><div class="skel" aria-hidden="true"><i class="av"></i><div><i class="ln w60"></i><i class="ln w40"></i><i class="ln w80"></i></div><i class="sc"></i></div><div class="skel" aria-hidden="true"><i class="av"></i><div><i class="ln w60"></i><i class="ln w40"></i><i class="ln w80"></i></div><i class="sc"></i></div><div class="skel" aria-hidden="true"><i class="av"></i><div><i class="ln w60"></i><i class="ln w40"></i><i class="ln w80"></i></div><i class="sc"></i></div></div>
       <nav class="pager" id="pager" aria-label="Job list pages" hidden></nav>
 
       <footer class="foot">
         <p><span class="tag posted">posted</span> salary comes from the job ad, converted to VND per month at today's rate.
-          <span class="tag estimate">estimate</span> figures come from salary reports, other postings or salary sites.
+          <span class="tag estimate">estimate</span> figures come from Vietnam IT salary reports and other postings.
           Company type and industry are detected automatically. Hover over a tag to see why.
-          Saved / Applied marks and notes stay in this browser only.</p>
+          Applications, saved jobs and notes stay in this browser only, so back them up now and then.</p>
       </footer>
     </main>
   </div>
@@ -313,14 +361,17 @@
   <button type="button" data-tab="jobs" class="on"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2" stroke="currentColor" stroke-width="1.8" fill="none"/><path d="M9 7V5h6v2" stroke="currentColor" stroke-width="1.8" fill="none"/></svg>Jobs</button>
   <button type="button" data-tab="apps"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5z M9 9h6M9 13h6M9 17h3" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>Applied<span class="tb-count" id="tbAppsCount"></span></button>
   <button type="button" data-tab="progress"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>Progress</button>
-  <button type="button" data-tab="root"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5" stroke="currentColor" stroke-width="1.8" fill="none"/><path d="M5 20c1-4 4-6 7-6s6 2 7 6" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>Root CV</button>
+  <button type="button" data-tab="root"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5" stroke="currentColor" stroke-width="1.8" fill="none"/><path d="M5 20c1-4 4-6 7-6s6 2 7 6" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>My CV</button>
   <button type="button" data-tab="more"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.8" fill="currentColor"/><circle cx="12" cy="12" r="1.8" fill="currentColor"/><circle cx="19" cy="12" r="1.8" fill="currentColor"/></svg>More</button>
 </nav>
-<div class="more-sheet" id="moreSheet" role="dialog" aria-label="More">
+<div class="more-sheet" id="moreSheet" role="dialog" aria-modal="true" aria-label="More">
   <div class="sheet">
     <div class="grab"></div>
+    <button type="button" data-more="addjob">➕ Save a job</button>
     <button type="button" data-more="cv">📄 Match another CV</button>
     <button type="button" data-more="settings">⚙️ AI settings</button>
+    <button type="button" data-more="backup">💾 Back up my data</button>
+    <button type="button" data-more="restore">📂 Restore from a backup</button>
     <button type="button" data-more="theme"><span>🌓</span><span>Theme: <b id="sheetTheme">Auto</b></span></button>
     <button type="button" data-more="install" class="install-only-browser">⬇️ Install app</button>
     <button type="button" data-more="refresh">🔄 Check for updates</button>
@@ -329,14 +380,17 @@
 <button type="button" class="to-top" id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M6 14l6-6 6 6" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script defer src="pwa.js?v=3"></script>
-<script defer src="cv.js?v=3"></script>
-<script defer src="app.js?v=3"></script>
-<script defer src="apps.js?v=3"></script>
-<script defer src="prep.js?v=3"></script>
-<script defer src="rootcv.js?v=3"></script>
-<script defer src="learning.js?v=3"></script>
-<script defer src="progress.js?v=3"></script>
-<script defer src="tailor.js?v=3"></script>
+<script defer src="js/store.js?v=5"></script>
+<script defer src="js/pwa.js?v=5"></script>
+<script defer src="js/cv.js?v=5"></script>
+<script defer src="js/app.js?v=5"></script>
+<script defer src="js/apps.js?v=5"></script>
+<script defer src="js/contacts.js?v=5"></script>
+<script defer src="js/addjob.js?v=5"></script>
+<script defer src="js/prep.js?v=5"></script>
+<script defer src="js/rootcv.js?v=5"></script>
+<script defer src="js/learning.js?v=5"></script>
+<script defer src="js/progress.js?v=5"></script>
+<script defer src="js/tailor.js?v=5"></script>
 </body>
 </html>

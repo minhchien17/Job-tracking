@@ -16,6 +16,7 @@
     { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
     { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ],
+  "share_target": { "action": "./", "method": "GET", "params": { "title": "title", "text": "text", "url": "add" } },
   "shortcuts": [
     { "name": "My applications", "short_name": "Applications", "url": "./?open=apps", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
     { "name": "Progress and learning path", "short_name": "Progress", "url": "./?open=progress", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
