@@ -2,7 +2,7 @@
 "jobs": {
 "uniodigital|tieriiiservicedeskengineer": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Tier III Service Desk Engineer",
@@ -2139,7 +2139,7 @@
 },
 "workingsolutions|intuitturbotaxcustomersupportrepresentativeusremote": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Intuit TurboTax, Customer Support Representative (US-REMOTE)",
@@ -2216,7 +2216,7 @@
 },
 "fansapi|technicalsupportengineerlaravelphp": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Support Engineer (Laravel/PHP)",
@@ -2263,8 +2263,8 @@
 "currency": "USD",
 "period": "year",
 "text": "Pay: about 18,000 to 48,000 USD per year. There's no set budget; we hire the bes",
-"min_vnd": 38921367,
-"max_vnd": 103790312
+"min_vnd": 39010867,
+"max_vnd": 104028979
 },
 "location_info": {
 "mode": "remote",
@@ -2332,7 +2332,7 @@
 },
 "meowtel|communityspecialistsupportsocialmedia": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Community Specialist (Support & Social Media) - Remote",
@@ -2923,7 +2923,7 @@
 },
 "pinpoint|customersupportspecialist": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Customer Support Specialist",
@@ -3015,7 +3015,7 @@
 },
 "databricks|lakebaseassociatedirectorpublicsector": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Lakebase Associate Director, Public Sector",
@@ -3124,7 +3124,7 @@
 },
 "okta|seniorsoftwareengineercoreserviceinterfaces": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Software Engineer, Core Service Interfaces",
@@ -3244,7 +3244,7 @@
 },
 "thomsonreuters|managercustomersuccessmanagers": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Manager, Customer Success Managers",
@@ -3284,8 +3284,8 @@
 "currency": "USD",
 "period": "year",
 "text": "compensation range for this role is $146,300 USD - $271,700 USD.",
-"min_vnd": 316344223,
-"max_vnd": 587496413
+"min_vnd": 317071658,
+"max_vnd": 588847365
 },
 "location_info": {
 "mode": "remote",
@@ -3345,7 +3345,7 @@
 },
 "rootstocksoftware|projectmanager": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Project Manager",
@@ -3390,8 +3390,8 @@
 "currency": "USD",
 "period": "year",
 "text": "Salary: The anticipated salary range for this role is $110,000 to $140,000. Base",
-"min_vnd": 237852799,
-"max_vnd": 302721744
+"min_vnd": 238399743,
+"max_vnd": 303417855
 },
 "location_info": {
 "mode": "remote",
@@ -3457,7 +3457,7 @@
 },
 "salesforce|customersuccessmanagerdigitalbrasilia": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Customer Success Manager - Digital- BRASILIA",
@@ -3552,7 +3552,7 @@
 },
 "samsara|enterprisecustomersuccessmanagerii": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Enterprise Customer Success Manager II",
@@ -3642,7 +3642,7 @@
 },
 "disabledveteransolutions|customerserviceagentfullyremote": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Customer Service Agent - Fully Remote",
@@ -3737,7 +3737,7 @@
 },
 "samsara|enterprisecustomersuccessmanager": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Enterprise Customer Success Manager",
@@ -3828,7 +3828,7 @@
 },
 "chenegaadvancedsolutionsandintelligenceservices|helpdesktechniciantier3": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Help Desk Technician (Tier 3)",
@@ -4027,7 +4027,7 @@
 },
 "trmlabs|customersuccesssystemsrevenueops": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Customer Success Systems, Revenue Ops",
@@ -4144,7 +4144,7 @@
 },
 "henryscheinone|supporttechnicianv": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Support Technician V",
@@ -4240,7 +4240,7 @@
 },
 "twilio|seniormanagercustomersuccess": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Manager, Customer Success",
@@ -4340,7 +4340,7 @@
 },
 "smartsheet|technicalsupportspecialistii12monthftc": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Support Specialist II (12 month FTC)",
@@ -4352,12 +4352,17 @@
 "url": "https://weworkremotely.com/remote-jobs/smartsheet-technical-support-specialist-ii-12-month-ftc?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
 },
 {
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/174015-technical-support-specialist-ii-12-month-ftc"
+},
+{
 "source": "Greenhouse",
 "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8465823"
 }
 ],
 "sources": [
 "We Work Remotely",
+"Jobicy",
 "Greenhouse"
 ],
 "location": "Anywhere in the World",
@@ -4440,7 +4445,7 @@
 },
 "rubrikjobboard|vicepresidentprofessionalservices": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Vice President, Professional Services",
@@ -4648,7 +4653,7 @@
 },
 "dropbox|seniordevelopersupportengineerobjectstorage": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Developer Support Engineer, Object Storage",
@@ -4665,11 +4670,11 @@
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8430025?gh_jid=8430025"
+"url": "https://jobs.dropbox.com/listing/8430026?gh_jid=8430026"
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8430026?gh_jid=8430026"
+"url": "https://jobs.dropbox.com/listing/8430025?gh_jid=8430025"
 }
 ],
 "sources": [
@@ -4779,7 +4784,7 @@
 },
 "gitlab|customersuccessengineermea": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Customer Success Engineer, MEA",
@@ -4878,7 +4883,7 @@
 },
 "glean|strategicsolutionsengineereast": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Strategic Solutions Engineer, East",
@@ -5001,7 +5006,7 @@
 },
 "ottimate|enablementconsultant": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Enablement Consultant",
@@ -5042,8 +5047,8 @@
 "currency": "USD",
 "period": "year",
 "text": "Compensation: Range is $75,000 to $95,000 USD a year",
-"min_vnd": 162172363,
-"max_vnd": 205418326
+"min_vnd": 162545279,
+"max_vnd": 205890687
 },
 "location_info": {
 "mode": "remote",
@@ -5095,7 +5100,7 @@
 },
 "ottimate|implementationlead": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Implementation Lead",
@@ -5140,8 +5145,8 @@
 "currency": "USD",
 "period": "year",
 "text": "Compensation: Range is $110,000 to $135,000 USD a year plus 10% bonus.",
-"min_vnd": 237852799,
-"max_vnd": 291910253
+"min_vnd": 238399743,
+"max_vnd": 292581503
 },
 "location_info": {
 "mode": "remote",
@@ -5300,7 +5305,7 @@
 },
 "valsoft|customersuccessmanager": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Customer Success Manager",
@@ -5342,8 +5347,8 @@
 "currency": "CAD",
 "period": "year",
 "text": "salary (between $100,000-$110,000 CAD OTE)",
-"min_vnd": 149961729,
-"max_vnd": 164957902
+"min_vnd": 150071868,
+"max_vnd": 165079055
 },
 "location_info": {
 "mode": "remote",
@@ -5405,7 +5410,7 @@
 },
 "gitlab|directorofsuccessarchitects": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Director of Success Architects",
@@ -5523,7 +5528,7 @@
 },
 "samsara|directorgtmaiengineering": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Director, GTM AI Engineering",
@@ -5641,7 +5646,7 @@
 },
 "carrot|itsupportspecialist": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "IT Support Specialist",
@@ -5689,8 +5694,8 @@
 "currency": "USD",
 "period": "year",
 "text": "Salary Range: $75,000 – $85,000 (primary range).",
-"min_vnd": 162172363,
-"max_vnd": 183795345
+"min_vnd": 162545279,
+"max_vnd": 184217983
 },
 "location_info": {
 "mode": "remote",
@@ -5761,7 +5766,7 @@
 },
 "pingidentity|seniortechnicalsupportengineer": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Technical Support Engineer",
@@ -5811,8 +5816,8 @@
 "currency": "USD",
 "period": "year",
 "text": "Salary Range: $80,000 - $100,000",
-"min_vnd": 172983854,
-"max_vnd": 216229817
+"min_vnd": 173381631,
+"max_vnd": 216727039
 },
 "location_info": {
 "mode": "remote",
@@ -5887,7 +5892,7 @@
 },
 "stripe|integrationengineermetronome": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Integration Engineer (Metronome)",
@@ -5983,7 +5988,7 @@
 },
 "samsara|digitalcustomersuccessmanageraiautomation": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Digital Customer Success Manager, AI & Automation",
@@ -6087,7 +6092,7 @@
 },
 "samsara|customersuccessmanagerscale": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Customer Success Manager, Scale",
@@ -6181,7 +6186,7 @@
 },
 "manara|technicalsupportspecialist": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Support Specialist",
@@ -6379,7 +6384,7 @@
 },
 "samsara|customersuccessadoptionspecialist": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Customer Success Adoption Specialist",
@@ -6482,7 +6487,7 @@
 },
 "sonatype|customersuccessmanager": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Customer Success Manager",
@@ -6593,7 +6598,7 @@
 },
 "gitlab|customersuccesslatam": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Customer Success LATAM",
@@ -6690,7 +6695,7 @@
 },
 "tailscale|managersupportengineering": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Manager, Support Engineering",
@@ -6806,7 +6811,7 @@
 },
 "twilio|personalizedsupportmanager": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Personalized Support Manager",
@@ -6914,7 +6919,7 @@
 },
 "veevasystems|consultantmasterdatamanagement": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Consultant - Master Data Management",
@@ -6970,8 +6975,8 @@
 "currency": "USD",
 "period": "year",
 "text": "pay: $70,000 - $140,000",
-"min_vnd": 151360872,
-"max_vnd": 302721744
+"min_vnd": 151708927,
+"max_vnd": 303417855
 },
 "location_info": {
 "mode": "remote",
@@ -7037,7 +7042,7 @@
 },
 "gitlab|customersuccessengineersingapore": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Customer Success Engineer, Singapore",
@@ -7131,7 +7136,7 @@
 },
 "glean|strategicsolutionsengineerwest": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Strategic Solutions Engineer, West",
@@ -7254,7 +7259,7 @@
 },
 "customdataprocessing|srretailsupportspecialist": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Sr. Retail Support Specialist",
@@ -7292,8 +7297,8 @@
 "currency": "USD",
 "period": "year",
 "text": "salary range for this position is $80,000 - $100,000. Actual compensation within",
-"min_vnd": 172983854,
-"max_vnd": 216229817
+"min_vnd": 173381631,
+"max_vnd": 216727039
 },
 "location_info": {
 "mode": "remote",
@@ -7454,7 +7459,7 @@
 },
 "samsara|customersuccessaccountmanagerbasic": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Customer Success Account Manager - Basic",
@@ -7658,7 +7663,7 @@
 "nielseniq|managercustomersuccessinnovationpractice": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Manager, Customer Success - Innovation Practice",
 "company": "NielsenIQ",
@@ -7752,7 +7757,8 @@
 },
 "posted_seen": [
 "2026-12-02"
-]
+],
+"closed_on": "2027-01-01"
 },
 "turnitin|technicalprojectmanagertechnicalsupporteasterntimezoneusaremote": {
 "first_seen": "2026-12-20",
@@ -7857,7 +7863,7 @@
 "gitlab|customersuccessarchitectjapan": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Customer Success Architect, Japan",
 "company": "GitLab",
@@ -7966,12 +7972,13 @@
 },
 "posted_seen": [
 "2026-12-02"
-]
+],
+"closed_on": "2027-01-01"
 },
 "tailscale|forwarddeployedengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Forward Deployed Engineer",
 "company": "Tailscale",
@@ -8083,7 +8090,8 @@
 },
 "posted_seen": [
 "2026-12-02"
-]
+],
+"closed_on": "2027-01-01"
 },
 "nielseniq|managercustomersuccesssaisensoryproductdevelopment": {
 "first_seen": "2026-12-20",
@@ -8546,7 +8554,7 @@
 },
 "gitlab|customersuccessarchitect": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Customer Success Architect",
@@ -8974,7 +8982,7 @@
 },
 "smartsheet|srcustomersuccessmanagereast": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Sr. Customer Success Manager - East",
@@ -10288,7 +10296,7 @@
 },
 "trmlabs|enterprisesecurityengineer": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Enterprise Security Engineer",
@@ -10343,8 +10351,8 @@
 "currency": "USD",
 "period": "year",
 "text": "salary: $180,000–$200,000 USD",
-"min_vnd": 389213671,
-"max_vnd": 432459634
+"min_vnd": 390108670,
+"max_vnd": 433454078
 },
 "location_info": {
 "mode": "remote",
@@ -10424,7 +10432,7 @@
 },
 "dropbox|senioratlassiancloudengineerconfluenceaienablement": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
@@ -10437,11 +10445,11 @@
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8301489?gh_jid=8301489"
+"url": "https://jobs.dropbox.com/listing/8301490?gh_jid=8301490"
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8301490?gh_jid=8301490"
+"url": "https://jobs.dropbox.com/listing/8301489?gh_jid=8301489"
 }
 ],
 "sources": [
@@ -10534,7 +10542,7 @@
 },
 "launchdarkly|seniorpartneraccountmanagersigsi": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Partner Account Manager, SI/GSI",
@@ -10644,7 +10652,7 @@
 },
 "fastly|seniorsitereliabilityengineer": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Site Reliability Engineer",
@@ -10762,7 +10770,7 @@
 },
 "keepersecurity|technicalimplementationspecialistairgappedsolutions": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Implementation Specialist, Air-Gapped Solutions",
@@ -10881,7 +10889,7 @@
 },
 "jfrog|vicepresentationofprofessionalservices": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Vice Presentation of Professional Services",
@@ -10921,8 +10929,8 @@
 "currency": "USD",
 "period": "year",
 "text": "salary range between $290,000 to $315,000. Base salary will be based on your ski",
-"min_vnd": 627066470,
-"max_vnd": 681123924
+"min_vnd": 628508414,
+"max_vnd": 682690173
 },
 "location_info": {
 "mode": "remote",
@@ -10989,7 +10997,7 @@
 },
 "keepersecurity|seniorsalesengineeridentitysecurity": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Sales Engineer, Identity Security",
@@ -11111,7 +11119,7 @@
 },
 "sonatype|associatesalesengineer": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Associate Sales Engineer",
@@ -11213,7 +11221,7 @@
 },
 "sonatype|salesengineerstrategickeyaccounts": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Sales Engineer, Strategic/Key Accounts",
@@ -11315,7 +11323,7 @@
 },
 "keepersecurity|seniorsalesengineeremea": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Sales Engineer (EMEA)",
@@ -11560,7 +11568,7 @@
 },
 "pagerduty|seniorsolutionconsultantpubsec": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Solution Consultant - PubSec",
@@ -11681,7 +11689,7 @@
 },
 "okta|staffsitereliabilityengineer": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Staff Site Reliability Engineer",
@@ -11792,7 +11800,7 @@
 },
 "valsoft|itoperationssecuritymanager": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "IT Operations & Security Manager",
@@ -11907,7 +11915,7 @@
 },
 "intermedia|devopsengineeraws": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "DevOps Engineer - AWS",
@@ -12022,7 +12030,7 @@
 },
 "intermedia|srdevopsengineer2uniteservices": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Sr. DevOps Engineer 2 - Unite Services",
@@ -12143,7 +12151,7 @@
 },
 "dropbox|seniorcorporateenterpriseplatformengineerwindows": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Corporate Enterprise Platform Engineer, Windows",
@@ -12262,7 +12270,7 @@
 },
 "pingidentity|technicalaccountmanager": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Account Manager",
@@ -12477,7 +12485,7 @@
 },
 "sezzle|seniorsitereliabilityengineer": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Site Reliability Engineer",
@@ -12525,8 +12533,8 @@
 "currency": "USD",
 "period": "month",
 "text": "salary range for this role is $5,000 - $9,500 per month (Gross in USD)",
-"min_vnd": 129737890,
-"max_vnd": 246501992
+"min_vnd": 130036223,
+"max_vnd": 247068825
 },
 "location_info": {
 "mode": "remote",
@@ -12600,7 +12608,7 @@
 },
 "dropbox|seniorclientplatformengineerendpointplatformautomation": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
@@ -12719,7 +12727,7 @@
 },
 "zscaler|principalsitereliabilityengineer": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Principal Site Reliability Engineer",
@@ -12951,7 +12959,7 @@
 },
 "dropbox|senioratlassiancloudengineerjiraservicemanagement": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
@@ -12961,22 +12969,13 @@
 {
 "source": "We Work Remotely",
 "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-jira-service-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-},
-{
-"source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8328530?gh_jid=8328530"
-},
-{
-"source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8328529?gh_jid=8328529"
 }
 ],
 "sources": [
-"We Work Remotely",
-"Greenhouse"
+"We Work Remotely"
 ],
 "location": "Anywhere in the World",
-"posted": "2026-12-01",
+"posted": "2026-12-07",
 "score": 41,
 "breakdown": {
 "skills": 28,
@@ -13073,12 +13072,13 @@
 "text_flags": []
 },
 "posted_seen": [
-"2026-12-01"
+"2026-12-01",
+"2026-12-07"
 ]
 },
 "keepersecurity|seniordevopsengineeremea": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior DevOps Engineer, EMEA",
@@ -13309,7 +13309,7 @@
 },
 "jibble|sitereliabilityengineerdevops": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Site Reliability Engineer (DevOps)",
@@ -13423,7 +13423,7 @@
 },
 "keepersecurity|salesengineermanagedserviceprovidersmspmssp": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Sales Engineer, Managed Service Providers (MSP/MSSP)",
@@ -13543,7 +13543,7 @@
 },
 "keepersecurity|salesengineeremea": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Sales Engineer (EMEA)",
@@ -13661,7 +13661,7 @@
 },
 "docker|seniorsecurityengineerdetectionandresponse": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Security Engineer, Detection and Response",
@@ -13787,7 +13787,7 @@
 },
 "datadog|seniorsalesengineersocal": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Sales Engineer - SoCal",
@@ -13905,7 +13905,7 @@
 },
 "upstart|seniorengineeringmanagersitereliability": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Engineering Manager, Site Reliability",
@@ -14006,7 +14006,7 @@
 },
 "datadog|enterprisesalesengineersled": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Enterprise Sales Engineer - SLED",
@@ -14124,7 +14124,7 @@
 },
 "keepersecurity|channelaccountmanagercanada": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Channel Account Manager, Canada",
@@ -14216,7 +14216,7 @@
 },
 "mercury|seniordetectionandresponseengineer": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Detection and Response Engineer",
@@ -15603,7 +15603,7 @@
 },
 "elementbiosciences|managerfieldservicesapj": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Manager, Field Services - APJ",
@@ -15794,7 +15794,7 @@
 },
 "akuity|technicalsupportengineerapacoceania": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Support Engineer, APAC / Oceania",
@@ -16015,7 +16015,7 @@
 },
 "micro1|itoperationsengineer": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "IT Operations Engineer",
@@ -16067,8 +16067,8 @@
 "currency": "USD",
 "period": "year",
 "text": "",
-"min_vnd": 432459634,
-"max_vnd": 486517089
+"min_vnd": 433454078,
+"max_vnd": 487635838
 },
 "location_info": {
 "mode": "remote",
@@ -16250,7 +16250,7 @@
 },
 "kintsugiai|itengineergeneralist": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "IT Engineer Generalist",
@@ -16295,8 +16295,8 @@
 "currency": "USD",
 "period": "year",
 "text": "",
-"min_vnd": 54057454,
-"max_vnd": 58382051
+"min_vnd": 54181760,
+"max_vnd": 58516301
 },
 "location_info": {
 "mode": "remote",
@@ -16379,7 +16379,7 @@
 },
 "hercules|technicalcustomersupportengineerapacweekendcoverage": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Customer Support Engineer, APAC (Weekend Coverage)",
@@ -16425,8 +16425,8 @@
 "currency": "USD",
 "period": "year",
 "text": "",
-"min_vnd": 129737890,
-"max_vnd": 270287272
+"min_vnd": 130036223,
+"max_vnd": 270908799
 },
 "location_info": {
 "mode": "remote",
@@ -16618,7 +16618,7 @@
 },
 "toplent|technicalsupportexpert": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Support Expert",
@@ -16816,7 +16816,7 @@
 },
 "invisibletechnologies|welshaudiospecialistfreelanceaitrainerproject": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Welsh Audio Specialist - Freelance AI Trainer Project",
@@ -16854,8 +16854,8 @@
 "currency": "USD",
 "period": "hour",
 "text": "",
-"min_vnd": 24909675,
-"max_vnd": 269854812
+"min_vnd": 24966955,
+"max_vnd": 270475345
 },
 "location_info": {
 "mode": "remote",
@@ -17021,7 +17021,7 @@
 },
 "pearster|midlevelsysadmin": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Mid-level SysAdmin – (Remote APAC Canadian NightShift Coverage)",
@@ -17605,7 +17605,7 @@
 },
 "worldvision|sharepointplatformengineer": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Sharepoint Platform Engineer",
@@ -17798,7 +17798,7 @@
 },
 "dikshatek|seniorsharepointremote": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Sharepoint_Remote",
@@ -17888,7 +17888,7 @@
 },
 "peopleprofilers|seniordynamics365bcfunctionalconsultant": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Dynamics 365 BC Functional Consultant",
@@ -17995,7 +17995,7 @@
 },
 "dikshatek|seniordynamics365developerremotework": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Dynamics 365 Developer_remote work",
@@ -18080,7 +18080,7 @@
 },
 "peopleprofilers|seniord365fotechnicalconsultant": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior D365 FO Technical Consultant",
@@ -18180,7 +18180,7 @@
 },
 "codertrove|d365fodeveloperx": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "D365 F&O Developer (X++)",
@@ -18287,7 +18287,7 @@
 },
 "infoprolearning|freelancevirtualmicrosoftandzoomtechnologytrainersaspacandlatamregio": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Freelance Virtual Microsoft and Zoom Technology Trainers | ASPAC and LATAM Regio",
@@ -18375,7 +18375,7 @@
 },
 "bosch|digitalcustomerservicecenterspecialistmobilityaftermarketdivision": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Digital Customer Service Center Specialist, Mobility Aftermarket Division",
@@ -18493,7 +18493,7 @@
 },
 "valsoft|onboardingspecialisthotelsapacfulltimecontract": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Onboarding Specialist, Hotels (APAC, Full-time Contract)",
@@ -19171,7 +19171,7 @@
 },
 "viseven|accountmanagerpharmamartechdomain": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Account Manager (Pharma/MarTech domain)",
@@ -19273,7 +19273,7 @@
 "elsaspeak|customersuccessanalyst": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Customer Success Analyst",
 "company": "ELSA Speak",
@@ -19372,11 +19372,12 @@
 },
 "posted_seen": [
 "2026-12-01"
-]
+],
+"closed_on": "2027-01-01"
 },
 "capconasia|seniorcustomersuccessaccountmanager": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Customer Success & Account Manager",
@@ -19472,7 +19473,7 @@
 },
 "pricelabs|japanesesolutionsconsultantsalesfocused": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Japanese Solutions Consultant (Sales-focused)",
@@ -19514,8 +19515,8 @@
 "currency": "USD",
 "period": "year",
 "text": "",
-"min_vnd": 227041308,
-"max_vnd": 281098762
+"min_vnd": 227563391,
+"max_vnd": 281745151
 },
 "location_info": {
 "mode": "remote",
@@ -19575,7 +19576,7 @@
 },
 "jumpfactor|senioraccountmanagerclientgrowthretention": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Account Manager – Client Growth & Retention",
@@ -19658,23 +19659,23 @@
 },
 "canonical|customersuccessteammanager": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Customer Success - Team Manager",
 "company": "Canonical",
-"url": "https://himalayas.app/companies/canonical/jobs/customer-success-team-manager?utm_source=api",
+"url": "https://jobicy.com/jobs/173759-customer-success-team-manager-2",
 "apply_links": [
 {
-"source": "Himalayas",
-"url": "https://himalayas.app/companies/canonical/jobs/customer-success-team-manager?utm_source=api"
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/173759-customer-success-team-manager-2"
 }
 ],
 "sources": [
-"Himalayas"
+"Jobicy"
 ],
-"location": "American Samoa, Anguilla, Antigua and Barbuda, Argentina, Aruba, Australia, Bahamas, Bangladesh, Barbados, Belize, Bermuda, Bhutan, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, British Indian Ocean Territory, Brunei Darussalam, Cambodia, Canada, Cayman Islands, Chile, China, Christmas Island, Cocos (Keeling) Islands, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Fiji, French Polynesia, Grenada, Guam, Guatemala, Guyana, Haiti, Honduras, Hong Kong, India, Indonesia, Jamaica, Japan, Kiribati, Lao People's Democratic Republic, Macao, Malaysia, Maldives, Marshall Islands, Mexico, Micronesia, Federated States of, Mongolia, Montserrat, Myanmar, Nauru, Nepal, New Caledonia, New Zealand, Nicaragua, Niue, Norfolk Island, Northern Mariana Islands, Pakistan, Palau, Panama, Papua New Guinea, Paraguay, Peru, Philippines, Pitcairn, Puerto Rico, Russian Federation, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Samoa, Singapore, Solomon Islands, South Georgia and the South Sandwich Islands, South Korea, Sri Lanka, Suriname, Taiwan, Thailand, Timor-Leste, Tokelau, Tonga, Trinidad and Tobago, Turks and Caicos Islands, Tuvalu, United States, United States Minor Outlying Islands, Uruguay, Vanuatu, Venezuela, Vietnam, Virgin Islands, British, Virgin Islands, U.S., Wallis and Futuna",
-"posted": "2026-12-01",
+"location": "APAC",
+"posted": "2026-12-31",
 "score": 40,
 "breakdown": {
 "skills": 15,
@@ -19707,14 +19708,8 @@
 "home_city": false
 },
 "tags": [
-"Customer-Success-Manager",
-"Customer-Success-Team-Lead",
-"Account-Manager",
-"CS-Manager",
-"Team-Lead-Customer-Success",
-"Customer-Success-Managers-Team",
-"Client-Success-Team-Lead",
-"Manager"
+"Customer Support & Success",
+"Senior"
 ],
 "company_info": {
 "type": "product",
@@ -19732,7 +19727,7 @@
 "topics": [
 [
 "customer",
-34
+30
 ],
 [
 "m365_admin",
@@ -19752,16 +19747,17 @@
 ]
 ],
 "process": [],
-"desc_len": 6920,
+"desc_len": 6869,
 "text_flags": []
 },
 "posted_seen": [
-"2026-12-01"
+"2026-12-01",
+"2026-12-31"
 ]
 },
 "solutionstravel|corporatetravelcustomersuccessadvocateleadapac": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Corporate Travel Customer Success Advocate, Lead (APAC)",
@@ -19854,7 +19850,7 @@
 },
 "owow|netsuitefunctionalconsultant": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "NetSuite Functional Consultant",
@@ -19950,7 +19946,7 @@
 },
 "modaliconsulting|seniorivaluaimplementationpm": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Ivalua Implementation PM",
@@ -20037,7 +20033,7 @@
 },
 "internationalrescuecommittee|externalevaluationofthemmastrategyimplementation20252030": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "External Evaluation of the MMA Strategy Implementation (2025–2030)",
@@ -20364,7 +20360,7 @@
 },
 "dikshatek|odoofunctionalconsultantbaremotework": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Odoo Functional Consultant (BA)_remote work",
@@ -20445,7 +20441,7 @@
 },
 "bayapps|technofunctionalconsultantthomsonreutersfororacleebsimplementation": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Techno Functional consultant Thomson Reuters for Oracle EBS implementation",
@@ -20634,7 +20630,7 @@
 },
 "liftedanupwork|143508seniorsalesforceaiintegrationengineerarchitectagentforceape": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "#143508 - Senior Salesforce AI Integration Engineer / Architect (Agentforce, Ape",
@@ -20742,7 +20738,7 @@
 },
 "bugcrowd|technicalsolutionsengineer": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Solutions Engineer",
@@ -20949,7 +20945,7 @@
 "g2i|devopsengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "DevOps Engineer",
 "company": "G2i Inc.",
@@ -21047,7 +21043,8 @@
 },
 "posted_seen": [
 "2026-12-01"
-]
+],
+"closed_on": "2027-01-01"
 },
 "colonist|devopsengineer": {
 "first_seen": "2026-12-20",
@@ -21251,7 +21248,7 @@
 },
 "globallingo|localizationsolutionsengineer": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Localization Solutions Engineer",
@@ -21344,7 +21341,7 @@
 },
 "aktor|senioraisolutionsengineerremoteeuropeasia": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "(Senior) AI Solutions Engineer - Remote (Europe/Asia)",
@@ -21459,7 +21456,7 @@
 },
 "dikshatek|technicalmanager": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Manager",
@@ -21582,7 +21579,7 @@
 },
 "cyera|salesengineeridentitysecurityapj": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Sales Engineer, Identity Security - APJ",
@@ -21626,8 +21623,8 @@
 "currency": "USD",
 "period": "year",
 "text": "",
-"min_vnd": 540574543,
-"max_vnd": 594631997
+"min_vnd": 541817598,
+"max_vnd": 595999358
 },
 "location_info": {
 "mode": "remote",
@@ -21703,7 +21700,7 @@
 },
 "fivetran|salesengineercommercial": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Sales Engineer - Commercial",
@@ -21935,7 +21932,7 @@
 },
 "datacor|seniorsolutionengineerglobal": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Solution Engineer, Global",
@@ -22098,7 +22095,7 @@
 },
 "peopleprofilers|businessanalyst": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Business Analyst",
@@ -22289,7 +22286,7 @@
 },
 "canonical|embeddeddevicessoftwaresolutionsalesaccountmanager": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Embedded Devices Software Solution Sales Account Manager",
@@ -26078,7 +26075,7 @@
 },
 "grafanalabs|observabilityarchitectfrance": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Observability Architect | France | Remote",
@@ -26453,7 +26450,7 @@
 },
 "canonical|dedicatedlinuxdesktopdevicessupportengineersingapore": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Dedicated Linux Desktop & Devices Support Engineer, Singapore",
@@ -30228,7 +30225,7 @@
 },
 "n8n|partnerenablementmanager": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Partner Enablement Manager (Remote EMEA)",
@@ -30326,16 +30323,16 @@
 },
 "virtual7|seniorgcainfrastructureengineermwd": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-29",
-"status": "closed",
+"last_seen": "2027-01-01",
+"status": "open",
 "job": {
 "title": "Senior GCA Infrastructure Engineer (m/w/d)",
 "company": "virtual7 GmbH",
-"url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-249790",
+"url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-66362",
 "apply_links": [
 {
 "source": "Arbeitnow",
-"url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-249790"
+"url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-66362"
 }
 ],
 "sources": [
@@ -30343,9 +30340,9 @@
 ],
 "location": "Homeoffice",
 "posted": null,
-"score": 42,
+"score": 43,
 "breakdown": {
-"skills": 34,
+"skills": 35,
 "role": 0,
 "level": 8,
 "location": 0,
@@ -30358,7 +30355,8 @@
 "Troubleshooting",
 "ITSM/ticketing",
 "Knowledge base",
-"Training/coaching"
+"Training/coaching",
+"English"
 ],
 "missing": [
 "ServiceNow",
@@ -30416,6 +30414,10 @@
 2
 ],
 [
+"customer",
+2
+],
+[
 "security",
 2
 ],
@@ -30424,20 +30426,15 @@
 1
 ],
 [
-"customer",
-1
-],
-[
 "programming",
 1
 ]
 ],
 "process": [],
-"desc_len": 3953,
+"desc_len": 3975,
 "text_flags": []
 },
-"reopened": 2,
-"closed_on": "2026-12-30"
+"reopened": 3
 },
 "qiibee|headofcustomersuccessloyaltyandpartnerplatformsb2b": {
 "first_seen": "2026-12-20",
@@ -31255,7 +31252,7 @@
 },
 "angstpfister|globalservicedeskagentitsupporteuropeantimezone": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Global Service Desk Agent / IT Support – European Time Zone",
@@ -31460,7 +31457,7 @@
 },
 "dieboldnixdorfviệtnam|technicalsupport": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Support",
@@ -31537,7 +31534,7 @@
 },
 "momentumindustrial|itengineerinfrastructuresupportautomation": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "IT Engineer- Infrastructure, Support & Automation",
@@ -31628,7 +31625,7 @@
 },
 "boschglobalsoftwaretechnologies|seniorapplicationpackagingengineer": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Application Packaging Engineer",
@@ -31709,7 +31706,7 @@
 },
 "belgàviệtnam|chuyênviênititspecialist": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Chuyên Viên IT/ IT Specialist",
@@ -31771,7 +31768,7 @@
 },
 "sumitomomitsuibankingsmbc|ithelpdeskonsitesupportengineer12monthcontractor": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "IT Helpdesk & Onsite Support Engineer (12 Month Contractor)",
@@ -31947,7 +31944,7 @@
 },
 "zarubezhneftepbv|seniordatabaseadministratordbaapplicationsupportengineer": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Database Administrator (DBA) & Application Support Engineer",
@@ -32033,7 +32030,7 @@
 },
 "sps|sitereliabilityobservabilityengineer": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Site Reliability & Observability Engineer",
@@ -32140,7 +32137,7 @@
 },
 "vietpay|customersuccessmanager": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Customer Success Manager",
@@ -32219,7 +32216,7 @@
 },
 "shinhanfinance|applicationsupportassistantmanagercoresystem": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Application Support Assistant Manager (Core System)",
@@ -32433,7 +32430,7 @@
 },
 "tổngkhoanvàdịchvụkhoandầukhípvdrilling|chuyênviênquảntrịhệthống": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Chuyên Viên Quản Trị Hệ Thống",
@@ -32526,7 +32523,7 @@
 },
 "gitlab|directorecosystemoperations": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Director, Ecosystem Operations",
@@ -32769,7 +32766,7 @@
 },
 "gitlab|incidentescalationleadenterprisecustomers": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Incident & Escalation Lead- Enterprise Customers",
@@ -33047,7 +33044,7 @@
 },
 "gitlab|professionalservicestechnicalarchitectemea": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Professional Services Technical Architect, EMEA",
@@ -33140,7 +33137,7 @@
 },
 "gitlab|professionalservicestechnicalarchitectksa": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Professional Services Technical Architect - KSA",
@@ -33430,7 +33427,7 @@
 },
 "gitlab|seniorassignedsupportengineeremea": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Assigned Support Engineer (EMEA)",
@@ -33732,7 +33729,7 @@
 },
 "gitlab|seniormanagerofpublicsectorprofessionalservices": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Manager of Public Sector, Professional Services",
@@ -33825,7 +33822,7 @@
 ]
 ],
 "process": [],
-"desc_len": 8257,
+"desc_len": 8249,
 "text_flags": []
 },
 "posted_seen": [
@@ -33970,7 +33967,7 @@
 "gitlab|seniorprofessionalservicesengineerjapan": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Professional Services Engineer, Japan",
 "company": "GitLab",
@@ -34077,7 +34074,8 @@
 "reopened": 1,
 "posted_seen": [
 "2026-12-27"
-]
+],
+"closed_on": "2027-01-01"
 },
 "gitlab|seniorprofessionalservicesengineerpubsecchantillyva": {
 "first_seen": "2026-12-20",
@@ -34393,7 +34391,7 @@
 },
 "gitlab|seniorsolutionsarchitectlatammultisector": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Solutions Architect, LATAM Multisector",
@@ -34485,7 +34483,7 @@
 },
 "gitlab|seniorsolutionsarchitectlatampublicsector": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Solutions Architect, LATAM Public Sector",
@@ -34581,7 +34579,7 @@
 },
 "gitlab|seniorsupportengineer": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Support Engineer",
@@ -34698,7 +34696,7 @@
 },
 "gitlab|staffsecurityengineeriam": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Staff Security Engineer, IAM",
@@ -34940,7 +34938,7 @@
 },
 "cloudflare|customerengineermajors": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Customer Engineer, Majors",
@@ -35058,7 +35056,7 @@
 },
 "cloudflare|forwarddeployedengineerprofessionalservicesappservicesdev": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Forward Deployed Engineer, Professional Services - App Services & Dev",
@@ -35100,8 +35098,8 @@
 "currency": "EUR",
 "period": "year",
 "text": "€108,000 - €149,000.",
-"min_vnd": 247615809,
-"max_vnd": 341618107
+"min_vnd": 247456300,
+"max_vnd": 341398043
 },
 "location_info": {
 "mode": "remote",
@@ -35163,7 +35161,7 @@
 },
 "cloudflare|forwarddeployedengineerprofessionalserviceszerotrustcf1": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Forward Deployed Engineer, Professional Services - Zero Trust/CF1",
@@ -35215,8 +35213,8 @@
 "currency": "EUR",
 "period": "year",
 "text": "€108,000 - €149,000.",
-"min_vnd": 247615809,
-"max_vnd": 341618107
+"min_vnd": 247456300,
+"max_vnd": 341398043
 },
 "location_info": {
 "mode": "remote",
@@ -35289,7 +35287,7 @@
 },
 "cloudflare|presalescustomerengineerbasedinbrisbane": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Presales Customer Engineer (based in Brisbane)",
@@ -35406,7 +35404,7 @@
 },
 "cloudflare|presalescustomerengineerbasedinnewzealand": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Presales Customer Engineer (based in New Zealand)",
@@ -35594,7 +35592,7 @@
 },
 "cloudflare|seniorcustomerengineerdenverlasvegasutah": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Customer Engineer, Denver/Las Vegas/Utah",
@@ -35643,8 +35641,8 @@
 "currency": "USD",
 "period": "year",
 "text": "$186,000 - $292,000.",
-"min_vnd": 402187460,
-"max_vnd": 631391066
+"min_vnd": 403112293,
+"max_vnd": 632842954
 },
 "location_info": {
 "mode": "remote",
@@ -35718,7 +35716,7 @@
 },
 "cloudflare|seniorcustomerengineerdigitalnatives": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Customer Engineer, Digital Natives",
@@ -35768,8 +35766,8 @@
 "currency": "EUR",
 "period": "year",
 "text": "€116,000 - €182,000.",
-"min_vnd": 265957721,
-"max_vnd": 417278493
+"min_vnd": 265786396,
+"max_vnd": 417009691
 },
 "location_info": {
 "mode": "remote",
@@ -35842,7 +35840,7 @@
 },
 "cloudflare|seniorcustomerengineerenterprisenorthcentral": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Customer Engineer, Enterprise - North Central",
@@ -36247,7 +36245,7 @@
 },
 "cloudflare|seniorcustomerengineerpresalesshanghai": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Customer Engineer (Pre-sales), Shanghai",
@@ -36356,7 +36354,7 @@
 },
 "cloudflare|seniorcustomerengineerpresalessouthchina": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Customer Engineer (Pre-sales), South China",
@@ -36937,7 +36935,7 @@
 },
 "datadog|enterprisesalesengineer": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Enterprise Sales Engineer",
@@ -37044,7 +37042,7 @@
 },
 "datadog|enterprisesalesengineeritaly": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Enterprise Sales Engineer - Italy",
@@ -37344,7 +37342,7 @@
 },
 "datadog|seniorsalesengineerkeyaccounts": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Sales Engineer - Key Accounts",
@@ -37455,7 +37453,7 @@
 },
 "datadog|seniorsalesengineerkeyaccountscanada": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Sales Engineer - Key Accounts (Canada)",
@@ -37562,7 +37560,7 @@
 },
 "datadog|seniorsalesengineermajors": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Sales Engineer - Majors",
@@ -38072,7 +38070,7 @@
 },
 "twilio|presalesarchitect": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Presales Architect",
@@ -38483,7 +38481,7 @@
 },
 "twilio|softwareengineerl2": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Software Engineer (L2)",
@@ -38533,8 +38531,8 @@
 "currency": "USD",
 "period": "year",
 "text": "$119,600-134,550",
-"min_vnd": 258610861,
-"max_vnd": 290937219
+"min_vnd": 259205539,
+"max_vnd": 291606231
 },
 "location_info": {
 "mode": "remote",
@@ -38863,7 +38861,7 @@
 },
 "twilio|technicalaccountmanager3": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Account Manager 3",
@@ -38960,7 +38958,7 @@
 },
 "twilio|technicalsupportengineer2": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Support engineer 2",
@@ -38973,11 +38971,11 @@
 },
 {
 "source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8414242"
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8486142"
 },
 {
 "source": "Greenhouse",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8486142"
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8414242"
 },
 {
 "source": "Greenhouse",
@@ -39070,7 +39068,7 @@
 },
 "twilio|technicalsupportengineer3": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Support Engineer 3",
@@ -39172,7 +39170,7 @@
 },
 "twilio|technicalsupportexpert2": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Support Expert 2",
@@ -39276,7 +39274,7 @@
 },
 "okta|seniorsolutionsengineerauth0tolaorbayareasourcing": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Solutions Engineer, Auth0 (TOLA or Bay Area - Sourcing)",
@@ -39392,7 +39390,7 @@
 },
 "okta|seniorsolutionsengineerokta": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Solutions Engineer, Okta",
@@ -39567,20 +39565,20 @@
 },
 "dropbox|fdeaiplatformengineeringmanagercorpit": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "FDE & AI Platform Engineering Manager, Corp IT",
 "company": "Dropbox",
-"url": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492",
+"url": "https://jobs.dropbox.com/listing/8328491?gh_jid=8328491",
 "apply_links": [
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492"
+"url": "https://jobs.dropbox.com/listing/8328491?gh_jid=8328491"
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8328491?gh_jid=8328491"
+"url": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492"
 },
 {
 "source": "Greenhouse",
@@ -39590,7 +39588,7 @@
 "sources": [
 "Greenhouse"
 ],
-"location": "Remote - Canada: Select locations",
+"location": "Remote - US: Select locations",
 "posted": "2026-12-11",
 "score": 38,
 "breakdown": {
@@ -39618,7 +39616,7 @@
 "salary": null,
 "location_info": {
 "mode": "remote",
-"region_restricted": "Canada only",
+"region_restricted": "US only",
 "apac_friendly": false,
 "home_city": false
 },
@@ -39663,7 +39661,7 @@
 ]
 ],
 "process": [],
-"desc_len": 4152,
+"desc_len": 4228,
 "text_flags": []
 },
 "posted_seen": [
@@ -39672,7 +39670,7 @@
 },
 "dropbox|productsupportrepresentativedbxagentcloud": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Product Support Representative - DBX Agent Cloud",
@@ -39769,7 +39767,7 @@
 },
 "dropbox|seniorsolutionsengineerdbxagentcloud": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Solutions Engineer, DBX Agent Cloud",
@@ -40098,7 +40096,7 @@
 },
 "fin|principalcustomersuccessmanager": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Principal Customer Success Manager",
@@ -40142,8 +40140,8 @@
 "currency": "USD",
 "period": "year",
 "text": "$222,300- $247,000.",
-"min_vnd": 480678884,
-"max_vnd": 534087649
+"min_vnd": 481784208,
+"max_vnd": 535315787
 },
 "location_info": {
 "mode": "remote",
@@ -40267,7 +40265,7 @@
 },
 "discord|qaautomationengineeroracleerp": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "QA Automation Engineer, Oracle ERP",
@@ -40921,23 +40919,23 @@
 },
 "databricks|solutionsarchitectpresaleskansairegion": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-30",
-"status": "closed",
+"last_seen": "2027-01-01",
+"status": "open",
 "job": {
 "title": "Solutions Architect (Pre-sales) - Kansai Region",
 "company": "Databricks",
-"url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937336002",
+"url": "https://jobicy.com/jobs/173713-solutions-architect-pre-sales-kansai-region-2",
 "apply_links": [
 {
-"source": "Greenhouse",
-"url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937336002"
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/173713-solutions-architect-pre-sales-kansai-region-2"
 }
 ],
 "sources": [
-"Greenhouse"
+"Jobicy"
 ],
-"location": "Remote - Japan",
-"posted": "2026-11-30",
+"location": "Japan",
+"posted": "2026-12-31",
 "score": 31,
 "breakdown": {
 "skills": 13,
@@ -40966,7 +40964,10 @@
 "apac_friendly": false,
 "home_city": false
 },
-"tags": [],
+"tags": [
+"Sales",
+"Director"
+],
 "company_info": {
 "type": "product",
 "type_label": "Product company",
@@ -41021,9 +41022,10 @@
 "text_flags": []
 },
 "posted_seen": [
-"2026-11-30"
+"2026-11-30",
+"2026-12-31"
 ],
-"closed_on": "2026-12-31"
+"reopened": 1
 },
 "databricks|solutionsarchitectstrategichightech": {
 "first_seen": "2026-12-20",
@@ -41581,7 +41583,7 @@
 },
 "grafanalabs|seniorobservabilityarchitectnetherlands": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Observability Architect | Netherlands | Remote",
@@ -41680,7 +41682,7 @@
 },
 "grafanalabs|seniorobservabilityarchitectuk": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Observability Architect | UK | Remote",
@@ -41726,8 +41728,8 @@
 "currency": "GBP",
 "period": "year",
 "text": "£124,000 - £148,000.",
-"min_vnd": 340747457,
-"max_vnd": 406698577
+"min_vnd": 341160743,
+"max_vnd": 407191854
 },
 "location_info": {
 "mode": "remote",
@@ -42372,7 +42374,7 @@
 },
 "grafanalabs|seniorsolutionsengineeracquisitionwestcoast": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Solutions Engineer, Acquisition | West Coast | Remote",
@@ -42413,8 +42415,8 @@
 "currency": "USD",
 "period": "year",
 "text": "$204,000 - $254,000.",
-"min_vnd": 441108827,
-"max_vnd": 549223736
+"min_vnd": 442123160,
+"max_vnd": 550486679
 },
 "location_info": {
 "mode": "remote",
@@ -42529,7 +42531,7 @@
 },
 "grafanalabs|seniorsolutionsengineeruk": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Solutions Engineer | UK | Remote",
@@ -42570,8 +42572,8 @@
 "currency": "GBP",
 "period": "year",
 "text": "£124,000 - £145,000.",
-"min_vnd": 340747457,
-"max_vnd": 398454687
+"min_vnd": 341160743,
+"max_vnd": 398937966
 },
 "location_info": {
 "mode": "remote",
@@ -43292,7 +43294,7 @@
 },
 "toast|seniorprincipalprincipalsoftwareengineer": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Principal/Principal Software Engineer",
@@ -43407,7 +43409,7 @@
 },
 "toast|srcustomersuccessmanageriient": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Sr. Customer Success Manager II, ENT",
@@ -44181,7 +44183,7 @@
 },
 "samsara|enterprisesalesengineernortheast": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Enterprise Sales Engineer- Northeast",
@@ -44348,7 +44350,7 @@
 "samsara|enterprisesalesengineertola": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Enterprise Sales Engineer - TOLA",
 "company": "Samsara",
@@ -44450,7 +44452,8 @@
 },
 "posted_seen": [
 "2026-12-01"
-]
+],
+"closed_on": "2027-01-01"
 },
 "samsara|enterprisesalesengineerussoutheast": {
 "first_seen": "2026-12-20",
@@ -44518,7 +44521,7 @@
 },
 "samsara|financebillingsupportspecialist": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Finance & Billing Support Specialist",
@@ -44620,7 +44623,7 @@
 },
 "samsara|implementationconsultant": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Implementation Consultant",
@@ -44715,7 +44718,7 @@
 },
 "samsara|managerenterprisecoresalesengineeringmidwest": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Manager, Enterprise Core Sales Engineering - Midwest",
@@ -44949,22 +44952,27 @@
 },
 "samsara|regionalsalesdirectorassettagsproductspecialists": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Regional Sales Director, Asset Tags, Product Specialists",
 "company": "Samsara",
-"url": "https://www.samsara.com/company/careers/roles/8498830?gh_jid=8498830",
+"url": "https://weworkremotely.com/remote-jobs/samsara-regional-sales-director-asset-tags-product-specialists?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
 "apply_links": [
+{
+"source": "We Work Remotely",
+"url": "https://weworkremotely.com/remote-jobs/samsara-regional-sales-director-asset-tags-product-specialists?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
+},
 {
 "source": "Greenhouse",
 "url": "https://www.samsara.com/company/careers/roles/8498830?gh_jid=8498830"
 }
 ],
 "sources": [
+"We Work Remotely",
 "Greenhouse"
 ],
-"location": "Remote - US",
+"location": "USA Only",
 "posted": "2026-12-18",
 "score": 33,
 "breakdown": {
@@ -44991,7 +44999,9 @@
 "apac_friendly": false,
 "home_city": false
 },
-"tags": [],
+"tags": [
+"Product"
+],
 "company_info": {
 "type": "product",
 "type_label": "Product company",
@@ -45019,6 +45029,10 @@
 2
 ],
 [
+"web_debug",
+2
+],
+[
 "monitoring",
 1
 ],
@@ -45028,7 +45042,7 @@
 ]
 ],
 "process": [],
-"desc_len": 9168,
+"desc_len": 9398,
 "text_flags": []
 },
 "posted_seen": [
@@ -45037,22 +45051,27 @@
 },
 "samsara|regionalsalesdirectorconnectedassetmaintenanceproductspecialists": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Regional Sales Director, Connected Asset Maintenance, Product Specialists",
 "company": "Samsara",
-"url": "https://www.samsara.com/company/careers/roles/8498772?gh_jid=8498772",
+"url": "https://weworkremotely.com/remote-jobs/samsara-regional-sales-director-connected-asset-maintenance-product-specialists?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
 "apply_links": [
+{
+"source": "We Work Remotely",
+"url": "https://weworkremotely.com/remote-jobs/samsara-regional-sales-director-connected-asset-maintenance-product-specialists?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
+},
 {
 "source": "Greenhouse",
 "url": "https://www.samsara.com/company/careers/roles/8498772?gh_jid=8498772"
 }
 ],
 "sources": [
+"We Work Remotely",
 "Greenhouse"
 ],
-"location": "Remote - US",
+"location": "USA Only",
 "posted": "2026-12-18",
 "score": 33,
 "breakdown": {
@@ -45079,7 +45098,9 @@
 "apac_friendly": false,
 "home_city": false
 },
-"tags": [],
+"tags": [
+"Product"
+],
 "company_info": {
 "type": "product",
 "type_label": "Product company",
@@ -45106,6 +45127,10 @@
 2
 ],
 [
+"web_debug",
+2
+],
+[
 "monitoring",
 1
 ],
@@ -45115,7 +45140,7 @@
 ]
 ],
 "process": [],
-"desc_len": 9391,
+"desc_len": 9638,
 "text_flags": []
 },
 "posted_seen": [
@@ -45125,7 +45150,7 @@
 "samsara|scaledimplementationconsultantcanada": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Scaled Implementation Consultant, Canada",
 "company": "Samsara",
@@ -45204,7 +45229,8 @@
 },
 "posted_seen": [
 "2026-12-18"
-]
+],
+"closed_on": "2027-01-01"
 },
 "samsara|seniordataengineer": {
 "first_seen": "2026-12-20",
@@ -46225,7 +46251,7 @@
 },
 "samsara|srmanagerenterprisecustomersuccessselect": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Sr. Manager, Enterprise Customer Success - Select",
@@ -46307,7 +46333,7 @@
 },
 "samsara|srpartnerspecialistseoem": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Sr. Partner Specialist SE - OEM",
@@ -46592,7 +46618,7 @@
 "samsara|technicalaccountmanagermexico": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Technical Account Manager (Mexico)",
 "company": "Samsara",
@@ -46706,7 +46732,8 @@
 "reopened": 1,
 "posted_seen": [
 "2026-12-26"
-]
+],
+"closed_on": "2027-01-01"
 },
 "zscaler|benefitsanalystams": {
 "first_seen": "2026-12-20",
@@ -47242,7 +47269,7 @@
 "zscaler|principalsalesengineerfrance": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Principal Sales Engineer - France",
 "company": "Zscaler",
@@ -47325,7 +47352,8 @@
 },
 "posted_seen": [
 "2026-12-01"
-]
+],
+"closed_on": "2027-01-01"
 },
 "zscaler|principalspecialistsalesengineerdatasecuritymajorseast": {
 "first_seen": "2026-12-20",
@@ -47394,7 +47422,7 @@
 },
 "zscaler|principalspecialistsalesengineerzerotrustbranchsoutheastmajors": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Principal Specialist Sales Engineer, Zero Trust Branch - South/East Majors",
@@ -47487,7 +47515,7 @@
 ]
 ],
 "process": [],
-"desc_len": 7029,
+"desc_len": 7021,
 "text_flags": []
 },
 "posted_seen": [
@@ -48047,7 +48075,7 @@
 },
 "zscaler|seniormanagersalesengineeringenterprisewest": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Manager, Sales Engineering - Enterprise, West",
@@ -48521,7 +48549,7 @@
 },
 "zscaler|seniorsalesengineereasterncanada": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Sales Engineer - Eastern Canada",
@@ -48613,7 +48641,7 @@
 },
 "zscaler|seniorsalesengineerenterprisechicago": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Sales Engineer, Enterprise - Chicago",
@@ -48763,7 +48791,7 @@
 },
 "zscaler|seniorsalesengineerenterprisemiohpa": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Sales Engineer, Enterprise - MI/OH/PA",
@@ -49505,7 +49533,7 @@
 },
 "zscaler|seniorsecurityautomationengineeraibusinessprocesses": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Security Automation Engineer, AI & Business Processes",
@@ -49747,7 +49775,7 @@
 "zscaler|seniortechnicalsupportengineer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Technical Support Engineer",
 "company": "Zscaler",
@@ -49854,7 +49882,8 @@
 "reopened": 1,
 "posted_seen": [
 "2026-12-26"
-]
+],
+"closed_on": "2027-01-01"
 },
 "zscaler|seniortechnicalwriter": {
 "first_seen": "2026-12-20",
@@ -49958,7 +49987,7 @@
 "zscaler|staffdevopsengineerplatformengineeringaisecurity": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Staff DevOps Engineer - Platform Engineering (AI Security)",
 "company": "Zscaler",
@@ -50071,7 +50100,8 @@
 },
 "posted_seen": [
 "2026-12-01"
-]
+],
+"closed_on": "2027-01-01"
 },
 "zscaler|staffsoftwaredevelopmentengineer": {
 "first_seen": "2026-12-20",
@@ -50555,7 +50585,7 @@
 },
 "smartsheet|srsoftwareengineeriiaiexperience": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Sr. Software Engineer II, AI Experience (Remote Eligible)",
@@ -50672,22 +50702,27 @@
 },
 "smartsheet|srsystemsengineerii": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Sr. Systems Engineer II (Remote Eligible)",
 "company": "Smartsheet",
-"url": "https://job-boards.greenhouse.io/smartsheet/jobs/8464704",
+"url": "https://jobicy.com/jobs/174010-sr-systems-engineer-ii-remote-eligible",
 "apply_links": [
+{
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/174010-sr-systems-engineer-ii-remote-eligible"
+},
 {
 "source": "Greenhouse",
 "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8464704"
 }
 ],
 "sources": [
+"Jobicy",
 "Greenhouse"
 ],
-"location": "Bellevue, WA, USA",
+"location": "USA",
 "posted": "2026-12-09",
 "score": 42,
 "breakdown": {
@@ -50726,7 +50761,10 @@
 "apac_friendly": false,
 "home_city": false
 },
-"tags": [],
+"tags": [
+"DevOps & Infrastructure",
+"Director"
+],
 "company_info": {
 "type": "product",
 "type_label": "Product company",
@@ -50753,11 +50791,11 @@
 5
 ],
 [
-"powershell",
-3
+"containers",
+4
 ],
 [
-"containers",
+"powershell",
 3
 ],
 [
@@ -52995,7 +53033,7 @@
 },
 "veevasystems|seniorconsultantveevasafetyprofessionalservices": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Consultant - Veeva Safety - Professional Services",
@@ -53920,7 +53958,7 @@
 },
 "veevasystems|seniortechnicalconsultantfrontenddevelopment": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Technical Consultant - Front-end Development",
@@ -53968,8 +54006,8 @@
 "currency": "USD",
 "period": "year",
 "text": "$80,000 - $200,000",
-"min_vnd": 172983854,
-"max_vnd": 432459634
+"min_vnd": 173381631,
+"max_vnd": 433454078
 },
 "location_info": {
 "mode": "remote",
@@ -54436,7 +54474,7 @@
 },
 "veevasystems|technicalsupportmanagerclinicalresearchsites": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Support Manager - Clinical Research Sites",
@@ -54482,8 +54520,8 @@
 "currency": "USD",
 "period": "year",
 "text": "$75,000 - $100,000",
-"min_vnd": 162172363,
-"max_vnd": 216229817
+"min_vnd": 162545279,
+"max_vnd": 216727039
 },
 "location_info": {
 "mode": "remote",
@@ -55378,7 +55416,7 @@
 },
 "notion|enterprisetechnicalsupportspecialist": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Enterprise Technical Support Specialist",
@@ -55930,7 +55968,7 @@
 },
 "notion|managermidmarketsolutionsconsultants": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Manager, Mid-Market Solutions Consultants",
@@ -55940,17 +55978,13 @@
 {
 "source": "Ashby",
 "url": "https://jobs.ashbyhq.com/notion/3173dcda-294d-4174-a740-fd3a19f83e1f"
-},
-{
-"source": "Ashby",
-"url": "https://jobs.ashbyhq.com/notion/7d6d4e82-2b5f-4501-aeb4-e208e76a9ffd"
 }
 ],
 "sources": [
 "Ashby"
 ],
 "location": "San Francisco, California",
-"posted": "2026-12-01",
+"posted": "2026-12-02",
 "score": 38,
 "breakdown": {
 "skills": 11,
@@ -56020,13 +56054,14 @@
 "text_flags": []
 },
 "posted_seen": [
-"2026-12-01"
+"2026-12-01",
+"2026-12-02"
 ]
 },
 "notion|managercommercialsolutionsconsultants": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Manager, Commercial Solutions Consultants",
 "company": "Notion",
@@ -56105,11 +56140,12 @@
 },
 "posted_seen": [
 "2026-12-01"
-]
+],
+"closed_on": "2027-01-01"
 },
 "notion|billingsupportspecialistcx": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Billing Support Specialist - CX",
@@ -56347,7 +56383,7 @@
 },
 "linear|solutionsengineer": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Solutions Engineer",
@@ -56522,7 +56558,7 @@
 },
 "linear|salesenablement": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Sales Enablement",
@@ -57094,7 +57130,7 @@
 },
 "ramp|customerexperienceassociatelondon": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Customer Experience Associate - London",
@@ -57138,8 +57174,8 @@
 "currency": "GBP",
 "period": "year",
 "text": "£47K – £53K • Offers Equity • This role will be paid hourly with a minimum hourly expectation.",
-"min_vnd": 129154278,
-"max_vnd": 145642058
+"min_vnd": 129310927,
+"max_vnd": 145818705
 },
 "location_info": {
 "mode": "remote",
@@ -57586,7 +57622,7 @@
 },
 "ramp|solutionsconsultantstack": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Solutions Consultant, Stack",
@@ -57626,8 +57662,8 @@
 "currency": "USD",
 "period": "year",
 "text": "$161K – $246K • Offers Equity • Multiple Ranges",
-"min_vnd": 348130006,
-"max_vnd": 531925350
+"min_vnd": 348930533,
+"max_vnd": 533148516
 },
 "location_info": {
 "mode": "remote",
@@ -58144,7 +58180,7 @@
 },
 "ramp|technicalconsultantworkdayfinancialplanningenterprise": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Consultant, Workday Financial Planning | Enterprise",
@@ -58187,8 +58223,8 @@
 "currency": "USD",
 "period": "year",
 "text": "$217K – $220K • Offers Equity",
-"min_vnd": 469218703,
-"max_vnd": 475705598
+"min_vnd": 470297675,
+"max_vnd": 476799486
 },
 "location_info": {
 "mode": "remote",
@@ -58246,7 +58282,7 @@
 },
 "ramp|technicalconsultantnetsuitecommercial": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Consultant, NetSuite | Commercial",
@@ -58288,8 +58324,8 @@
 "currency": "USD",
 "period": "year",
 "text": "$124,560 – $190,300 • Offers Equity • Multiple Ranges",
-"min_vnd": 269335860,
-"max_vnd": 411485342
+"min_vnd": 269955200,
+"max_vnd": 412431556
 },
 "location_info": {
 "mode": "remote",
@@ -58351,7 +58387,7 @@
 },
 "ramp|technicalconsultantsageintacctmidmarket": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Consultant, Sage Intacct | Mid-Market",
@@ -58392,8 +58428,8 @@
 "currency": "USD",
 "period": "year",
 "text": "$151K – $231K • Offers Equity • Multiple Ranges",
-"min_vnd": 326507024,
-"max_vnd": 499490878
+"min_vnd": 327257829,
+"max_vnd": 500639460
 },
 "location_info": {
 "mode": "remote",
@@ -58447,7 +58483,7 @@
 },
 "ramp|technicalconsultantbusinesscentralmidmarket": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Consultant, Business Central | Mid-Market",
@@ -58490,8 +58526,8 @@
 "currency": "USD",
 "period": "year",
 "text": "$151K – $231K • Offers Equity • Multiple Ranges",
-"min_vnd": 326507024,
-"max_vnd": 499490878
+"min_vnd": 327257829,
+"max_vnd": 500639460
 },
 "location_info": {
 "mode": "remote",
@@ -58549,7 +58585,7 @@
 },
 "ramp|technicalconsultants4hanaenterprise": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Consultant, S/4HANA | Enterprise",
@@ -58592,8 +58628,8 @@
 "currency": "USD",
 "period": "year",
 "text": "$217K – $220K • Offers Equity",
-"min_vnd": 469218703,
-"max_vnd": 475705598
+"min_vnd": 470297675,
+"max_vnd": 476799486
 },
 "location_info": {
 "mode": "remote",
@@ -58647,7 +58683,7 @@
 },
 "ramp|technicalconsultantnetsuitestrategic": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Consultant, NetSuite | Strategic",
@@ -58688,8 +58724,8 @@
 "currency": "USD",
 "period": "year",
 "text": "$219.6K – $335.5K • Multiple Ranges",
-"min_vnd": 474840679,
-"max_vnd": 725451037
+"min_vnd": 475932578,
+"max_vnd": 727119216
 },
 "location_info": {
 "mode": "remote",
@@ -58973,7 +59009,7 @@
 },
 "supabase|supportengineerapacweekends": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Support Engineer (APAC - Weekends)",
@@ -59413,7 +59449,7 @@
 },
 "supabase|databasesupportengineeremea": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Database Support Engineer (EMEA)",
@@ -59512,7 +59548,7 @@
 },
 "supabase|databasesupportengineerapac": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Database Support Engineer (APAC)",
@@ -59832,7 +59868,7 @@
 },
 "supabase|commercialcounsel": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Commercial Counsel",
@@ -59922,7 +59958,7 @@
 },
 "supabase|softwareengineerpipelines": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Software Engineer - Pipelines",
@@ -60024,7 +60060,7 @@
 },
 "supabase|supportmanager": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Support Manager",
@@ -60118,7 +60154,7 @@
 },
 "supabase|supportassociate": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Support Associate",
@@ -61130,7 +61166,7 @@
 },
 "1password|itsupportengineer": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "IT Support Engineer",
@@ -61237,7 +61273,7 @@
 },
 "multiverse|businesstechnologypartner": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Business Technology Partner",
@@ -61878,7 +61914,7 @@
 },
 "airwallex|corporatesecurityengineerii": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Corporate Security Engineer II",
@@ -61925,8 +61961,8 @@
 "currency": "USD",
 "period": "year",
 "text": "$123K – $211K • Offers Equity • Offers Bonus",
-"min_vnd": 265962675,
-"max_vnd": 456244914
+"min_vnd": 266574258,
+"max_vnd": 457294053
 },
 "location_info": {
 "mode": "remote",
@@ -62132,7 +62168,7 @@
 },
 "airwallex|accountmanagersmegrowthau": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Account Manager, SME & Growth, AU",
@@ -63202,7 +63238,7 @@
 },
 "openai|technicalsystemsprogrammanagersupport": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Systems Program Manager, Support",
@@ -63244,8 +63280,8 @@
 "currency": "USD",
 "period": "year",
 "text": "$216K – $240K • Offers Equity",
-"min_vnd": 467056405,
-"max_vnd": 518951561
+"min_vnd": 468130405,
+"max_vnd": 520144894
 },
 "location_info": {
 "mode": "remote",
@@ -64241,7 +64277,7 @@
 },
 "openai|enablementlead": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Enablement Lead",
@@ -64540,7 +64576,7 @@
 "openai|headofenablementleadsamer": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Head of Enablement Leads, AMER",
 "company": "OpenAI",
@@ -64629,7 +64665,8 @@
 },
 "posted_seen": [
 "2026-12-01"
-]
+],
+"closed_on": "2027-01-01"
 },
 "openai|programmanagerinfrastructuresystemstransformation": {
 "first_seen": "2026-12-20",
@@ -65159,7 +65196,7 @@
 },
 "openai|supportdeliverylead": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Support Delivery Lead",
@@ -65204,8 +65241,8 @@
 "currency": "USD",
 "period": "year",
 "text": "$284K – $315K • Offers Equity",
-"min_vnd": 614092681,
-"max_vnd": 681123924
+"min_vnd": 615504791,
+"max_vnd": 682690173
 },
 "location_info": {
 "mode": "remote",
@@ -65361,7 +65398,7 @@
 },
 "openai|managergovernmentenablement": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Manager, Government Enablement",
@@ -65402,8 +65439,8 @@
 "currency": "USD",
 "period": "year",
 "text": "$284K – $315K",
-"min_vnd": 614092681,
-"max_vnd": 681123924
+"min_vnd": 615504791,
+"max_vnd": 682690173
 },
 "location_info": {
 "mode": "remote",
@@ -65455,7 +65492,7 @@
 },
 "openai|strategicenablementlead": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Strategic Enablement Lead",
@@ -65495,8 +65532,8 @@
 "currency": "USD",
 "period": "year",
 "text": "$221K – $245K • Offers Equity",
-"min_vnd": 477867896,
-"max_vnd": 529763052
+"min_vnd": 478966757,
+"max_vnd": 530981246
 },
 "location_info": {
 "mode": "remote",
@@ -65548,7 +65585,7 @@
 },
 "openai|managercyberappliedaiarchitectemea": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Manager, Cyber - Applied AI Architect EMEA",
@@ -65650,7 +65687,7 @@
 },
 "openai|technicalsalesenablementleadappliedaiarchitectureemea": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Sales Enablement Lead, Applied AI Architecture EMEA",
@@ -65734,7 +65771,7 @@
 },
 "openai|technicalprogrammanagerhardwarenpilaboperationssupport": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Program Manager, Hardware NPI Lab Operations & Support",
@@ -65774,8 +65811,8 @@
 "currency": "USD",
 "period": "year",
 "text": "$226K – $285K • Offers Equity",
-"min_vnd": 488679387,
-"max_vnd": 616254979
+"min_vnd": 489803108,
+"max_vnd": 617672062
 },
 "location_info": {
 "mode": "remote",
@@ -65831,7 +65868,7 @@
 },
 "openai|solutionsengineeradssolutions": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Solutions Engineer, Ads Solutions",
@@ -65938,7 +65975,7 @@
 },
 "openai|solutionsengineeradssolutionsportuguesespeakingnyc": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Solutions Engineer, Ads Solutions (Portuguese-Speaking)- NYC",
@@ -65980,8 +66017,8 @@
 "currency": "USD",
 "period": "year",
 "text": "$234K – $260K • Offers Equity",
-"min_vnd": 505977772,
-"max_vnd": 562197525
+"min_vnd": 507141272,
+"max_vnd": 563490302
 },
 "location_info": {
 "mode": "remote",
@@ -66049,7 +66086,7 @@
 },
 "openai|aisupportengineeradssingapore": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "AI Support Engineer, Ads - Singapore",
@@ -66154,7 +66191,7 @@
 },
 "openai|aisupportengineeradssingaporeweekendshift": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "AI Support Engineer, Ads - Singapore (Weekend Shift)",
@@ -66592,23 +66629,23 @@
 },
 "clickup|seniorsolutionsengineercommercial": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-20",
-"status": "closed",
+"last_seen": "2027-01-01",
+"status": "open",
 "job": {
-"title": "Senior Solutions Engineer, Commercial",
+"title": "Senior Solutions Engineer | Commercial",
 "company": "ClickUp",
-"url": "https://jobs.ashbyhq.com/clickup/8ccf4b52-77e6-47ee-8c30-6634605eb975",
+"url": "https://jobs.ashbyhq.com/clickup/9d8d9598-1367-4626-877f-800440e0172d",
 "apply_links": [
 {
 "source": "Ashby",
-"url": "https://jobs.ashbyhq.com/clickup/8ccf4b52-77e6-47ee-8c30-6634605eb975"
+"url": "https://jobs.ashbyhq.com/clickup/9d8d9598-1367-4626-877f-800440e0172d"
 }
 ],
 "sources": [
 "Ashby"
 ],
-"location": "United States",
-"posted": "2026-11-04",
+"location": "United States - San Diego Office, United States - Dallas Office, United States - Chicago Office, United States - Boston Office, United States - Seattle Office",
+"posted": "2027-01-01",
 "score": 47,
 "breakdown": {
 "skills": 20,
@@ -66628,13 +66665,13 @@
 ],
 "missing": [],
 "salary": {
-"min": 145000,
-"max": 185000,
+"min": 160000,
+"max": 210000,
 "currency": "USD",
 "period": "year",
-"text": "$145K – $185K • Offers Equity",
-"min_vnd": 314411576,
-"max_vnd": 401145803
+"text": "$160K – $210K",
+"min_vnd": 346763263,
+"max_vnd": 455126782
 },
 "location_info": {
 "mode": "remote",
@@ -66655,9 +66692,45 @@
 "hq": "San Diego, USA",
 "site": "https://clickup.com",
 "address": ""
-}
 },
-"closed_on": "2026-12-20"
+"topics": [
+[
+"customer",
+13
+],
+[
+"web_debug",
+7
+],
+[
+"security",
+4
+],
+[
+"m365_admin",
+3
+],
+[
+"identity",
+2
+],
+[
+"migration",
+1
+],
+[
+"ai_tools",
+1
+]
+],
+"process": [],
+"desc_len": 6214,
+"text_flags": []
+},
+"reopened": 1,
+"posted_seen": [
+"2027-01-01"
+]
 },
 "clickup|seniortechnicalaccountmanageramer": {
 "first_seen": "2026-12-20",
@@ -66768,7 +66841,7 @@
 },
 "clickup|seniortechnicalaccountmanageremea": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Technical Account Manager (EMEA)",
@@ -66871,7 +66944,7 @@
 },
 "clickup|strategicsolutionsengineerenterpriseboston": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Strategic Solutions Engineer | Enterprise (Boston)",
@@ -66912,8 +66985,8 @@
 "currency": "USD",
 "period": "year",
 "text": "$200K – $260K",
-"min_vnd": 432459634,
-"max_vnd": 562197525
+"min_vnd": 433454078,
+"max_vnd": 563490302
 },
 "location_info": {
 "mode": "remote",
@@ -66975,7 +67048,7 @@
 },
 "clickup|strategicsolutionsengineerenterprisechicago": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Strategic Solutions Engineer | Enterprise (Chicago)",
@@ -67016,8 +67089,8 @@
 "currency": "USD",
 "period": "year",
 "text": "$200K – $260K",
-"min_vnd": 432459634,
-"max_vnd": 562197525
+"min_vnd": 433454078,
+"max_vnd": 563490302
 },
 "location_info": {
 "mode": "remote",
@@ -67079,7 +67152,7 @@
 },
 "clickup|strategicsolutionsengineerenterpriseseattle": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Strategic Solutions Engineer | Enterprise (Seattle)",
@@ -67120,8 +67193,8 @@
 "currency": "USD",
 "period": "year",
 "text": "$200K – $260K",
-"min_vnd": 432459634,
-"max_vnd": 562197525
+"min_vnd": 433454078,
+"max_vnd": 563490302
 },
 "location_info": {
 "mode": "remote",
@@ -67183,7 +67256,7 @@
 },
 "clickup|strategicsolutionsengineerenterprisesandiego": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Strategic Solutions Engineer | Enterprise (San Diego)",
@@ -67224,8 +67297,8 @@
 "currency": "USD",
 "period": "year",
 "text": "$200K – $260K",
-"min_vnd": 432459634,
-"max_vnd": 562197525
+"min_vnd": 433454078,
+"max_vnd": 563490302
 },
 "location_info": {
 "mode": "remote",
@@ -67287,7 +67360,7 @@
 },
 "docker|directorpartnersolutionengineer": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Director, Partner Solution Engineer",
@@ -67852,7 +67925,7 @@
 },
 "docker|seniortechnicalaccountmanager": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Technical Account Manager",
@@ -68343,7 +68416,7 @@
 },
 "n8n|seniorsolutionsengineereastcoastcentral": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Solutions Engineer | East Coast/Central - Remote",
@@ -68395,8 +68468,8 @@
 "currency": "USD",
 "period": "year",
 "text": "$275K – $295K • Offers Equity • Offers Commission",
-"min_vnd": 594631997,
-"max_vnd": 637877961
+"min_vnd": 595999358,
+"max_vnd": 639344766
 },
 "location_info": {
 "mode": "remote",
@@ -68471,7 +68544,7 @@
 "n8n|teamleadoffdeus": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Team Lead of FDE - US",
 "company": "n8n",
@@ -68565,7 +68638,8 @@
 },
 "posted_seen": [
 "2026-12-01"
-]
+],
+"closed_on": "2027-01-01"
 },
 "n8n|internalcontextengineer": {
 "first_seen": "2026-12-20",
@@ -68931,7 +69005,7 @@
 },
 "n8n|seniorsolutionsengineerwestcoast": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Solutions Engineer | West Coast - Remote",
@@ -68983,8 +69057,8 @@
 "currency": "USD",
 "period": "year",
 "text": "$275K – $295K • Offers Equity • Offers Commission",
-"min_vnd": 594631997,
-"max_vnd": 637877961
+"min_vnd": 595999358,
+"max_vnd": 639344766
 },
 "location_info": {
 "mode": "remote",
@@ -69123,7 +69197,7 @@
 },
 "n8n|fdetraineremea": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "FDE Trainer - EMEA",
@@ -69224,7 +69298,7 @@
 },
 "n8n|strategiccustomersuccessmanagereastcoast": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Strategic Customer Success Manager (East Coast)",
@@ -69266,8 +69340,8 @@
 "currency": "USD",
 "period": "year",
 "text": "$151,550 – $207,800 • Offers Equity • Offers Commission • Multiple Ranges",
-"min_vnd": 327696288,
-"max_vnd": 449325560
+"min_vnd": 328449828,
+"max_vnd": 450358787
 },
 "location_info": {
 "mode": "remote",
@@ -69336,7 +69410,7 @@
 },
 "n8n|headofsupportengineering": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Head of Support Engineering (Remote Europe)",
@@ -69543,7 +69617,7 @@
 },
 "n8n|lowtouchcustomersuccessmanagerdach": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Low-touch Customer Success Manager (DACH) - Remote",
@@ -69718,7 +69792,7 @@
 },
 "attio|solutionsengineerpreandpostsalessmb": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Solutions Engineer [Pre and Post-Sales] - SMB",
@@ -69766,8 +69840,8 @@
 "currency": "USD",
 "period": "year",
 "text": "$110K – $130K • Offers Equity",
-"min_vnd": 237852799,
-"max_vnd": 281098762
+"min_vnd": 238399743,
+"max_vnd": 281745151
 },
 "location_info": {
 "mode": "remote",
@@ -69827,7 +69901,7 @@
 "freshworks|leadaccountmanagernolacustomerexpansionretention": {
 "first_seen": "2026-12-20",
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Lead Account Manager, NOLA (Customer Expansion & Retention)",
 "company": "Freshworks",
@@ -69907,7 +69981,8 @@
 },
 "posted_seen": [
 "2026-12-01"
-]
+],
+"closed_on": "2027-01-01"
 },
 "freshworks|leadsolutionengineer": {
 "first_seen": "2026-12-20",
@@ -69974,7 +70049,7 @@
 },
 "sảnxuấtfirstsolarviệtnam|itservicedeskspecialistshiftwork": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "IT Service Desk - Specialist (Shift Work)",
@@ -70152,7 +70227,7 @@
 },
 "cyberlogitec|globalcustomersupportlogisticssystem": {
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Global Customer Support (Logistics System)",
@@ -70189,8 +70264,8 @@
 "currency": "USD",
 "period": "month",
 "text": "$ 500-1,000 /tháng",
-"min_vnd": 12973789,
-"max_vnd": 25947578
+"min_vnd": 13003622,
+"max_vnd": 26007245
 },
 "location_info": {
 "mode": "onsite",
@@ -73247,7 +73322,7 @@
 "posted_seen": [
 "2026-12-22"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Staff Site Reliability Engineer",
@@ -73292,8 +73367,8 @@
 "currency": "USD",
 "period": "year",
 "text": "Salary Range: $145,000–$195,000",
-"min_vnd": 313533235,
-"max_vnd": 421648144
+"min_vnd": 314254207,
+"max_vnd": 422617726
 },
 "location_info": {
 "mode": "remote",
@@ -73365,7 +73440,7 @@
 "posted_seen": [
 "2026-12-21"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Network Security Architect - IN",
@@ -73467,7 +73542,7 @@
 "posted_seen": [
 "2026-12-21"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Site Reliability Engineer",
@@ -73508,8 +73583,8 @@
 "currency": "USD",
 "period": "year",
 "text": "salary range for this position is $115,770 - $185,070/year. Actual offer will be",
-"min_vnd": 250329259,
-"max_vnd": 400176523
+"min_vnd": 250904893,
+"max_vnd": 401096731
 },
 "location_info": {
 "mode": "remote",
@@ -73571,7 +73646,7 @@
 "posted_seen": [
 "2026-12-21"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Delivery Manager - Cloud and Infra Managed Services Operations",
@@ -73691,7 +73766,7 @@
 "posted_seen": [
 "2026-12-21"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Software Engineer, Agent Infrastructure",
@@ -73799,7 +73874,7 @@
 "posted_seen": [
 "2026-12-21"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Cloud Architect",
@@ -73918,7 +73993,7 @@
 "posted_seen": [
 "2026-12-21"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Customer Support Representative",
@@ -74002,7 +74077,7 @@
 "2026-12-01"
 ],
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Cloud Support Engineer",
 "company": "Canonical",
@@ -74115,7 +74190,8 @@
 "desc_len": 6205,
 "text_flags": []
 },
-"reopened": 1
+"reopened": 1,
+"closed_on": "2027-01-01"
 },
 "contentstack|srcustomersuccessmanager": {
 "first_seen": "2026-12-22",
@@ -76094,7 +76170,7 @@
 "2026-12-31"
 ],
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Billing Subject Matter Expert- Support",
 "company": "Elation Health",
@@ -76188,7 +76264,8 @@
 "desc_len": 5472,
 "text_flags": []
 },
-"reopened": 1
+"reopened": 1,
+"closed_on": "2027-01-01"
 },
 "kairospower|itsecurityanalyst": {
 "first_seen": "2026-12-22",
@@ -76792,7 +76869,7 @@
 "posted_seen": [
 "2026-12-21"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Solutions Engineer | France | Remote",
@@ -77263,7 +77340,7 @@
 "posted_seen": [
 "2026-12-21"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Customer Support (US/EMEA market, software)",
@@ -77339,7 +77416,7 @@
 "posted_seen": [
 "2026-12-21"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Site Reliability & Observability Engineer Senior",
@@ -77529,7 +77606,7 @@
 "posted_seen": [
 "2026-12-21"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Software Engineer (Go), Security Platform: Secrets Manager",
@@ -77634,7 +77711,7 @@
 "posted_seen": [
 "2026-12-22"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Enterprise Sales Engineer - TOLA",
@@ -77741,7 +77818,7 @@
 "posted_seen": [
 "2026-12-22"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "DevOps Engineer (Observability)",
@@ -77848,7 +77925,7 @@
 "posted_seen": [
 "2026-12-22"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Director, GTM Enablement",
@@ -77889,8 +77966,8 @@
 "currency": "USD",
 "period": "year",
 "text": "$211,920 - $238,410.",
-"min_vnd": 458234229,
-"max_vnd": 515513507
+"min_vnd": 459287941,
+"max_vnd": 516698934
 },
 "location_info": {
 "mode": "remote",
@@ -78051,26 +78128,26 @@
 "posted_seen": [
 "2026-12-03"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Customer Success Business Operations Manager",
 "company": "Dropbox",
-"url": "https://jobs.dropbox.com/listing/8411604?gh_jid=8411604",
+"url": "https://jobs.dropbox.com/listing/8411603?gh_jid=8411603",
 "apply_links": [
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8411604?gh_jid=8411604"
+"url": "https://jobs.dropbox.com/listing/8411603?gh_jid=8411603"
 },
 {
 "source": "Greenhouse",
-"url": "https://jobs.dropbox.com/listing/8411603?gh_jid=8411603"
+"url": "https://jobs.dropbox.com/listing/8411604?gh_jid=8411604"
 }
 ],
 "sources": [
 "Greenhouse"
 ],
-"location": "Remote - Canada: Select locations",
+"location": "Remote - US: Select locations",
 "posted": "2026-12-03",
 "score": 47,
 "breakdown": {
@@ -78098,7 +78175,7 @@
 "salary": null,
 "location_info": {
 "mode": "remote",
-"region_restricted": "Canada only",
+"region_restricted": "US only",
 "apac_friendly": false,
 "home_city": false
 },
@@ -78118,11 +78195,11 @@
 "topics": [
 [
 "customer",
-30
+35
 ],
 [
 "m365_admin",
-9
+10
 ],
 [
 "dynamics_erp",
@@ -78142,7 +78219,7 @@
 ]
 ],
 "process": [],
-"desc_len": 5967,
+"desc_len": 6799,
 "text_flags": []
 }
 },
@@ -78151,7 +78228,7 @@
 "posted_seen": [
 "2026-12-03"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Customer Success Manager, Europe",
@@ -79165,7 +79242,7 @@
 "posted_seen": [
 "2026-12-23"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Systems Engineer - Incident Response Support Team (OVERNIGHT SHIFT)",
@@ -79402,7 +79479,7 @@
 "posted_seen": [
 "2026-12-23"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "System Engineer - Incident Response Support Team",
@@ -79518,7 +79595,7 @@
 "posted_seen": [
 "2026-12-23"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Security Analyst - Vulnerability Management",
@@ -79627,7 +79704,7 @@
 "posted_seen": [
 "2026-12-23"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "GTM Engineer, Customer Success",
@@ -79831,7 +79908,7 @@
 "posted_seen": [
 "2026-12-22"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Support Engineer - Windows OS (Remote, GBR)",
@@ -79949,7 +80026,7 @@
 "posted_seen": [
 "2026-12-22"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Contract Support Analyst",
@@ -83058,7 +83135,7 @@
 "posted_seen": [
 "2026-12-23"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Automation Engineer, IT",
@@ -83177,7 +83254,7 @@
 "posted_seen": [
 "2026-12-23"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Customer Engineer, Named - Northeast",
@@ -83294,7 +83371,7 @@
 "posted_seen": [
 "2026-12-22"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Enterprise Sales Engineer - Canada",
@@ -83401,7 +83478,7 @@
 "posted_seen": [
 "2026-12-23"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "AV & Event Engineer",
@@ -83448,8 +83525,8 @@
 "currency": "USD",
 "period": "hour",
 "text": "$52.28 - $65.34",
-"min_vnd": 217046301,
-"max_vnd": 271266360
+"min_vnd": 217545400,
+"max_vnd": 271890139
 },
 "location_info": {
 "mode": "remote",
@@ -83712,7 +83789,7 @@
 "posted_seen": [
 "2026-12-22"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Strategic Account Manager (Ho Chi Minh)",
@@ -83794,7 +83871,7 @@
 "posted_seen": [
 "2026-12-22"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Customer Success Manager, Enterprise Ads Solutions",
@@ -83882,7 +83959,7 @@
 "posted_seen": [
 "2026-12-23"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Low-touch Customer Success Manager - Remote (US Central)",
@@ -83927,8 +84004,8 @@
 "currency": "USD",
 "period": "year",
 "text": "$105,975 – $116,550 • Offers Equity • $35,325 – $38,850 Commission",
-"min_vnd": 229149549,
-"max_vnd": 252015852
+"min_vnd": 229676480,
+"max_vnd": 252595364
 },
 "location_info": {
 "mode": "remote",
@@ -83994,7 +84071,7 @@
 "2026-12-23"
 ],
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Regional Sales Manager, Enterprise Install Base (Remote, East)",
 "company": "Glean",
@@ -84092,7 +84169,8 @@
 ],
 "desc_len": 6878,
 "text_flags": []
-}
+},
+"closed_on": "2027-01-01"
 },
 "broadcom|solutionsengineermanagementindiabangaloreremote": {
 "first_seen": "2026-12-24",
@@ -84100,7 +84178,7 @@
 "2026-12-23"
 ],
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Solutions Engineer Management (India, Bangalore, Remote)",
 "company": "Broadcom",
@@ -84188,7 +84266,8 @@
 "process": [],
 "desc_len": 6643,
 "text_flags": []
-}
+},
+"closed_on": "2027-01-01"
 },
 "thomsonreuters|auditaccountingaisolutionsspecialist": {
 "first_seen": "2026-12-24",
@@ -84196,7 +84275,7 @@
 "2026-12-23"
 ],
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Audit/Accounting AI Solutions Specialist",
 "company": "Thomson Reuters",
@@ -84275,7 +84354,8 @@
 "process": [],
 "desc_len": 7891,
 "text_flags": []
-}
+},
+"closed_on": "2027-01-01"
 },
 "thomsonreuters|manageraiimplementationfirmlibraryintegrations": {
 "first_seen": "2026-12-24",
@@ -84283,7 +84363,7 @@
 "2026-12-23"
 ],
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Manager, AI Implementation (Firm Library & Integrations)",
 "company": "Thomson Reuters",
@@ -84386,7 +84466,8 @@
 "process": [],
 "desc_len": 9335,
 "text_flags": []
-}
+},
+"closed_on": "2027-01-01"
 },
 "ebay|techsolutionsspecialist": {
 "first_seen": "2026-12-24",
@@ -84686,7 +84767,7 @@
 "posted_seen": [
 "2026-12-24"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Consultant",
@@ -84771,7 +84852,7 @@
 "posted_seen": [
 "2026-12-24"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Scheduling Trainer, VES",
@@ -84858,7 +84939,7 @@
 "posted_seen": [
 "2026-12-24"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Sales Operations Analyst",
@@ -88298,7 +88379,7 @@
 "posted_seen": [
 "2026-12-23"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Engineering Manager, Trigger and Catalogue",
@@ -88400,7 +88481,7 @@
 ]
 ],
 "process": [],
-"desc_len": 6720,
+"desc_len": 6712,
 "text_flags": []
 }
 },
@@ -88498,7 +88579,7 @@
 "posted_seen": [
 "2026-12-24"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Engineering & Product Enablement Partner",
@@ -88593,7 +88674,7 @@
 "posted_seen": [
 "2026-12-24"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Manager, Support Engineering (EMEA)",
@@ -88702,7 +88783,7 @@
 "posted_seen": [
 "2026-12-10"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Customer Engineer, Majors",
@@ -88819,7 +88900,7 @@
 "posted_seen": [
 "2026-12-04"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Account Manager, Dropbox Agent Cloud",
@@ -89117,7 +89198,7 @@
 "posted_seen": [
 "2026-12-24"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Customer Success Manager",
@@ -89163,8 +89244,8 @@
 "currency": "USD",
 "period": "year",
 "text": "$100K – $140K • Offers Equity • Offers Bonus",
-"min_vnd": 216229817,
-"max_vnd": 302721744
+"min_vnd": 216727039,
+"max_vnd": 303417855
 },
 "location_info": {
 "mode": "remote",
@@ -89327,7 +89408,7 @@
 "posted_seen": [
 "2026-12-24"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Order Operations Analyst",
@@ -89406,7 +89487,7 @@
 ]
 ],
 "process": [],
-"desc_len": 6463,
+"desc_len": 6455,
 "text_flags": []
 }
 },
@@ -89415,7 +89496,7 @@
 "posted_seen": [
 "2026-12-24"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Customer Reliability Engineer",
@@ -89520,7 +89601,7 @@
 ]
 ],
 "process": [],
-"desc_len": 8042,
+"desc_len": 8034,
 "text_flags": []
 }
 },
@@ -89529,7 +89610,7 @@
 "posted_seen": [
 "2026-12-24"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Resident Network Engineer",
@@ -89634,7 +89715,7 @@
 ]
 ],
 "process": [],
-"desc_len": 6470,
+"desc_len": 6462,
 "text_flags": []
 }
 },
@@ -89643,7 +89724,7 @@
 "posted_seen": [
 "2026-12-24"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Security Engineer",
@@ -89699,8 +89780,8 @@
 "currency": "USD",
 "period": "year",
 "text": "",
-"min_vnd": 291910253,
-"max_vnd": 356779198
+"min_vnd": 292581503,
+"max_vnd": 357599615
 },
 "location_info": {
 "mode": "remote",
@@ -89763,7 +89844,7 @@
 ]
 ],
 "process": [],
-"desc_len": 7721,
+"desc_len": 7713,
 "text_flags": []
 }
 },
@@ -89772,7 +89853,7 @@
 "posted_seen": [
 "2026-12-24"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Solution Architect - US",
@@ -89820,8 +89901,8 @@
 "currency": "USD",
 "period": "year",
 "text": "",
-"min_vnd": 324344726,
-"max_vnd": 367590689
+"min_vnd": 325090559,
+"max_vnd": 368435967
 },
 "location_info": {
 "mode": "remote",
@@ -89886,7 +89967,7 @@
 ]
 ],
 "process": [],
-"desc_len": 6397,
+"desc_len": 6389,
 "text_flags": []
 }
 },
@@ -89895,7 +89976,7 @@
 "posted_seen": [
 "2026-12-24"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "IBM z/OS Systems Administrator",
@@ -89992,7 +90073,7 @@
 ]
 ],
 "process": [],
-"desc_len": 5270,
+"desc_len": 5262,
 "text_flags": []
 }
 },
@@ -90001,7 +90082,7 @@
 "posted_seen": [
 "2026-12-24"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Associate Systems Admin",
@@ -90093,7 +90174,7 @@
 ]
 ],
 "process": [],
-"desc_len": 4816,
+"desc_len": 4808,
 "text_flags": []
 }
 },
@@ -90102,7 +90183,7 @@
 "posted_seen": [
 "2026-12-24"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Principal Solutions Engineer, Amazon Connect",
@@ -90208,7 +90289,7 @@
 ]
 ],
 "process": [],
-"desc_len": 10679,
+"desc_len": 10671,
 "text_flags": []
 }
 },
@@ -90217,7 +90298,7 @@
 "posted_seen": [
 "2026-12-24"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior People Operations Specialist",
@@ -90304,7 +90385,7 @@
 ]
 ],
 "process": [],
-"desc_len": 9583,
+"desc_len": 9575,
 "text_flags": []
 }
 },
@@ -90410,7 +90491,7 @@
 "posted_seen": [
 "2026-12-24"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Sr. Sales Commission Analyst",
@@ -90493,7 +90574,7 @@
 ]
 ],
 "process": [],
-"desc_len": 7534,
+"desc_len": 7526,
 "text_flags": []
 }
 },
@@ -90502,7 +90583,7 @@
 "posted_seen": [
 "2026-12-23"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Information Technology Services Support Specialist",
@@ -90606,7 +90687,7 @@
 ]
 ],
 "process": [],
-"desc_len": 8196,
+"desc_len": 8188,
 "text_flags": []
 }
 },
@@ -90616,7 +90697,7 @@
 "2026-12-23"
 ],
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
 "company": "CrowdStrike",
@@ -90728,14 +90809,15 @@
 "process": [],
 "desc_len": 6501,
 "text_flags": []
-}
+},
+"closed_on": "2027-01-01"
 },
 "crowdstrike|incidentresponseseniorconsultant": {
 "first_seen": "2026-12-25",
 "posted_seen": [
 "2026-12-24"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Incident Response Senior Consultant",
@@ -90846,7 +90928,7 @@
 "posted_seen": [
 "2026-12-24"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Network Development Engineer, IT Cloud & Infrastructure (Remote)",
@@ -90897,8 +90979,8 @@
 "currency": "USD",
 "period": "year",
 "text": "salary range for this position for all U.S. candidates is $85,000 - $120,000 (in",
-"min_vnd": 183795345,
-"max_vnd": 259475781
+"min_vnd": 184217983,
+"max_vnd": 260072447
 },
 "location_info": {
 "mode": "remote",
@@ -93950,7 +94032,7 @@
 "posted_seen": [
 "2026-12-24"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Digital Solutions Manager (Ho Chi Minh City)",
@@ -94030,7 +94112,7 @@
 "posted_seen": [
 "2026-12-25"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Platform Professional Services Architect (Remote, MEX)",
@@ -94142,7 +94224,7 @@
 ]
 ],
 "process": [],
-"desc_len": 8858,
+"desc_len": 8850,
 "text_flags": []
 }
 },
@@ -94151,7 +94233,7 @@
 "posted_seen": [
 "2026-12-25"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Subcontractor Manager - Incident Response Services (Remote)",
@@ -94236,7 +94318,7 @@
 ]
 ],
 "process": [],
-"desc_len": 7108,
+"desc_len": 7100,
 "text_flags": []
 }
 },
@@ -94245,7 +94327,7 @@
 "posted_seen": [
 "2026-12-24"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Incident Response Technical Program Manager",
@@ -94321,7 +94403,7 @@
 ]
 ],
 "process": [],
-"desc_len": 4179,
+"desc_len": 4171,
 "text_flags": []
 }
 },
@@ -94330,7 +94412,7 @@
 "posted_seen": [
 "2026-12-25"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "CrowdStrike Next-Gen SIEM Associate Consultant (Remote)",
@@ -94382,8 +94464,8 @@
 "currency": "USD",
 "period": "year",
 "text": "salary range for this position for all U.S. candidates is $70,000 - $95,000 per ",
-"min_vnd": 151360872,
-"max_vnd": 205418326
+"min_vnd": 151708927,
+"max_vnd": 205890687
 },
 "location_info": {
 "mode": "remote",
@@ -94457,7 +94539,7 @@
 "posted_seen": [
 "2026-12-25"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Trainer",
@@ -94559,7 +94641,7 @@
 "posted_seen": [
 "2026-12-25"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Customer Success Manager, APAC",
@@ -97025,7 +97107,7 @@
 "posted_seen": [
 "2026-12-26"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Professional Services Associate Project Manager (Remote)",
@@ -97112,7 +97194,7 @@
 ]
 ],
 "process": [],
-"desc_len": 7023,
+"desc_len": 7015,
 "text_flags": [
 "buzzwords"
 ]
@@ -97123,7 +97205,7 @@
 "posted_seen": [
 "2026-12-26"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
@@ -97229,7 +97311,7 @@
 ]
 ],
 "process": [],
-"desc_len": 7990,
+"desc_len": 7982,
 "text_flags": []
 }
 },
@@ -97683,7 +97765,7 @@
 "2026-12-27"
 ],
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Implementations Configuration Specialist - Canada",
 "company": "AutoFi",
@@ -97774,7 +97856,8 @@
 "process": [],
 "desc_len": 9887,
 "text_flags": []
-}
+},
+"closed_on": "2027-01-01"
 },
 "nebius|technicalprojectmanagermajormaintenances": {
 "first_seen": "2026-12-27",
@@ -97884,25 +97967,26 @@
 "appfire|seniorsolutionengineerpresalesatlassianecosystem": {
 "first_seen": "2026-12-27",
 "posted_seen": [
-"2026-12-27"
+"2026-12-27",
+"2027-01-01"
 ],
-"last_seen": "2026-12-27",
-"status": "closed",
+"last_seen": "2027-01-01",
+"status": "open",
 "job": {
-"title": "Senior Solution Engineer (Presales) - Atlassian Ecosystem",
+"title": "Senior Solution Engineer (Presales)- Atlassian Ecosystem",
 "company": "Appfire",
-"url": "https://jobicy.com/jobs/171962-senior-solution-engineer-presales-atlassian-ecosystem",
+"url": "https://jobicy.com/jobs/173932-senior-solution-engineer-presales-atlassian-ecosystem-2",
 "apply_links": [
 {
 "source": "Jobicy",
-"url": "https://jobicy.com/jobs/171962-senior-solution-engineer-presales-atlassian-ecosystem"
+"url": "https://jobicy.com/jobs/173932-senior-solution-engineer-presales-atlassian-ecosystem-2"
 }
 ],
 "sources": [
 "Jobicy"
 ],
-"location": "Bulgaria",
-"posted": "2026-12-27",
+"location": "Canada",
+"posted": "2027-01-01",
 "score": 49,
 "breakdown": {
 "skills": 22,
@@ -97929,7 +98013,7 @@
 "salary": null,
 "location_info": {
 "mode": "remote",
-"region_restricted": "Bulgaria only",
+"region_restricted": "Canada only",
 "apac_friendly": false,
 "home_city": false
 },
@@ -97942,8 +98026,7 @@
 "type_label": "Product company",
 "type_reason": "ad describes the company's own product",
 "industry": [
-"SaaS",
-"Insurance"
+"SaaS"
 ],
 "hq": "",
 "site": "",
@@ -97992,10 +98075,10 @@
 ]
 ],
 "process": [],
-"desc_len": 6046,
+"desc_len": 6551,
 "text_flags": []
 },
-"closed_on": "2026-12-28"
+"reopened": 1
 },
 "nebius|sitereliabilityengineerinnetworkinfrastructure": {
 "first_seen": "2026-12-27",
@@ -98210,7 +98293,7 @@
 "posted_seen": [
 "2026-12-27"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Service Desk Technician Tier 1",
@@ -98426,7 +98509,7 @@
 "2026-12-26"
 ],
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Technical Support Engineer, APAC",
 "company": "Jamf",
@@ -98540,7 +98623,8 @@
 "text_flags": [
 "buzzwords"
 ]
-}
+},
+"closed_on": "2027-01-01"
 },
 "enable|seniorstrategiccustomersuccessmanager": {
 "first_seen": "2026-12-27",
@@ -98548,7 +98632,7 @@
 "2026-12-26"
 ],
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Strategic Customer Success Manager",
 "company": "Enable",
@@ -98639,7 +98723,8 @@
 "text_flags": [
 "unnamed_client"
 ]
-}
+},
+"closed_on": "2027-01-01"
 },
 "jamf|professionalservicesengineeri": {
 "first_seen": "2026-12-27",
@@ -98647,7 +98732,7 @@
 "2026-12-26"
 ],
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Professional Services Engineer I",
 "company": "Jamf",
@@ -98757,7 +98842,8 @@
 "process": [],
 "desc_len": 9446,
 "text_flags": []
-}
+},
+"closed_on": "2027-01-01"
 },
 "eve|integrationsengineer": {
 "first_seen": "2026-12-27",
@@ -98765,7 +98851,7 @@
 "2026-12-26"
 ],
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Integrations Engineer",
 "company": "Eve",
@@ -98873,7 +98959,8 @@
 "process": [],
 "desc_len": 7229,
 "text_flags": []
-}
+},
+"closed_on": "2027-01-01"
 },
 "tailscale|fde": {
 "first_seen": "2026-12-27",
@@ -99334,7 +99421,7 @@
 "posted_seen": [
 "2026-12-26"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Insight Channel Sales Engineer",
@@ -99846,7 +99933,7 @@
 },
 "jobgether|accountmanageremea": {
 "first_seen": "2026-12-27",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Account Manager - EMEA",
@@ -99904,7 +99991,7 @@
 "topics": [
 [
 "customer",
-23
+22
 ],
 [
 "m365_admin",
@@ -99924,7 +100011,7 @@
 ]
 ],
 "process": [],
-"desc_len": 5044,
+"desc_len": 5022,
 "text_flags": [
 "buzzwords"
 ]
@@ -99935,7 +100022,7 @@
 "posted_seen": [
 "2026-12-28"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Sales Engineer",
@@ -100032,7 +100119,7 @@
 "posted_seen": [
 "2026-12-28"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Balance Sheet Strategy Analyst",
@@ -100250,7 +100337,7 @@
 "posted_seen": [
 "2026-12-28"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "ERP Product Manager",
@@ -100343,7 +100430,7 @@
 "posted_seen": [
 "2026-12-28"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Manager of CX Enablement",
@@ -100673,7 +100760,7 @@
 "posted_seen": [
 "2026-12-27"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Business Travel Consultant - English - Remote Portugal",
@@ -100765,7 +100852,7 @@
 "posted_seen": [
 "2026-12-27"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Customer Success Manager",
@@ -100857,7 +100944,7 @@
 "2026-12-27"
 ],
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Customer Experience - 5th hire, build with AI",
 "company": "Kovo",
@@ -100942,7 +101029,8 @@
 "process": [],
 "desc_len": 5733,
 "text_flags": []
-}
+},
+"closed_on": "2027-01-01"
 },
 "jamf|enterprisesupportengineer": {
 "first_seen": "2026-12-28",
@@ -100950,7 +101038,7 @@
 "2026-12-27"
 ],
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Enterprise Support Engineer, APAC",
 "company": "Jamf",
@@ -101065,7 +101153,8 @@
 "text_flags": [
 "buzzwords"
 ]
-}
+},
+"closed_on": "2027-01-01"
 },
 "extrahop|supportengineeriuk": {
 "first_seen": "2026-12-28",
@@ -101073,7 +101162,7 @@
 "2026-12-27"
 ],
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Support Engineer I | UK",
 "company": "ExtraHop",
@@ -101181,14 +101270,15 @@
 ],
 "desc_len": 7731,
 "text_flags": []
-}
+},
+"closed_on": "2027-01-01"
 },
 "longviewsystems|technicalconsultantd365financeoperations": {
 "first_seen": "2026-12-28",
 "posted_seen": [
 "2026-12-27"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Consultant, D365 Finance & Operations",
@@ -101785,7 +101875,7 @@
 "posted_seen": [
 "2026-12-28"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "IT Specialist",
@@ -101963,7 +102053,7 @@
 "posted_seen": [
 "2026-12-29"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Help Desk Analyst",
@@ -102284,7 +102374,7 @@
 "posted_seen": [
 "2026-12-29"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Supplier Success Professional (B2B Customer Support) - Bilingual Norwegian/English",
@@ -102461,7 +102551,7 @@
 "posted_seen": [
 "2026-12-29"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Solutions Engineer",
@@ -102564,7 +102654,7 @@
 "posted_seen": [
 "2026-12-29"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Manager – Customer Success (AI Field Services | AI & ML) | USA",
@@ -102664,7 +102754,7 @@
 "posted_seen": [
 "2026-12-29"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Techical Support",
@@ -102786,7 +102876,7 @@
 "posted_seen": [
 "2026-12-29"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Five9 Telephony Admin",
@@ -102906,7 +102996,7 @@
 "posted_seen": [
 "2026-12-29"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Director, Support Engineering",
@@ -103007,7 +103097,7 @@
 "posted_seen": [
 "2026-12-29"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Account Manager (TAM)",
@@ -103106,7 +103196,7 @@
 "posted_seen": [
 "2026-12-28"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Solution Architect - United States",
@@ -103226,7 +103316,7 @@
 "posted_seen": [
 "2026-12-28"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Tech Support Specialist I (Spanish Bilingual)",
@@ -103328,7 +103418,7 @@
 "posted_seen": [
 "2026-12-28"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Support Engineer - APAC - FTC",
@@ -103433,7 +103523,7 @@
 "posted_seen": [
 "2026-12-28"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Support Engineer - AMERS - FTC",
@@ -103538,7 +103628,7 @@
 "posted_seen": [
 "2026-12-28"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Support Specialist - Tier 1 - US Remote",
@@ -103625,7 +103715,7 @@
 "posted_seen": [
 "2026-12-28"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Quality Insights Lead",
@@ -103715,7 +103805,7 @@
 "posted_seen": [
 "2026-12-28"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Customer Success Advisor - US Remote",
@@ -103806,7 +103896,7 @@
 "posted_seen": [
 "2026-12-28"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Customer Success Manager (Nordics & Benelux)",
@@ -103885,7 +103975,7 @@
 "posted_seen": [
 "2026-12-28"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Customer Success Manager",
@@ -103973,7 +104063,7 @@
 "posted_seen": [
 "2026-12-28"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Technical Support Engineer(Singapore; 12pm-9pm shift)",
@@ -104070,7 +104160,7 @@
 "posted_seen": [
 "2026-12-28"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Customer Success Manager - EMEA",
@@ -104180,7 +104270,7 @@
 "posted_seen": [
 "2026-12-28"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Implementation Specialist, Professional Services",
@@ -104284,7 +104374,7 @@
 "posted_seen": [
 "2026-12-28"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Manager, Identity and Access Management",
@@ -104406,7 +104496,7 @@
 "posted_seen": [
 "2026-12-28"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Portal Developer",
@@ -104856,7 +104946,7 @@
 "2026-12-28"
 ],
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "IT Platform Specialist",
 "company": "Công Ty TNHH De Heus",
@@ -104942,14 +105032,15 @@
 "process": [],
 "desc_len": 869,
 "text_flags": []
-}
+},
+"closed_on": "2027-01-01"
 },
 "1password|staffdevopsengineerapono": {
 "first_seen": "2026-12-29",
 "posted_seen": [
 "2026-12-29"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Staff DevOps Engineer, Apono",
@@ -105062,7 +105153,7 @@
 "posted_seen": [
 "2026-12-28"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Technical Support Representative",
@@ -105104,8 +105195,8 @@
 "currency": "USD",
 "period": "year",
 "text": "",
-"min_vnd": 78482774,
-"max_vnd": 122829348
+"min_vnd": 78663246,
+"max_vnd": 123111795
 },
 "location_info": {
 "mode": "remote",
@@ -105152,7 +105243,7 @@
 ]
 ],
 "process": [],
-"desc_len": 6675,
+"desc_len": 6667,
 "text_flags": [
 "buzzwords"
 ]
@@ -105267,7 +105358,7 @@
 "posted_seen": [
 "2026-12-30"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Customer Support Representative - India",
@@ -105573,7 +105664,7 @@
 "posted_seen": [
 "2026-12-30"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Service Desk/System Administrator",
@@ -105697,7 +105788,7 @@
 "posted_seen": [
 "2026-12-30"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Business Travel Consultant (English Speaking) - Out of Hours",
@@ -105790,7 +105881,7 @@
 "posted_seen": [
 "2026-12-30"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Customer Success Manager - EMEA",
@@ -106498,7 +106589,7 @@
 "posted_seen": [
 "2026-12-30"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Software Engineer",
@@ -106781,7 +106872,7 @@
 "posted_seen": [
 "2026-12-29"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Field Support Technician",
@@ -106865,7 +106956,7 @@
 "posted_seen": [
 "2026-12-29"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Professional Services Integrations Consultant",
@@ -106979,7 +107070,7 @@
 "posted_seen": [
 "2026-12-29"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Order Processing Tech Support Specialist",
@@ -107075,7 +107166,7 @@
 "posted_seen": [
 "2026-12-29"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Client Success Manager, Enterprise",
@@ -107167,7 +107258,7 @@
 "posted_seen": [
 "2026-12-29"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Technical Account Manager",
@@ -107273,7 +107364,7 @@
 "posted_seen": [
 "2026-12-29"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Sr. Customer Success Manager",
@@ -107356,7 +107447,7 @@
 "posted_seen": [
 "2026-12-29"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Data Engineer",
@@ -107448,7 +107539,7 @@
 "posted_seen": [
 "2026-12-29"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Chief Product & Technology Officer (CPTO)",
@@ -107641,22 +107732,27 @@
 "posted_seen": [
 "2026-12-29"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Sales Engineering Director - Emerging Markets",
 "company": "Zscaler",
-"url": "https://job-boards.greenhouse.io/zscaler/jobs/5300689007",
+"url": "https://remoteOK.com/remote-jobs/remote-sales-engineering-director-emerging-markets-zscaler-1139589",
 "apply_links": [
+{
+"source": "Remote OK",
+"url": "https://remoteOK.com/remote-jobs/remote-sales-engineering-director-emerging-markets-zscaler-1139589"
+},
 {
 "source": "Greenhouse",
 "url": "https://job-boards.greenhouse.io/zscaler/jobs/5300689007"
 }
 ],
 "sources": [
+"Remote OK",
 "Greenhouse"
 ],
-"location": "Remote - United Arab Emirates",
+"location": "EMEA",
 "posted": "2026-12-29",
 "score": 39,
 "breakdown": {
@@ -107681,11 +107777,13 @@
 "salary": null,
 "location_info": {
 "mode": "remote",
-"region_restricted": "UAE only",
+"region_restricted": "Europe only",
 "apac_friendly": false,
 "home_city": false
 },
-"tags": [],
+"tags": [
+"programming"
+],
 "company_info": {
 "type": "product",
 "type_label": "Product company",
@@ -107730,7 +107828,7 @@
 ]
 ],
 "process": [],
-"desc_len": 6660,
+"desc_len": 6962,
 "text_flags": []
 }
 },
@@ -107921,7 +108019,7 @@
 "posted_seen": [
 "2026-12-24"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Service Engineer (Mechanical–Technical Support / Working Location: HCM City)",
@@ -107988,7 +108086,7 @@
 "posted_seen": [
 "2026-12-29"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Program Manager, GTM Enablement Onboarding & Content",
@@ -108066,7 +108164,7 @@
 "posted_seen": [
 "2026-12-30"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Lead Salesforce Developer",
@@ -108113,8 +108211,8 @@
 "currency": "USD",
 "period": "year",
 "text": "",
-"min_vnd": 281098762,
-"max_vnd": 345967708
+"min_vnd": 281745151,
+"max_vnd": 346763263
 },
 "location_info": {
 "mode": "remote",
@@ -108197,7 +108295,7 @@
 ]
 ],
 "process": [],
-"desc_len": 8109,
+"desc_len": 8101,
 "text_flags": []
 }
 },
@@ -108206,7 +108304,7 @@
 "posted_seen": [
 "2026-12-30"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Technical Support Lead (6 Month Fixed-Term)",
@@ -108285,7 +108383,7 @@
 ]
 ],
 "process": [],
-"desc_len": 7397,
+"desc_len": 7389,
 "text_flags": []
 }
 },
@@ -108294,7 +108392,7 @@
 "posted_seen": [
 "2026-12-29"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Staff DevOps Eng",
@@ -108336,8 +108434,8 @@
 "currency": "USD",
 "period": "year",
 "text": "",
-"min_vnd": 237852799,
-"max_vnd": 356779198
+"min_vnd": 238399743,
+"max_vnd": 357599615
 },
 "location_info": {
 "mode": "remote",
@@ -108412,7 +108510,7 @@
 "process": [
 "Participate in technical interviews with prospective candidates, evaluating technical depth, engineering experience, architectural knowledge, and problem-solving capabilities to support recruiting and hiring decisions."
 ],
-"desc_len": 8750,
+"desc_len": 8742,
 "text_flags": []
 }
 },
@@ -108421,7 +108519,7 @@
 "posted_seen": [
 "2026-12-31"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Basque (Euskara) & English | Remote Customer Support | Phone & Email",
@@ -108515,7 +108613,7 @@
 "posted_seen": [
 "2026-12-30"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Cybersecurity Engineer",
@@ -108639,7 +108737,7 @@
 "posted_seen": [
 "2026-12-30"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Microsoft Dynamics 365 Developer",
@@ -108752,7 +108850,7 @@
 "posted_seen": [
 "2026-12-30"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior DevOps Engineer (Azure)",
@@ -108858,7 +108956,7 @@
 "posted_seen": [
 "2026-12-31"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Member Support Specialist",
@@ -108938,7 +109036,7 @@
 "posted_seen": [
 "2026-12-31"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Customer Support Agent",
@@ -108981,8 +109079,8 @@
 "currency": "USD",
 "period": "hour",
 "text": "compensation packages, inclusive of hourly pay, incentives, and benefits. The ho",
-"min_vnd": 78880637,
-"max_vnd": 91335475
+"min_vnd": 79062024,
+"max_vnd": 91545501
 },
 "location_info": {
 "mode": "remote",
@@ -109034,7 +109132,7 @@
 "posted_seen": [
 "2026-12-31"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Customer Success Specialist",
@@ -109119,7 +109217,7 @@
 "2026-12-31"
 ],
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Software Engineer",
 "company": "webAI",
@@ -109209,7 +109307,8 @@
 "process": [],
 "desc_len": 7091,
 "text_flags": []
-}
+},
+"closed_on": "2027-01-01"
 },
 "webai|autonomyintegrationengineer": {
 "first_seen": "2026-12-31",
@@ -109217,7 +109316,7 @@
 "2026-12-31"
 ],
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Autonomy Integration Engineer",
 "company": "webAI",
@@ -109306,7 +109405,8 @@
 "process": [],
 "desc_len": 8512,
 "text_flags": []
-}
+},
+"closed_on": "2027-01-01"
 },
 "webai|missionintegrationengineer": {
 "first_seen": "2026-12-31",
@@ -109314,7 +109414,7 @@
 "2026-12-31"
 ],
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Mission Integration Engineer",
 "company": "webAI",
@@ -109409,7 +109509,8 @@
 "process": [],
 "desc_len": 7294,
 "text_flags": []
-}
+},
+"closed_on": "2027-01-01"
 },
 "mks2technologies|dataopsengineer": {
 "first_seen": "2026-12-31",
@@ -109417,7 +109518,7 @@
 "2026-12-31"
 ],
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Data Ops Engineer",
 "company": "MKS2 Technologies",
@@ -109519,7 +109620,8 @@
 "process": [],
 "desc_len": 5913,
 "text_flags": []
-}
+},
+"closed_on": "2027-01-01"
 },
 "mks2technologies|dataengineer": {
 "first_seen": "2026-12-31",
@@ -109527,7 +109629,7 @@
 "2026-12-31"
 ],
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Data Engineer",
 "company": "MKS2 Technologies",
@@ -109621,14 +109723,15 @@
 "process": [],
 "desc_len": 6150,
 "text_flags": []
-}
+},
+"closed_on": "2027-01-01"
 },
 "highlightta|customersupportspecialist": {
 "first_seen": "2026-12-31",
 "posted_seen": [
 "2026-12-31"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Customer Support Specialist",
@@ -109732,7 +109835,7 @@
 "2026-12-31"
 ],
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Cloud Field Engineering Manager",
 "company": "Canonical",
@@ -109845,7 +109948,8 @@
 "process": [],
 "desc_len": 6869,
 "text_flags": []
-}
+},
+"closed_on": "2027-01-01"
 },
 "obsidiansecurity|seniorsolutionsengineercentral": {
 "first_seen": "2026-12-31",
@@ -109853,7 +109957,7 @@
 "2026-12-31"
 ],
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Solutions Engineer - Central",
 "company": "Obsidian Security",
@@ -109944,7 +110048,8 @@
 "process": [],
 "desc_len": 5383,
 "text_flags": []
-}
+},
+"closed_on": "2027-01-01"
 },
 "serval|solutionsengineerfederal": {
 "first_seen": "2026-12-31",
@@ -109952,7 +110057,7 @@
 "2026-12-31"
 ],
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Solutions Engineer, Federal",
 "company": "Serval",
@@ -110060,7 +110165,8 @@
 "process": [],
 "desc_len": 5975,
 "text_flags": []
-}
+},
+"closed_on": "2027-01-01"
 },
 "nebius|sitereliabilityengineerinhardwareinfrastructure": {
 "first_seen": "2026-12-31",
@@ -110068,7 +110174,7 @@
 "2026-12-31"
 ],
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Site Reliability Engineer in Hardware Infrastructure",
 "company": "Nebius",
@@ -110163,7 +110269,8 @@
 "process": [],
 "desc_len": 3338,
 "text_flags": []
-}
+},
+"closed_on": "2027-01-01"
 },
 "five9|midmarketsolutionsconsultant": {
 "first_seen": "2026-12-31",
@@ -110171,7 +110278,7 @@
 "2026-12-31"
 ],
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Mid-Market Solutions Consultant",
 "company": "Five9",
@@ -110261,7 +110368,8 @@
 "process": [],
 "desc_len": 5350,
 "text_flags": []
-}
+},
+"closed_on": "2027-01-01"
 },
 "roboflow|gtmsystemsengineer": {
 "first_seen": "2026-12-31",
@@ -110269,7 +110377,7 @@
 "2026-12-31"
 ],
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "GTM Systems Engineer",
 "company": "Roboflow",
@@ -110378,14 +110486,15 @@
 ],
 "desc_len": 9670,
 "text_flags": []
-}
+},
+"closed_on": "2027-01-01"
 },
 "tripactions|seniorclientsuccessmanagernavanpremier": {
 "first_seen": "2026-12-31",
 "posted_seen": [
 "2026-12-31"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Client Success Manager, Navan Premier",
@@ -110470,7 +110579,7 @@
 "posted_seen": [
 "2026-12-31"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Premier Corporate Travel Consultant, Fashion & Executive Travel",
@@ -110553,7 +110662,7 @@
 "2026-12-31"
 ],
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Technical Product Manager - AI Compute Platform",
 "company": "Nebius",
@@ -110663,7 +110772,8 @@
 "process": [],
 "desc_len": 9991,
 "text_flags": []
-}
+},
+"closed_on": "2027-01-01"
 },
 "nebius|seniorsitereliabilityengineertokenfactoryinferenceplatform": {
 "first_seen": "2026-12-31",
@@ -110671,7 +110781,7 @@
 "2026-12-31"
 ],
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Site Reliability Engineer — Token Factory (Inference Platform)",
 "company": "Nebius",
@@ -110770,14 +110880,15 @@
 "process": [],
 "desc_len": 4180,
 "text_flags": []
-}
+},
+"closed_on": "2027-01-01"
 },
 "proof|enterprisecustomersuccessmanager": {
 "first_seen": "2026-12-31",
 "posted_seen": [
 "2026-12-30"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Enterprise Customer Success Manager",
@@ -110877,7 +110988,7 @@
 "posted_seen": [
 "2026-12-30"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Customer Success Specialist",
@@ -110953,7 +111064,7 @@
 "posted_seen": [
 "2026-12-30"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Support Operations Lead",
@@ -111045,7 +111156,7 @@
 "posted_seen": [
 "2026-12-30"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Architect, Platform Security",
@@ -111169,7 +111280,7 @@
 "2026-12-30"
 ],
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Site Reliability Engineer",
 "company": "Rise8",
@@ -111276,7 +111387,8 @@
 "process": [],
 "desc_len": 6691,
 "text_flags": []
-}
+},
+"closed_on": "2027-01-01"
 },
 "axon|accountmanagermajors": {
 "first_seen": "2026-12-31",
@@ -111284,7 +111396,7 @@
 "2026-12-30"
 ],
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Account Manager, Majors",
 "company": "Axon",
@@ -111376,11 +111488,12 @@
 "process": [],
 "desc_len": 7196,
 "text_flags": []
-}
+},
+"closed_on": "2027-01-01"
 },
 "angeheuert|forwarddeployedaiengineermwd": {
 "first_seen": "2026-12-31",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Forward Deployed AI Engineer (m/w/d)",
@@ -111397,9 +111510,9 @@
 ],
 "location": "Homeoffice",
 "posted": null,
-"score": 40,
+"score": 41,
 "breakdown": {
-"skills": 34,
+"skills": 35,
 "role": 0,
 "level": 6,
 "location": 0,
@@ -111412,7 +111525,8 @@
 "Azure",
 "APIs",
 "Enterprise clients",
-"Microsoft stack"
+"Microsoft stack",
+"English"
 ],
 "missing": [
 "Linux",
@@ -111486,13 +111600,13 @@
 ]
 ],
 "process": [],
-"desc_len": 4459,
+"desc_len": 4481,
 "text_flags": []
 }
 },
 "secfix|productsupportspecialisttalentpool": {
 "first_seen": "2026-12-31",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Product Support Specialist (Talent Pool)",
@@ -111611,7 +111725,7 @@
 },
 "netzbest|seniorsystemadministratormwdmicrosoftcloudcitrix": {
 "first_seen": "2026-12-31",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Senior Systemadministrator (m/w/d) – Microsoft Cloud & Citrix",
@@ -111720,7 +111834,7 @@
 "fioneer|seniorendpointmanagementengineer": {
 "first_seen": "2026-12-31",
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Endpoint Management Engineer",
 "company": "Fioneer",
@@ -111834,12 +111948,13 @@
 "process": [],
 "desc_len": 6845,
 "text_flags": []
-}
+},
+"closed_on": "2027-01-01"
 },
 "angeheuertpersonalberatung|forwarddeployedaiengineermwd": {
 "first_seen": "2026-12-31",
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Forward Deployed AI Engineer (m/w/d)",
 "company": "ANGEHEUERT GmbH Personalberatung",
@@ -111946,12 +112061,13 @@
 "process": [],
 "desc_len": 4459,
 "text_flags": []
-}
+},
+"closed_on": "2027-01-01"
 },
 "sift|seniorsalesengineer": {
 "first_seen": "2026-12-31",
 "last_seen": "2026-12-31",
-"status": "open",
+"status": "closed",
 "job": {
 "title": "Senior Sales Engineer",
 "company": "Sift",
@@ -112041,11 +112157,12 @@
 "process": [],
 "desc_len": 6104,
 "text_flags": []
-}
+},
+"closed_on": "2027-01-01"
 },
 "pennylanesas|salesforceengineeringmanager": {
 "first_seen": "2026-12-31",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Salesforce Engineering Manager",
@@ -112111,7 +112228,7 @@
 ],
 [
 "customer",
-12
+11
 ],
 [
 "m365_admin",
@@ -112146,13 +112263,13 @@
 "Technical assessment and debriefing with the CRM Team",
 "Final Round with one of our Co-Founders and a Senior Engineering Manager We make sure we move fast ; you can expect the recruitment process with us to last between 15 and 25 days in total."
 ],
-"desc_len": 11056,
+"desc_len": 11034,
 "text_flags": []
 }
 },
 "360learning|solutionexpert": {
 "first_seen": "2026-12-31",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Solution Expert",
@@ -112244,7 +112361,7 @@
 },
 "360learning|keyaccountmanagermidmarket": {
 "first_seen": "2026-12-31",
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Key Account Manager Mid Market",
@@ -112333,7 +112450,7 @@
 "posted_seen": [
 "2026-12-30"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Chuyên Viên Network & Helpdesk",
@@ -112406,7 +112523,7 @@
 "posted_seen": [
 "2026-12-30"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Product IT Specialist (HCM) - Experience In Vitro Diagnostics (IVD) Field",
@@ -112486,7 +112603,7 @@
 "posted_seen": [
 "2026-12-30"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "Chuyên Viên System & Vận Hành",
@@ -112573,7 +112690,7 @@
 "posted_seen": [
 "2026-12-30"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "SAP SD / O2C Functional Consultant (Hanoi & HCMC)",
@@ -112640,7 +112757,7 @@
 "posted_seen": [
 "2026-12-31"
 ],
-"last_seen": "2026-12-31",
+"last_seen": "2027-01-01",
 "status": "open",
 "job": {
 "title": "[SX/EIT-MM] Senior Embedded Technical Specialist / Expert (8+ Years of Experience)",
@@ -112714,7 +112831,3486 @@
 "desc_len": 2352,
 "text_flags": []
 }
+},
+"motorolasolutions|devopsengineerusremote": {
+"first_seen": "2027-01-01",
+"posted_seen": [
+"2026-12-31"
+],
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "DevOps Engineer (US Remote)",
+"company": "Motorola Solutions",
+"url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-us-remote-motorola-solutions-1139601",
+"apply_links": [
+{
+"source": "Remote OK",
+"url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-us-remote-motorola-solutions-1139601"
+}
+],
+"sources": [
+"Remote OK"
+],
+"location": "US Only",
+"posted": "2026-12-31",
+"score": 37,
+"breakdown": {
+"skills": 19,
+"role": 12,
+"level": 6,
+"location": 0,
+"language": 0
+},
+"family": "Possible fit",
+"matched": [
+"Azure",
+"APIs",
+"Enterprise clients",
+"Knowledge base",
+"Workflow automation",
+"Business analysis"
+],
+"missing": [
+"AWS",
+"Google Cloud",
+"Python"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "US only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"devops"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [
+"SaaS",
+"Healthcare",
+"Developer tools"
+],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"containers",
+22
+],
+[
+"security",
+7
+],
+[
+"cloud_aws_gcp",
+6
+],
+[
+"powershell",
+4
+],
+[
+"m365_admin",
+3
+],
+[
+"cloud_azure",
+3
+],
+[
+"migration",
+3
+],
+[
+"customer",
+2
+],
+[
+"identity",
+1
+],
+[
+"web_debug",
+1
+]
+],
+"process": [],
+"desc_len": 6665,
+"text_flags": []
 }
 },
-"updated": "2026-12-31T11:51+07:00"
+"mindcomputing|technicalwriter": {
+"first_seen": "2027-01-01",
+"posted_seen": [
+"2026-12-30"
+],
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "Technical Writer (Remote Opportunity)",
+"company": "Mind Computing",
+"url": "https://remoteOK.com/remote-jobs/remote-technical-writer-remote-opportunity-mind-computing-1139600",
+"apply_links": [
+{
+"source": "Remote OK",
+"url": "https://remoteOK.com/remote-jobs/remote-technical-writer-remote-opportunity-mind-computing-1139600"
+}
+],
+"sources": [
+"Remote OK"
+],
+"location": "US Only",
+"posted": "2026-12-30",
+"score": 49,
+"breakdown": {
+"skills": 31,
+"role": 12,
+"level": 6,
+"location": 0,
+"language": 0
+},
+"family": "Possible fit",
+"matched": [
+"SharePoint",
+"Knowledge base",
+"Training/coaching",
+"Workflow automation",
+"Business analysis",
+"Microsoft stack",
+"English"
+],
+"missing": [],
+"salary": {
+"min": 65000,
+"max": 75000,
+"currency": "USD",
+"period": "year",
+"text": "",
+"min_vnd": 140872575,
+"max_vnd": 162545279
+},
+"location_info": {
+"mode": "remote",
+"region_restricted": "US only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"other"
+],
+"company_info": {
+"type": "unknown",
+"type_label": "Type unclear",
+"type_reason": "not enough information",
+"industry": [
+"Healthcare"
+],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"customer",
+5
+],
+[
+"m365_admin",
+2
+],
+[
+"sharepoint",
+1
+],
+[
+"identity",
+1
+],
+[
+"security",
+1
+]
+],
+"process": [],
+"desc_len": 4140,
+"text_flags": []
+}
+},
+"pos|customerimplementationanalyst": {
+"first_seen": "2027-01-01",
+"posted_seen": [
+"2027-01-01"
+],
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "Customer Implementation Analyst",
+"company": "POS+",
+"url": "https://weworkremotely.com/remote-jobs/pos-customer-implementation-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+"apply_links": [
+{
+"source": "We Work Remotely",
+"url": "https://weworkremotely.com/remote-jobs/pos-customer-implementation-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
+}
+],
+"sources": [
+"We Work Remotely"
+],
+"location": "Anywhere in the World",
+"posted": "2027-01-01",
+"score": 66,
+"breakdown": {
+"skills": 36,
+"role": 19,
+"level": 6,
+"location": 5,
+"language": 0
+},
+"family": "Related role",
+"matched": [
+"SQL",
+"Troubleshooting",
+"APIs",
+"Escalation",
+"Knowledge base",
+"Training/coaching",
+"Workflow automation",
+"Business analysis",
+"Windows",
+"Customer-facing",
+"English"
+],
+"missing": [],
+"salary": {
+"min": 15.0,
+"max": null,
+"currency": "USD",
+"period": "hour",
+"text": "Compensation: $15 / hour",
+"min_vnd": 62417387,
+"max_vnd": null
+},
+"location_info": {
+"mode": "remote",
+"region_restricted": null,
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Customer Support"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [
+"Fintech"
+],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"customer",
+18
+],
+[
+"web_debug",
+6
+],
+[
+"sql",
+5
+],
+[
+"itsm",
+2
+],
+[
+"m365_admin",
+1
+],
+[
+"identity",
+1
+]
+],
+"process": [],
+"desc_len": 5418,
+"text_flags": []
+}
+},
+"nvidia|seniordevopsengineerroboticssimulation": {
+"first_seen": "2027-01-01",
+"posted_seen": [
+"2026-12-31"
+],
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "Senior DevOps Engineer - Robotics Simulation",
+"company": "NVIDIA",
+"url": "https://weworkremotely.com/remote-jobs/nvidia-senior-devops-engineer-robotics-simulation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+"apply_links": [
+{
+"source": "We Work Remotely",
+"url": "https://weworkremotely.com/remote-jobs/nvidia-senior-devops-engineer-robotics-simulation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+}
+],
+"sources": [
+"We Work Remotely"
+],
+"location": "Canada Only",
+"posted": "2026-12-31",
+"score": 33,
+"breakdown": {
+"skills": 13,
+"role": 12,
+"level": 8,
+"location": 0,
+"language": 0
+},
+"family": "Possible fit",
+"matched": [
+"Troubleshooting",
+"Training/coaching",
+"Workflow automation",
+"Windows"
+],
+"missing": [
+"Linux",
+"Kubernetes / Docker",
+"Networking",
+"Python",
+"Terraform / IaC"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "Canada only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"DevOps and Sysadmin"
+],
+"company_info": {
+"type": "unknown",
+"type_label": "Type unclear",
+"type_reason": "not enough information",
+"industry": [
+"Developer tools"
+],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"containers",
+20
+],
+[
+"m365_admin",
+2
+],
+[
+"networking",
+2
+],
+[
+"linux",
+2
+],
+[
+"programming",
+2
+],
+[
+"powershell",
+1
+],
+[
+"web_debug",
+1
+],
+[
+"customer",
+1
+]
+],
+"process": [],
+"desc_len": 4295,
+"text_flags": []
+}
+},
+"hiver|onboardingimplementationspecialist": {
+"first_seen": "2027-01-01",
+"posted_seen": [
+"2026-12-31"
+],
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "Onboarding & Implementation Specialist",
+"company": "Hiver",
+"url": "https://weworkremotely.com/remote-jobs/hiver-onboarding-implementation-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+"apply_links": [
+{
+"source": "We Work Remotely",
+"url": "https://weworkremotely.com/remote-jobs/hiver-onboarding-implementation-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
+}
+],
+"sources": [
+"We Work Remotely"
+],
+"location": "USA Only",
+"posted": "2026-12-31",
+"score": 47,
+"breakdown": {
+"skills": 20,
+"role": 19,
+"level": 8,
+"location": 0,
+"language": 0
+},
+"family": "Related role",
+"matched": [
+"APIs",
+"ITSM/ticketing",
+"SaaS",
+"Training/coaching",
+"Workflow automation",
+"Business analysis"
+],
+"missing": [
+"Zendesk"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "US only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Customer Support"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [
+"AI"
+],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"customer",
+21
+],
+[
+"migration",
+8
+],
+[
+"itsm",
+7
+],
+[
+"m365_admin",
+6
+],
+[
+"web_debug",
+3
+],
+[
+"ai_tools",
+3
+],
+[
+"identity",
+2
+]
+],
+"process": [],
+"desc_len": 4341,
+"text_flags": []
+}
+},
+"keepersecurity|technicalimplementationspecialist": {
+"first_seen": "2027-01-01",
+"posted_seen": [
+"2026-12-31"
+],
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "Technical Implementation Specialist",
+"company": "Keeper Security",
+"url": "https://weworkremotely.com/remote-jobs/keeper-security-technical-implementation-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+"apply_links": [
+{
+"source": "We Work Remotely",
+"url": "https://weworkremotely.com/remote-jobs/keeper-security-technical-implementation-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+}
+],
+"sources": [
+"We Work Remotely"
+],
+"location": "USA Only",
+"posted": "2026-12-31",
+"score": 84,
+"breakdown": {
+"skills": 57,
+"role": 19,
+"level": 8,
+"location": 0,
+"language": 0
+},
+"family": "Related role",
+"matched": [
+"Entra ID / Intune",
+"PowerShell",
+"Log analysis",
+"Troubleshooting",
+"APIs",
+"Escalation",
+"Enterprise clients",
+"SaaS",
+"Knowledge base",
+"Training/coaching",
+"Workflow automation",
+"Business analysis"
+],
+"missing": [
+"Salesforce",
+"Google Workspace",
+"Linux",
+"macOS / Jamf",
+"Kubernetes / Docker",
+"Networking",
+"Python",
+"French"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "US only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"DevOps and Sysadmin"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "from the company list",
+"industry": [
+"Cybersecurity",
+"SaaS"
+],
+"hq": "Chicago, USA",
+"site": "https://www.keepersecurity.com",
+"address": ""
+},
+"topics": [
+[
+"customer",
+24
+],
+[
+"security",
+20
+],
+[
+"containers",
+8
+],
+[
+"web_debug",
+7
+],
+[
+"programming",
+5
+],
+[
+"identity",
+4
+],
+[
+"powershell",
+4
+],
+[
+"linux",
+4
+],
+[
+"m365_admin",
+3
+],
+[
+"networking",
+3
+]
+],
+"process": [],
+"desc_len": 10838,
+"text_flags": []
+}
+},
+"hupo|productionsupportengineer": {
+"first_seen": "2027-01-01",
+"posted_seen": [
+"2026-12-31"
+],
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "Production Support Engineer",
+"company": "Hupo",
+"url": "https://himalayas.app/companies/hupo/jobs/production-support-engineer?utm_source=api",
+"apply_links": [
+{
+"source": "Himalayas",
+"url": "https://himalayas.app/companies/hupo/jobs/production-support-engineer?utm_source=api"
+}
+],
+"sources": [
+"Himalayas"
+],
+"location": "Hong Kong, India, Indonesia, Malaysia, Philippines, Singapore, Thailand, Vietnam",
+"posted": "2026-12-31",
+"score": 76,
+"breakdown": {
+"skills": 38,
+"role": 25,
+"level": 6,
+"location": 7,
+"language": 0
+},
+"family": "Core match",
+"matched": [
+"SQL",
+"Log analysis",
+"Troubleshooting",
+"Root-cause analysis",
+"APIs",
+"Escalation",
+"Enterprise clients",
+"Knowledge base",
+"Workflow automation",
+"Business analysis"
+],
+"missing": [
+"Jira",
+"AWS",
+"Networking",
+"Python",
+"JavaScript",
+"Night / on-call shifts",
+"Security (SIEM/SOC)"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": null,
+"apac_friendly": true,
+"home_city": false
+},
+"tags": [
+"Production-Support-Engineer",
+"Support-Engineer",
+"Site-Reliability-Engineer",
+"DevOps-Engineer",
+"Backend-Engineer",
+"Mid-level"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"itsm",
+23
+],
+[
+"customer",
+19
+],
+[
+"identity",
+6
+],
+[
+"sql",
+5
+],
+[
+"monitoring",
+5
+],
+[
+"programming",
+5
+],
+[
+"m365_admin",
+3
+],
+[
+"web_debug",
+3
+],
+[
+"networking",
+3
+],
+[
+"containers",
+2
+]
+],
+"process": [],
+"desc_len": 7004,
+"text_flags": [
+"unnamed_client"
+]
+}
+},
+"hupo|forwarddeployedengineer": {
+"first_seen": "2027-01-01",
+"posted_seen": [
+"2026-12-31"
+],
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "Forward Deployed Engineer",
+"company": "Hupo",
+"url": "https://himalayas.app/companies/hupo/jobs/forward-deployed-engineer?utm_source=api",
+"apply_links": [
+{
+"source": "Himalayas",
+"url": "https://himalayas.app/companies/hupo/jobs/forward-deployed-engineer?utm_source=api"
+}
+],
+"sources": [
+"Himalayas"
+],
+"location": "American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Fiji, French Polynesia, Guam, Hong Kong, India, Indonesia, Japan, Kiribati, Lao People's Democratic Republic, Macao, Malaysia, Maldives, Marshall Islands, Micronesia, Federated States of, Mongolia, Myanmar, Nauru, Nepal, New Caledonia, New Zealand, Niue, Norfolk Island, Northern Mariana Islands, Pakistan, Palau, Papua New Guinea, Philippines, Pitcairn, Russian Federation, Samoa, Singapore, Solomon Islands, South Korea, Sri Lanka, Taiwan, Thailand, Timor-Leste, Tokelau, Tonga, Tuvalu, United States Minor Outlying Islands, Vanuatu, Vietnam, Wallis and Futuna",
+"posted": "2026-12-31",
+"score": 46,
+"breakdown": {
+"skills": 33,
+"role": 0,
+"level": 6,
+"location": 7,
+"language": 0
+},
+"family": "Skills match",
+"matched": [
+"Troubleshooting",
+"APIs",
+"Escalation",
+"CSAT",
+"Enterprise clients",
+"SaaS",
+"Knowledge base",
+"Workflow automation",
+"Business analysis",
+"Customer-facing"
+],
+"missing": [
+"Python"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": null,
+"apac_friendly": true,
+"home_city": false
+},
+"tags": [
+"Forward-Deployed-Engineer",
+"Solutions-Engineer",
+"Field-Engineer",
+"Deployment-Engineer",
+"Backend-Engineer",
+"Mid-level"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [
+"AI"
+],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"customer",
+37
+],
+[
+"security",
+4
+],
+[
+"ai_tools",
+3
+],
+[
+"m365_admin",
+2
+],
+[
+"identity",
+2
+],
+[
+"web_debug",
+2
+],
+[
+"itsm",
+2
+],
+[
+"dynamics_erp",
+1
+],
+[
+"programming",
+1
+]
+],
+"process": [],
+"desc_len": 6926,
+"text_flags": []
+}
+},
+"trmlabs|seniorsoftwareengineerdatainfrastructurerdbms": {
+"first_seen": "2027-01-01",
+"posted_seen": [
+"2027-01-01"
+],
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "Senior Software Engineer, Data Infrastructure (RDBMS)",
+"company": "TRM Labs",
+"url": "https://jobicy.com/jobs/174071-senior-software-engineer-data-infrastructure-rdbms-2",
+"apply_links": [
+{
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/174071-senior-software-engineer-data-infrastructure-rdbms-2"
+}
+],
+"sources": [
+"Jobicy"
+],
+"location": "Canada,  USA",
+"posted": "2027-01-01",
+"score": 34,
+"breakdown": {
+"skills": 26,
+"role": 0,
+"level": 8,
+"location": 0,
+"language": 0
+},
+"family": "Skills match",
+"matched": [
+"SQL",
+"Log analysis",
+"APIs",
+"Training/coaching",
+"Workflow automation",
+"Business analysis",
+"Customer-facing"
+],
+"missing": [
+"Python",
+"Night / on-call shifts"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "US / Canada only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"DevOps & Infrastructure",
+"Senior"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [
+"AI",
+"Logistics"
+],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"sql",
+11
+],
+[
+"customer",
+6
+],
+[
+"m365_admin",
+4
+],
+[
+"security",
+4
+],
+[
+"ai_tools",
+3
+],
+[
+"containers",
+2
+],
+[
+"migration",
+2
+],
+[
+"web_debug",
+1
+],
+[
+"networking",
+1
+],
+[
+"monitoring",
+1
+]
+],
+"process": [
+"Most interview processes include a case study, an AI skills assessment, and a Leadership Principles interview.",
+"First Round: 1–2 interviews focused on the skills most critical to the role.",
+"Final Round: Hands-on case study."
+],
+"desc_len": 13861,
+"text_flags": []
+}
+},
+"seon|vicepresidentsolutionsengineeringgrowth": {
+"first_seen": "2027-01-01",
+"posted_seen": [
+"2027-01-01"
+],
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "Vice President, Solutions Engineering & Growth",
+"company": "SEON",
+"url": "https://jobicy.com/jobs/174062-vice-president-solutions-engineering-growth",
+"apply_links": [
+{
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/174062-vice-president-solutions-engineering-growth"
+}
+],
+"sources": [
+"Jobicy"
+],
+"location": "USA",
+"posted": "2027-01-01",
+"score": 43,
+"breakdown": {
+"skills": 21,
+"role": 19,
+"level": 3,
+"location": 0,
+"language": 0
+},
+"family": "Related role",
+"matched": [
+"SQL",
+"APIs",
+"Enterprise clients",
+"SaaS",
+"Workflow automation"
+],
+"missing": [
+"Python"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "US only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Sales",
+"Director"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [
+"Fintech"
+],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"customer",
+5
+],
+[
+"security",
+4
+],
+[
+"m365_admin",
+3
+],
+[
+"identity",
+2
+],
+[
+"web_debug",
+2
+],
+[
+"sql",
+1
+],
+[
+"programming",
+1
+]
+],
+"process": [],
+"desc_len": 5840,
+"text_flags": []
+}
+},
+"socket|customersuccessengineer": {
+"first_seen": "2027-01-01",
+"posted_seen": [
+"2027-01-01"
+],
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "Customer Success Engineer",
+"company": "Socket",
+"url": "https://jobicy.com/jobs/174056-customer-success-engineer-2",
+"apply_links": [
+{
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/174056-customer-success-engineer-2"
+}
+],
+"sources": [
+"Jobicy"
+],
+"location": "Canada,  USA",
+"posted": "2027-01-01",
+"score": 65,
+"breakdown": {
+"skills": 40,
+"role": 19,
+"level": 6,
+"location": 0,
+"language": 0
+},
+"family": "Related role",
+"matched": [
+"Log analysis",
+"Troubleshooting",
+"Root-cause analysis",
+"APIs",
+"ITSM/ticketing",
+"Escalation",
+"Enterprise clients",
+"SaaS",
+"Knowledge base",
+"Workflow automation",
+"Customer-facing"
+],
+"missing": [
+"Zendesk",
+"Python",
+"JavaScript"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "US / Canada only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Technical Support",
+"Director"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"customer",
+24
+],
+[
+"security",
+7
+],
+[
+"containers",
+5
+],
+[
+"m365_admin",
+3
+],
+[
+"programming",
+3
+],
+[
+"web_debug",
+2
+],
+[
+"monitoring",
+2
+],
+[
+"itsm",
+2
+],
+[
+"networking",
+1
+]
+],
+"process": [
+"Final interview with our Founder & CEO"
+],
+"desc_len": 5500,
+"text_flags": []
+}
+},
+"everway|customersupportspecialist": {
+"first_seen": "2027-01-01",
+"posted_seen": [
+"2027-01-01"
+],
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "Customer Support Specialist",
+"company": "Everway",
+"url": "https://jobicy.com/jobs/174041-customer-support-specialist-2",
+"apply_links": [
+{
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/174041-customer-support-specialist-2"
+}
+],
+"sources": [
+"Jobicy"
+],
+"location": "USA",
+"posted": "2027-01-01",
+"score": 52,
+"breakdown": {
+"skills": 25,
+"role": 19,
+"level": 8,
+"location": 0,
+"language": 0
+},
+"family": "Related role",
+"matched": [
+"Troubleshooting",
+"ITSM/ticketing",
+"Escalation",
+"SaaS",
+"Knowledge base",
+"Workflow automation",
+"Customer-facing"
+],
+"missing": [
+"Salesforce",
+"Zendesk"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "US only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Customer Support & Success",
+"Any"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [
+"EdTech"
+],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"customer",
+27
+],
+[
+"itsm",
+3
+],
+[
+"m365_admin",
+2
+],
+[
+"dynamics_erp",
+2
+]
+],
+"process": [],
+"desc_len": 4899,
+"text_flags": []
+}
+},
+"harness|forwarddeployedengineerdevopssre": {
+"first_seen": "2027-01-01",
+"posted_seen": [
+"2027-01-01"
+],
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "Forward Deployed Engineer - DevOps/SRE",
+"company": "Harness",
+"url": "https://jobicy.com/jobs/174040-forward-deployed-engineer-devops-sre-2",
+"apply_links": [
+{
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/174040-forward-deployed-engineer-devops-sre-2"
+}
+],
+"sources": [
+"Jobicy"
+],
+"location": "USA",
+"posted": "2027-01-01",
+"score": 45,
+"breakdown": {
+"skills": 27,
+"role": 12,
+"level": 6,
+"location": 0,
+"language": 0
+},
+"family": "Possible fit",
+"matched": [
+"Azure",
+"Log analysis",
+"Troubleshooting",
+"APIs",
+"ITSM/ticketing",
+"Training/coaching",
+"Workflow automation"
+],
+"missing": [
+"ServiceNow",
+"Jira",
+"AWS",
+"Google Cloud",
+"Linux",
+"Kubernetes / Docker",
+"Python",
+"Security (SIEM/SOC)"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "US only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"DevOps & Infrastructure",
+"Any"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [
+"Developer tools"
+],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"customer",
+20
+],
+[
+"containers",
+19
+],
+[
+"security",
+19
+],
+[
+"cloud_aws_gcp",
+6
+],
+[
+"web_debug",
+5
+],
+[
+"powershell",
+3
+],
+[
+"m365_admin",
+2
+],
+[
+"cloud_azure",
+2
+],
+[
+"linux",
+2
+],
+[
+"monitoring",
+2
+]
+],
+"process": [],
+"desc_len": 8861,
+"text_flags": []
+}
+},
+"neo4j|engagementmanagerprofessionalservicesuseast": {
+"first_seen": "2027-01-01",
+"posted_seen": [
+"2027-01-01"
+],
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "Engagement Manager, Professional Services' US (East)",
+"company": "Neo4j",
+"url": "https://jobicy.com/jobs/174028-engagement-manager-professional-services-us-east",
+"apply_links": [
+{
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/174028-engagement-manager-professional-services-us-east"
+}
+],
+"sources": [
+"Jobicy"
+],
+"location": "USA",
+"posted": "2027-01-01",
+"score": 46,
+"breakdown": {
+"skills": 21,
+"role": 19,
+"level": 6,
+"location": 0,
+"language": 0
+},
+"family": "Related role",
+"matched": [
+"Log analysis",
+"CSAT",
+"Enterprise clients",
+"Training/coaching",
+"Workflow automation",
+"Business analysis",
+"Customer-facing"
+],
+"missing": [
+"Jira"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "US only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Project & Program Management",
+"Senior"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"customer",
+18
+],
+[
+"m365_admin",
+5
+],
+[
+"sql",
+4
+],
+[
+"identity",
+1
+],
+[
+"monitoring",
+1
+],
+[
+"itsm",
+1
+],
+[
+"security",
+1
+]
+],
+"process": [],
+"desc_len": 8809,
+"text_flags": []
+}
+},
+"ispot|brandpartnershipsmanager": {
+"first_seen": "2027-01-01",
+"posted_seen": [
+"2027-01-01"
+],
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "Brand Partnerships Manager",
+"company": "iSpot",
+"url": "https://jobicy.com/jobs/174011-brand-partnerships-manager",
+"apply_links": [
+{
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/174011-brand-partnerships-manager"
+}
+],
+"sources": [
+"Jobicy"
+],
+"location": "USA",
+"posted": "2027-01-01",
+"score": 30,
+"breakdown": {
+"skills": 24,
+"role": 0,
+"level": 6,
+"location": 0,
+"language": 0
+},
+"family": "Skills match",
+"matched": [
+"APIs",
+"ITSM/ticketing",
+"SaaS",
+"Training/coaching",
+"Business analysis",
+"Microsoft stack",
+"Customer-facing"
+],
+"missing": [
+"Salesforce",
+"Zendesk",
+"Jira"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "US only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Customer Support & Success",
+"Director"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"customer",
+28
+],
+[
+"itsm",
+5
+],
+[
+"dynamics_erp",
+4
+],
+[
+"m365_admin",
+2
+],
+[
+"ai_tools",
+2
+],
+[
+"identity",
+1
+],
+[
+"web_debug",
+1
+],
+[
+"migration",
+1
+]
+],
+"process": [],
+"desc_len": 7862,
+"text_flags": [
+"buzzwords"
+]
+}
+},
+"afresh|directorofcustomersuccess": {
+"first_seen": "2027-01-01",
+"posted_seen": [
+"2027-01-01"
+],
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "Director of Customer Success",
+"company": "Afresh",
+"url": "https://jobicy.com/jobs/173953-director-of-customer-success",
+"apply_links": [
+{
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/173953-director-of-customer-success"
+}
+],
+"sources": [
+"Jobicy"
+],
+"location": "USA",
+"posted": "2027-01-01",
+"score": 30,
+"breakdown": {
+"skills": 15,
+"role": 12,
+"level": 3,
+"location": 0,
+"language": 0
+},
+"family": "Possible fit",
+"matched": [
+"Escalation",
+"Enterprise clients",
+"Workflow automation",
+"Business analysis",
+"Customer-facing"
+],
+"missing": [],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "US only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Customer Support & Success",
+"Director"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [
+"AI"
+],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"customer",
+40
+],
+[
+"m365_admin",
+4
+],
+[
+"itsm",
+2
+],
+[
+"identity",
+1
+],
+[
+"monitoring",
+1
+],
+[
+"migration",
+1
+]
+],
+"process": [],
+"desc_len": 8483,
+"text_flags": []
+}
+},
+"twinhealth|managerclinicalstewardshipoperationsrn": {
+"first_seen": "2027-01-01",
+"posted_seen": [
+"2027-01-01"
+],
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "Manager, Clinical Stewardship Operations (RN)",
+"company": "Twin Health",
+"url": "https://jobicy.com/jobs/173950-manager-clinical-stewardship-operations-rn",
+"apply_links": [
+{
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/173950-manager-clinical-stewardship-operations-rn"
+}
+],
+"sources": [
+"Jobicy"
+],
+"location": "USA",
+"posted": "2027-01-01",
+"score": 34,
+"breakdown": {
+"skills": 28,
+"role": 0,
+"level": 6,
+"location": 0,
+"language": 0
+},
+"family": "Skills match",
+"matched": [
+"Exchange",
+"Log analysis",
+"Troubleshooting",
+"Escalation",
+"Enterprise clients",
+"Business analysis",
+"Customer-facing"
+],
+"missing": [],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "US only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Healthcare & Medical",
+"Director"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [
+"Healthcare"
+],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"customer",
+33
+],
+[
+"m365_admin",
+10
+],
+[
+"itsm",
+2
+],
+[
+"monitoring",
+1
+]
+],
+"process": [],
+"desc_len": 9946,
+"text_flags": [
+"buzzwords"
+]
+}
+},
+"roboflow|controller": {
+"first_seen": "2027-01-01",
+"posted_seen": [
+"2027-01-01"
+],
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "Controller",
+"company": "Roboflow",
+"url": "https://jobicy.com/jobs/173946-controller",
+"apply_links": [
+{
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/173946-controller"
+}
+],
+"sources": [
+"Jobicy"
+],
+"location": "USA",
+"posted": "2027-01-01",
+"score": 30,
+"breakdown": {
+"skills": 24,
+"role": 0,
+"level": 6,
+"location": 0,
+"language": 0
+},
+"family": "Skills match",
+"matched": [
+"Azure",
+"SQL",
+"Escalation",
+"Enterprise clients",
+"Knowledge base",
+"Training/coaching",
+"Workflow automation"
+],
+"missing": [
+"Salesforce",
+"AWS",
+"Google Cloud"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "US only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Finance & Accounting",
+"Director"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [
+"Fintech",
+"AI"
+],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"customer",
+8
+],
+[
+"dynamics_erp",
+7
+],
+[
+"migration",
+5
+],
+[
+"security",
+3
+],
+[
+"cloud_aws_gcp",
+2
+],
+[
+"monitoring",
+2
+],
+[
+"itsm",
+2
+],
+[
+"identity",
+1
+],
+[
+"sql",
+1
+],
+[
+"networking",
+1
+]
+],
+"process": [
+"[45m] Review 30/60/90 plan with hiring manager Final Interview Stage:"
+],
+"desc_len": 13029,
+"text_flags": []
+}
+},
+"adaptivehomehealth|homehealthqualityassurancern": {
+"first_seen": "2027-01-01",
+"posted_seen": [
+"2027-01-01"
+],
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "Home Health Quality Assurance RN | Remote",
+"company": "Adaptive Home Health",
+"url": "https://jobicy.com/jobs/173945-home-health-quality-assurance-rn-remote-2",
+"apply_links": [
+{
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/173945-home-health-quality-assurance-rn-remote-2"
+}
+],
+"sources": [
+"Jobicy"
+],
+"location": "USA",
+"posted": "2027-01-01",
+"score": 32,
+"breakdown": {
+"skills": 14,
+"role": 12,
+"level": 6,
+"location": 0,
+"language": 0
+},
+"family": "Possible fit",
+"matched": [
+"Knowledge base",
+"Training/coaching",
+"Workflow automation",
+"Business analysis",
+"Microsoft stack"
+],
+"missing": [
+"Security (SIEM/SOC)"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "US only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Healthcare & Medical",
+"Any"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [
+"Cybersecurity",
+"Healthcare",
+"EdTech"
+],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"security",
+7
+],
+[
+"customer",
+4
+],
+[
+"m365_admin",
+1
+]
+],
+"process": [],
+"desc_len": 4794,
+"text_flags": []
+}
+},
+"plaid|supportspecialist": {
+"first_seen": "2027-01-01",
+"posted_seen": [
+"2026-12-31"
+],
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "Support Specialist",
+"company": "Plaid",
+"url": "https://jobicy.com/jobs/173895-support-specialist-2",
+"apply_links": [
+{
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/173895-support-specialist-2"
+}
+],
+"sources": [
+"Jobicy"
+],
+"location": "USA",
+"posted": "2026-12-31",
+"score": 54,
+"breakdown": {
+"skills": 27,
+"role": 19,
+"level": 8,
+"location": 0,
+"language": 0
+},
+"family": "Related role",
+"matched": [
+"Troubleshooting",
+"APIs",
+"ITSM/ticketing",
+"Escalation",
+"CSAT",
+"Knowledge base",
+"Business analysis",
+"Customer-facing"
+],
+"missing": [
+"Zendesk",
+"Google Workspace",
+"Night / on-call shifts"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "US only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Technical Support",
+"Any"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"itsm",
+13
+],
+[
+"security",
+7
+],
+[
+"customer",
+5
+],
+[
+"identity",
+2
+],
+[
+"m365_admin",
+1
+],
+[
+"web_debug",
+1
+],
+[
+"networking",
+1
+]
+],
+"process": [],
+"desc_len": 7696,
+"text_flags": []
+}
+},
+"mavenclinic|seniorclientsuccessmanager": {
+"first_seen": "2027-01-01",
+"posted_seen": [
+"2026-12-31"
+],
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "Senior Client Success Manager",
+"company": "Maven Clinic",
+"url": "https://jobicy.com/jobs/173860-senior-client-success-manager",
+"apply_links": [
+{
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/173860-senior-client-success-manager"
+}
+],
+"sources": [
+"Jobicy"
+],
+"location": "USA",
+"posted": "2026-12-31",
+"score": 49,
+"breakdown": {
+"skills": 29,
+"role": 12,
+"level": 8,
+"location": 0,
+"language": 0
+},
+"family": "Possible fit",
+"matched": [
+"Log analysis",
+"Root-cause analysis",
+"Escalation",
+"Enterprise clients",
+"SaaS",
+"Training/coaching",
+"Workflow automation",
+"Business analysis",
+"Microsoft stack"
+],
+"missing": [
+"Salesforce"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "US only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Customer Support & Success",
+"Director"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [
+"Healthcare"
+],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"customer",
+47
+],
+[
+"m365_admin",
+5
+],
+[
+"security",
+2
+],
+[
+"identity",
+1
+],
+[
+"monitoring",
+1
+],
+[
+"itsm",
+1
+],
+[
+"dynamics_erp",
+1
+],
+[
+"programming",
+1
+]
+],
+"process": [],
+"desc_len": 12916,
+"text_flags": [
+"unnamed_client"
+]
+}
+},
+"lyrahealth|clientsupportspecialist": {
+"first_seen": "2027-01-01",
+"posted_seen": [
+"2026-12-31"
+],
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "Client Support Specialist",
+"company": "Lyra Health",
+"url": "https://jobicy.com/jobs/173782-client-support-specialist",
+"apply_links": [
+{
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/173782-client-support-specialist"
+}
+],
+"sources": [
+"Jobicy"
+],
+"location": "USA",
+"posted": "2026-12-31",
+"score": 40,
+"breakdown": {
+"skills": 13,
+"role": 19,
+"level": 8,
+"location": 0,
+"language": 0
+},
+"family": "Related role",
+"matched": [
+"ITSM/ticketing",
+"Escalation",
+"Training/coaching",
+"Customer-facing"
+],
+"missing": [
+"Salesforce",
+"Zendesk"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "US only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Customer Support & Success",
+"Any"
+],
+"company_info": {
+"type": "bpo",
+"type_label": "BPO / support outsourcing",
+"type_reason": "ad mentions BPO / contact centre work",
+"industry": [
+"Healthcare"
+],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"customer",
+20
+],
+[
+"itsm",
+3
+],
+[
+"m365_admin",
+2
+],
+[
+"identity",
+1
+],
+[
+"dynamics_erp",
+1
+],
+[
+"security",
+1
+],
+[
+"ai_tools",
+1
+]
+],
+"process": [],
+"desc_len": 6860,
+"text_flags": []
+}
+},
+"smartling|webintegrationssupportengineer": {
+"first_seen": "2027-01-01",
+"posted_seen": [
+"2026-12-31"
+],
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "Web Integrations Support Engineer",
+"company": "Smartling",
+"url": "https://jobicy.com/jobs/173774-web-integrations-support-engineer-2",
+"apply_links": [
+{
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/173774-web-integrations-support-engineer-2"
+}
+],
+"sources": [
+"Jobicy"
+],
+"location": "USA",
+"posted": "2026-12-31",
+"score": 63,
+"breakdown": {
+"skills": 32,
+"role": 25,
+"level": 6,
+"location": 0,
+"language": 0
+},
+"family": "Core match",
+"matched": [
+"HAR traces",
+"Log analysis",
+"Troubleshooting",
+"APIs",
+"Escalation",
+"Enterprise clients",
+"Business analysis",
+"Customer-facing"
+],
+"missing": [
+"Networking",
+"Python",
+"JavaScript"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "US only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Technical Support",
+"Any"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"customer",
+12
+],
+[
+"networking",
+6
+],
+[
+"monitoring",
+4
+],
+[
+"programming",
+4
+],
+[
+"web_debug",
+3
+],
+[
+"itsm",
+2
+],
+[
+"m365_admin",
+1
+],
+[
+"powershell",
+1
+],
+[
+"linux",
+1
+],
+[
+"security",
+1
+]
+],
+"process": [],
+"desc_len": 5003,
+"text_flags": []
+}
+},
+"blastpoint|enterprisecustomersuccessmanager": {
+"first_seen": "2027-01-01",
+"posted_seen": [
+"2026-12-31"
+],
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "Enterprise Customer Success Manager",
+"company": "BlastPoint",
+"url": "https://jobicy.com/jobs/173763-enterprise-customer-success-manager-2",
+"apply_links": [
+{
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/173763-enterprise-customer-success-manager-2"
+}
+],
+"sources": [
+"Jobicy"
+],
+"location": "USA",
+"posted": "2026-12-31",
+"score": 38,
+"breakdown": {
+"skills": 20,
+"role": 12,
+"level": 6,
+"location": 0,
+"language": 0
+},
+"family": "Possible fit",
+"matched": [
+"Enterprise clients",
+"SaaS",
+"Knowledge base",
+"Training/coaching",
+"Workflow automation",
+"Business analysis",
+"Customer-facing"
+],
+"missing": [
+"Google Workspace"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "US only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Customer Support & Success",
+"Director"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"customer",
+63
+],
+[
+"m365_admin",
+2
+]
+],
+"process": [],
+"desc_len": 9495,
+"text_flags": []
+}
+},
+"cookunity|b2bcustomeronboardingsuccessspecialist": {
+"first_seen": "2027-01-01",
+"posted_seen": [
+"2026-12-31"
+],
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "B2B Customer Onboarding & Success Specialist",
+"company": "CookUnity",
+"url": "https://jobicy.com/jobs/173694-b2b-customer-onboarding-success-specialist-2",
+"apply_links": [
+{
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/173694-b2b-customer-onboarding-success-specialist-2"
+}
+],
+"sources": [
+"Jobicy"
+],
+"location": "LATAM",
+"posted": "2026-12-31",
+"score": 34,
+"breakdown": {
+"skills": 26,
+"role": 0,
+"level": 8,
+"location": 0,
+"language": 0
+},
+"family": "Skills match",
+"matched": [
+"ITSM/ticketing",
+"Escalation",
+"Enterprise clients",
+"SaaS",
+"Training/coaching",
+"Workflow automation",
+"Business analysis",
+"Customer-facing",
+"English"
+],
+"missing": [
+"Salesforce",
+"Zendesk"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "LATAM only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Customer Support & Success",
+"Senior"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [
+"Healthcare",
+"EdTech"
+],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"customer",
+39
+],
+[
+"itsm",
+2
+],
+[
+"dynamics_erp",
+2
+],
+[
+"ai_tools",
+2
+],
+[
+"m365_admin",
+1
+],
+[
+"identity",
+1
+]
+],
+"process": [],
+"desc_len": 7834,
+"text_flags": []
+}
+},
+"winhomeinspection|softwareengineeragenticaiintegrations": {
+"first_seen": "2027-01-01",
+"posted_seen": [
+"2026-12-31"
+],
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "Software Engineer- Agentic AI & Integrations",
+"company": "WIN Home Inspection",
+"url": "https://jobicy.com/jobs/173681-software-engineer-agentic-ai-integrations-2",
+"apply_links": [
+{
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/173681-software-engineer-agentic-ai-integrations-2"
+}
+],
+"sources": [
+"Jobicy"
+],
+"location": "APAC",
+"posted": "2026-12-31",
+"score": 38,
+"breakdown": {
+"skills": 25,
+"role": 0,
+"level": 6,
+"location": 7,
+"language": 0
+},
+"family": "Skills match",
+"matched": [
+"SQL",
+"Troubleshooting",
+"APIs",
+"Workflow automation",
+"Business analysis",
+"Customer-facing"
+],
+"missing": [
+"AWS",
+"Google Cloud",
+"Python"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": null,
+"apac_friendly": true,
+"home_city": false
+},
+"tags": [
+"Software Engineering",
+"Any"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [
+"AI"
+],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"ai_tools",
+9
+],
+[
+"web_debug",
+7
+],
+[
+"m365_admin",
+3
+],
+[
+"sql",
+2
+],
+[
+"cloud_aws_gcp",
+2
+],
+[
+"customer",
+2
+],
+[
+"programming",
+2
+]
+],
+"process": [],
+"desc_len": 5549,
+"text_flags": []
+}
+},
+"netdocuments|principalsoftwareengineer": {
+"first_seen": "2027-01-01",
+"posted_seen": [
+"2026-12-31"
+],
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "Principal Software Engineer",
+"company": "NetDocuments",
+"url": "https://jobicy.com/jobs/173698-principal-software-engineer-2",
+"apply_links": [
+{
+"source": "Jobicy",
+"url": "https://jobicy.com/jobs/173698-principal-software-engineer-2"
+}
+],
+"sources": [
+"Jobicy"
+],
+"location": "USA",
+"posted": "2026-12-31",
+"score": 47,
+"breakdown": {
+"skills": 44,
+"role": 0,
+"level": 3,
+"location": 0,
+"language": 0
+},
+"family": "Skills match",
+"matched": [
+"Microsoft 365",
+"Azure",
+"Escalation",
+"Enterprise clients",
+"SaaS",
+"Knowledge base",
+"Training/coaching",
+"Workflow automation",
+"Business analysis",
+"Microsoft stack",
+"Customer-facing"
+],
+"missing": [
+"AWS",
+"JavaScript"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "US only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Software Engineering",
+"Director"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [
+"AI"
+],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"m365_admin",
+17
+],
+[
+"customer",
+13
+],
+[
+"security",
+7
+],
+[
+"programming",
+4
+],
+[
+"migration",
+2
+],
+[
+"ai_tools",
+2
+],
+[
+"spo_dev",
+1
+],
+[
+"identity",
+1
+],
+[
+"cloud_azure",
+1
+],
+[
+"cloud_aws_gcp",
+1
+]
+],
+"process": [],
+"desc_len": 11540,
+"text_flags": []
+}
+},
+"makersite|seniorsitereliabilityengineersremfx": {
+"first_seen": "2027-01-01",
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "Senior Site Reliability Engineer (SRE) m/f/x",
+"company": "Makersite GmbH",
+"url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-site-reliability-engineer-sre-berlin-368399",
+"apply_links": [
+{
+"source": "Arbeitnow",
+"url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-site-reliability-engineer-sre-berlin-368399"
+}
+],
+"sources": [
+"Arbeitnow"
+],
+"location": "Remote job",
+"posted": null,
+"score": 46,
+"breakdown": {
+"skills": 19,
+"role": 19,
+"level": 8,
+"location": 0,
+"language": 0
+},
+"family": "Related role",
+"matched": [
+"Azure",
+"Troubleshooting",
+"Training/coaching",
+"Business analysis",
+"Microsoft stack",
+"English"
+],
+"missing": [
+"AWS",
+"Python",
+"Night / on-call shifts",
+"Terraform / IaC"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "Europe only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Technology",
+"Remote"
+],
+"company_info": {
+"type": "enterprise",
+"type_label": "In-house (enterprise IT)",
+"type_reason": "in-house role at a non-software business",
+"industry": [
+"Manufacturing"
+],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"customer",
+5
+],
+[
+"monitoring",
+4
+],
+[
+"m365_admin",
+3
+],
+[
+"containers",
+3
+],
+[
+"itsm",
+3
+],
+[
+"cloud_aws_gcp",
+2
+],
+[
+"security",
+2
+],
+[
+"programming",
+2
+],
+[
+"identity",
+1
+],
+[
+"cloud_azure",
+1
+]
+],
+"process": [],
+"desc_len": 6892,
+"text_flags": []
+}
+},
+"jobgether|cloudaidataengineerdatabricksmwdremotedeutschlandweit": {
+"first_seen": "2027-01-01",
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "Cloud AI & Data Engineer – Databricks m/w/d - remote - deutschlandweit",
+"company": "Jobgether",
+"url": "https://www.arbeitnow.com/jobs/companies/jobgether/cloud-ai-data-engineer-databricks-remote-deutschlandweit-germany-487833",
+"apply_links": [
+{
+"source": "Arbeitnow",
+"url": "https://www.arbeitnow.com/jobs/companies/jobgether/cloud-ai-data-engineer-databricks-remote-deutschlandweit-germany-487833"
+}
+],
+"sources": [
+"Arbeitnow"
+],
+"location": "Germany",
+"posted": null,
+"score": 38,
+"breakdown": {
+"skills": 32,
+"role": 0,
+"level": 6,
+"location": 0,
+"language": 0
+},
+"family": "Skills match",
+"matched": [
+"Azure",
+"SQL",
+"APIs",
+"Enterprise clients",
+"Knowledge base",
+"Training/coaching",
+"Workflow automation",
+"Business analysis",
+"Customer-facing",
+"English"
+],
+"missing": [
+"AWS",
+"Google Cloud",
+"Networking",
+"Python",
+"German",
+"Terraform / IaC"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "Europe only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"IT"
+],
+"company_info": {
+"type": "enterprise",
+"type_label": "In-house (enterprise IT)",
+"type_reason": "in-house role at a non-software business",
+"industry": [
+"SaaS",
+"AI"
+],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"customer",
+12
+],
+[
+"migration",
+7
+],
+[
+"cloud_aws_gcp",
+6
+],
+[
+"containers",
+5
+],
+[
+"ai_tools",
+5
+],
+[
+"cloud_azure",
+4
+],
+[
+"security",
+4
+],
+[
+"sql",
+3
+],
+[
+"m365_admin",
+2
+],
+[
+"networking",
+2
+]
+],
+"process": [],
+"desc_len": 7772,
+"text_flags": []
+}
+},
+"fossa|srsalesengineereurope": {
+"first_seen": "2027-01-01",
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "Sr. Sales Engineer - Europe (Remote)",
+"company": "Fossa",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/fossa/sr-sales-engineer-europe-remote-146095",
+"apply_links": [
+{
+"source": "Arbeitnow",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/fossa/sr-sales-engineer-europe-remote-146095"
+}
+],
+"sources": [
+"Arbeitnow"
+],
+"location": "Remote - United Kingdom",
+"posted": null,
+"score": 39,
+"breakdown": {
+"skills": 19,
+"role": 12,
+"level": 8,
+"location": 0,
+"language": 0
+},
+"family": "Possible fit",
+"matched": [
+"Troubleshooting",
+"Enterprise clients",
+"Workflow automation",
+"Business analysis",
+"Customer-facing",
+"English"
+],
+"missing": [],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "UK / Europe only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Sales"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [
+"Developer tools",
+"Logistics"
+],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"customer",
+17
+],
+[
+"security",
+17
+],
+[
+"containers",
+8
+],
+[
+"m365_admin",
+5
+],
+[
+"powershell",
+2
+]
+],
+"process": [],
+"desc_len": 5850,
+"text_flags": []
+}
+},
+"jobgether|senioroperationsmanagermfx": {
+"first_seen": "2027-01-01",
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "(Senior) Operations Manager (m/f/x)",
+"company": "Jobgether",
+"url": "https://www.arbeitnow.com/jobs/companies/jobgether/senior-operations-manager-germany-170859",
+"apply_links": [
+{
+"source": "Arbeitnow",
+"url": "https://www.arbeitnow.com/jobs/companies/jobgether/senior-operations-manager-germany-170859"
+}
+],
+"sources": [
+"Arbeitnow"
+],
+"location": "Germany",
+"posted": null,
+"score": 49,
+"breakdown": {
+"skills": 41,
+"role": 0,
+"level": 8,
+"location": 0,
+"language": 0
+},
+"family": "Skills match",
+"matched": [
+"SharePoint",
+"Microsoft 365",
+"Knowledge base",
+"Workflow automation",
+"Business analysis",
+"Microsoft stack",
+"English"
+],
+"missing": [],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "Europe only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Project Management"
+],
+"company_info": {
+"type": "unknown",
+"type_label": "Type unclear",
+"type_reason": "not enough information",
+"industry": [
+"AI"
+],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"m365_admin",
+7
+],
+[
+"security",
+7
+],
+[
+"customer",
+6
+],
+[
+"ai_tools",
+6
+],
+[
+"sharepoint",
+1
+]
+],
+"process": [],
+"desc_len": 7481,
+"text_flags": []
+}
+},
+"lemonway|technicalsupportengineerl2": {
+"first_seen": "2027-01-01",
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "Technical Support Engineer, L2",
+"company": "Lemonway",
+"url": "https://www.arbeitnow.fr/jobs/companies/lemonway/remote-technical-support-engineer-l2-paris-110201",
+"apply_links": [
+{
+"source": "Arbeitnow",
+"url": "https://www.arbeitnow.fr/jobs/companies/lemonway/remote-technical-support-engineer-l2-paris-110201"
+}
+],
+"sources": [
+"Arbeitnow"
+],
+"location": "Poste à distance",
+"posted": null,
+"score": 62,
+"breakdown": {
+"skills": 29,
+"role": 25,
+"level": 8,
+"location": 0,
+"language": 0
+},
+"family": "Core match",
+"matched": [
+"SQL",
+"Log analysis",
+"APIs",
+"ITSM/ticketing",
+"Enterprise clients",
+"SaaS",
+"Knowledge base",
+"English"
+],
+"missing": [
+"Zendesk",
+"Jira",
+"Python"
+],
+"salary": null,
+"location_info": {
+"mode": "remote",
+"region_restricted": "Europe only",
+"apac_friendly": false,
+"home_city": false
+},
+"tags": [
+"Operations",
+"Remote"
+],
+"company_info": {
+"type": "product",
+"type_label": "Product company",
+"type_reason": "ad describes the company's own product",
+"industry": [
+"Fintech"
+],
+"hq": "",
+"site": "",
+"address": ""
+},
+"topics": [
+[
+"itsm",
+17
+],
+[
+"web_debug",
+16
+],
+[
+"customer",
+7
+],
+[
+"monitoring",
+5
+],
+[
+"powershell",
+2
+],
+[
+"sql",
+2
+],
+[
+"programming",
+1
+]
+],
+"process": [],
+"desc_len": 5874,
+"text_flags": []
+}
+},
+"vpđdmsipacificinternationalholdingtạitphcm|engineertechnicalspecialistaiindustrialautomation": {
+"first_seen": "2027-01-01",
+"posted_seen": [
+"2026-12-31"
+],
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "Engineer/Technical Specialist - AI & Industrial Automation",
+"company": "VPĐD MSI PACIFIC INTERNATIONAL HOLDING CO., LTD. TẠI TP.HCM",
+"url": "https://www.vietnamworks.com/2148639-jv",
+"apply_links": [
+{
+"source": "VietnamWorks",
+"url": "https://www.vietnamworks.com/2148639-jv"
+}
+],
+"sources": [
+"VietnamWorks"
+],
+"location": "Hồ Chí Minh - Tầng 9, TGI Building, số 208 Nguyễn Trãi, Phường Bến Thành, TP Hồ Chí Minh, Việt Nam",
+"posted": "2026-12-31",
+"score": 46,
+"breakdown": {
+"skills": 12,
+"role": 19,
+"level": 8,
+"location": 7,
+"language": 0
+},
+"family": "Related role",
+"matched": [
+"Troubleshooting",
+"Enterprise clients",
+"Workflow automation"
+],
+"missing": [],
+"salary": null,
+"location_info": {
+"mode": "hybrid",
+"region_restricted": null,
+"apac_friendly": false,
+"home_city": true
+},
+"tags": [
+"Hardware Architecture",
+"Industrial Automation",
+"Computer Hardware Troubleshooting",
+"Automation Engineering",
+"Technical Consulting"
+],
+"company_info": {
+"type": "bpo",
+"type_label": "BPO / support outsourcing",
+"type_reason": "known BPO company",
+"industry": [
+"Manufacturing"
+],
+"hq": "",
+"site": "",
+"address": "Tầng 9, TGI Building, số 208 Nguyễn Trãi, Phường Bến Thành, TP Hồ Chí Minh, Việt Nam"
+},
+"topics": [
+[
+"customer",
+1
+],
+[
+"ai_tools",
+1
+]
+],
+"process": [],
+"desc_len": 901,
+"text_flags": []
+}
+},
+"galaxydigitalgh|businessanalyst": {
+"first_seen": "2027-01-01",
+"posted_seen": [
+"2026-12-31"
+],
+"last_seen": "2027-01-01",
+"status": "open",
+"job": {
+"title": "Business Analyst",
+"company": "Galaxy Digital Holdings Co., Ltd (GH)",
+"url": "https://www.vietnamworks.com/2148724-jv",
+"apply_links": [
+{
+"source": "VietnamWorks",
+"url": "https://www.vietnamworks.com/2148724-jv"
+}
+],
+"sources": [
+"VietnamWorks"
+],
+"location": "Hồ Chí Minh - 60A Đường Trường Sơn, Phường Tân Sơn Hòa, Hồ Chí Minh, Việt Nam",
+"posted": "2026-12-31",
+"score": 38,
+"breakdown": {
+"skills": 13,
+"role": 12,
+"level": 6,
+"location": 7,
+"language": 0
+},
+"family": "Possible fit",
+"matched": [
+"SQL",
+"APIs",
+"Business analysis"
+],
+"missing": [],
+"salary": null,
+"location_info": {
+"mode": "onsite",
+"region_restricted": null,
+"apac_friendly": false,
+"home_city": true
+},
+"tags": [
+"SQL",
+"Phân tích dữ liệu",
+"Data Analysis",
+"Business Intelligence",
+"Business Analysis"
+],
+"company_info": {
+"type": "unknown",
+"type_label": "Type unclear",
+"type_reason": "not enough information",
+"industry": [
+"Fintech"
+],
+"hq": "",
+"site": "",
+"address": "60A Đường Trường Sơn, Phường Tân Sơn Hòa, Hồ Chí Minh, Việt Nam"
+},
+"topics": [
+[
+"sql",
+1
+],
+[
+"web_debug",
+1
+],
+[
+"customer",
+1
+]
+],
+"process": [],
+"desc_len": 912,
+"text_flags": []
+}
+}
+},
+"updated": "2027-01-01T12:08+07:00"
 }
