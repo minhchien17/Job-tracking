@@ -1,6 +1,6 @@
 # Job Tracker
 
-Your personal job dashboard. Every morning at **7:00 AM Vietnam time** it collects jobs from about 15 job sites and
+Your personal job dashboard. Every night, so it's ready **before 7:00 AM Vietnam time**, it collects jobs from about 15 job sites and
 career pages, keeps the ones that fit your CV and were **posted within the last month**, scores each from 0 to 100,
 publishes a dashboard (dark, light or auto theme) and emails you any new job scoring above 85.
 
@@ -33,11 +33,12 @@ forces a check.
 
 | Part | What it means |
 |---|---|
-| **Match score** (circle) | 0–100. Up to 60 points for CV skills found in the ad (SharePoint, M365, Power Automate, PowerShell, SQL, HAR/log analysis, SLA, escalation…), 25 for the kind of role, 8 for seniority and 7 for location. Roles that require a language you don't list (for example Japanese) lose 15 points. |
-| **New today** | The job appeared for the first time in today's run. |
+| **Match score** (circle) | 0–100. Up to 60 points for CV skills found in the ad (SharePoint, M365, Power Automate, PowerShell, SQL, HAR/log analysis, SLA, escalation…), 25 for the kind of role, 8 for seniority and 7 for location. Roles that require a language you don't list (for example Japanese) lose 15 points, and so do titles that need a background you don't have. The reason is shown under *Company, score breakdown and salary estimates*. |
+| **New** | The job appeared since your last visit (or today, on your first visit). |
+| **✓ Open to Vietnam** (green) | The ad names Vietnam, or the job is in Vietnam. |
+| **Vietnam not confirmed** / **Open to Asia, check Vietnam** (amber) | Remote and open to many countries, but the ad doesn't say whether Vietnam is included. Ask before you spend time on it. |
 | **Remote / Hybrid / On-site** | On-site and hybrid jobs are only kept if they're in Ho Chi Minh City. |
-| **APAC-friendly** | A remote job open to Vietnam or Asia time zones. |
-| **Red tag, e.g. "US only"** | A remote job that probably requires you to live in that country. These are hidden unless you tick *Show region-restricted jobs*. |
+| **Red tag, e.g. "US only"** | A remote job that probably requires you to live in that country. These are hidden, and the line above the list says how many. Click **Show** there to see them. |
 | **Company type** | Product company · In-house (enterprise IT) · IT outsourcing · BPO / support outsourcing · Recruitment agency. It's detected automatically from a company list and the job text. Hover over the tag to see why. |
 | **Industry chips** | For example SaaS, Fintech, Cybersecurity. Click one to filter by it. |
 | **HQ / Work address** | Company headquarters (for known companies) and the office address when the ad gives one, with a map link. |
@@ -47,23 +48,28 @@ forces a check.
 | **AI fit** | A second opinion from Google Gemini, only shown if you set up step 4. |
 | **Source status** | Which sites worked today and which blocked automated access. |
 
-**Buttons on each job:** Apply · Copy job description (paste it into Claude to tailor your CV) · Save · Mark applied ·
-Not interested (hides it) · Note. Your marks and notes are saved **in your browser only**. Use **Back up my marks**
-now and then, and **Restore** on a new computer.
+**Buttons on each job:** Apply · Interview prep · Tailor CV · Cover letter · Copy ad (paste it into Claude to tailor your CV) · Save · Applied ·
+Hide · Note. On a phone, **More** opens the rest. Hiding or deleting something always offers **Undo**. A saved job stays in your saved list even after the ad is taken down.
 
-**Quick views** at the top: Top matches, New today, Remote open to me, Ho Chi Minh City, Salary listed, My saved jobs.
+Your marks, notes, applications and contacts are saved **in your browser only**, so clearing browser data removes them. The dashboard reminds you to
+download a backup every two weeks. Use **⋯ → Back up** and **Restore** (also for moving to a new computer or phone). The backup never contains your keys or passphrase.
+
+**Save a job from any website** (button **+ Save a job**): paste a link from TopCV, ITviec, LinkedIn or anywhere else and it joins your saved jobs or applications.
+On a computer, drag the bookmark button from that panel to your bookmarks bar for one-click saving. On Android, install the app and use **Share → Job Tracker**.
+
+**Quick views** at the top: Top matches, New, Remote, Ho Chi Minh City, Vietnam confirmed, Salary listed, Company hiring pages, Saved.
 Press <kbd>/</kbd> to jump to search. **Export CSV** downloads the jobs on screen as a spreadsheet.
 
 
-### Root CV (button "Root CV")
+### My CV (button "My CV")
 
-The **root CV** is what the whole product is based on: the daily research, match scores, AI review, cover letters and interview prep.
+**My CV** (called *root CV* in the files) is what the whole product is based on: the daily research, match scores, AI review, cover letters and interview prep.
 Only a **research profile** is stored, in `cv/root-profile.json`. The CV file and its full text are never saved, because the repository is public.
-The profile holds: name, headline, city, years of experience, seniority, job titles, skills, skill terms, languages, education level,
-a short professional summary and 3 achievement sentences used in cover letters. Phone numbers, emails and profile links are always removed.
+The profile holds: headline, city, years of experience, seniority, job titles, skills, skill terms, languages, education level,
+a short professional summary and 3 achievement sentences used in cover letters. Your name, phone numbers, emails and profile links are never stored there. The name used in cover letters is typed on the same panel and stays on your device.
 
-- **View:** click **Root CV** to see every stored field, which file it came from, when it was saved, and the fingerprint of the profile today's jobs were scored with.
-- **Replace:** click **Replace root CV** and choose the new file (PDF, Word or text). It's read in your browser and turned into the fields above,
+- **View:** click **My CV** to see every stored field, when it was saved, and the fingerprint of the profile today's jobs were scored with.
+- **Replace:** click **Replace my CV** and choose the new file (PDF, Word or text). It's read in your browser and turned into the fields above,
   which you can check and edit. The first time, create a GitHub token that can only change this repository
   (the steps are on screen: fine-grained token → only `Job-tracking` → Contents: Read and write) and paste it. Click **Save as root CV and refresh**.
   A refresh starts right away, and in 5 to 10 minutes all jobs are re-scored against the new profile.
@@ -71,11 +77,11 @@ a short professional summary and 3 achievement sentences used in cover letters. 
   the others count less, new skills are added, its job titles become "core" matches and its achievements become the cover-letter highlights.
   While the root profile is still the original one, the hand-tuned `config/profile.json` is used as it is.
 
-### Match another CV (button "📄 Match another CV", temporary)
+### Match another CV (button "Match another CV", temporary)
 Upload anyone's CV (PDF, Word .docx or text) or paste it. The dashboard fills in their name, target job titles, skills and city.
 Edit those boxes if needed, then click **Find matching jobs**. Every job posted in the last 30 days, from all sources and
 all professions (about 5,000 postings), is scored against that CV. Click **← Back to my jobs** to return to your own list.
-- It is **temporary**: nothing is saved, it disappears when you reload or close the page, and it never changes your root CV or the daily research.
+- It is **temporary**: nothing is saved, it disappears when you reload or close the page, and it never changes My CV or the daily research.
 - The CV is read **in your browser only**. Nothing is uploaded, unless you added a Gemini key and click **✨ Read with AI**, which sends the text to Google to read it more accurately.
 - The pool comes from the same sources as your dashboard, so it's strongest for office, tech, support, finance and remote roles. The blocked Vietnamese sites are still missing.
 
@@ -100,8 +106,9 @@ all professions (about 5,000 postings), is scored against that CV. Click **← B
   connection notes (under LinkedIn's 300-character limit) and a referral request.
 - **My applications → follow-ups:** applications with no reply after 7 days (and again after 14) are flagged. **✉ Follow-up** drafts a polite email
   that you copy or open in Gmail and send yourself. Nothing is ever sent automatically. Click **I sent it** to pause the reminder for a week.
-- **Progress:** applications per week, reply rate, which kinds of jobs reply (region, work mode, company type, role type), and a **skill-gap learning plan**:
-  the skills your best matches ask for most that aren't on your root CV, with free courses and certifications you can tick off.
+- **My applications → People who can help:** keep the recruiters and referrals you know at each company, with a status (contacted, replied, referred). They also show in that company's interview prep.
+- **Progress:** applications per week, reply rate, which job sites bring replies, which kinds of jobs reply (region, work mode, company type, role type), and a **skill-gap learning plan**:
+  the skills your best matches ask for most that aren't on your CV, with free courses and certifications you can tick off.
 - **⚑ Red flags** on jobs: reposted or refreshed postings, companies that repost often, vague posts with no salary, recruiters for an unnamed client,
   pay risks (commission-only, fees) and long-open posts. Hover for the reason; **Hide jobs with red flags** is in the sidebar.
 
@@ -123,7 +130,7 @@ all professions (about 5,000 postings), is scored against that CV. Click **← B
 2. In the copy, open **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**.
 3. Open **Actions**, click **I understand my workflows, go ahead and enable them**, then choose **Daily job refresh → Run workflow**.
 4. After about 5 minutes the dashboard is at `https://<your-user-name>.github.io/<repository-name>/`. Open it and click **Install app** if you want it as an app.
-5. Click **Root CV → Replace root CV** to use your own CV for the daily research (it needs a GitHub token; the panel explains how).
+5. Click **My CV → Replace my CV** to use your own CV for the daily research (it needs a GitHub token; the panel explains how).
 
 Nothing else is needed: no server, no build tools, no paid service. The email alert, Gmail reply tracking and
 AI features are optional and are turned on in sections 4–6.
@@ -134,9 +141,10 @@ These steps were completed while building the app. They're listed here in case y
 
 1. The repository **Job-tracking** exists on your GitHub account and is **Public** (GitHub Pages is free only for public repositories).
 2. **Settings → Pages → Build and deployment → Source** is set to **GitHub Actions**.
-3. The daily schedule is in `.github/workflows/daily.yml`. It starts on its own every day.
+3. The daily schedule is in `.github/workflows/daily.yml`. It starts on its own at 2:17 AM Vietnam time, and again at 5:17 AM as a backup that does nothing if the first run worked.
 
-> GitHub sometimes starts scheduled runs 5–30 minutes late at busy times. That's normal.
+> GitHub sometimes starts scheduled runs late, by minutes or even hours at busy times. That's why the first run is so early.
+> If the data is more than 30 hours old, the dashboard says so at the top.
 > GitHub pauses schedules in repositories with no activity for 60 days. The app saves its job history every day,
 > which counts as activity, so this shouldn't happen.
 
@@ -192,7 +200,7 @@ For jobs you applied to somewhere else, use **+ Add application**. You can filte
 add notes and export it to CSV. (The job list has the same **Country** filter in the sidebar.)
 
 Each morning the tracker can also look at your Gmail for replies. It reads only the **subject, sender and date** of emails from the last 90 days,
-never the message text. Emails that look like replies from hiring teams (for example "Interview invitation", "Thank you for applying",
+never the message text. (The one exception is job-alert emails, see the end of this section.) Emails that look like replies from hiring teams (for example "Interview invitation", "Thank you for applying",
 "Thư mời phỏng vấn") are matched to the companies you applied to, and the status changes by itself:
 Application received → Assessment / test → Interview → Offer or Not selected. You can always change a status by hand.
 
@@ -207,6 +215,10 @@ To turn it on:
 3. On the same secrets page, click **New repository secret**. Name: `TRACKER_KEY`, Secret: your passphrase.
 4. Run the workflow by hand (section 3). When it finishes, open the dashboard, click **My applications**, type the same passphrase and click **Unlock**.
    The browser remembers it, so you only do this once on each device.
+
+**Jobs from alert emails (TopCV and VietnamWorks).** TopCV blocks automated reading of its site, but it can email you new jobs. With the two Gmail secrets set,
+the daily run also opens emails from exactly two senders, `jobalert@vietnamworks.com` and `notify@information.topcv.vn`, from the last 3 days, and adds the jobs in them.
+Only the job title, company, salary, location and link are kept, without tracking codes. Turn on the job alerts on those two sites for this to find anything.
 
 Applications are stored in your browser. Use **⋯ → Backup** to download them (with your saved jobs and notes) and **Restore** on another device.
 
@@ -256,18 +268,18 @@ If a name is wrong, *Source status* shows "not found" for it. Nothing else break
 | Glassdoor, Levels.fyi | No free API, and they block automated access | Shown as links only (marked *estimate*) |
 
 The dashboard rechecks blocked sites every day, so if one starts allowing access, it shows as OK and its jobs appear.
-For the three blocked Vietnamese sites, the quickest workaround is to turn on their own email job alerts for
-"SharePoint", "Microsoft 365" and "Technical Support" in Ho Chi Minh City.
+For the blocked Vietnamese sites, turn on their own email job alerts for "SharePoint", "Microsoft 365" and "Technical Support"
+in Ho Chi Minh City. TopCV alerts are read into the dashboard (section 6). For ITviec and TopDev, use **+ Save a job**.
 
 ---
 
 ## 9. Privacy
 
 - The repository is public, so anyone with the link can see the job list and `config/profile.json`
-  (your skills summary, **without** phone, email or CV file).
+  (your skills summary, **without** your name, phone, email or CV file).
 - API keys and passwords you add as **secrets** are encrypted by GitHub and never shown publicly.
-- Your Saved / Applied marks, applications and notes never leave your browser.
-- Gmail reply tracking reads only subject, sender and date. The results are encrypted with your `TRACKER_KEY` passphrase
+- Your marks, applications, notes, contacts and the name on your letters never leave your browser. (With a Gemini key, the letter text is written by Google, but your name is filled in on your device.)
+- Gmail reply tracking reads only subject, sender and date. The message text is read only for job-alert emails from VietnamWorks and TopCV. The reply results are encrypted with your `TRACKER_KEY` passphrase
   before they're published, so visitors to the public site can't read them.
 
 ## 10. For the curious: how it works

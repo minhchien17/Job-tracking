@@ -21,7 +21,7 @@ q = urllib.parse.quote
 def job(**kw) -> dict:
     base = {"source": "", "source_id": "", "title": "", "company": "", "url": "", "location": "", "work_mode": None,
             "restrictions_text": "", "location_restrictions": None, "tz_restrictions": None, "posted": None,
-            "description": "", "salary": None, "tags": [], "vn_site": False, "address": "", "board": None}
+            "description": "", "salary": None, "tags": [], "vn_site": False, "address": "", "board": None, "via_email": False}
     base.update(kw)
     base["title"] = re.sub(r"\s+", " ", (base["title"] or "")).strip()
     base["company"] = re.sub(r"\s+", " ", (base["company"] or "")).strip()
@@ -175,7 +175,8 @@ def arbeitnow(ctx):
             remote = bool(j.get("remote"))
             out.append(job(source="Arbeitnow", source_id=j.get("slug"), title=j.get("title"), company=j.get("company_name"),
                            url=j.get("url"), location=j.get("location") or "", work_mode="remote" if remote else None,
-                           restrictions_text=(j.get("location") or "") + " (Europe)",  # Arbeitnow lists European jobs posted=parse_date(j.get("created_at")),
+                           restrictions_text=(j.get("location") or "") + " (Europe)",  # Arbeitnow lists European jobs
+                           posted=parse_date(j.get("created_at")),
                            description=html_to_text(j.get("description")), tags=j.get("tags") or []))
         time.sleep(1)
     return out
@@ -189,7 +190,7 @@ def _disp(ctx, name):
 
 def _each_company(ctx, kind, fn):
     """Run fn(name) for each company; collect per-company problems without failing the whole source."""
-    out, problems = [], []
+    out, problems, failed = [], [], set()
     for name in ctx["companies"].get(kind, []):
         try:
             got = fn(name)
@@ -197,11 +198,14 @@ def _each_company(ctx, kind, fn):
                 j["board"] = name
             out.extend(got)
         except FetchError as e:
+            failed.add(name)
             problems.append(f"{name}: {'not found' if e.status == 404 else str(e)}")
         except Exception as e:
+            failed.add(name)
             problems.append(f"{name}: {type(e).__name__}")
         time.sleep(0.4)
     ctx["notes"][kind] = problems
+    ctx.setdefault("failed_boards", {})[kind] = failed
     return out
 
 
@@ -301,9 +305,15 @@ def smartrecruiters(ctx):
     profile_terms = ctx["title_prefilter"]
 
     def one(name):
-        data = fetch_json(f"https://api.smartrecruiters.com/v1/companies/{name}/postings?limit=100")
+        rows, total = [], 1
+        while len(rows) < min(total, 5000):       # every page: a job missing from the list is later marked as closed
+            data = fetch_json(f"https://api.smartrecruiters.com/v1/companies/{name}/postings?limit=100&offset={len(rows)}")
+            page = data.get("content") or []
+            rows, total = rows + page, int(data.get("totalFound") or 0)
+            if not page:
+                break
         res = []
-        for j in data.get("content") or []:
+        for j in rows:
             title = j.get("name") or ""
             if not profile_terms(title):
                 continue  # descriptions need one request per job, so only fetch likely matches
@@ -350,17 +360,35 @@ def recruitee(ctx):
 def vietnamworks(ctx):
     """Uses the same search service the VietnamWorks website calls. Not an official public API."""
     out, seen = [], set()
+    size = 100
+
+    def pages(term):
+        for page in range(ctx.get("vn_pages", 3)):
+            body = {"userId": 0, "query": term, "filter": [], "ranges": [], "order": [{"field": "approvedOn", "value": "desc"}],
+                    "hitsPerPage": size, "page": page, "retrieveFields": [
+                        "jobId", "jobTitle", "companyName", "jobUrl", "salaryMin", "salaryMax", "salaryCurrency", "prettySalary",
+                        "isSalaryVisible", "workingLocations", "approvedOn", "createdOn", "jobDescription", "jobRequirement",
+                        "skills", "jobLevel", "typeWorkingId", "address"]}
+            data = fetch_json("https://ms.vietnamworks.com/job-search/v1.0/search", method="POST", data=body, browser=True,
+                              headers={"Origin": "https://www.vietnamworks.com", "Referer": "https://www.vietnamworks.com/"})
+            items = data.get("data") or []
+            if not items and page == 0 and ctx["debug"]:
+                ctx["log"](f"  VietnamWorks '{term}': 0 items; response keys: {list(data)[:10]}")
+            yield items
+            oldest = parse_date(items[-1].get("approvedOn")) if items else None
+            if len(items) < size or (oldest and oldest < ctx.get("age_cutoff", "")):
+                return
+            time.sleep(1)
+
     for term in ctx["vn_terms"]:
-        body = {"userId": 0, "query": term, "filter": [], "ranges": [], "order": [{"field": "approvedOn", "value": "desc"}],
-                "hitsPerPage": 100, "page": 0, "retrieveFields": [
-                    "jobId", "jobTitle", "companyName", "jobUrl", "salaryMin", "salaryMax", "salaryCurrency", "prettySalary",
-                    "isSalaryVisible", "workingLocations", "approvedOn", "createdOn", "jobDescription", "jobRequirement",
-                    "skills", "jobLevel", "typeWorkingId", "address"]}
-        data = fetch_json("https://ms.vietnamworks.com/job-search/v1.0/search", method="POST", data=body, browser=True,
-                          headers={"Origin": "https://www.vietnamworks.com", "Referer": "https://www.vietnamworks.com/"})
-        items = data.get("data") or []
-        if not items and ctx["debug"]:
-            ctx["log"](f"  VietnamWorks '{term}': 0 items; response keys: {list(data)[:10]}")
+        items = []
+        try:
+            for got in pages(term):
+                items.extend(got)
+        except FetchError as e:
+            if e.blocked or not (out or items):  # nothing read so far: report the source as failed
+                raise
+            ctx.setdefault("partial", set()).add("VietnamWorks")
         for j in items:
             jid = j.get("jobId")
             if jid in seen:

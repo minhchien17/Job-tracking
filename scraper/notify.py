@@ -21,8 +21,7 @@ def build_email(jobs: list[dict], dashboard_url: str, threshold: int) -> tuple[s
     rows = []
     for j in jobs:
         li, ci = j["location_info"], j.get("company_info") or {}
-        where = li["mode"].title() + (f" · {li['region_restricted']}" if li.get("region_restricted") else "") \
-            + (" · Ho Chi Minh City" if li.get("home_city") else "")
+        where = li["mode"].title() + (" · Ho Chi Minh City" if li.get("home_city") else " · open to Vietnam" if li.get("vietnam") == "yes" else " · check that Vietnam is OK")
         ai = f"<br><span style='color:#555'>AI fit {j['ai']['fit']}: {html.escape(j['ai']['verdict'])}</span>" if j.get("ai") else ""
         rows.append(
             "<tr><td style='padding:10px 12px;border-bottom:1px solid #e5e7eb;font-size:20px;font-weight:700;color:#15803d;vertical-align:top'>"

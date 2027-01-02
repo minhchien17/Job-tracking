@@ -1,8 +1,8 @@
 """The root CV: the CV the daily research is based on.
 
-Only a research profile is stored (cv/root-profile.json): name, headline, city, years, seniority, job titles,
+Only a research profile is stored (cv/root-profile.json): headline, city, years, seniority, job titles,
 skills, skill terms, languages, education level, a short professional summary and 3 achievement sentences
-for cover letters. The CV file itself and its full text are never stored, because the repository is public.
+for cover letters. Your name, the CV file, its file name and its full text are never stored, because the repository is public.
 The dashboard's "Replace root CV" button reads a new CV in the browser and saves only this profile.
 
 build_profile() adapts config/profile.json to the root profile:
@@ -22,9 +22,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CV_PROFILE = ROOT / "cv" / "root-profile.json"
-META_FIELDS = ("file_name", "saved_at", "saved_by")
-PUBLIC_FIELDS = ("name", "headline", "city", "years", "seniority", "titles", "skills", "skill_terms", "languages", "education", "summary", "highlights")
-CV_JS = ROOT / "site" / "cv.js"
+META_FIELDS = ("saved_at", "saved_by")
+PUBLIC_FIELDS = ("headline", "city", "years", "seniority", "titles", "skills", "skill_terms", "languages", "education", "summary", "highlights")
+CV_JS = ROOT / "site" / "js" / "cv.js"
 
 def redact(text: str) -> str:
     """Remove contact details (same rules as the dashboard)."""
@@ -35,7 +35,7 @@ def redact(text: str) -> str:
 
 
 def load_catalogue() -> list[tuple[str, str]]:
-    """The skill list used by the dashboard (site/cv.js), so both sides read CVs the same way."""
+    """The skill list used by the dashboard (site/js/cv.js), so both sides read CVs the same way."""
     try:
         js = CV_JS.read_text(encoding="utf-8")
     except OSError:
@@ -116,13 +116,14 @@ def build_profile(base: dict, fields: dict, log=print) -> tuple[dict, dict]:
     title_text = " ".join(titles).lower()
     p["exclude_title_patterns"] = [x for x in base["exclude_title_patterns"] if not _safe_search(x, title_text)]
     # 3. words for the AI review and cover letters
-    name = fields.get("name") or base.get("name", "")
-    p["name"] = name
-    p["summary_for_ai"] = (f"{name}. " if name else "") + (f"{fields['headline']}. " if fields.get("headline") else "") + \
+    p["summary_for_ai"] = (f"{fields['headline']}. " if fields.get("headline") else "") + \
         (f"Roles: {', '.join(titles[:5])}. " if titles else "") + (f"{fields['years']}+ years of experience. " if fields.get("years") else "") + \
         (f"Based in {fields['city']}. " if fields.get("city") else "") + (fields.get("summary") or "") + \
         (f" Skills: {', '.join((fields.get('skills') or [])[:25])}." if fields.get("skills") else "")
-    p["letter_highlights"] = [redact(h) for h in (fields.get("highlights") or [])][:3] or base.get("letter_highlights", [])
+    p["letter_highlights"] = [redact(h) for h in (fields.get("highlights") or [])][:3]
+    p["letter_highlights_vi"] = []  # the Vietnamese sentences describe the old CV
+    p["languages"] = fields.get("languages") or base.get("languages", [])
+    p["title_penalties"] = [x for x in base.get("title_penalties", []) if not any(_safe_search(x["pattern"], t) for t in titles)]
     info.update({"mode": "derived", "kept_skills": kept, "reduced_skills": reduced[:20], "added_skills": added[:20]})
     log(f"Root CV {fp}: profile adapted — {kept} profile skills found, {len(reduced)} counted less, {len(added)} added; titles {titles}")
     return p, info

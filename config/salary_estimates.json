@@ -5,15 +5,25 @@
       "source": "ITviec IT Salary Report 2025-2026",
       "url": "https://itviec.com/report/vietnam-it-salary-and-recruitment-market",
       "role": "IT Support / Helpdesk",
-      "applies_to": ["it_support", "support"],
+      "applies_to": [
+        "it_support",
+        "support"
+      ],
       "median_vnd": 20000000,
-      "by_experience": {"1-2 yrs": 8600000, "3-4 yrs": 18700000, "5-8 yrs": 22500000}
+      "by_experience": {
+        "1-2 yrs": 8600000,
+        "3-4 yrs": 18700000,
+        "5-8 yrs": 22500000
+      }
     },
     {
       "source": "ITviec IT Salary Report 2025-2026",
       "url": "https://itviec.com/report/vietnam-it-salary-and-recruitment-market",
       "role": "ERP Engineer / Consultant",
-      "applies_to": ["consulting", "implementation"],
+      "applies_to": [
+        "consulting",
+        "implementation"
+      ],
       "median_vnd": 30200000,
       "by_experience": {}
     },
@@ -21,21 +31,61 @@
       "source": "ITviec IT Salary Report 2025-2026",
       "url": "https://itviec.com/report/vietnam-it-salary-and-recruitment-market",
       "role": "Business Analyst",
-      "applies_to": ["analyst"],
+      "applies_to": [
+        "analyst"
+      ],
       "median_vnd": 30000000,
-      "by_experience": {"3-4 yrs": 28000000, "5-8 yrs": 37400000}
+      "by_experience": {
+        "3-4 yrs": 28000000,
+        "5-8 yrs": 37400000
+      }
     },
     {
       "source": "ITviec IT Salary Report 2025-2026",
       "url": "https://itviec.com/report/vietnam-it-salary-and-recruitment-market",
       "role": "Project Leader / Project Manager",
-      "applies_to": ["management"],
+      "applies_to": [
+        "management"
+      ],
       "median_vnd": 50100000,
-      "by_experience": {"3-4 yrs": 48400000, "5-8 yrs": 58450000}
+      "by_experience": {
+        "3-4 yrs": 48400000,
+        "5-8 yrs": 58450000
+      }
+    },
+    {
+      "source": "ITviec IT Salary Report 2026-2027",
+      "url": "https://itviec.com/blog/bao-cao-luong-it",
+      "role": "System Admin",
+      "applies_to": [
+        "sysadmin"
+      ],
+      "median_vnd": 25000000,
+      "by_experience": {
+        "5-8 yrs": 28000000
+      }
+    },
+    {
+      "source": "ITviec IT Salary Report 2026-2027",
+      "url": "https://itviec.com/blog/bao-cao-luong-it",
+      "role": "System Engineer",
+      "applies_to": [
+        "system_engineer"
+      ],
+      "median_vnd": 27500000,
+      "by_experience": {
+        "5-8 yrs": 30000000
+      }
     }
   ],
   "report_links": [
-    {"source": "ITviec IT Salary Report", "url": "https://itviec.com/report/vietnam-it-salary-and-recruitment-market"},
-    {"source": "TopDev Vietnam IT Market Report", "url": "https://topdev.vn/get-report-en"}
+    {
+      "source": "ITviec IT Salary Report",
+      "url": "https://itviec.com/report/vietnam-it-salary-and-recruitment-market"
+    },
+    {
+      "source": "TopDev Vietnam IT Market Report",
+      "url": "https://topdev.vn/get-report-en"
+    }
   ]
 }

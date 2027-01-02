@@ -257,7 +257,7 @@
    "pattern": "itil|\\bsla\\b|ticket|servicenow|zendesk|jira|freshdesk|intercom|salesforce service|incident|escalat|help ?desk|service desk|tier [123]|l[123] support",
    "prep": [
     "Incident vs problem vs change; priority = impact x urgency; major incident handling",
-    "SLA, first response time, CSAT, handling time: share your numbers (98% SLA, 4.9/5 CSAT, -20% handling time)",
+    "SLA, first response time, CSAT, handling time: share your numbers from your CV",
     "A STAR story for an escalation, a difficult customer and a case you solved with logs",
     "Knowledge base writing: what makes a good article; how you coached Tier 1"
    ],

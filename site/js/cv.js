@@ -54,7 +54,7 @@
   async function readFile(file) {
     const name = file.name.toLowerCase();
     if (name.endsWith(".pdf")) {
-      const pdfjs = await import("./vendor/pdf.min.mjs");
+      const pdfjs = await import("../vendor/pdf.min.mjs");
       pdfjs.GlobalWorkerOptions.workerSrc = "vendor/pdf.worker.min.mjs";
       const doc = await pdfjs.getDocument({ data: new Uint8Array(await file.arrayBuffer()) }).promise;
       let text = "";
@@ -161,19 +161,15 @@
   }
 
   const TYPE_LABEL = { product: "Product company", enterprise: "In-house (enterprise IT)", outsourcing: "IT outsourcing / services",
-    bpo: "BPO / support outsourcing", agency: "Recruitment agency / talent platform", unknown: "Type unclear" };
+    bpo: "BPO / support outsourcing", agency: "Recruitment agency / talent platform", unknown: "Company type unknown" };
   function toJob(j, score, breakdown, matched, inCity, today) {
-    const cq = encodeURIComponent(j.c);
     return {
       key: "p:" + j.k, title: j.t, company: j.c, url: j.u, apply_links: [{ source: j.src, url: j.u }], sources: [j.src], location: j.l,
       posted: j.p, first_seen: today, status: "open", new_today: false, score, breakdown, family: "Matched to uploaded CV", matched, missing: [],
       salary: j.s && (j.s[0] || j.s[1]) ? { min_vnd: j.s[0], max_vnd: j.s[1] } : null, tags: j.g || [], ai: null, company_open_roles: 0, desc: j.d,
       location_info: { mode: j.m, region_restricted: j.r, apac_friendly: /asia|apac|vietnam|gmt\+7/i.test(j.l), home_city: inCity },
       company_info: { type: j.ct || "unknown", type_label: TYPE_LABEL[j.ct] || TYPE_LABEL.unknown, type_reason: "auto-detected", industry: j.ci || [], address: j.a || "" },
-      estimates: [
-        { type: "link", source: "Glassdoor", url: `https://www.glassdoor.com/Search/results.htm?keyword=${cq}`, text: "Company salaries and reviews" },
-        { type: "link", source: "Levels.fyi", url: `https://www.levels.fyi/companies/${j.c.toLowerCase().replace(/[^a-z0-9]+/g, "-")}/salaries`, text: "Company pay data" },
-      ],
+      estimates: [],
     };
   }
 
@@ -211,8 +207,8 @@
   function candidate() {
     const other = JT.otherCv();
     if (other) return { name: other.name, text: other.text.slice(0, 7000), skills: other.skills.map((s) => s.label), titles: other.titles, highlights: cvSentences(other.text) };
-    const c = JT.data().candidate || {};
-    return { name: c.name || "", text: c.summary || "", skills: [], titles: [], highlights: c.highlights || [], support: true };
+    const c = JT.data().candidate || {}, rc = JT.data().root_cv || {};
+    return { name: window.STORE.myName(), text: c.summary || "", skills: rc.skills || [], titles: rc.titles || [], highlights: c.highlights || [], highlightsVi: c.highlights_vi || [], years: rc.years };
   }
 
   // Pick 2-3 achievement-like sentences from a CV for the template letter
@@ -226,41 +222,46 @@
 
   function templateLetter(job, cand, lang) {
     const today = new Date().toLocaleDateString(lang === "vi" ? "vi-VN" : "en-GB", { day: "numeric", month: "long", year: "numeric" });
-    const skills = (job.matched || []).slice(0, 5);
-    const years = guessYears(cand.text);
+    const skills = (job.matched || []).filter((x) => !/^(english|vietnamese)$/i.test(x)).slice(0, 5);
+    const years = cand.years || guessYears(cand.text);
+    const name = cand.name || (lang === "vi" ? "[Họ và tên]" : "[Your name]");
     const sum = (cand.highlights && cand.highlights.length ? cand.highlights : cvSentences(cand.text)).join(" ");
     if (lang === "vi") {
       return `${today}\n\nKính gửi Bộ phận Tuyển dụng ${job.company},\n\nTôi xin ứng tuyển vị trí ${job.title} tại ${job.company}. ` +
         `${years ? `Với hơn ${years} năm kinh nghiệm` : "Với kinh nghiệm thực tế"}${skills.length ? ` về ${skills.join(", ")}` : ""}, tôi tin rằng mình có thể đóng góp ngay cho đội ngũ.\n\n` +
-        `${sum}\n\nTôi đặc biệt quan tâm đến ${job.company} vì [lý do cụ thể: sản phẩm, khách hàng hoặc giá trị của công ty]. ` +
-        `Tôi mong có cơ hội trao đổi thêm về cách tôi có thể hỗ trợ khách hàng và đội ngũ của quý công ty.\n\n` +
-        `Trân trọng,\n${cand.name}\n[Số điện thoại] · [Email] · [LinkedIn]`;
+        `${cand.highlightsVi && cand.highlightsVi.length ? cand.highlightsVi.join(" ") : "[Viết 2–3 thành tích nổi bật của bạn bằng tiếng Việt, có số liệu cụ thể]"}\n\nTôi đặc biệt quan tâm đến ${job.company} vì [lý do cụ thể: sản phẩm, khách hàng hoặc giá trị của công ty]. ` +
+        `Tôi mong có cơ hội trao đổi thêm về cách tôi có thể đóng góp cho quý công ty.\n\n` +
+        `Trân trọng,\n${name}\n[Số điện thoại] · [Email] · [LinkedIn]`;
     }
     return `${today}\n\nDear ${job.company} Hiring Team,\n\nI am writing to apply for the ${job.title} position at ${job.company}. ` +
       `${years ? `With more than ${years} years of experience` : "With hands-on experience"}${skills.length ? ` in ${skills.slice(0, -1).join(", ")}${skills.length > 1 ? " and " : ""}${skills.slice(-1)}` : ""}, ` +
       `I am confident I can contribute to your team from day one.\n\n${sum}\n\n` +
       `What draws me to ${job.company} is [one specific reason: its product, its customers or a recent achievement]. ` +
-      (cand.support ? `I would bring a customer-first approach, clear communication with technical and non-technical stakeholders, and a habit of documenting what I learn so the whole team benefits.\n\n`
-        : `I would bring reliability, clear communication and a habit of continuously improving how the work gets done.\n\n`) +
+      `I would bring reliability, clear communication and a habit of continuously improving how the work gets done.\n\n` +
       `I would welcome the chance to discuss how I can help ${job.company}. Thank you for your time and consideration.\n\n` +
-      `Sincerely,\n${cand.name}\n[Phone] · [Email] · [LinkedIn]`;
+      `Sincerely,\n${name}\n[Phone] · [Email] · [LinkedIn]`;
   }
 
+  function withoutName(cand) {
+    const parts = (cand.name || "").trim().split(/\s+/).filter(Boolean).map((x) => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+    return parts.length ? cand.text.replace(new RegExp(`(?<!\\p{L})${parts.join("\\s+")}(?!\\p{L})`, "giu"), "[Your name]") : cand.text;
+  }
   async function aiLetter(job, cand, lang, desc) {
     const ci = job.company_info || {};
     const prompt = `Write a professional, warm and specific cover letter${lang === "vi" ? " in Vietnamese" : " in English"} for the candidate below, applying to the job below.
 Rules: 250-350 words. Use ONLY facts from the candidate profile (never invent employers, numbers, degrees or skills). Pick the 2-3 most relevant achievements for this job and connect them to the job's needs.
 Mention the company by name and one plausible reason to want to work there based only on the job ad and company info. No generic filler. Start with today's date and a greeting to the hiring team; end with the candidate's name and the line "[Phone] · [Email] · [LinkedIn]". Plain text only, no markdown.
 
-CANDIDATE: ${cand.name}
-${cand.text}
+CANDIDATE NAME: [Your name] (write it exactly like this)
+${withoutName(cand)}
 
 JOB: ${job.title}
 COMPANY: ${job.company} (${ci.type_label || ""}${ci.industry && ci.industry.length ? ", " + ci.industry.join(", ") : ""}${ci.hq ? ", HQ " + ci.hq : ""})
 LOCATION: ${job.location} (${job.location_info.mode})
 JOB AD:
 ${(desc || "").slice(0, 5000)}`;
-    return (await gemini(prompt, { maxTokens: 1400 })).trim();
+    const text = (await gemini(prompt, { maxTokens: 1400 })).trim();
+    return cand.name ? text.replace(/\[(Your name|Họ và tên|Tên của bạn)\]/gi, () => cand.name) : text;      // your name is filled in here, not sent to Google
   }
 
   async function openLetter(job, host) {
@@ -279,8 +280,8 @@ ${(desc || "").slice(0, 5000)}`;
     box.addEventListener("click", (e) => {
       const b = e.target.closest("[data-l]"); if (!b) return;
       const ta = box.querySelector(".letter-text");
-      if (b.dataset.l === "gen") generate(job, box);
-      if (b.dataset.l === "copy") { navigator.clipboard.writeText(ta.value).then(() => JT.toast("Cover letter copied")); }
+      if (b.dataset.l === "gen") box.dispatchEvent(new Event("regenerate"));
+      if (b.dataset.l === "copy") { window.STORE.copy(ta.value).then((ok) => JT.toast(ok ? "Cover letter copied" : "Your browser blocked copying")); }
       const fname = `Cover letter - ${job.company} - ${job.title}`.replace(/[\\/:*?"<>|]+/g, " ").slice(0, 90);
       if (b.dataset.l === "txt") JT.download(fname + ".txt", ta.value, "text/plain");
       if (b.dataset.l === "word") {
@@ -288,7 +289,13 @@ ${(desc || "").slice(0, 5000)}`;
         JT.download(fname + ".doc", html, "application/msword");
       }
     });
-    box.querySelector(".letter-lang").addEventListener("change", () => generate(job, box));
+    const ta = box.querySelector(".letter-text"), lang = box.querySelector(".letter-lang");
+    // Your edits are kept while you switch language or press Regenerate by mistake
+    const kept = {}; let shown = lang.value;
+    ta.addEventListener("input", () => { kept[shown] = ta.value; });
+    lang.addEventListener("change", () => { shown = lang.value; if (kept[shown]) { ta.value = kept[shown]; box.querySelector(".letter-status").textContent = "Your edited version."; } else generate(job, box); });
+    box.addEventListener("regenerate", () => { const old = kept[shown]; delete kept[shown]; generate(job, box);
+      if (old) JT.toast("Letter rewritten", { label: "Undo", action: () => { kept[shown] = old; ta.value = old; } }); });
     generate(job, box);
   }
 
@@ -307,9 +314,12 @@ ${(desc || "").slice(0, 5000)}`;
     ta.value = "";
     try {
       const desc = job.desc || (await JT.description(job.key)) || "";
-      ta.value = await aiLetter(job, cand, lang, desc);
+      const text = await aiLetter(job, cand, lang, desc);
+      if (box.querySelector(".letter-lang").value !== lang || ta.value) return;      // you switched language or started typing meanwhile
+      ta.value = text;
       st.textContent = "Written by Gemini from the CV and the job ad. Check every fact before sending.";
     } catch (e) {
+      if (box.querySelector(".letter-lang").value !== lang || ta.value) return;
       ta.value = templateLetter(job, cand, lang);
       st.textContent = `AI letter failed (${e.message}). Showing a template instead.`;
     }
@@ -325,6 +335,7 @@ ${(desc || "").slice(0, 5000)}`;
   }
 
   function initUi() {
+    try { localStorage.removeItem(CV_STORE); } catch {}          // older versions kept someone else's CV here
     const cvPanel = document.getElementById("cvPanel"), setPanel = document.getElementById("settingsPanel");
     document.getElementById("openCv").addEventListener("click", () => { cvPanel.hidden = !cvPanel.hidden; setPanel.hidden = true; if (!cvPanel.hidden) cvPanel.scrollIntoView({ behavior: "smooth", block: "start" }); });
     document.getElementById("openSettings").addEventListener("click", () => { if (setPanel.hidden) openSettings(); else setPanel.hidden = true; });
@@ -344,20 +355,28 @@ ${(desc || "").slice(0, 5000)}`;
       status.textContent = `Reading ${f.name}…`;
       try {
         const text = await readFile(f);
+        if (text.trim().length < 50) throw new Error("no text found in it. A scanned PDF has only pictures; export a text version first.");
+        ["cvCity"].forEach((id) => (document.getElementById(id).value = ""));       // don't mix in fields from the previous CV
         paste.value = text.trim();
         fillGuesses(text);
         status.textContent = `Read ${text.length.toLocaleString()} characters from ${f.name}. Check the boxes below, then click Find matching jobs.`;
       } catch (e) { status.textContent = "Could not read that file: " + e.message; }
     });
-    paste.addEventListener("change", () => { if (paste.value.trim().length > 50 && !document.getElementById("cvTitles").value) fillGuesses(paste.value); });
+    paste.addEventListener("change", () => {
+      const t = paste.value; if (t.trim().length <= 50) return;
+      const nameBox = document.getElementById("cvName"), someoneElse = filledName && guessName(t) !== filledName;
+      if (someoneElse) document.getElementById("cvCity").value = "";
+      if (someoneElse || !document.getElementById("cvTitles").value || !nameBox.value) fillGuesses(t);
+    });
     document.getElementById("cvAi").addEventListener("click", () => aiRead(paste.value, status));
     document.getElementById("cvRun").addEventListener("click", () => run(status));
     document.getElementById("cvBack").addEventListener("click", () => { JT.useMine(); try { localStorage.removeItem(CV_STORE); } catch {} });
     document.getElementById("cvAi").hidden = false;
   }
 
+  let filledName = "";                                       // whose CV the boxes were filled from
   function fillGuesses(text) {
-    document.getElementById("cvName").value = guessName(text);
+    document.getElementById("cvName").value = filledName = guessName(text);
     document.getElementById("cvTitles").value = guessTitles(text).join(", ");
     const sk = profileFromText(text).sort((a, b) => b.w - a.w).map((s) => s.label);
     document.getElementById("cvSkills").value = sk.slice(0, 25).join(", ");
@@ -388,6 +407,7 @@ ${(desc || "").slice(0, 5000)}`;
     status.textContent = "Loading all recent jobs and scoring them against this CV…";
     const pool = await JT.pool();
     if (!pool) { status.textContent = "The job pool isn't available yet. It's created by the next daily run."; return; }
+    if (text.length < 200 && !document.getElementById("cvTitles").value.trim() && !document.getElementById("cvSkills").value.trim()) { status.textContent = "That's too short to be a CV. Add job titles or skills on the right, or paste the whole CV."; return; }
     const name = document.getElementById("cvName").value.trim() || guessName(text);
     const titles = document.getElementById("cvTitles").value.split(",").map((x) => x.trim()).filter(Boolean);
     const extraSkills = document.getElementById("cvSkills").value.split(",").map((x) => x.trim()).filter(Boolean);
@@ -402,20 +422,5 @@ ${(desc || "").slice(0, 5000)}`;
     document.getElementById("cvPanel").hidden = true;
   }
 
-  // Restore a previously matched CV after a page reload
-  // "Match another CV" is temporary: nothing is kept after the page is closed or reloaded, and the root CV is never changed.
-  async function restore() {
-    try { localStorage.removeItem(CV_STORE); } catch {}
-    return;
-    let saved = null;
-    try { saved = JSON.parse(localStorage.getItem(CV_STORE)); } catch {}
-    if (!saved || !saved.text) return;
-    ["cvText", "cvName", "cvCity"].forEach((id, i) => (document.getElementById(id).value = [saved.text, saved.name, saved.city][i] || ""));
-    document.getElementById("cvTitles").value = (saved.titles || []).join(", ");
-    document.getElementById("cvSkills").value = (saved.extraSkills || []).join(", ");
-    document.getElementById("cvRemote").checked = saved.remoteOk !== false;
-    document.getElementById("cvRun").click();
-  }
-
-  window.CV = { initUi, openLetter, restore, openSettings, gemini, hasKey: () => !!getKey(), candidate, readFile, guessTitles, guessName, guessYears, SKILLS };
+  window.CV = { initUi, openLetter, openSettings, gemini, hasKey: () => !!getKey(), candidate, readFile, guessTitles, guessName, guessYears, SKILLS };
 })();
